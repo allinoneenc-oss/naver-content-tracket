@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-11-30T14:46:08+09:00",
+  "updated_at": "2026-12-01T08:50:56+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -12,24 +12,24 @@
    "🔴": "45점 미만"
   },
   "counts": {
-   "naver_items": 1102,
+   "naver_items": 1103,
    "seed_matched": 24,
-   "auto_scored": 1078,
+   "auto_scored": 1079,
    "sheet_only_rows": 121,
    "seed_rows_total": 197
   }
  },
  "summary": {
   "total": {
-   "scored": 1102,
-   "seo": 67.1,
+   "scored": 1103,
+   "seo": 67.0,
    "aeo": 56.8,
    "geo": 42.9,
    "overall": 55.7,
    "grades": {
     "🟢": 94,
     "🟡": 817,
-    "🔴": 191
+    "🔴": 192
    }
   },
   "by_account": {
@@ -46,15 +46,15 @@
     }
    },
    "CFS KOREA": {
-    "scored": 274,
-    "seo": 62.2,
-    "aeo": 53.6,
+    "scored": 275,
+    "seo": 62.1,
+    "aeo": 53.5,
     "geo": 37.3,
-    "overall": 51.2,
+    "overall": 51.1,
     "grades": {
      "🟢": 10,
      "🟡": 203,
-     "🔴": 61
+     "🔴": 62
     }
    }
   },
@@ -73,16 +73,16 @@
     }
    },
    "CFS장비": {
-    "count": 275,
-    "scored": 275,
-    "seo": 62.2,
+    "count": 276,
+    "scored": 276,
+    "seo": 62.1,
     "aeo": 53.5,
-    "geo": 37.3,
+    "geo": 37.2,
     "overall": 51.1,
     "grades": {
      "🟢": 10,
      "🟡": 203,
-     "🔴": 62
+     "🔴": 63
     }
    },
    "시공": {
@@ -101,7 +101,7 @@
   },
   "by_platform": {
    "blog": {
-    "scored": 1036,
+    "scored": 1037,
     "seo": 68.3,
     "aeo": 57.4,
     "geo": 42.8,
@@ -109,7 +109,7 @@
     "grades": {
      "🟢": 93,
      "🟡": 786,
-     "🔴": 157
+     "🔴": 158
     }
    },
    "clip": {
@@ -4174,17 +4174,17 @@
    }
   },
   "2026-11": {
-   "count": 14,
+   "count": 15,
    "total": {
-    "scored": 14,
-    "seo": 45.9,
-    "aeo": 45.8,
-    "geo": 51.1,
-    "overall": 47.8,
+    "scored": 15,
+    "seo": 45.5,
+    "aeo": 45.5,
+    "geo": 49.5,
+    "overall": 47.0,
     "grades": {
      "🟢": 1,
      "🟡": 7,
-     "🔴": 6
+     "🔴": 7
     }
    },
    "by_account": {
@@ -4201,29 +4201,29 @@
      }
     },
     "CFS KOREA": {
-     "scored": 5,
-     "seo": 46.0,
-     "aeo": 48.0,
-     "geo": 56.0,
-     "overall": 50.0,
+     "scored": 6,
+     "seo": 45.2,
+     "aeo": 46.8,
+     "geo": 51.2,
+     "overall": 47.7,
      "grades": {
       "🟢": 1,
       "🟡": 2,
-      "🔴": 2
+      "🔴": 3
      }
     }
    },
    "by_platform": {
     "blog": {
-     "scored": 8,
-     "seo": 57.8,
-     "aeo": 58.9,
-     "geo": 47.6,
-     "overall": 54.6,
+     "scored": 9,
+     "seo": 55.9,
+     "aeo": 56.9,
+     "geo": 45.3,
+     "overall": 52.6,
      "grades": {
       "🟢": 1,
       "🟡": 7,
-      "🔴": 0
+      "🔴": 1
      }
     },
     "clip": {
@@ -4242,6 +4242,22 @@
   }
  },
  "items": {
+  "https://blog.naver.com/kyk123159/224498171429": {
+   "seo_score": 41,
+   "aeo_score": 41,
+   "geo_score": 27,
+   "overall_score": 36,
+   "grade": "🔴",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
+  },
   "https://blog.naver.com/kyk123146/224494267880": {
    "seo_score": 52,
    "aeo_score": 57,

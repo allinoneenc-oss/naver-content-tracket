@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-30T11:29:21+09:00",
+ "updated_at": "2026-12-01T08:50:53+09:00",
  "period": {
   "start": "2021-02-05",
-  "end": "2026-11-27",
-  "label": "전체 기간 (2021-02-05 ~ 2026-11-27)"
+  "end": "2026-11-30",
+  "label": "전체 기간 (2021-02-05 ~ 2026-11-30)"
  },
  "accounts": [
   {
@@ -49,7 +49,7 @@
     "id": "kyk123159",
     "name": "CFS KOREA (씨에프에스코리아)",
     "url": "https://blog.naver.com/kyk123159",
-    "total_posts_all_time": 251
+    "total_posts_all_time": 252
    },
    "clip": {
     "handle": "cfs_korea_",
@@ -81,27 +81,27 @@
  ],
  "summary": {
   "total": {
-   "count": 1102,
-   "views": 68053,
-   "likes": 106281,
+   "count": 1103,
+   "views": 68063,
+   "likes": 106318,
    "shares": 73,
-   "comments": 52915,
+   "comments": 52920,
    "views_known": 376,
-   "shares_known": 1036
+   "shares_known": 1037
   },
   "by_platform": {
    "blog": {
-    "count": 1036,
+    "count": 1037,
     "views": 41677,
-    "likes": 106085,
+    "likes": 106122,
     "shares": 73,
-    "comments": 52793,
+    "comments": 52798,
     "views_known": 310,
-    "shares_known": 1036
+    "shares_known": 1037
    },
    "clip": {
     "count": 66,
-    "views": 26376,
+    "views": 26386,
     "likes": 196,
     "shares": 0,
     "comments": 122,
@@ -111,17 +111,17 @@
   },
   "by_month": {
    "2026-11": {
-    "count": 14,
+    "count": 15,
     "views": 281,
-    "likes": 233,
+    "likes": 270,
     "shares": 3,
-    "comments": 61,
+    "comments": 66,
     "views_known": 14,
-    "shares_known": 8
+    "shares_known": 9
    },
    "2026-10": {
     "count": 11,
-    "views": 751,
+    "views": 754,
     "likes": 174,
     "shares": 5,
     "comments": 40,
@@ -130,7 +130,7 @@
    },
    "2026-09": {
     "count": 14,
-    "views": 15310,
+    "views": 15312,
     "likes": 267,
     "shares": 1,
     "comments": 57,
@@ -148,7 +148,7 @@
    },
    "2026-07": {
     "count": 4,
-    "views": 169,
+    "views": 170,
     "likes": 136,
     "shares": 0,
     "comments": 93,
@@ -157,7 +157,7 @@
    },
    "2026-06": {
     "count": 16,
-    "views": 5430,
+    "views": 5431,
     "likes": 308,
     "shares": 2,
     "comments": 82,
@@ -166,7 +166,7 @@
    },
    "2026-05": {
     "count": 14,
-    "views": 1378,
+    "views": 1380,
     "likes": 318,
     "shares": 1,
     "comments": 79,
@@ -184,7 +184,7 @@
    },
    "2026-03": {
     "count": 16,
-    "views": 2171,
+    "views": 2172,
     "likes": 519,
     "shares": 11,
     "comments": 173,
@@ -717,13 +717,13 @@
   "by_month_platform": {
    "2026-11": {
     "blog": {
-     "count": 8,
+     "count": 9,
      "views": 245,
-     "likes": 221,
+     "likes": 258,
      "shares": 3,
-     "comments": 50,
+     "comments": 55,
      "views_known": 8,
-     "shares_known": 8
+     "shares_known": 9
     },
     "clip": {
      "count": 6,
@@ -747,7 +747,7 @@
     },
     "clip": {
      "count": 5,
-     "views": 109,
+     "views": 112,
      "likes": 16,
      "shares": 0,
      "comments": 8,
@@ -767,7 +767,7 @@
     },
     "clip": {
      "count": 8,
-     "views": 14668,
+     "views": 14670,
      "likes": 63,
      "shares": 0,
      "comments": 21,
@@ -807,7 +807,7 @@
     },
     "clip": {
      "count": 3,
-     "views": 108,
+     "views": 109,
      "likes": 95,
      "shares": 0,
      "comments": 73,
@@ -827,7 +827,7 @@
     },
     "clip": {
      "count": 8,
-     "views": 4453,
+     "views": 4454,
      "likes": 0,
      "shares": 0,
      "comments": 0,
@@ -847,7 +847,7 @@
     },
     "clip": {
      "count": 6,
-     "views": 678,
+     "views": 680,
      "likes": 0,
      "shares": 0,
      "comments": 0,
@@ -887,7 +887,7 @@
     },
     "clip": {
      "count": 4,
-     "views": 119,
+     "views": 120,
      "likes": 0,
      "shares": 0,
      "comments": 0,
@@ -2058,13 +2058,13 @@
   },
   "by_year": {
    "2026": {
-    "count": 146,
-    "views": 33379,
-    "likes": 3704,
+    "count": 147,
+    "views": 33389,
+    "likes": 3741,
     "shares": 33,
-    "comments": 993,
+    "comments": 998,
     "views_known": 146,
-    "shares_known": 90
+    "shares_known": 91
    },
    "2025": {
     "count": 159,
@@ -2117,8 +2117,8 @@
     "account_id": "kyk123146",
     "account_name": "올인원 이엔씨",
     "count": 828,
-    "views": 13286,
-    "likes": 57824,
+    "views": 13292,
+    "likes": 57828,
     "shares": 54,
     "comments": 27848,
     "views_known": 102,
@@ -2127,7 +2127,7 @@
      "blog": {
       "count": 785,
       "views": 6512,
-      "likes": 57731,
+      "likes": 57735,
       "shares": 54,
       "comments": 27782,
       "views_known": 59,
@@ -2135,7 +2135,7 @@
      },
      "clip": {
       "count": 43,
-      "views": 6774,
+      "views": 6780,
       "likes": 93,
       "shares": 0,
       "comments": 66,
@@ -2149,26 +2149,26 @@
    "kyk123159": {
     "account_id": "kyk123159",
     "account_name": "CFS KOREA",
-    "count": 274,
-    "views": 54767,
-    "likes": 48457,
+    "count": 275,
+    "views": 54771,
+    "likes": 48490,
     "shares": 19,
-    "comments": 25067,
+    "comments": 25072,
     "views_known": 274,
-    "shares_known": 251,
+    "shares_known": 252,
     "by_platform": {
      "blog": {
-      "count": 251,
+      "count": 252,
       "views": 35165,
-      "likes": 48354,
+      "likes": 48387,
       "shares": 19,
-      "comments": 25011,
+      "comments": 25016,
       "views_known": 251,
-      "shares_known": 251
+      "shares_known": 252
      },
      "clip": {
       "count": 23,
-      "views": 19602,
+      "views": 19606,
       "likes": 103,
       "shares": 0,
       "comments": 56,
@@ -2185,7 +2185,7 @@
     "2026-11": {
      "count": 9,
      "views": 158,
-     "likes": 118,
+     "likes": 122,
      "shares": 0,
      "comments": 29,
      "views_known": 9,
@@ -2193,7 +2193,7 @@
     },
     "2026-10": {
      "count": 7,
-     "views": 540,
+     "views": 543,
      "likes": 92,
      "shares": 0,
      "comments": 26,
@@ -2238,7 +2238,7 @@
     },
     "2026-05": {
      "count": 8,
-     "views": 897,
+     "views": 899,
      "likes": 168,
      "shares": 1,
      "comments": 49,
@@ -2256,7 +2256,7 @@
     },
     "2026-03": {
      "count": 13,
-     "views": 1868,
+     "views": 1869,
      "likes": 353,
      "shares": 11,
      "comments": 114,
@@ -2788,13 +2788,13 @@
    },
    "kyk123159": {
     "2026-11": {
-     "count": 5,
+     "count": 6,
      "views": 123,
-     "likes": 115,
+     "likes": 148,
      "shares": 3,
-     "comments": 32,
+     "comments": 37,
      "views_known": 5,
-     "shares_known": 3
+     "shares_known": 4
     },
     "2026-10": {
      "count": 4,
@@ -2807,7 +2807,7 @@
     },
     "2026-09": {
      "count": 6,
-     "views": 14691,
+     "views": 14693,
      "likes": 135,
      "shares": 0,
      "comments": 21,
@@ -2825,7 +2825,7 @@
     },
     "2026-07": {
      "count": 2,
-     "views": 68,
+     "views": 69,
      "likes": 48,
      "shares": 0,
      "comments": 39,
@@ -2834,7 +2834,7 @@
     },
     "2026-06": {
      "count": 8,
-     "views": 4801,
+     "views": 4802,
      "likes": 189,
      "shares": 1,
      "comments": 39,
@@ -3046,7 +3046,7 @@
     "blog": {
      "count": 785,
      "views": 6512,
-     "likes": 57731,
+     "likes": 57735,
      "shares": 54,
      "comments": 27782,
      "views_known": 59,
@@ -3054,7 +3054,7 @@
     },
     "clip": {
      "count": 43,
-     "views": 6774,
+     "views": 6780,
      "likes": 93,
      "shares": 0,
      "comments": 66,
@@ -3064,17 +3064,17 @@
    },
    "kyk123159": {
     "blog": {
-     "count": 251,
+     "count": 252,
      "views": 35165,
-     "likes": 48354,
+     "likes": 48387,
      "shares": 19,
-     "comments": 25011,
+     "comments": 25016,
      "views_known": 251,
-     "shares_known": 251
+     "shares_known": 252
     },
     "clip": {
      "count": 23,
-     "views": 19602,
+     "views": 19606,
      "likes": 103,
      "shares": 0,
      "comments": 56,
@@ -3087,8 +3087,8 @@
    "kyk123146": {
     "2026": {
      "count": 88,
-     "views": 10994,
-     "likes": 1899,
+     "views": 11000,
+     "likes": 1903,
      "shares": 21,
      "comments": 560,
      "views_known": 88,
@@ -3142,13 +3142,13 @@
    },
    "kyk123159": {
     "2026": {
-     "count": 58,
-     "views": 22385,
-     "likes": 1805,
+     "count": 59,
+     "views": 22389,
+     "likes": 1838,
      "shares": 12,
-     "comments": 433,
+     "comments": 438,
      "views_known": 58,
-     "shares_known": 37
+     "shares_known": 38
     },
     "2025": {
      "count": 42,
@@ -3190,7 +3190,7 @@
    "comments": 1,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3211,7 +3211,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3232,7 +3232,7 @@
    "comments": 4,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3253,7 +3253,7 @@
    "comments": 2,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3274,7 +3274,7 @@
    "comments": 1,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3295,7 +3295,7 @@
    "comments": 3,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3316,7 +3316,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3331,13 +3331,13 @@
    "published_at": "2026-10-21",
    "published_at_full": "2026-10-21T14:40:12+09:00",
    "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=6BEF36A32B58191FBD6C24E10033CB9032CF&seedMediaType=SHORT_FORM",
-   "views": 25,
+   "views": 28,
    "likes": 2,
    "shares": null,
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3358,7 +3358,7 @@
    "comments": 3,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3379,7 +3379,7 @@
    "comments": 4,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3400,7 +3400,7 @@
    "comments": 1,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3415,13 +3415,13 @@
    "published_at": "2026-09-30",
    "published_at_full": "2026-09-30T11:07:36+09:00",
    "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=A8C07B31BF825100F2E3994D9E29BBA102C3&seedMediaType=SHORT_FORM",
-   "views": 24,
+   "views": 25,
    "likes": 6,
    "shares": null,
    "comments": 3,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3442,7 +3442,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3463,7 +3463,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3478,13 +3478,13 @@
    "published_at": "2026-09-22",
    "published_at_full": "2026-09-22T09:59:44+09:00",
    "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=80B45228C5ECF71C3561F6BA4EBEF20BE74B&seedMediaType=SHORT_FORM",
-   "views": 51,
+   "views": 52,
    "likes": 6,
    "shares": null,
    "comments": 2,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3505,7 +3505,7 @@
    "comments": 2,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3526,7 +3526,7 @@
    "comments": 5,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3547,7 +3547,7 @@
    "comments": 2,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3568,7 +3568,7 @@
    "comments": 7,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3589,7 +3589,7 @@
    "comments": 9,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3604,13 +3604,13 @@
    "published_at": "2026-07-28",
    "published_at_full": "2026-07-28T14:04:17+09:00",
    "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4EF2B83A7358960B60C9909DE1F3D56A1DE7&seedMediaType=SHORT_FORM",
-   "views": 27,
+   "views": 28,
    "likes": 42,
    "shares": null,
    "comments": 35,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3631,7 +3631,7 @@
    "comments": 4,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3652,7 +3652,7 @@
    "comments": 34,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3673,7 +3673,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3688,13 +3688,13 @@
    "published_at": "2026-06-25",
    "published_at_full": "2026-06-25T09:23:02+09:00",
    "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FBE075C60048FD877639BBC72B7A66561CB9&seedMediaType=SHORT_FORM",
-   "views": 155,
+   "views": 156,
    "likes": 0,
    "shares": null,
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3715,7 +3715,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3736,7 +3736,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3757,7 +3757,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3778,7 +3778,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3799,7 +3799,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3820,7 +3820,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3841,7 +3841,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3862,7 +3862,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3883,7 +3883,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3904,7 +3904,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3925,7 +3925,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3940,13 +3940,13 @@
    "published_at": "2026-05-11",
    "published_at_full": "2026-05-11T17:31:29+09:00",
    "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=24999A5E52133C7EC3C0271DD3E3FD27FFE2&seedMediaType=SHORT_FORM",
-   "views": 51,
+   "views": 53,
    "likes": 0,
    "shares": null,
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3967,7 +3967,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -3988,7 +3988,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4009,7 +4009,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4030,7 +4030,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4045,13 +4045,13 @@
    "published_at": "2026-03-16",
    "published_at_full": "2026-03-16T16:27:29+09:00",
    "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5567FC5A37FFCE51C462ADDAC5213522C1F4&seedMediaType=SHORT_FORM",
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "shares": null,
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4072,7 +4072,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4093,7 +4093,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4114,7 +4114,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4135,7 +4135,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4156,7 +4156,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4177,7 +4177,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4198,7 +4198,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4219,7 +4219,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4240,7 +4240,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4261,7 +4261,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4282,7 +4282,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4303,7 +4303,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4324,7 +4324,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4345,7 +4345,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4366,7 +4366,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4387,7 +4387,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4408,7 +4408,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4429,7 +4429,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4450,7 +4450,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4471,7 +4471,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4492,7 +4492,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4513,7 +4513,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4534,7 +4534,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
@@ -4555,7 +4555,7 @@
    "comments": 0,
    "duration": null,
    "duration_seconds": null,
-   "collected_at": "2026-11-30T11:29:21+09:00",
+   "collected_at": "2026-12-01T08:50:53+09:00",
    "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   }

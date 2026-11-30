@@ -143,13 +143,18 @@ for code,p in pub_by_code.items():
     plat='instagram_reel' if '/reel/' in p['path'] else 'instagram_post'
     a='CFS KOREA' if 'cfs_korea_' in p['path'] else '올인원 이엔씨'
     cap=p.get('caption') or ''
-    add({'id':code,'account_name':a,'platform':plat,'published_at':p.get('grid_date'),
+    it={'id':code,'account_name':a,'platform':plat,'published_at':p.get('grid_date'),
          'title':first_line(cap),'category':categorize(cap),
          'url':f"https://www.instagram.com/{'reel' if plat=='instagram_reel' else 'p'}/{code}/",
          'views':None,'likes':num(p.get('likes')),'comments':num(p.get('comments')),'shares':None,'saves':None,
          'summary':cap,'keywords':None,'track':None,
          'source':'인스타그램 비로그인 공개 수집','collected_at':NOW,
-         'note':'비로그인 화면에 조회수·저장·공유가 없어 null'})
+         'note':'비로그인 화면에 조회수·저장·공유가 없어 null'}
+    # 캐러셀 장수·게시 시각은 게시물 페이지에서 확인된 경우에만 채운다.
+    if p.get('media'): it['media']=p['media']
+    if p.get('media_count'): it['media_count']=p['media_count']
+    if p.get('taken_at'): it['taken_at']=p['taken_at']
+    add(it)
 
 # ---------- Tistory ----------
 tt_seed={}
