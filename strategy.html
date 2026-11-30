@@ -149,9 +149,9 @@
   .pdm-gap.ok{background:var(--ok-soft);color:var(--ok)}
   .pdm-plan{min-width:760px}
   .pdm-plan td.pf{font-weight:700;white-space:nowrap}
-  .pdm-mini{display:flex;align-items:center;gap:6px;min-width:130px}
-  .pdm-mini i{height:7px;border-radius:4px;background:#10b981;display:block}
-  .pdm-mini em{height:7px;border-radius:4px;background:#d1e7e2;display:block}
+  .pdm-mini{position:relative;width:120px;height:8px;border-radius:4px;background:#d6e9e4;overflow:hidden}
+  .pdm-mini i{position:absolute;left:0;top:0;height:100%;border-radius:4px;background:linear-gradient(90deg,#0f766e,#10b981);display:block}
+  .pdm-plan td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
   .pdm-phase{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
   .pdm-phase .ph{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
   .pdm-phase .ph .w{font-size:11.5px;font-weight:800;color:var(--brand);letter-spacing:.02em}
@@ -872,10 +872,10 @@
     const planRows = pl.by_platform.map(x=>`
       <tr>
         <td class="pf">${esc(PMD_PF[x.platform]||x.platform)}</td>
-        <td style="text-align:right;font-variant-numeric:tabular-nums">${x.now}건</td>
-        <td style="text-align:right;font-variant-numeric:tabular-nums">${x.target}건</td>
-        <td style="text-align:right;font-variant-numeric:tabular-nums"><strong style="color:var(--brand)">+${x.add}</strong>건</td>
-        <td><div class="pdm-mini"><i style="width:${Math.round(x.now/maxT*100)}px"></i><em style="width:${Math.round((x.target-x.now)/maxT*100)}px"></em></div></td>
+        <td class="n">${x.now}건</td>
+        <td class="n">${x.target}건</td>
+        <td class="n"><strong style="color:var(--brand)">+${x.add}</strong>건</td>
+        <td><div class="pdm-mini" title="현재 ${x.now} / 목표 ${x.target}"><i style="width:${Math.round(x.now/x.target*100)}%"></i></div></td>
         <td class="rv">${esc(x.why)}${(x.titles||[]).length?`<ul class="pdm-titles">${x.titles.map(t=>`<li>“${esc(t)}”</li>`).join('')}</ul>`:''}</td>
       </tr>`).join('');
     html += `<section class="panel">
@@ -884,7 +884,7 @@
         <p class="hint" style="margin:0">막대의 진한 부분이 현재, 연한 부분이 앞으로 채울 양입니다. 제목 예시는 그대로 써도 되는 초안입니다.</p>
       </div><div class="muted">현재 ${pl.now_total}건 → 목표 ${pl.target_total}건 · <strong>+${pl.add_total}건</strong></div></div>
       <div class="tablewrap"><table class="pdm-plan">
-        <thead><tr><th>매체</th><th style="text-align:right">현재</th><th style="text-align:right">목표</th><th style="text-align:right">추가</th><th>현재 / 추가</th><th>왜 · 어떤 글</th></tr></thead>
+        <thead><tr><th>매체</th><th style="text-align:right">현재</th><th style="text-align:right">목표</th><th style="text-align:right">추가</th><th>현재 → 목표</th><th>왜 · 어떤 글</th></tr></thead>
         <tbody>${planRows}</tbody>
       </table></div>
       <div class="muted" style="margin-top:10px">${esc(pl.note)}</div>
