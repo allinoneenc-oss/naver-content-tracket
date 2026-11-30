@@ -131,9 +131,6 @@
   .ft-name{font-weight:700;white-space:nowrap}
   .ft-n{color:var(--ink-2);font-weight:600}
   .ft-s{font-weight:700}
-  .ft-s .ftb{display:block;height:4px;border-radius:3px;background:#eef1f4;overflow:hidden;margin:0 0 4px}
-  .ft-s .ftb i{display:block;height:100%;border-radius:3px}
-  .ft-s b{font-weight:700}
   .ft-s small{font-weight:600;color:var(--ink-3);margin-left:1px}
   .ft-group td{background:#fbfcfd;font-size:11.5px;letter-spacing:.05em;color:var(--ink-3);font-weight:700;padding:7px 12px;border-top:1px solid var(--line)}
   .ft-group td span{font-weight:600;letter-spacing:0;margin-left:7px;color:#aab2bc}
@@ -274,7 +271,7 @@
 
   <section class="panel" id="fit">
     <h2>AEO · GEO · SEO 적합도 <span class="tag acct">0~100점</span></h2>
-    <p class="hint">매체 8종과 브랜드 평균을 표 하나로 모았습니다. 점수 칸 위의 가는 막대가 점수 비율입니다. <strong>종합 = SEO 34% + AEO 33% + GEO 33%</strong> · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
+    <p class="hint">매체 8종과 브랜드 평균을 표 하나로 모았습니다. 숫자 색은 SEO(보라) · AEO(청록) · GEO(초록)입니다. <strong>종합 = SEO 34% + AEO 33% + GEO 33%</strong> · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
     <div class="scroll"><table class="acct-table fittable" id="fitTable"></table></div>
 
     <div class="trendwrap">
@@ -565,9 +562,8 @@ function renderCharts(){
 }
 
 function fitScoreTd(v, key){
-  if(typeof v!=='number') return `<td class="n ft-s"><span class="ftb"></span><span class="null">—</span></td>`;
-  const w = Math.max(0,Math.min(100,v));
-  return `<td class="n ft-s"><span class="ftb"><i style="width:${w}%;background:${COLORS[key]}"></i></span><b>${Math.round(v)}<small>%</small></b></td>`;
+  if(typeof v!=='number') return `<td class="n ft-s"><span class="null">—</span></td>`;
+  return `<td class="n ft-s" style="color:${COLORS[key]}">${Math.round(v)}<small>%</small></td>`;
 }
 function fitDist(a){
   return `<td class="n ft-dist"><span class="dg g">🟢 ${a.g}</span><span class="dg y">🟡 ${a.y}</span><span class="dg r">🔴 ${a.r}</span></td>`;
