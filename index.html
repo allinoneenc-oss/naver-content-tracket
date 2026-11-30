@@ -9,7 +9,7 @@
   :root{
     --bg:#f4f6f8; --card:#fff; --ink:#111827; --ink-2:#4b5563; --ink-3:#8b95a1;
     --line:#e5e8ec; --brand:#0f766e; --brand-soft:#e6f4f1;
-    --aio:#0f766e; --aio-soft:#d9efeb; --cfs:#d97706; --cfs-soft:#fdf0dc;
+    --aio:#0f766e; --aio-soft:#d9efeb; --cfs:#e57373; --cfs-soft:#fdecea; --cfs-ink:#c62828;
     --green:#15803d; --green-soft:#e8f7ee; --yellow:#a16207; --yellow-soft:#fdf6e3;
     --red:#b91c1c; --red-soft:#fdeceb;
     --radius:16px; --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
@@ -62,13 +62,13 @@
   .panel .hint strong{color:var(--ink-2)}
   .tag{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap}
   .tag.aio{background:var(--aio-soft);color:#0b5f59}
-  .tag.cfs{background:var(--cfs-soft);color:#9a5a08}
+  .tag.cfs{background:var(--cfs-soft);color:var(--cfs-ink)}
   .tag.m{background:#eef1f6;color:#374151}
   .tag.small{font-size:10.5px}
 
   .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:4px 0 18px}
   .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
-  .brandcard.cfs{background:linear-gradient(180deg,#fffaf2,#fff);border-color:#f0e1c6}
+  .brandcard.cfs{background:linear-gradient(180deg,#fff7f7,#fff);border-color:#f5dada}
   .brandcard .bn{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:700}
   .brandcard .bn .sm{font-size:11.5px;color:var(--ink-3);font-weight:600}
   .brandcard .bd{font-size:12px;color:var(--ink-3);margin:2px 0 12px}
@@ -562,7 +562,7 @@
       const hA = (B - yC(d.aio)), hB = (B - yC(d.cfs));
       svg += `<g><title>${monthLabel(d.m)} · 발행 ${d.count}건 · AEO ${pct(d.aeo)}% · GEO ${pct(d.geo)}% · SEO ${pct(d.seo)}%</title>
         <rect x="${x0}" y="${B-hA}" width="${bw}" height="${hA}" fill="#0f766e" rx="3"></rect>
-        <rect x="${x0}" y="${B-hA-hB}" width="${bw}" height="${hB}" fill="#f59e0b" rx="3"></rect>
+        <rect x="${x0}" y="${B-hA-hB}" width="${bw}" height="${hB}" fill="#e57373" rx="3"></rect>
         ${d.count?`<text class="axis" x="${x(i)}" y="${B-hA-hB-5}" text-anchor="middle" style="fill:#4b5563;font-weight:700">${d.count}</text>`:''}
       </g>`;
       svg += `<text class="axis" x="${x(i)}" y="${B+16}" text-anchor="middle">${Number(d.m.slice(5,7))}월</text>`;
@@ -577,7 +577,7 @@
     svg += `</svg>`;
     svg += `<div class="legend">
       <span><i style="background:#0f766e"></i>올인원 발행</span>
-      <span><i style="background:#f59e0b"></i>CFS 발행</span>
+      <span><i style="background:#e57373"></i>CFS 발행</span>
       <span><i style="background:${COLORS.seo}"></i>SEO %</span>
       <span><i style="background:${COLORS.aeo}"></i>AEO %</span>
       <span><i style="background:${COLORS.geo}"></i>GEO %</span>
