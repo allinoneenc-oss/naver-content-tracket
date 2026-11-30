@@ -112,11 +112,14 @@
   .divider{height:1px;background:var(--line);margin:7px 0}
   /* 적합도 통합 표 */
   .fittable{min-width:720px}
-  .fittable td{padding:9px 12px}
+  .fittable td{padding:8px 12px}
   .fittable th{padding:8px 12px}
   .ft-name{font-weight:700;white-space:nowrap}
   .ft-n{color:var(--ink-2);font-weight:600}
   .ft-s{font-weight:700}
+  .ft-s .ftb{display:block;height:4px;border-radius:3px;background:#eef1f4;overflow:hidden;margin:0 0 4px}
+  .ft-s .ftb i{display:block;height:100%;border-radius:3px}
+  .ft-s b{font-weight:700}
   .ft-s small{font-weight:600;color:var(--ink-3);margin-left:1px}
   .ft-group td{background:#fbfcfd;font-size:11.5px;letter-spacing:.05em;color:var(--ink-3);font-weight:700;padding:7px 12px;border-top:1px solid var(--line)}
   .ft-group td span{font-weight:600;letter-spacing:0;margin-left:7px;color:#aab2bc}
@@ -494,11 +497,10 @@ function renderCharts(){
   renderFitCharts();
 }
 
-const FIT_TINT = {seo:'rgba(124,58,237,.15)', aeo:'rgba(8,145,178,.15)', geo:'rgba(22,163,74,.15)'};
 function fitScoreTd(v, key){
-  if(typeof v!=='number') return `<td class="n ft-s"><span class="null">—</span></td>`;
+  if(typeof v!=='number') return `<td class="n ft-s"><span class="ftb"></span><span class="null">—</span></td>`;
   const w = Math.max(0,Math.min(100,v));
-  return `<td class="n ft-s" style="background:linear-gradient(90deg, ${FIT_TINT[key]} ${w}%, transparent ${w}%)">${Math.round(v)}<small>%</small></td>`;
+  return `<td class="n ft-s"><span class="ftb"><i style="width:${w}%;background:${COLORS[key]}"></i></span><b>${Math.round(v)}<small>%</small></b></td>`;
 }
 function fitDist(a){
   return `<td class="n ft-dist"><span class="dg g">🟢 ${a.g}</span><span class="dg y">🟡 ${a.y}</span><span class="dg r">🔴 ${a.r}</span></td>`;
