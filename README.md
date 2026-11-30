@@ -172,16 +172,16 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 
 블로그 글별 조회수는 소유자 로그인 상태에서 블로그 홈 **전체보기 → 30줄 보기** 목록의 `조회수` 컬럼으로 받습니다. CFS KOREA는 9페이지(252행)를 끝까지 넘겨 251건 전부를 채웠고, 올인원 이엔씨는 아직 최근 1년 59건만 들어 있습니다(나머지 726건은 `views: null`). 올인원도 같은 방법으로 27페이지를 넘기면 채울 수 있습니다.
 
-## 대시보드 기능
+## 대시보드 기능 (`index.html` — 2026-11-30 월별 리포트로 개편)
 
-- KPI: 전체 콘텐츠 수, 총 조회수(확인 건수 표시), 총 공감·좋아요, 총 댓글, **총 공유** — 블로그/클립 분해, **필터에 따라 자동 재계산**
-- **AI 브리핑 인용수** 표: 계정(채널)별 누적·당월·전전월·관찰 시각 — 글별이 아니라 채널 단위임을 명시
-- 계정별 요약 표 (콘텐츠 수·조회수·공감·**공유**·댓글 비교)
-- 연도별 콘텐츠 수(계정별), 플랫폼별 반응 막대 차트
-- 필터: **계정(전체/올인원 이엔씨/CFS KOREA)** · 플랫폼(전체/블로그/클립) · **게시연도(전체/2026/2025/…/2021)**
-- 통합 검색(제목·본문·카테고리·계정)
-- 컬럼 정렬(제목·계정·플랫폼·카테고리·게시일·조회수·공감·**공유**·댓글), 표에 **계정 배지** 표시
-- 원문 링크, 복사 버튼이 달린 데이터 URL(JSON/CSV)
+- **보고 월 선택**: 상단 드롭다운/‹ › 로 월 전환(기본값 = 데이터가 있는 최신 월, 예: 2026-11). 주소에 `?month=2026-11`로 공유 가능.
+- **선택한 달 KPI 7개**: 발행 콘텐츠 · 총 조회수 · 반응 합계 · **AEO · GEO · SEO · 종합 적합도(%)** — 전월 대비 증감 표시
+- **이 달 브랜드 성과**: 올인원 이엔씨 vs CFS KOREA 카드(조회·좋아요·댓글·반응 + 적합도 바), 성과 비교 표(발행·네이버/인스타/유튜브/티스토리·조회·좋아요·댓글·공유·반응), 적합도 비교 표(AEO/GEO/SEO/종합/등급 분포)
+- **이 달 매체별 성과**: 매체별 발행·조회 막대 + 매체별 AEO/GEO/SEO 표
+- **최근 12개월 추이**: 발행 막대(브랜드 적층) + AEO/GEO/SEO 평균 선 그래프(SVG) + 월별 표
+- **이 달 개선 과제**: 가장 많이 빠진 항목 Top 5(누르면 목록 필터), **이 달 콘텐츠**: AEO/GEO/SEO/종합 배지 + 등급 + ‘개선안’ 펼침(이슈·수정 제안)
+- 데이터 URL 6종(contents·sns_contents JSON/CSV, aeo_geo_seo_naver·summary JSON) 복사 버튼
+- 이전의 전체 기간(2021~2026) 혼재 뷰·AI 브리핑 인용수 표는 메인에서 빼고, 인용수는 `strategy.html` 상단에 그대로 있습니다.
 
 ## 배포 (GitHub Pages)
 
@@ -232,5 +232,35 @@ python3 -m http.server 8000
 
 - 값이 없으면 0이 아니라 `null`(화면에서는 `–`)입니다. 합계 옆 `확인 N건`이 실제 값이 있는 건수입니다.
 - 인스타 시트의 게시일과 실제 게시일이 다른 건이 있어 `published_at`은 공개 페이지 기준, 시트 게시일은 `seed_date`(JSON)에 보존했습니다.
-- `sns_contents.csv`는 브리프 고정 스키마 11컬럼(`account_name,platform,published_at,title,category,url,views,likes,comments,shares,summary`)만 담았고, `saves`·`keywords`·`source`·`note` 등은 JSON에만 있습니다.
-- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV)
+- `sns_contents.csv`는 기존 11컬럼(`account_name,platform,published_at,title,category,url,views,likes,comments,shares,summary`) 뒤에 평가 7컬럼(`seo_score,aeo_score,geo_score,overall_score,aeo_geo_seo_grade,aeo_geo_seo_issues,aeo_geo_seo_improvement`)이 붙은 18컬럼입니다. `saves`·`keywords`·`source`·`note` 등은 JSON에만 있습니다.
+- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV), `score_aeo_geo_seo.py`(AEO/GEO/SEO 평가)
+
+## AEO · GEO · SEO 평가 — 2026-11-30 추가
+
+전 매체 콘텐츠를 0~100점으로 평가하고 항목별 등급·이슈·수정 제안을 붙입니다.
+
+| 파일 | 내용 |
+|---|---|
+| `.collect_sns/aeo_geo_seo_seed.json` | 시트 `AEO_GEO_SEO평가` 197행을 그대로 뽑아 둔 시드(채널·브랜드·게시일·주제·링크·SEO/AEO/GEO/종합·등급·이슈·수정 제안) |
+| `.collect_sns/score_aeo_geo_seo.py` | 평가 엔진. `--import-xlsx <xlsx>`로 시드 재생성, `--dry-run`으로 분포 확인 |
+| `data/sns_contents.json` | 각 항목에 `seo_score, aeo_score, geo_score, overall_score, aeo_geo_seo_grade, aeo_geo_seo_issues, aeo_geo_seo_improvement, aeo_geo_seo_source` 추가. `meta.summary`·`summary.by_month`에 `aeo_geo_seo` 평균 블록 |
+| `data/sns_contents.csv` | 위 7개 컬럼 추가(18컬럼) |
+| `data/aeo_geo_seo_naver.json` | 네이버 `contents.json` **URL별** 점수·이슈·개선안(`items`) + 월별/브랜드별/매체별 평균(`by_month`, `summary`) + 시트에만 있는 148행(`sheet_only`: 홈페이지·쓰레드) |
+| `data/aeo_geo_seo_summary.json` | 전 매체 진단 요약: 브랜드/매체/월 평균, 이슈 집계(건수·비율·예시), 상·하위 콘텐츠 |
+
+### 평가 방법
+
+- **시트 평가 보존**: 시트 197행 중 수집 데이터와 URL이 맞는 49건(릴스9·캐러셀3·유튜브9·블로그13·클립11·티스토리4)은 점수·등급·이슈·수정 제안을 **재평가하지 않고 그대로** 씁니다. 나머지 148행(홈페이지·쓰레드)은 `sheet_only`로 보존.
+- **자동 평가(규칙 기반 v1)**: 나머지 1,268건은 제목·요약·카테고리·해시태그·지역명·수치·Q&A 구조·링크·CTA를 규칙으로 채점.
+  - SEO: 서비스 키워드(제목/본문), 지역명, 시공 수치·스펙, 본문량, 브랜드 표기, 해시태그·키워드, CTA, 제목 품질, 원문 링크
+  - AEO: 질문형 제목, Q&A/FAQ 마커, 목록 구조, 첫 문단 결론, 소제목, 문장 길이, 브랜드+서비스+지역/수치 동시 등장
+  - GEO: 지역 정보, 사실 수치, 시공 경험, 브랜드 일관성, 출처·링크, 구조, 연락처, 최신성
+  - **종합 = SEO 34% + AEO 33% + GEO 33%**, 등급 **🟢 70↑ / 🟡 45~69 / 🔴 45↓**
+- **측정 불가 처리**: 네이버 글은 수집 본문이 260자(티스토리·유튜브 설명 400자)로 잘려 있어, 글 끝의 해시태그·CTA·링크·연락처는 점수 분모에서 제외했습니다(없다고 단정하지 않음).
+- **자동 실행**: `build_sns.py`가 빌드 끝에 `score_aeo_geo_seo.py`를 호출하고(끄려면 `SKIP_AEO_SCORE=1`), `run_daily.sh`는 [5/6] 단계에서 평가를 돌린 뒤 요약을 출력합니다.
+
+### 화면 반영
+
+- `index.html`: 선택한 달의 **AEO·GEO·SEO·종합 %** 를 브랜드·매체·콘텐츠 단위로 표시, 12개월 추이에 세 지표 선 그래프.
+- `sns.html`: 콘텐츠 목록에 SEO/AEO/GEO/종합 배지 + ‘개선안’ 펼침(이슈·수정 제안), 매체별·브랜드별 평균 적합도 차트와 12개월 적합도 추이, 등급 필터.
+- `strategy.html`: ‘지금 당장 실행’에 평가 기반 액션 E01~E09 추가(체크박스로 진행 관리), **⑥ AEO·GEO·SEO 진단** 탭에서 브랜드/매체 평균·이슈 순위·상하위 콘텐츠 확인.
