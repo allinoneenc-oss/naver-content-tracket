@@ -19,13 +19,16 @@
 
 ```
 naver-content-tracker/
-├── index.html          # 대시보드 (data/contents.json 을 fetch 해서 렌더링)
+├── index.html          # 대시보드 (data/contents.json + data/sns_contents.json 을 fetch 해서 렌더링 · 상단에 전 매체 통합 비교)
+├── sns.html            # SNS 상세 대시보드 (인스타·유튜브·티스토리)
 ├── strategy.html       # 브랜드 전략·경쟁사·업계 인텔리전스 (data/intelligence.json + contents.json)
 ├── data/
 │   ├── contents.json   # 전체 데이터 (메타 + 요약 + items, 두 계정 통합)
 │   ├── blog.json       # 블로그만 (두 계정)
 │   ├── clips.json      # 클립만 (두 계정)
 │   ├── contents.csv    # 엑셀/구글시트용 CSV (UTF-8 BOM)
+│   ├── sns_contents.json # SNS(인스타·유튜브·티스토리) 통합 데이터 (schema 3.1)
+│   ├── sns_contents.csv  # SNS CSV (UTF-8 BOM, 11컬럼 고정)
 │   └── intelligence.json # 전략 페이지 데이터 (액션·키워드·경쟁사·트렌드·사이트 진단)
 └── README.md
 ```
@@ -42,6 +45,9 @@ GitHub Pages 기준:
 | 블로그 JSON | `https://allinoneenc-oss.github.io/naver-content-tracket/data/blog.json` |
 | 클립 JSON | `https://allinoneenc-oss.github.io/naver-content-tracket/data/clips.json` |
 | 전략 페이지 | `https://allinoneenc-oss.github.io/naver-content-tracket/strategy.html` |
+| SNS 대시보드 | `https://allinoneenc-oss.github.io/naver-content-tracket/sns.html` |
+| SNS JSON | `https://allinoneenc-oss.github.io/naver-content-tracket/data/sns_contents.json` |
+| SNS CSV | `https://allinoneenc-oss.github.io/naver-content-tracket/data/sns_contents.csv` |
 
 Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니다(요약 통계까지 들어 있음). 1,102건 전체라 파일이 약 1.7MB입니다. 최근 글만 필요하면 `published_at`으로 잘라 쓰면 됩니다.
 
@@ -199,3 +205,32 @@ python3 -m http.server 8000
 ```
 
 `index.html` 을 파일로 직접 열면 브라우저 보안 정책 때문에 `fetch` 가 막혀 데이터가 보이지 않습니다. 반드시 로컬 서버로 열어 주세요.
+
+## SNS 트래커 (`sns.html` + `data/sns_contents.json`) — 2026-11-30 추가
+
+인스타그램·유튜브·티스토리를 같은 스키마(schema 3.1)로 모은 두 번째 데이터셋입니다. 네이버 파일(`index.html`, `strategy.html`, `data/contents.*`, `data/blog.json`, `data/clips.json`, `data/intelligence.json`)은 건드리지 않았습니다.
+
+- 대시보드: `sns.html` (인스타·유튜브·티스토리 상세) — 상단 내비로 `index.html`·`strategy.html`과 오갑니다.
+- `index.html` 상단에는 네이버 + SNS를 합친 **전 매체 통합 브랜드 비교**(브랜드 카드·매체별 차트·월별 추이)와 **전 매체 콘텐츠 목록**(매체/브랜드/연도 필터)이 추가됐습니다.
+- 수집 시점: **2026-11-30** · 총 **215건**
+
+| 브랜드 | 인스타 릴스 | 인스타 캐러셀 | 유튜브 영상 | 유튜브 쇼츠 | 티스토리 | 합계 |
+|---|---|---|---|---|---|---|
+| 올인원 이엔씨 | 46 | 6 | 18 | 58 | 10 | 138 |
+| CFS KOREA | 29 | 6 | 9 | 29 | 4 | 77 |
+| **합계** | **75** | **12** | **27** | **87** | **14** | **215** |
+
+채널: 인스타 `@all_in_one_enc`(1,070 팔로워·게시물 507) · `@cfs_korea_`(129) / 유튜브 `@all_in_one_enc`(76개·조회 855,152) · `@CFSKOREA`(38개·조회 28,754) / 티스토리 `allinoneenc.tistory.com`(14편, 두 브랜드 공용)
+
+### 수집 방법과 한계
+
+| 매체 | 방법 | 비고 |
+|---|---|---|
+| 유튜브 | 채널 동영상·Shorts 탭 + innertube `next` (비로그인, KST 기준 게시일) | 제목·게시일·조회수·좋아요 수집. 댓글 수는 댓글 첫 페이지(최대 20개) 기준 |
+| 인스타그램 | 시트 시드 84건(인사이트 조회수·공유·저장·댓글) + 공개 페이지 보강(좋아요·댓글·실제 게시일·캡션) + 비로그인 피드 추가 수집 | **비로그인은 프로필 피드가 일부만 노출되고(계정별 24~36건), 릴스 조회수·저장·공유가 보이지 않습니다.** 그래서 조회수·저장·공유는 시트 값, 나머지는 공개 페이지 값 |
+| 티스토리 | sitemap + 글 페이지(JSON-LD) | 제목·게시일·요약 수집. **조회수·댓글은 티스토리가 비로그인에 노출하지 않아 시트 값**(일부만 값 있음 → 나머지 null) |
+
+- 값이 없으면 0이 아니라 `null`(화면에서는 `–`)입니다. 합계 옆 `확인 N건`이 실제 값이 있는 건수입니다.
+- 인스타 시트의 게시일과 실제 게시일이 다른 건이 있어 `published_at`은 공개 페이지 기준, 시트 게시일은 `seed_date`(JSON)에 보존했습니다.
+- `sns_contents.csv`는 브리프 고정 스키마 11컬럼(`account_name,platform,published_at,title,category,url,views,likes,comments,shares,summary`)만 담았고, `saves`·`keywords`·`source`·`note` 등은 JSON에만 있습니다.
+- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV)

@@ -1,0 +1,231 @@
+#!/usr/bin/env python3
+"""SNS 통합 데이터셋 빌드.
+소스: youtube/aio_yt.json, youtube/cfs_yt.json, instagram/seed_ig_enriched.json,
+      instagram/posts_raw.json(비로그인 공개 추가 수집), tistory/tistory_posts.json,
+      seeds.json(원본 시트 시드)
+출력: data/sns_contents.json, data/sns_contents.csv
+규칙: 수치를 모르면 0이 아니라 null. 매체가 실제로 준 값 우선(시트 시드 → 크롤 최신값)."""
+import json, re, csv, io, datetime, os
+
+BASE=os.path.dirname(os.path.abspath(__file__))
+REPO=os.path.dirname(BASE)
+NOW=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec='seconds')
+
+def L(p): return json.load(open(os.path.join(BASE,p), encoding='utf-8'))
+
+seeds=L('seeds.json')
+aio_yt=L('youtube/aio_yt.json'); cfs_yt=L('youtube/cfs_yt.json')
+ig_seed=L('instagram/seed_ig_enriched.json'); ig_pub=L('instagram/posts_raw.json')
+tt=L('tistory/tistory_posts.json')
+
+ACC={'올인원E&C':'올인원 이엔씨','올인원 이엔씨':'올인원 이엔씨','CFS KOREA':'CFS KOREA'}
+def acc(v):
+    v=(v or '').strip()
+    return ACC.get(v) or ('CFS KOREA' if 'CFS' in v.upper() else '올인원 이엔씨')
+
+def num(v):
+    if v is None or v=='': return None
+    try: return int(round(float(v)))
+    except Exception: return None
+
+CATS=[
+ ('아트치핑', r'치핑'),
+ ('테라조', r'테라조|올플로'),
+ ('마루·샌딩', r'마루|샌딩'),
+ ('에폭시·우레탄', r'에폭시|우레탄'),
+ ('렌탈·교육', r'렌탈|교육|체험단|무료 체험'),
+ ('장비·제품', r'K688|K920|K520|K320|N86|N85|KN86|K1388|CFS-?\s?1000|연마기|그라인더|집진기|패드|약품|하드너|장비'),
+ ('콘크리트폴리싱', r'폴리싱|면갈이|노출콘크리트|면처리'),
+ ('시공·현장', r'시공|현장|사례|비포|애프터'),
+ ('인테리어·가구', r'인테리어|가구|오브제|공간'),
+]
+def categorize(*texts):
+    t=' '.join(x for x in texts if x)
+    for name,pat in CATS:
+        if re.search(pat,t,re.I): return name
+    return '기타'
+
+def first_line(s):
+    if not s: return ''
+    line=s.strip().split('\n')[0].strip()
+    return re.sub(r'\s+',' ',line)[:120]
+
+def sent_summary(s, limit=400):
+    if not s: return ''
+    s=re.sub(r'\n{2,}','\n',s.strip())
+    return s[:limit]
+
+items=[]; seen=set()
+def add(it):
+    key=it['url'].rstrip('/')
+    if key in seen: return False
+    seen.add(key); items.append(it); return True
+
+# ---------- YouTube ----------
+yt_seed={}
+for r in seeds['유튜브']:
+    m=re.search(r'(?:youtube\.com/(?:shorts/|watch\?v=)|youtu\.be/)([A-Za-z0-9_-]{11})', r.get('콘텐츠 링크') or '')
+    if m: yt_seed[m.group(1)]=r
+for ch, a in ((aio_yt,'올인원 이엔씨'), (cfs_yt,'CFS KOREA')):
+    for v in ch['items']:
+        if v['kind']=='shorts':
+            url=f"https://www.youtube.com/shorts/{v['id']}"; plat='youtube_short'
+        else:
+            url=f"https://www.youtube.com/watch?v={v['id']}"; plat='youtube_long'
+        s=yt_seed.get(v['id'], {})
+        title=v.get('title') or s.get('콘텐츠 주제')
+        add({'id':v['id'],'account_name':a,'platform':plat,'published_at':v.get('published_at'),
+             'title':title,'category':categorize(title, v.get('description')),
+             'url':url,'views':num(v.get('views')),'likes':num(v.get('likes')),
+             'comments':num(v.get('comments')),'shares':None,
+             'summary':sent_summary(v.get('description')) or (s.get('인사이트') or ''),
+             'keywords':s.get('핵심 키워드'),'track':s.get('타깃'),
+             'source':'YouTube 채널 크롤(비로그인, innertube)','collected_at':NOW,
+             'note':None if v.get('comments') is not None and (v['comments'] or 0)<20 else '댓글 수는 첫 페이지(최대 20개) 기준'})
+# 시트에만 있고 채널 목록에 없는 유튜브 항목
+for vid, s in yt_seed.items():
+    url=(s.get('콘텐츠 링크') or '').strip()
+    if not url: continue
+    if vid in {i['id'] for i in items if i['platform'].startswith('youtube')}: continue
+    plat='youtube_short' if '/shorts/' in url else 'youtube_long'
+    title=s.get('콘텐츠 주제')
+    add({'id':vid,'account_name':acc(s.get('브랜드')),'platform':plat,'published_at':s.get('게시일'),
+         'title':title,'category':categorize(title,s.get('핵심 키워드')),
+         'url':url,'views':num(s.get('조회수')),'likes':None,'comments':num(s.get('댓글')),'shares':None,
+         'summary':s.get('인사이트') or '','keywords':s.get('핵심 키워드'),'track':s.get('타깃'),
+         'source':'시트 시드(채널 목록에 없음)','collected_at':NOW,'note':'YouTube 채널 목록에서 확인되지 않아 시트 값 유지'})
+
+# ---------- Instagram (시드 84 + 비로그인 공개 추가) ----------
+pub_by_code={r['path'].rstrip('/').split('/')[-1]: r for r in ig_pub}
+for r in ig_seed:
+    code=r['code']
+    # 시드 코드 오타 보정(DXJMdL7DAEh → DXJMdL7DAE-)
+    if not r.get('og_found'):
+        cand=[c for c in pub_by_code if c.startswith(code[:10])]
+        if cand: code=cand[0]
+    pub=pub_by_code.get(code, {})
+    plat='instagram_reel' if r['type']=='reel' else 'instagram_post'
+    title=r.get('topic') or first_line(r.get('caption'))
+    a=acc(r.get('brand'))
+    # 계정명은 실제 게시 계정으로 확인 가능하면 그쪽 우선
+    if r.get('ig_user')=='cfs_korea_': a='CFS KOREA'
+    elif r.get('ig_user')=='all_in_one_enc': a='올인원 이엔씨'
+    published=r.get('og_date') or r.get('date')
+    cap=r.get('caption') or ''
+    likes=r.get('likes'); comments=r.get('og_comments') if r.get('og_comments') is not None else num(r.get('comments'))
+    add({'id':code,'account_name':a,'platform':plat,'published_at':published,
+         'title':title,'category':categorize(title,cap,r.get('keywords')),
+         'url':f"https://www.instagram.com/{'reel' if r['type']=='reel' else 'p'}/{code}/",
+         'views':num(r.get('views')),'likes':num(likes),'comments':num(comments),
+         'shares':num(r.get('shares')),'saves':num(r.get('saves')),
+         'summary':cap or r.get('insight') or '',
+         'keywords':r.get('keywords'),'track':r.get('track'),
+         'source':'시트 시드(인스타 인사이트) + 공개 페이지 보강','collected_at':NOW,
+         'note':None if r.get('og_date') else '공개 페이지에서 확인 불가(삭제·비공개 추정), 시트 값 유지',
+         'seed_date':r.get('date')})
+# 공개 수집에만 있는 포스트 추가
+seeded_codes={i['id'] for i in items if i['platform'].startswith('instagram')}
+for code,p in pub_by_code.items():
+    if code in seeded_codes: continue
+    plat='instagram_reel' if '/reel/' in p['path'] else 'instagram_post'
+    a='CFS KOREA' if 'cfs_korea_' in p['path'] else '올인원 이엔씨'
+    cap=p.get('caption') or ''
+    add({'id':code,'account_name':a,'platform':plat,'published_at':p.get('grid_date'),
+         'title':first_line(cap),'category':categorize(cap),
+         'url':f"https://www.instagram.com/{'reel' if plat=='instagram_reel' else 'p'}/{code}/",
+         'views':None,'likes':num(p.get('likes')),'comments':num(p.get('comments')),'shares':None,'saves':None,
+         'summary':cap,'keywords':None,'track':None,
+         'source':'인스타그램 비로그인 공개 수집','collected_at':NOW,
+         'note':'비로그인 화면에 조회수·저장·공유가 없어 null'})
+
+# ---------- Tistory ----------
+tt_seed={}
+for r in seeds['티스토리']:
+    m=re.search(r'tistory\.com/(\d+)', r.get('콘텐츠 링크') or '')
+    if m: tt_seed[m.group(1)]=r
+# 시트의 CFS 티스토리 4건은 링크 칸이 비어 있어(칸 밀림) 글 제목 키워드로 연결한다
+CFS_TT={'2':'브랜드 소개글','8':'리튬하드너','10':'K520','13':'케미칼'}
+CFS_TT_SEED={
+ '2':{'브랜드':'CFS KOREA','핵심 키워드':'CFS KOREA, 콘크리트폴리싱장비, 표면강화제','타깃':'CFS 브랜드 소개'},
+ '8':{'브랜드':'CFS KOREA','핵심 키워드':'CFS리튬하드너, 표면강화제, 하드너','타깃':'제품 소개'},
+ '10':{'브랜드':'CFS KOREA','핵심 키워드':'CFS-K520, 연마기, 그라인더','타깃':'제품 소개'},
+ '13':{'브랜드':'CFS KOREA','핵심 키워드':'바닥케미칼, CFS약품, 표면강화','타깃':'제품 가이드'},
+}
+for p in tt:
+    s=tt_seed.get(str(p['id']), {})
+    if not s and str(p['id']) in CFS_TT_SEED:
+        s=CFS_TT_SEED[str(p['id'])]
+    title=p.get('title') or s.get('콘텐츠 주제')
+    add({'id':str(p['id']),'account_name':acc(s.get('브랜드')) if s else '올인원 이엔씨','platform':'tistory',
+         'published_at':p.get('published_at') or s.get('게시일'),'title':title,
+         'category':categorize(title,p.get('description'),s.get('핵심 키워드')),
+         'url':p['url'],'views':num(s.get('조회수')),'likes':None,'comments':num(s.get('댓글')),'shares':None,
+         'summary':sent_summary(p.get('description')) or (s.get('인사이트') or ''),
+         'keywords':s.get('핵심 키워드'),'track':s.get('타깃'),
+         'source':'티스토리 공개 페이지 + 시트 시드(조회·댓글)','collected_at':NOW,
+         'note':'비로그인 화면에 조회·댓글이 없어 시트 값 유지' if s else '조회·댓글 미확인'})
+
+# ---------- 정렬 & 집계 ----------
+items.sort(key=lambda x:(x['published_at'] or ''), reverse=True)
+def agg(rows):
+    vals=lambda k:[r[k] for r in rows if isinstance(r.get(k),(int,float))]
+    return {'count':len(rows),
+            'views':sum(vals('views')) if vals('views') else 0,'views_known':len(vals('views')),
+            'likes':sum(vals('likes')) if vals('likes') else 0,'likes_known':len(vals('likes')),
+            'comments':sum(vals('comments')) if vals('comments') else 0,'comments_known':len(vals('comments')),
+            'shares':sum(vals('shares')) if vals('shares') else 0,'shares_known':len(vals('shares')),
+            'saves':sum(vals('saves')) if vals('saves') else 0,'saves_known':len(vals('saves'))}
+by_plat={p:agg([i for i in items if i['platform']==p]) for p in ['instagram_reel','instagram_post','youtube_long','youtube_short','tistory']}
+by_acc={}
+for a in ['올인원 이엔씨','CFS KOREA']:
+    rows=[i for i in items if i['account_name']==a]
+    d=agg(rows); d['by_platform']={p:agg([i for i in rows if i['platform']==p]) for p in ['instagram_reel','instagram_post','youtube_long','youtube_short','tistory']}
+    by_acc[a]=d
+by_year={}; by_month={}
+for i in items:
+    y=(i['published_at'] or '')[:4]; m=(i['published_at'] or '')[:7]
+    if y: by_year.setdefault(y,[]).append(i)
+    if m: by_month.setdefault(m,[]).append(i)
+summary={**agg(items),
+         'by_platform':by_plat,'by_account':by_acc,
+         'by_year':{k:agg(v) for k,v in sorted(by_year.items())},
+         'by_month':{k:agg(v) for k,v in sorted(by_month.items())}}
+dates=[i['published_at'] for i in items if i['published_at']]
+accounts=[
+ {'account_name':'올인원 이엔씨','brand':'올인원 E&C',
+  'channels':{'instagram':{'handle':'@all_in_one_enc','url':'https://www.instagram.com/all_in_one_enc/','followers':1070,'post_count':507,'note':'비로그인 공개 화면에서 최근 글만 노출'},
+              'youtube':{'handle':'@all_in_one_enc','name':aio_yt['meta']['channel_name'],'url':'https://www.youtube.com/@all_in_one_enc','subscribers_text':aio_yt['meta']['subscribers_text'],'total_views_text':aio_yt['meta']['total_views_text'],'video_count':aio_yt['meta']['video_count']},
+              'tistory':{'url':'https://allinoneenc.tistory.com','note':'CFS KOREA와 공용 블로그'}}},
+ {'account_name':'CFS KOREA','brand':'CFS KOREA / 씨에프에스코리아',
+  'channels':{'instagram':{'handle':'@cfs_korea_','url':'https://www.instagram.com/cfs_korea_/','followers':129,'post_count':None,'note':'비로그인 공개 화면에서 최근 글만 노출'},
+              'youtube':{'handle':'@CFSKOREA','name':cfs_yt['meta']['channel_name'],'url':'https://www.youtube.com/@CFSKOREA','subscribers_text':cfs_yt['meta']['subscribers_text'],'total_views_text':cfs_yt['meta']['total_views_text'],'video_count':cfs_yt['meta']['video_count']},
+              'tistory':{'url':'https://allinoneenc.tistory.com','note':'CFS KOREA와 공용 블로그'}}},
+]
+meta={'updated_at':NOW,
+      'period':{'start':min(dates),'end':max(dates),'label':f"SNS 전체 기간 ({min(dates)} ~ {max(dates)})"},
+      'accounts':accounts,'summary':summary,'schema_version':'3.1',
+      'platforms':['instagram_reel','instagram_post','youtube_long','youtube_short','tistory'],
+      'notes':[
+        '조회수·좋아요·댓글·공유·저장이 null이면 0이 아니라 "모름"입니다. 합계는 *_known(값이 있는 건수)과 함께 보세요.',
+        'YouTube: 비로그인 innertube 수집. 조회수·좋아요는 현재 값, 댓글 수는 댓글 첫 페이지(최대 20개) 기준입니다.',
+        'Instagram: 비로그인 상태에서는 프로필 피드가 일부만 노출되고 릴스 조회수·저장·공유가 보이지 않습니다. 조회수·저장·공유는 시트(인스타 인사이트) 값이고, 좋아요·댓글·실제 게시일·캡션은 공개 페이지에서 보강했습니다.',
+        'Instagram 캐러셀/릴스 구분은 게시물 URL(/p/ = instagram_post, /reel/ = instagram_reel) 기준입니다.',
+        'Tistory: 글 목록·제목·게시일은 공개 페이지, 조회수·댓글은 시트 값입니다(티스토리는 비로그인 조회수를 노출하지 않음).',
+        'Instagram 시드의 게시일과 실제 게시일이 다른 건이 있어 published_at은 공개 페이지 기준, 시트 게시일은 seed_date로 보존합니다.',
+      ]}
+out={'meta':meta,'summary':summary,'items':items}
+json.dump(out, open(os.path.join(REPO,'data/sns_contents.json'),'w',encoding='utf-8'), ensure_ascii=False, indent=1)
+
+# CSV는 브리프가 정한 11개 컬럼만 (구글시트 Apps Script 연동용 고정 스키마)
+cols=['account_name','platform','published_at','title','category','url','views','likes','comments','shares','summary']
+buf=io.StringIO(); w=csv.writer(buf, lineterminator='\n')
+w.writerow(cols)
+for i in items:
+    w.writerow(['' if i.get(c) is None else i.get(c) for c in cols])
+open(os.path.join(REPO,'data/sns_contents.csv'),'w',encoding='utf-8-sig',newline='').write(buf.getvalue())
+
+print('items', len(items))
+for p,v in by_plat.items(): print(' ',p, v)
+for a,v in by_acc.items(): print(' ',a, v)
+print('period', meta['period'])
+print('nulls views', sum(1 for i in items if i['views'] is None))

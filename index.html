@@ -165,6 +165,32 @@
     .panel{padding:18px 16px}
     .kpi .value{font-size:23px}
   }
+  /* ---------- 전 매체 통합 ---------- */
+  .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 18px}
+  .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
+  .brandcard.cfs{background:linear-gradient(180deg,#f4faf9,#fff);border-color:#d7e9e5}
+  .brandcard .bn{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .brandcard .bd{font-size:12px;color:var(--ink-3);margin:2px 0 12px}
+  .brandcard .row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .brandcard .cell .k{font-size:11.5px;color:var(--ink-3);font-weight:600}
+  .brandcard .cell .v{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .brandcard .cell .s{font-size:11px;color:var(--ink-3)}
+  .brandcard .row2{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+  .trendwrap{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+  .trend{display:flex;gap:8px;align-items:flex-end;height:180px;padding-top:6px;overflow-x:auto}
+  .trend .col{flex:1;min-width:26px;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+  .trend .col .stack{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+  .trend .col .seg{width:100%}
+  .trend .col .seg.a{background:#0f766e}
+  .trend .col .seg.b{background:#9bc0b9}
+  .trend .col .seg.a:first-child{border-radius:4px 4px 0 0}
+  .trend .col .lab{font-size:10.5px;color:var(--ink-3);text-align:center;margin-top:6px;white-space:nowrap}
+  .trend .col .val{font-size:10.5px;color:var(--ink-2);text-align:center;margin-bottom:3px}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin-top:8px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
+  .mini-note{font-size:11.5px;color:var(--ink-3)}
+  .scope-note{font-size:12.5px;color:var(--ink-3);margin:22px 0 -4px;font-weight:600;letter-spacing:.02em}
+  @media (max-width:820px){ .brandgrid{grid-template-columns:1fr} .brandcard .row{grid-template-columns:repeat(2,1fr)} }
 </style>
 </head>
 <body>
@@ -173,6 +199,7 @@
     <span class="brandmark">ALL IN ONE E&amp;C · CFS KOREA</span>
     <a href="./index.html" class="active">📊 콘텐츠 트래커</a>
     <a href="./strategy.html">🧭 브랜드 전략·시장 분석</a>
+    <a href="./sns.html">🎬 SNS 트래커</a>
   </div>
 </nav>
 <header class="top">
@@ -188,6 +215,7 @@
 </header>
 
 <div class="wrap">
+  <div class="scope-note">① 네이버 블로그 · 클립 성과 (상단 KPI·계정 요약은 네이버 기준)</div>
   <section class="kpis">
     <div class="kpi">
       <div class="label">전체 콘텐츠</div>
@@ -213,6 +241,31 @@
       <div class="label">총 공유</div>
       <div class="value" id="k-shares">–</div>
       <div class="foot" id="k-shares-foot"></div>
+    </div>
+  </section>
+
+  <section class="panel" id="unified">
+    <h2>전 매체 통합 — 올인원 이엔씨 vs CFS KOREA <span class="tag" style="background:#e6f4f1;color:#0f766e;vertical-align:middle">전 매체</span></h2>
+    <p class="hint" id="u-hint">네이버 블로그·클립 + 인스타그램·유튜브·티스토리를 합쳐 두 브랜드를 한 번에 비교합니다. ‘–’는 0이 아니라 <strong>미수집(모름)</strong>입니다.</p>
+    <div class="brandgrid" id="u-cards"></div>
+    <div class="tablewrap" id="u-table"></div>
+    <div class="charts" style="margin-top:20px">
+      <div>
+        <h2>매체별 콘텐츠 수</h2>
+        <p class="hint">진한색 올인원 이엔씨 · 연한색 CFS KOREA</p>
+        <div class="bars" id="u-media"></div>
+        <div class="legend"><span><i style="background:#0f766e"></i>올인원 이엔씨</span><span><i style="background:#9bc0b9"></i>CFS KOREA</span></div>
+      </div>
+      <div>
+        <h2>브랜드별 반응 비교</h2>
+        <p class="hint">지표별로 두 브랜드를 나란히 비교 (값이 확인된 건 합계)</p>
+        <div class="bars" id="u-react"></div>
+      </div>
+    </div>
+    <div class="trendwrap">
+      <h2>월별 콘텐츠 발행 추이</h2>
+      <p class="hint">최근 12개월 · 전 매체 · 위쪽 진한색이 올인원 이엔씨, 아래 연한색이 CFS KOREA</p>
+      <div class="trend" id="u-trend"></div>
     </div>
   </section>
 
@@ -278,6 +331,47 @@
       <span class="status" id="count-line">불러오는 중…</span>
     </div>
     <div id="table-area"><div class="empty">데이터를 불러오는 중입니다…</div></div>
+  </section>
+
+  <div class="scope-note">② 전 매체 콘텐츠 목록 (네이버 + 인스타·유튜브·티스토리)</div>
+  <section class="panel" id="unified-list">
+    <div class="toolbar">
+      <div class="groups">
+        <div class="group">
+          <span class="glabel">매체</span>
+          <div class="chips" id="u-scope">
+            <button class="chip active" data-value="all">전체</button>
+            <button class="chip" data-value="naver">네이버</button>
+            <button class="chip" data-value="instagram">인스타</button>
+            <button class="chip" data-value="youtube">유튜브</button>
+            <button class="chip" data-value="tistory">티스토리</button>
+          </div>
+        </div>
+        <div class="group">
+          <span class="glabel">브랜드</span>
+          <div class="chips" id="u-brand">
+            <button class="chip active" data-value="all">전체</button>
+            <button class="chip" data-value="올인원 이엔씨">올인원 이엔씨</button>
+            <button class="chip" data-value="CFS KOREA">CFS KOREA</button>
+          </div>
+        </div>
+        <div class="group">
+          <span class="glabel">게시연도</span>
+          <div class="chips" id="u-year">
+            <button class="chip active" data-value="all">전체</button>
+          </div>
+        </div>
+      </div>
+      <div class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="u-search" type="search" placeholder="전 매체 제목 · 요약 · 키워드 검색" autocomplete="off" />
+      </div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 6px">
+      <h2>전 매체 콘텐츠</h2>
+      <span class="status" id="u-count">불러오는 중…</span>
+    </div>
+    <div id="u-list"><div class="empty">데이터를 불러오는 중입니다…</div></div>
   </section>
 
   <section class="panel">
@@ -626,6 +720,184 @@
         예: <code>python3 -m http.server</code></div>`;
       document.getElementById('count-line').textContent = '오류';
     });
+})();
+</script>
+<script>
+/* ===== 전 매체 통합 뷰 (네이버 contents.json + SNS sns_contents.json) ===== */
+(function(){
+  const LABEL = {blog:'네이버 블로그',clip:'네이버 클립',instagram_reel:'인스타 릴스',instagram_post:'인스타 캐러셀',youtube_long:'유튜브 영상',youtube_short:'유튜브 쇼츠',tistory:'티스토리'};
+  const ORDER = ['blog','clip','instagram_reel','instagram_post','youtube_long','youtube_short','tistory'];
+  const state = { media:'all', brand:'all', year:'all', q:'' };
+  let ALL = [];
+  const fmt = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR');
+  const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const mediaOf = p => (p==='blog'||p==='clip') ? 'naver' : p.startsWith('instagram') ? 'instagram' : p.startsWith('youtube') ? 'youtube' : 'tistory';
+  const MEDIA_LABEL = {naver:'네이버',instagram:'인스타그램',youtube:'유튜브',tistory:'티스토리'};
+
+  function sumOf(rows){
+    const o = {count:rows.length};
+    ['views','likes','comments','shares','saves'].forEach(k=>{
+      const v = rows.map(r=>r[k]).filter(x=>typeof x==='number');
+      o[k] = v.reduce((a,b)=>a+b,0); o[k+'_known'] = v.length;
+    });
+    return o;
+  }
+
+  const BRANDS = [{n:'올인원 이엔씨', c:'', sub:'네이버 2 · 인스타 · 유튜브 · 티스토리'},{n:'CFS KOREA', c:'cfs', sub:'네이버 2 · 인스타 · 유튜브 · 티스토리'}];
+
+  function brandBadge(n){
+    return n==='CFS KOREA'
+      ? '<span class="tag" style="background:#e6f4f1;color:#0f766e">CFS KOREA</span>'
+      : '<span class="tag" style="background:#eef1f6;color:#374151">올인원 이엔씨</span>';
+  }
+  function platBadge(p){
+    const naver = p==='blog'||p==='clip';
+    const ig = p.startsWith('instagram');
+    const yt = p.startsWith('youtube');
+    const bg = naver ? '#eef1f6' : ig ? '#fbe9ff' : yt ? '#fdeaea' : '#fdf0e6';
+    const fg = naver ? '#374151' : ig ? '#a21caf' : yt ? '#dc2626' : '#ea580c';
+    return `<span class="tag" style="background:${bg};color:${fg}">${LABEL[p]||p}</span>`;
+  }
+
+  function renderCards(){
+    document.getElementById('u-cards').innerHTML = BRANDS.map(b=>{
+      const rows = ALL.filter(r=>r.brand===b.n);
+      const a = sumOf(rows);
+      const cnt = p => rows.filter(r=>r.platform===p).length;
+      return `<div class="brandcard ${b.c}">
+        <div class="bn">${brandBadge(b.n)}<span class="mini-note">전 매체 ${a.count.toLocaleString('ko-KR')}건</span></div>
+        <div class="bd">${esc(b.sub)} · 인스타 ${cnt('instagram_reel')+cnt('instagram_post')} · 유튜브 ${cnt('youtube_long')+cnt('youtube_short')} · 티스토리 ${cnt('tistory')}</div>
+        <div class="row">
+          <div class="cell"><div class="k">총 조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
+          <div class="cell"><div class="k">좋아요·공감</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
+          <div class="cell"><div class="k">댓글</div><div class="v">${fmt(a.comments)}</div><div class="s">확인 ${a.comments_known}건</div></div>
+          <div class="cell"><div class="k">공유</div><div class="v">${fmt(a.shares)}</div><div class="s">확인 ${a.shares_known}건</div></div>
+        </div>
+        <div class="row2">
+          <div class="cell"><div class="k">건당 평균 조회</div><div class="v">${a.views_known?Math.round(a.views/a.views_known).toLocaleString('ko-KR'):'–'}</div></div>
+          <div class="cell"><div class="k">최근 30일 발행</div><div class="v">${rows.filter(r=>(r.published_at||'')>=new Date(Date.now()-30*864e5).toISOString().slice(0,10)).length.toLocaleString('ko-KR')}</div></div>
+          <div class="cell"><div class="k">최근 발행일</div><div class="v" style="font-size:15px">${esc(rows.map(r=>r.published_at||'').sort().pop()||'–')}</div></div>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  function renderTable(){
+    const rows = ORDER.map(p=>({p, aio:ALL.filter(r=>r.platform===p&&r.brand==='올인원 이엔씨'), cfs:ALL.filter(r=>r.platform===p&&r.brand==='CFS KOREA')}));
+    const tv = arr => { const v=arr.map(r=>r.views).filter(x=>typeof x==='number'); return v.reduce((a,b)=>a+b,0); };
+    const body = rows.map(r=>{
+      const A=sumOf(r.aio), C=sumOf(r.cfs);
+      return `<tr>
+        <td>${platBadge(r.p)}</td>
+        <td class="num">${A.count.toLocaleString('ko-KR')}</td>
+        <td class="num">${C.count.toLocaleString('ko-KR')}</td>
+        <td class="num"><b>${(A.count+C.count).toLocaleString('ko-KR')}</b></td>
+        <td class="num">${fmt(tv(r.aio))}</td>
+        <td class="num">${fmt(tv(r.cfs))}</td>
+      </tr>`;
+    }).join('');
+    const T = sumOf(ALL), TA = sumOf(ALL.filter(r=>r.brand==='올인원 이엔씨')), TC = sumOf(ALL.filter(r=>r.brand==='CFS KOREA'));
+    document.getElementById('u-table').innerHTML = `<table>
+      <thead><tr><th>매체</th><th class="num">올인원 이엔씨</th><th class="num">CFS KOREA</th><th class="num">합계</th><th class="num">조회수(올인원)</th><th class="num">조회수(CFS)</th></tr></thead>
+      <tbody>${body}
+      <tr><td><b>합계</b></td><td class="num"><b>${TA.count}</b></td><td class="num"><b>${TC.count}</b></td><td class="num"><b>${T.count}</b></td><td class="num"><b>${fmt(TA.views)}</b></td><td class="num"><b>${fmt(TC.views)}</b></td></tr></tbody></table>
+      <p class="hint" style="margin:10px 0 0">조회수 합계는 수집된 건만의 합입니다(건별 미수집이 있으면 실제보다 작을 수 있음). 네이버: ${fmt(sumOf(ALL.filter(r=>r.platform==='blog'||r.platform==='clip')).views)} · SNS: ${fmt(sumOf(ALL.filter(r=>!['blog','clip'].includes(r.platform))).views)}</p>`;
+  }
+
+  function barRows(el, rows, max){
+    el.innerHTML = rows.map(r=>`
+      <div class="barrow"><div class="bl">${esc(r.label)}</div>
+        <div class="bar" style="display:flex">${(r.parts||[{v:r.value,c:r.cls}]).map(pt=>`<span style="width:${Math.round((pt.v||0)/max*100)}%;background:${pt.c}"></span>`).join('')}</div>
+        <div class="bv">${fmt(r.value)}</div></div>`).join('');
+  }
+
+  function renderCharts(){
+    const aio = ALL.filter(r=>r.brand==='올인원 이엔씨'), cfs = ALL.filter(r=>r.brand==='CFS KOREA');
+    const media = ORDER.map(p=>({p, a:aio.filter(r=>r.platform===p).length, c:cfs.filter(r=>r.platform===p).length}));
+    const maxM = Math.max(1, ...media.map(m=>m.a+m.c));
+    barRows(document.getElementById('u-media'), media.map(m=>({label:LABEL[m.p], value:m.a+m.c, parts:[{v:m.a,c:'linear-gradient(90deg,#0f766e,#14b8a6)'},{v:m.c,c:'#9bc0b9'}]})), maxM);
+
+    const mk = (name, key) => {
+      const av = aio.map(r=>r[key]).filter(x=>typeof x==='number'), cv = cfs.map(r=>r[key]).filter(x=>typeof x==='number');
+      return {label:name, a:av.reduce((x,y)=>x+y,0), c:cv.reduce((x,y)=>x+y,0)};
+    };
+    const metrics = [mk('조회수','views'), mk('좋아요·공감','likes'), mk('댓글','comments'), mk('공유','shares')];
+    const maxR = Math.max(1, ...metrics.flatMap(m=>[m.a,m.c]));
+    document.getElementById('u-react').innerHTML = metrics.map(m=>`
+      <div class="barrow"><div class="bl">${m.label}</div>
+        <div class="bar" style="display:flex"><span style="width:${m.a/maxR*100}%;background:linear-gradient(90deg,#0f766e,#14b8a6)"></span><span style="width:${m.c/maxR*100}%;background:#9bc0b9"></span></div>
+        <div class="bv">${fmt(m.a)} / ${fmt(m.c)}</div></div>`).join('');
+
+    const months = [...new Set(ALL.map(r=>(r.published_at||'').slice(0,7)).filter(Boolean))].sort().slice(-12);
+    const maxMo = Math.max(1, ...months.map(m=>ALL.filter(r=>(r.published_at||'').slice(0,7)===m).length));
+    document.getElementById('u-trend').innerHTML = months.map(m=>{
+      const a = aio.filter(r=>(r.published_at||'').slice(0,7)===m).length;
+      const c = cfs.filter(r=>(r.published_at||'').slice(0,7)===m).length;
+      return `<div class="col" title="${m} · 올인원 ${a}건 · CFS ${c}건">
+        <div class="val">${a+c||''}</div>
+        <div class="stack"><div class="seg a" style="height:${a/maxMo*140}px"></div><div class="seg b" style="height:${c/maxMo*140}px"></div></div>
+        <div class="lab">${m.slice(5)}월</div></div>`;
+    }).join('');
+  }
+
+  function renderList(){
+    const q = state.q.trim().toLowerCase();
+    let rows = ALL.filter(r=>{
+      if(state.media!=='all' && mediaOf(r.platform)!==state.media) return false;
+      if(state.brand!=='all' && r.brand!==state.brand) return false;
+      if(state.year!=='all' && (r.published_at||'').slice(0,4)!==state.year) return false;
+      if(q && !([r.title,r.summary,r.category,r.keywords,r.brand].join(' ').toLowerCase().includes(q))) return false;
+      return true;
+    }).sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
+    document.getElementById('u-count').textContent = `${rows.length.toLocaleString('ko-KR')}건 표시 / 전체 ${ALL.length.toLocaleString('ko-KR')}건`;
+    const el = document.getElementById('u-list');
+    if(!rows.length){ el.innerHTML = '<div class="empty">조건에 맞는 콘텐츠가 없습니다.</div>'; return; }
+    el.innerHTML = `<div class="tablewrap"><table>
+      <thead><tr><th>게시일</th><th>브랜드</th><th>매체</th><th>제목</th><th>주제</th><th class="num">조회수</th><th class="num">좋아요</th><th class="num">댓글</th><th class="num">공유</th></tr></thead>
+      <tbody>${rows.slice(0,400).map(r=>`<tr>
+        <td class="date">${esc(r.published_at||'–')}</td>
+        <td class="pf">${brandBadge(r.brand)}</td>
+        <td class="pf">${platBadge(r.platform)}</td>
+        <td class="t-title"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title||'')}</a><div class="t-sub">${esc((r.summary||'').slice(0,110))}</div></td>
+        <td><span class="cat">${esc(r.category||'–')}</span></td>
+        <td class="num">${fmt(r.views)}</td>
+        <td class="num">${fmt(r.likes)}</td>
+        <td class="num">${fmt(r.comments)}</td>
+        <td class="num">${fmt(r.shares)}</td>
+      </tr>`).join('')}</tbody></table></div>` + (rows.length>400?`<p class="hint" style="margin:8px 0 0">최신 400건만 표시했습니다. 전체 ${rows.length.toLocaleString('ko-KR')}건은 아래 JSON을 사용하세요.</p>`:'');
+  }
+
+  function chips(id, key, older){
+    document.querySelectorAll('#'+id+' .chip').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        document.querySelectorAll('#'+id+' .chip').forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');
+        state[key] = btn.dataset.value;
+        renderList();
+        if(older) older();
+      });
+    });
+  }
+
+  Promise.all([
+    fetch('data/contents.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
+    fetch('data/sns_contents.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([naver, sns])=>{
+    const out=[];
+    (naver&&naver.items||[]).forEach(it=>out.push({brand:it.account_name,platform:it.platform,title:it.title,summary:it.content,category:it.category,published_at:it.published_at,url:it.url,views:it.views,likes:it.likes,comments:it.comments,shares:it.shares,keywords:''}));
+    (sns&&sns.items||[]).forEach(it=>out.push({brand:it.account_name,platform:it.platform,title:it.title,summary:it.summary,category:it.category,published_at:it.published_at,url:it.url,views:it.views,likes:it.likes,comments:it.comments,shares:it.shares,saves:it.saves,keywords:it.keywords}));
+    ALL = out;
+    if(!ALL.length){ document.getElementById('u-list').innerHTML='<div class="err">데이터를 불러오지 못했습니다.</div>'; return; }
+    const years=[...new Set(ALL.map(r=>(r.published_at||'').slice(0,4)).filter(Boolean))].sort().reverse();
+    document.getElementById('u-year').innerHTML='<button class="chip active" data-value="all">전체</button>'+years.map(y=>`<button class="chip" data-value="${y}">${y}년</button>`).join('');
+    const snaver = (naver&&naver.items||[]).length, ssns=(sns&&sns.items||[]).length;
+    document.getElementById('u-hint').innerHTML = `네이버 ${snaver.toLocaleString('ko-KR')}건 + SNS ${ssns.toLocaleString('ko-KR')}건 = <strong>${ALL.length.toLocaleString('ko-KR')}건</strong>을 합쳐 두 브랜드를 한 번에 비교합니다. ‘–’는 0이 아니라 <strong>미수집(모름)</strong>입니다.`;
+    chips('u-scope','media'); chips('u-brand','brand'); chips('u-year','year');
+    let t; document.getElementById('u-search').addEventListener('input',e=>{clearTimeout(t); t=setTimeout(()=>{state.q=e.target.value; renderList();},120);});
+    renderCards(); renderTable(); renderCharts(); renderList();
+  }).catch(err=>{
+    document.getElementById('u-list').innerHTML = `<div class="err">전 매체 데이터를 불러오지 못했습니다 (${esc(err.message)}).</div>`;
+  });
 })();
 </script>
 </body>
