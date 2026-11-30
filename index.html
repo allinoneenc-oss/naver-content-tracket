@@ -66,15 +66,15 @@
   .tag.m{background:#eef1f6;color:#374151}
   .tag.small{font-size:10.5px}
   .tag.biz{background:#eef1f6;color:#374151}
-  .tag.biz.panel{background:#f2eaff;color:#6d28d9}
-  .tag.biz.equip{background:#fdf0dc;color:#b45309}
-  .tag.biz.site{background:#e2f4f0;color:#0f766e}
+  .tag.biz.bizpanel{background:#f2eaff;color:#6d28d9}
+  .tag.biz.bizequip{background:#fdf0dc;color:#b45309}
+  .tag.biz.bizsite{background:#e2f4f0;color:#0f766e}
 
   .bizgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:4px 0 2px}
   .bizcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
-  .bizcard.panel{background:linear-gradient(180deg,#faf7ff,#fff);border-color:#e9dcff}
-  .bizcard.equip{background:linear-gradient(180deg,#fffaf2,#fff);border-color:#f7e0c0}
-  .bizcard.site{background:linear-gradient(180deg,#f7fcfb,#fff);border-color:#d6e9e5}
+  .bizcard.bizpanel{background:linear-gradient(180deg,#faf7ff,#fff);border-color:#e9dcff}
+  .bizcard.bizequip{background:linear-gradient(180deg,#fffaf2,#fff);border-color:#f7e0c0}
+  .bizcard.bizsite{background:linear-gradient(180deg,#f7fcfb,#fff);border-color:#d6e9e5}
   .bizcard .bn{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:700}
   .bizcard .bn .sm{font-size:11.5px;color:var(--ink-3);font-weight:600}
   .bizcard .bd{font-size:12px;color:var(--ink-3);margin:3px 0 12px}
@@ -86,8 +86,8 @@
   .bizcard .srow{display:grid;grid-template-columns:44px 1fr 42px;align-items:center;gap:9px;font-size:12px;color:var(--ink-2);font-weight:600}
   .bizcard .srow .track{height:7px;border-radius:4px;background:#eef1f4;overflow:hidden}
   .bizcard .srow .track i{display:block;height:100%;border-radius:4px;background:#0f766e}
-  .bizcard.panel .srow .track i{background:#6d28d9}
-  .bizcard.equip .srow .track i{background:#b45309}
+  .bizcard.bizpanel .srow .track i{background:#6d28d9}
+  .bizcard.bizequip .srow .track i{background:#b45309}
   .bizcard .srow .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
   .bizcard .srow .n small{color:var(--ink-3);font-weight:600}
 
@@ -458,7 +458,7 @@
   const BIZ_LABELS = ['패널','CFS장비','시공'];
   const BIZ_EMOJI = {'패널':'📦','CFS장비':'⚙️','시공':'🏗️'};
   const BIZ_SUB = {'패널':'건식 테라조 패널 · 올플로 · 써모플렉스','CFS장비':'연마기 · 그라인더 · 패드 · 약품 (CFS KOREA)','시공':'콘크리트 폴리싱 · 테라조 · 아트치핑 시공'};
-  const BIZ_CLS = {'패널':'panel','CFS장비':'equip','시공':'site'};
+  const BIZ_CLS = {'패널':'bizpanel','CFS장비':'bizequip','시공':'bizsite'};
   const BIZ_PANEL = /패널|올플로|써모플렉스|건식\s*패널|건식\s*시공/i;
   const BIZ_MACHINE = /연마기|연삭기|그라인더|집진기|광택기|탈구기|렌탈/i;
   const BIZ_SITE = /시공|현장|사례|비포|애프터|공장|창고|매장|카페|아파트|주택|빌딩|학교|병원|호텔|식당|베이커리|쇼룸|주방|오피스|상가|마트|체육관|주차장|대형\s*카페/i;

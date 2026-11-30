@@ -50,9 +50,9 @@
   .tag.acct.aio{background:var(--aio-soft);color:var(--aio-ink)}
   .tag.acct.cfs{background:var(--cfs-soft);color:var(--cfs-ink)}
   .tag.biz{background:#eef1f6;color:#374151}
-  .tag.biz.panel{background:#f2eaff;color:#6d28d9}
-  .tag.biz.equip{background:#fdf0dc;color:#b45309}
-  .tag.biz.site{background:#e2f4f0;color:#0f766e}
+  .tag.biz.bizpanel{background:#f2eaff;color:#6d28d9}
+  .tag.biz.bizequip{background:#fdf0dc;color:#b45309}
+  .tag.biz.bizsite{background:#e2f4f0;color:#0f766e}
 
   .panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin-top:20px;border:1px solid var(--line)}
   .panel h2{margin:0 0 4px;font-size:16.5px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -82,13 +82,13 @@
 
   .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 18px}
   .brandgrid.bizgrid{grid-template-columns:repeat(3,1fr);margin:6px 0 2px}
-  .bizgrid .brandcard.panel{background:linear-gradient(180deg,#faf7ff,#fff);border-color:#e9dcff}
-  .bizgrid .brandcard.equip{background:linear-gradient(180deg,#fffaf2,#fff);border-color:#f7e0c0}
-  .bizgrid .brandcard.site{background:linear-gradient(180deg,#f7fcfb,#fff);border-color:#d6e9e5}
+  .bizgrid .brandcard.bizpanel{background:linear-gradient(180deg,#faf7ff,#fff);border-color:#e9dcff}
+  .bizgrid .brandcard.bizequip{background:linear-gradient(180deg,#fffaf2,#fff);border-color:#f7e0c0}
+  .bizgrid .brandcard.bizsite{background:linear-gradient(180deg,#f7fcfb,#fff);border-color:#d6e9e5}
   .bizgrid .brandcard .srow .track i{background:#0f766e}
   #business .brandcard .srow .track i{background:#0f766e}
-  .bizgrid .brandcard.panel .srow .track i{background:#6d28d9}
-  .bizgrid .brandcard.equip .srow .track i{background:#b45309}
+  .bizgrid .brandcard.bizpanel .srow .track i{background:#6d28d9}
+  .bizgrid .brandcard.bizequip .srow .track i{background:#b45309}
   .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
   .brandcard.cfs{background:linear-gradient(180deg,#fff7f1,#fff);border-color:#f6dcc9}
   .brandcard .bn{font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:8px}
@@ -370,7 +370,7 @@ const PLATFORMS = ['blog','clip','instagram_reel','instagram_post','threads','yo
 const COLORS = {seo:'#7c3aed', aeo:'#0891b2', geo:'#16a34a'};
 const BIZ_LABELS = ['패널','CFS장비','시공'];
 const BIZ_EMOJI = {'패널':'📦','CFS장비':'⚙️','시공':'🏗️'};
-const BIZ_CLS = {'패널':'panel','CFS장비':'equip','시공':'site'};
+const BIZ_CLS = {'패널':'bizpanel','CFS장비':'bizequip','시공':'bizsite'};
 const BIZ_SUB = {'패널':'건식 테라조 패널 · 올플로 · 써모플렉스','CFS장비':'연마기 · 그라인더 · 패드 · 약품 (CFS KOREA)','시공':'콘크리트 폴리싱 · 테라조 · 아트치핑 시공'};
 const BIZ_PANEL = /패널|올플로|써모플렉스|건식\s*패널|건식\s*시공/i;
 const BIZ_MACHINE = /연마기|연삭기|그라인더|집진기|광택기|탈구기|렌탈/i;
@@ -482,7 +482,7 @@ function renderBrandCards(){
         <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
         <div class="cell"><div class="k">좋아요</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
         <div class="cell"><div class="k">댓글</div><div class="v">${fmt(a.comments)}</div><div class="s">확인 ${a.comments_known}건</div></div>
-        <div class="cell"><div class="k">건당 평균 조회</div><div class="v">${a.views_known?Math.round(a.views/a.views_known).toLocaleString('ko-KR'):'—'}</div><div class="s">확인된 콘텐츠</div></div>
+        <div class="cell"><div class="k">건당 조회</div><div class="v">${a.views_known?Math.round(a.views/a.views_known).toLocaleString('ko-KR'):'—'}</div><div class="s">확인된 콘텐츠</div></div>
       </div>
       <div class="scores">
         ${[['AEO',a.aeo],['GEO',a.geo],['SEO',a.seo],['종합',a.overall]].map(([k,v])=>`
@@ -506,7 +506,7 @@ function renderBusiness(){
         <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
         <div class="cell"><div class="k">좋아요</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
         <div class="cell"><div class="k">댓글</div><div class="v">${fmt(a.comments)}</div><div class="s">확인 ${a.comments_known}건</div></div>
-        <div class="cell"><div class="k">건당 평균 조회</div><div class="v">${a.views_known?Math.round(a.views/a.views_known).toLocaleString('ko-KR'):'—'}</div><div class="s">확인된 콘텐츠</div></div>
+        <div class="cell"><div class="k">건당 조회</div><div class="v">${a.views_known?Math.round(a.views/a.views_known).toLocaleString('ko-KR'):'—'}</div><div class="s">확인된 콘텐츠</div></div>
       </div>
       <div class="scores">
         ${[['AEO',a.aeo],['GEO',a.geo],['SEO',a.seo],['종합',a.overall]].map(([k,v])=>`
