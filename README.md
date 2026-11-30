@@ -28,7 +28,7 @@ naver-content-tracker/
 │   ├── clips.json      # 클립만 (두 계정)
 │   ├── contents.csv    # 엑셀/구글시트용 CSV (UTF-8 BOM)
 │   ├── sns_contents.json # SNS(인스타·쓰레드·유튜브·티스토리) 통합 데이터 (schema 3.1)
-│   ├── sns_contents.csv  # SNS CSV (UTF-8 BOM, 11컬럼 고정)
+│   ├── sns_contents.csv  # SNS CSV (UTF-8 BOM, 12컬럼 + 평가 7컬럼)
 │   ├── traffic.json    # 홈페이지(아임웹) 유입분석 — 브랜드별 월 방문·페이지뷰·채널그룹·Top10·입력폼 문의
 │   └── intelligence.json # 전략 페이지 데이터 (액션·키워드·경쟁사·트렌드·사이트 진단)
 └── README.md
@@ -253,7 +253,8 @@ python3 -m http.server 8000
 
 - 값이 없으면 0이 아니라 `null`(화면에서는 `–`)입니다. 합계 옆 `확인 N건`이 실제 값이 있는 건수입니다.
 - 인스타 시트의 게시일과 실제 게시일이 다른 건이 있어 `published_at`은 공개 페이지 기준, 시트 게시일은 `seed_date`(JSON)에 보존했습니다.
-- `sns_contents.csv`는 기존 11컬럼(`account_name,platform,published_at,title,category,url,views,likes,comments,shares,summary`) 뒤에 평가 7컬럼(`seo_score,aeo_score,geo_score,overall_score,aeo_geo_seo_grade,aeo_geo_seo_issues,aeo_geo_seo_improvement`)이 붙은 18컬럼입니다. `saves`·`keywords`·`source`·`note` 등은 JSON에만 있습니다.
+- `sns_contents.csv`는 12컬럼(`account_name,platform,published_at,title,category,business_line,url,views,likes,comments,shares,summary`) 뒤에 평가 7컬럼(`seo_score,aeo_score,geo_score,overall_score,aeo_geo_seo_grade,aeo_geo_seo_issues,aeo_geo_seo_improvement`)이 붙은 19컬럼입니다. `saves`·`keywords`·`source`·`note` 등은 JSON에만 있습니다.
+- **사업 부문 `business_line`**: 모든 콘텐츠를 `패널` / `CFS장비` / `시공` 셋으로 나눕니다. 패널 키워드(테라조 패널·올플로·써모플렉스·건식 패널)가 제목·카테고리에 있으면 `패널`, CFS KOREA 계정 글이면 `CFS장비`, 나머지(올인원 시공·현장·일반)는 `시공`입니다. 분류 함수는 `.collect_sns/business_line.py` 하나이고 `build_sns.py`·`score_aeo_geo_seo.py`가 매 실행마다 다시 채웁니다(JSON·CSV·`aeo_geo_seo_naver.json` 저장). 화면(`index.html`·`sns.html`)에도 같은 규칙의 fallback 분류가 있어, 값이 없으면 제목·카테고리·계정으로 그 자리에서 분류합니다.
 - 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV), `score_aeo_geo_seo.py`(AEO/GEO/SEO 평가), `import_traffic.py`(아임웹 유입분석 → traffic.json)
 
 ## AEO · GEO · SEO 평가 — 2026-11-30 추가
