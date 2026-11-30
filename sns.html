@@ -446,23 +446,26 @@ function renderCharts(){
   const bsum = b => { const rows = items.filter(r=>r.account_name===b); const a = agg(rows); return {views:a.views, likes:a.likes, comments:a.comments}; };
   const B = {'올인원 이엔씨':bsum('올인원 이엔씨'), 'CFS KOREA':bsum('CFS KOREA')};
   const metrics = [['views','조회수'],['likes','좋아요'],['comments','댓글']];
-  const maxR = Math.max(1, ...metrics.flatMap(([k])=>[B['올인원 이엔씨'][k], B['CFS KOREA'][k]]));
-  document.getElementById('barsReact').innerHTML = metrics.map(([k,label])=>`
-    <div class="bar"><div class="lb">${label} · <b style="color:var(--aio-ink)">올인원</b></div>
-      <div class="track"><div class="fill a" style="width:${B['올인원 이엔씨'][k]/maxR*100}%"></div></div>
+  document.getElementById('barsReact').innerHTML = metrics.map(([k,label])=>{
+    // 지표마다 따로 눈금을 잡아야 좋아요·댓글 막대도 보인다
+    const mx = Math.max(1, B['올인원 이엔씨'][k], B['CFS KOREA'][k]);
+    return `<div class="bar"><div class="lb">${label} · <b style="color:var(--aio-ink)">올인원</b></div>
+      <div class="track"><div class="fill a" style="width:${B['올인원 이엔씨'][k]/mx*100}%"></div></div>
       <div class="num">${fmtNum(B['올인원 이엔씨'][k])}</div></div>
     <div class="bar"><div class="lb">${label} · <b style="color:var(--cfs-ink)">CFS</b></div>
-      <div class="track"><div class="fill b" style="width:${B['CFS KOREA'][k]/maxR*100}%"></div></div>
-      <div class="num">${fmtNum(B['CFS KOREA'][k])}</div></div>`).join('');
+      <div class="track"><div class="fill b" style="width:${B['CFS KOREA'][k]/mx*100}%"></div></div>
+      <div class="num">${fmtNum(B['CFS KOREA'][k])}</div></div>`;
+  }).join('');
 
   // 매체별 반응 비교 — 매체·지표마다 올인원/CFS 두 줄
+  const SHORT = {instagram_reel:'릴스', instagram_post:'캐러셀', youtube_long:'유튜브', youtube_short:'쇼츠', tistory:'티스토리'};
   const avgVal = (rows,k) => { const v = rows.map(r=>r[k]).filter(x=>typeof x==='number'); return v.length ? Math.round(v.reduce((x,y)=>x+y,0)/v.length) : 0; };
   document.getElementById('barsReactByMedia').innerHTML = metrics.map(([k,label])=>{
     const mx = Math.max(1, ...pairRows.flatMap(x=>[avgVal(x.aio,k), avgVal(x.cfs,k)]));
     return `<div class="reactcol"><h4>${label} <span>건당 평균</span></h4>` + pairRows.map(x=>{
       const a = avgVal(x.aio,k), c = avgVal(x.cfs,k);
-      return `<div class="reactrow"><span class="rl">${PLATFORM_LABEL[x.p]} · <b class="aio">올인원</b></span><span class="rt"><i style="width:${a/mx*100}%;background:var(--aio)"></i></span><span class="rn">${a.toLocaleString('ko-KR')}</span></div>
-        <div class="reactrow"><span class="rl">${PLATFORM_LABEL[x.p]} · <b class="cfs">CFS</b></span><span class="rt"><i style="width:${c/mx*100}%;background:var(--cfs)"></i></span><span class="rn">${c.toLocaleString('ko-KR')}</span></div>`;
+      return `<div class="reactrow"><span class="rl">${SHORT[x.p]||PLATFORM_LABEL[x.p]} · <b class="aio">올인원</b></span><span class="rt"><i style="width:${a/mx*100}%;background:var(--aio)"></i></span><span class="rn">${a.toLocaleString('ko-KR')}</span></div>
+        <div class="reactrow"><span class="rl">${SHORT[x.p]||PLATFORM_LABEL[x.p]} · <b class="cfs">CFS</b></span><span class="rt"><i style="width:${c/mx*100}%;background:var(--cfs)"></i></span><span class="rn">${c.toLocaleString('ko-KR')}</span></div>`;
     }).join('') + `</div>`;
   }).join('');
 
