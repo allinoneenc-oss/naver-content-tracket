@@ -211,7 +211,10 @@ for fn in ('threads/aio_threads.json', 'threads/cfs_threads.json'):
     d = json.load(open(path, encoding='utf-8'))
     for r in d['items']:
         handle = (r.get('handle') or '').lstrip('@')
-        title = first_line(r['text'])
+        txt = (r.get('text') or '').strip()
+        title = first_line(txt)
+        # 제목은 첫 줄, 요약은 남은 줄 — 화면에서 같은 문장이 두 번 나오지 않게 한다.
+        rest = txt.split('\n', 1)[1].strip() if '\n' in txt else ''
         url = r['url'].rstrip('/')
         if url in by_url:
             it = by_url[url]
@@ -228,7 +231,7 @@ for fn in ('threads/aio_threads.json', 'threads/cfs_threads.json'):
              'url': r['url'], 'views': num(r.get('views')), 'likes': num(r.get('likes')),
              'comments': num(r.get('comments')), 'shares': num(r.get('reposts')),
              'quotes': num(r.get('quotes')),
-             'summary': (r.get('text') or '').strip(), 'keywords': r.get('tag'), 'track': None,
+             'summary': rest, 'content': txt, 'keywords': r.get('tag'), 'track': None,
              'media': r.get('media'), 'handle': '@' + handle,
              'source': '쓰레드 프로필 공개 수집(비로그인) + 게시물 페이지',
              'collected_at': NOW, 'threads_check_at': d['meta']['collected_at'],
