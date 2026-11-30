@@ -727,7 +727,7 @@
         <div class="bn">${bizBadge(b)} <span class="sm">${monthLabel(state.month)} · ${a.count}건 (${share}%)</span></div>
         <div class="bd">${esc(BIZ_SUB[b])}${plat.length?`<br>${plat.map(m=>`${PLATFORM[m.p].label} ${m.n}`).join(' · ')}`:''}</div>
         <div class="metrics">
-          <div class="cell"><div class="k">발행</div><div class="v">${fmt(a.count)}<span class="muted" style="font-size:12px">건</span></div><div class="s">이 달 콘텐츠</div></div>
+          <div class="cell"><div class="k">발행</div><div class="v">${fmt(a.count)}<span class="muted" style="font-size:12px;margin-left:2px">건</span></div><div class="s">이 달 콘텐츠</div></div>
           <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
           <div class="cell"><div class="k">반응</div><div class="v">${fmt(a.reactions)}</div><div class="s">좋아요+댓글+공유</div></div>
         </div>
