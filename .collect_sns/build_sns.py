@@ -200,6 +200,40 @@ for r in seeds.get('쓰레드', []):
          'source':'시트 시드(쓰레드 탭)','collected_at':NOW,
          'note':'쓰레드는 시트에 좋아요 수가 없어 null(모름)'})
 
+# ---------- Threads 공개 수집(비로그인 크롤) ----------
+# threads/collect_threads.py가 만든 파일. 시트 시드에 없는 계정별 게시물을 채우고,
+# 이미 있는 URL은 좋아요·댓글·리포스트 같은 '공개 화면에서 확인된 최신 값'으로 보강한다.
+by_url = {i['url'].rstrip('/'): i for i in items}
+for fn in ('threads/aio_threads.json', 'threads/cfs_threads.json'):
+    path = os.path.join(BASE, fn)
+    if not os.path.exists(path):
+        continue
+    d = json.load(open(path, encoding='utf-8'))
+    for r in d['items']:
+        handle = (r.get('handle') or '').lstrip('@')
+        title = first_line(r['text'])
+        url = r['url'].rstrip('/')
+        if url in by_url:
+            it = by_url[url]
+            for want, src in (('likes', 'likes'), ('comments', 'comments'), ('shares', 'reposts')):
+                if r.get(src) is not None and it.get(want) is None:
+                    it[want] = num(r[src])
+            if r.get('quotes') is not None:
+                it.setdefault('quotes', num(r['quotes']))
+            it.setdefault('threads_check_at', d['meta']['collected_at'])
+            continue
+        add({'id': r['code'], 'account_name': TH_HANDLE.get(handle) or ('CFS KOREA' if 'cfs' in handle.lower() else '올인원 이엔씨'),
+             'platform': 'threads', 'published_at': r['published_at'], 'title': title,
+             'category': categorize(title, r.get('text'), r.get('tag')),
+             'url': r['url'], 'views': num(r.get('views')), 'likes': num(r.get('likes')),
+             'comments': num(r.get('comments')), 'shares': num(r.get('reposts')),
+             'quotes': num(r.get('quotes')),
+             'summary': (r.get('text') or '').strip(), 'keywords': r.get('tag'), 'track': None,
+             'media': r.get('media'), 'handle': '@' + handle,
+             'source': '쓰레드 프로필 공개 수집(비로그인) + 게시물 페이지',
+             'collected_at': NOW, 'threads_check_at': d['meta']['collected_at'],
+             'note': r.get('note') or '비로그인 공개 화면에 조회수가 없어 null'})
+
 # ---------- 정렬 & 집계 ----------
 for it in items:
     annotate_business_line(it)
@@ -249,7 +283,7 @@ meta={'updated_at':NOW,
         'Instagram: 비로그인 상태에서는 프로필 피드가 일부만 노출되고 릴스 조회수·저장·공유가 보이지 않습니다. 조회수·저장·공유는 시트(인스타 인사이트) 값이고, 좋아요·댓글·실제 게시일·캡션은 공개 페이지에서 보강했습니다.',
         'Instagram 캐러셀/릴스 구분은 게시물 URL(/p/ = instagram_post, /reel/ = instagram_reel) 기준입니다.',
         'Tistory: 글 목록·제목·게시일은 공개 페이지, 조회수·댓글은 시트 값입니다(티스토리는 비로그인 조회수를 노출하지 않음).',
-        'Threads: 시트(쓰레드 탭) 값 기준입니다. 조회수·공유·저장·댓글만 있고 좋아요 수는 시트에 없어 null(모름)입니다.',
+        'Threads: @all_in_one_enc·@cfs_korea_ 프로필을 비로그인으로 열어 확인되는 최신 게시물을 수집했습니다(로그인 벽 위까지만). 좋아요·댓글·리포스트는 공개 화면 최신값, 조회수는 비로그인 화면에 없어 시트 값이 있으면 시트 값, 없으면 null(모름)입니다.',
         'Instagram 시드의 게시일과 실제 게시일이 다른 건이 있어 published_at은 공개 페이지 기준, 시트 게시일은 seed_date로 보존합니다.',
       ]}
 out={'meta':meta,'summary':summary,'items':items}
