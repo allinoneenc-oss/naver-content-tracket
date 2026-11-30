@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# SNS 트래커 일일 갱신 (셸에서 돌릴 수 있는 부분만)
+# 사용:  bash .collect_sns/run_daily.sh
+#  - 유튜브 두 채널 전체 재수집(제목·게시일·조회수·좋아요·댓글)
+#  - 티스토리 전체 글 재수집(제목·게시일·요약)
+#  - 인스타그램: 시드(seed_ig_enriched.json) 유지 + 공개 추가분(posts_raw.json) 유지
+#  - data/sns_contents.json · data/sns_contents.csv 재빌드
+# 인스타 비로그인 수집은 브라우저(사람 손)로만 가능해 이 스크립트에 넣지 않았다.
+# 새 시트 시드가 오면 instagram/enrich_seed.py → instagram/fetch_posts.py 순서로 갱신한다.
+set -euo pipefail
+cd "$(dirname "$0")"
+echo "[1/4] YouTube @all_in_one_enc"
+python3 youtube/collect_channel.py @all_in_one_enc youtube/aio_yt.json > /tmp/sns_aio.log 2>&1 || { echo "  실패 — /tmp/sns_aio.log"; exit 1; }
+echo "[2/4] YouTube @CFSKOREA"
+python3 youtube/collect_channel.py @CFSKOREA youtube/cfs_yt.json > /tmp/sns_cfs.log 2>&1 || { echo "  실패 — /tmp/sns_cfs.log"; exit 1; }
+echo "[3/4] Tistory"
+python3 tistory/collect_tistory.py > /tmp/sns_tt.log 2>&1 || { echo "  실패 — /tmp/sns_tt.log"; exit 1; }
+echo "[4/4] Build data"
+python3 build_sns.py
+echo "완료: data/sns_contents.json / data/sns_contents.csv"
+echo "배포: cd .. && git add -A && git commit -m 'chore(sns): 일일 갱신' && git push origin main && git push origin main:gh-pages"
