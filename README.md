@@ -19,16 +19,17 @@
 
 ```
 naver-content-tracker/
-├── index.html          # 대시보드 (data/contents.json + data/sns_contents.json 을 fetch 해서 렌더링 · 상단에 전 매체 통합 비교)
-├── sns.html            # SNS 상세 대시보드 (인스타·유튜브·티스토리)
+├── index.html          # 대시보드 (contents.json + sns_contents.json + traffic.json fetch · 월별 리포트 + 홈페이지 유입분석)
+├── sns.html            # 전 매체 트래커 (네이버·인스타·쓰레드·유튜브·티스토리 8종, contents.json + sns_contents.json + aeo_geo_seo_naver.json)
 ├── strategy.html       # 브랜드 전략·경쟁사·업계 인텔리전스 (data/intelligence.json + contents.json)
 ├── data/
 │   ├── contents.json   # 전체 데이터 (메타 + 요약 + items, 두 계정 통합)
 │   ├── blog.json       # 블로그만 (두 계정)
 │   ├── clips.json      # 클립만 (두 계정)
 │   ├── contents.csv    # 엑셀/구글시트용 CSV (UTF-8 BOM)
-│   ├── sns_contents.json # SNS(인스타·유튜브·티스토리) 통합 데이터 (schema 3.1)
+│   ├── sns_contents.json # SNS(인스타·쓰레드·유튜브·티스토리) 통합 데이터 (schema 3.1)
 │   ├── sns_contents.csv  # SNS CSV (UTF-8 BOM, 11컬럼 고정)
+│   ├── traffic.json    # 홈페이지(아임웹) 유입분석 — 브랜드별 월 방문·페이지뷰·채널그룹·Top10·입력폼 문의
 │   └── intelligence.json # 전략 페이지 데이터 (액션·키워드·경쟁사·트렌드·사이트 진단)
 └── README.md
 ```
@@ -48,6 +49,25 @@ GitHub Pages 기준:
 | SNS 대시보드 | `https://allinoneenc-oss.github.io/naver-content-tracket/sns.html` |
 | SNS JSON | `https://allinoneenc-oss.github.io/naver-content-tracket/data/sns_contents.json` |
 | SNS CSV | `https://allinoneenc-oss.github.io/naver-content-tracket/data/sns_contents.csv` |
+| 유입분석 JSON | `https://allinoneenc-oss.github.io/naver-content-tracket/data/traffic.json` |
+| 네이버 AEO/GEO/SEO | `https://allinoneenc-oss.github.io/naver-content-tracket/data/aeo_geo_seo_naver.json` |
+
+## 홈페이지 유입분석 (`data/traffic.json`)
+
+아임웹 자체 분석(유입 경로 분석)에서 내려받은 시트 `유입분석` 탭을 파싱한 값입니다. 2026-10부터 제공됩니다.
+
+- 생성: `python3 .collect_sns/import_traffic.py [xlsx 경로]` (기본 `../downloads/tracker_sheet.xlsx`)
+- 구조: `brands[브랜드].months[YYYY-MM]` = 방문자·페이지뷰·채널그룹(클릭)·Top10·입력폼 문의. 빈칸은 0이 아니라 `null`.
+- 월 키는 `YYYY-MM`으로 정규화하고, `(~26일)`·`(~30일)` 같은 기준일 표기는 `period_note`에 보존합니다.
+- 월별 리포트(`index.html`)의 **🌐 홈페이지 유입분석** 섹션은 선택한 달의 값을 두 브랜드로 비교합니다(전월 대비 증감·기준일 안내 포함). 데이터가 없는 달은 안내 문구를 보여줍니다.
+
+## 시트 연동 버튼
+
+`index.html`·`sns.html` 상단 툴바에서 바로 쓸 수 있습니다.
+
+- **📊 구글 시트 열기** — 마스터 시트(1Fj8SYpqvZ…)를 새 탭으로 엽니다.
+- **📥 현재 화면 CSV 다운로드** — 지금 보고 있는 월/필터 결과를 UTF-8 BOM CSV로 내립니다(계정·매체·게시일·제목·조회·좋아요·댓글·공유·SEO/AEO/GEO/종합%·등급·개선방안·URL).
+- **📋 시트 붙여넣기 복사** — 같은 결과를 탭(TSV) 구분으로 클립보드에 복사합니다. 구글 시트에서 `Ctrl+V`로 바로 붙습니다.
 
 Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니다(요약 통계까지 들어 있음). 1,102건 전체라 파일이 약 1.7MB입니다. 최근 글만 필요하면 `published_at`으로 잘라 쓰면 됩니다.
 
@@ -208,19 +228,19 @@ python3 -m http.server 8000
 
 ## SNS 트래커 (`sns.html` + `data/sns_contents.json`) — 2026-11-30 추가
 
-인스타그램·유튜브·티스토리를 같은 스키마(schema 3.1)로 모은 두 번째 데이터셋입니다. 네이버 파일(`index.html`, `strategy.html`, `data/contents.*`, `data/blog.json`, `data/clips.json`, `data/intelligence.json`)은 건드리지 않았습니다.
+인스타그램·쓰레드·유튜브·티스토리를 같은 스키마(schema 3.1)로 모은 두 번째 데이터셋입니다. 네이버 파일(`index.html`, `strategy.html`, `data/contents.*`, `data/blog.json`, `data/clips.json`, `data/intelligence.json`)은 건드리지 않았습니다.
 
-- 대시보드: `sns.html` (인스타·유튜브·티스토리 상세) — 상단 내비로 `index.html`·`strategy.html`과 오갑니다.
-- `index.html` 상단에는 네이버 + SNS를 합친 **전 매체 통합 브랜드 비교**(브랜드 카드·매체별 차트·월별 추이)와 **전 매체 콘텐츠 목록**(매체/브랜드/연도 필터)이 추가됐습니다.
-- 수집 시점: **2026-11-30** · 총 **215건**
+- 대시보드: `sns.html` (**전 매체 8종**: 네이버 블로그·클립 + 인스타 릴스·캐러셀 + 쓰레드 + 유튜브 영상·쇼츠 + 티스토리) — `sns_contents.json`에 더해 `data/contents.json`·`data/aeo_geo_seo_naver.json`도 읽어 네이버를 함께 보여줍니다. 파일 자체는 SNS 전용 스키마 그대로입니다.
+- `index.html` 상단에는 네이버 + SNS를 합친 **전 매체 통합 브랜드 비교**(브랜드 카드·매체별 차트·월별 추이)와 **전 매체 콘텐츠 목록**(매체/브랜드/연도 필터)이 있습니다.
+- 수집 시점: **2026-11-30** · 총 **242건**
 
-| 브랜드 | 인스타 릴스 | 인스타 캐러셀 | 유튜브 영상 | 유튜브 쇼츠 | 티스토리 | 합계 |
-|---|---|---|---|---|---|---|
-| 올인원 이엔씨 | 46 | 6 | 18 | 58 | 10 | 138 |
-| CFS KOREA | 29 | 6 | 9 | 29 | 4 | 77 |
-| **합계** | **75** | **12** | **27** | **87** | **14** | **215** |
+| 브랜드 | 인스타 릴스 | 인스타 캐러셀 | 쓰레드 | 유튜브 영상 | 유튜브 쇼츠 | 티스토리 | 합계 |
+|---|---|---|---|---|---|---|---|
+| 올인원 이엔씨 | 46 | 6 | 27 | 18 | 58 | 10 | 165 |
+| CFS KOREA | 29 | 6 | 0 | 9 | 29 | 4 | 77 |
+| **합계** | **75** | **12** | **27** | **27** | **87** | **14** | **242** |
 
-채널: 인스타 `@all_in_one_enc`(1,070 팔로워·게시물 507) · `@cfs_korea_`(129) / 유튜브 `@all_in_one_enc`(76개·조회 855,152) · `@CFSKOREA`(38개·조회 28,754) / 티스토리 `allinoneenc.tistory.com`(14편, 두 브랜드 공용)
+채널: 인스타 `@all_in_one_enc`(1,070 팔로워·게시물 507) · `@cfs_korea_`(129) / 쓰레드 `@all_in_one_enc`(27건) / 유튜브 `@all_in_one_enc`(76개·조회 855,152) · `@CFSKOREA`(38개·조회 28,754) / 티스토리 `allinoneenc.tistory.com`(14편, 두 브랜드 공용)
 
 ### 수집 방법과 한계
 
@@ -228,12 +248,13 @@ python3 -m http.server 8000
 |---|---|---|
 | 유튜브 | 채널 동영상·Shorts 탭 + innertube `next` (비로그인, KST 기준 게시일) | 제목·게시일·조회수·좋아요 수집. 댓글 수는 댓글 첫 페이지(최대 20개) 기준 |
 | 인스타그램 | 시트 시드 84건(인사이트 조회수·공유·저장·댓글) + 공개 페이지 보강(좋아요·댓글·실제 게시일·캡션) + 비로그인 피드 추가 수집 | **비로그인은 프로필 피드가 일부만 노출되고(계정별 24~36건), 릴스 조회수·저장·공유가 보이지 않습니다.** 그래서 조회수·저장·공유는 시트 값, 나머지는 공개 페이지 값 |
+| 쓰레드 | 시트 `쓰레드` 탭 27건(게시일·주제·링크·조회수·공유·저장·댓글·인사이트) | 시트에 **좋아요 수 컬럼이 없어 `likes`는 null(모름)**. 공유·저장·댓글은 시트에 적힌 값만 |
 | 티스토리 | sitemap + 글 페이지(JSON-LD) | 제목·게시일·요약 수집. **조회수·댓글은 티스토리가 비로그인에 노출하지 않아 시트 값**(일부만 값 있음 → 나머지 null) |
 
 - 값이 없으면 0이 아니라 `null`(화면에서는 `–`)입니다. 합계 옆 `확인 N건`이 실제 값이 있는 건수입니다.
 - 인스타 시트의 게시일과 실제 게시일이 다른 건이 있어 `published_at`은 공개 페이지 기준, 시트 게시일은 `seed_date`(JSON)에 보존했습니다.
 - `sns_contents.csv`는 기존 11컬럼(`account_name,platform,published_at,title,category,url,views,likes,comments,shares,summary`) 뒤에 평가 7컬럼(`seo_score,aeo_score,geo_score,overall_score,aeo_geo_seo_grade,aeo_geo_seo_issues,aeo_geo_seo_improvement`)이 붙은 18컬럼입니다. `saves`·`keywords`·`source`·`note` 등은 JSON에만 있습니다.
-- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV), `score_aeo_geo_seo.py`(AEO/GEO/SEO 평가)
+- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV), `score_aeo_geo_seo.py`(AEO/GEO/SEO 평가), `import_traffic.py`(아임웹 유입분석 → traffic.json)
 
 ## AEO · GEO · SEO 평가 — 2026-11-30 추가
 
@@ -245,12 +266,12 @@ python3 -m http.server 8000
 | `.collect_sns/score_aeo_geo_seo.py` | 평가 엔진. `--import-xlsx <xlsx>`로 시드 재생성, `--dry-run`으로 분포 확인 |
 | `data/sns_contents.json` | 각 항목에 `seo_score, aeo_score, geo_score, overall_score, aeo_geo_seo_grade, aeo_geo_seo_issues, aeo_geo_seo_improvement, aeo_geo_seo_source` 추가. `meta.summary`·`summary.by_month`에 `aeo_geo_seo` 평균 블록 |
 | `data/sns_contents.csv` | 위 7개 컬럼 추가(18컬럼) |
-| `data/aeo_geo_seo_naver.json` | 네이버 `contents.json` **URL별** 점수·이슈·개선안(`items`) + 월별/브랜드별/매체별 평균(`by_month`, `summary`) + 시트에만 있는 148행(`sheet_only`: 홈페이지·쓰레드) |
+| `data/aeo_geo_seo_naver.json` | 네이버 `contents.json` **URL별** 점수·이슈·개선안(`items`) + 월별/브랜드별/매체별 평균(`by_month`, `summary`) + 시트에만 있는 121행(`sheet_only`: 홈페이지) |
 | `data/aeo_geo_seo_summary.json` | 전 매체 진단 요약: 브랜드/매체/월 평균, 이슈 집계(건수·비율·예시), 상·하위 콘텐츠 |
 
 ### 평가 방법
 
-- **시트 평가 보존**: 시트 197행 중 수집 데이터와 URL이 맞는 49건(릴스9·캐러셀3·유튜브9·블로그13·클립11·티스토리4)은 점수·등급·이슈·수정 제안을 **재평가하지 않고 그대로** 씁니다. 나머지 148행(홈페이지·쓰레드)은 `sheet_only`로 보존.
+- **시트 평가 보존**: 시트 197행 중 수집 데이터와 URL이 맞는 76건(릴스9·캐러셀3·유튜브9·쓰레드27·블로그13·클립11·티스토리4)은 점수·등급·이슈·수정 제안을 **재평가하지 않고 그대로** 씁니다. 나머지 121행(홈페이지)은 `sheet_only`로 보존.
 - **자동 평가(규칙 기반 v1)**: 나머지 1,268건은 제목·요약·카테고리·해시태그·지역명·수치·Q&A 구조·링크·CTA를 규칙으로 채점.
   - SEO: 서비스 키워드(제목/본문), 지역명, 시공 수치·스펙, 본문량, 브랜드 표기, 해시태그·키워드, CTA, 제목 품질, 원문 링크
   - AEO: 질문형 제목, Q&A/FAQ 마커, 목록 구조, 첫 문단 결론, 소제목, 문장 길이, 브랜드+서비스+지역/수치 동시 등장
