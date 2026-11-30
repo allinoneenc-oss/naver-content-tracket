@@ -646,6 +646,7 @@
     const list = it.checklist || [];
     const imp = String(it.improvement||'').trim();
     const dup = imp && (list.some(c=>c.text.trim()===imp) || list.map(c=>c.text).join(' · ').trim()===imp);
+    const mapped = list.some(c=>c.label!=='수정');
     let h = `<div class="fx-detail">
       <div class="fx-detail-top">
         <a class="fx-open" href="${esc(it.url)}" target="_blank" rel="noopener">원문 바로 열기 ↗</a>
@@ -662,7 +663,7 @@
         ${list.length
           ? `<ul class="fx-fixlist">${list.map(c=>`<li><span class="fx-lb">${esc(c.label)}</span><span>${esc(c.text)}</span></li>`).join('')}</ul>`
           : `<div class="muted" style="font-size:12.3px">수정안이 없습니다. 원문을 열어 직접 확인하세요.</div>`}
-        ${imp && !dup ? `<div class="fx-imp"><b>평가 코멘트</b>${esc(imp)}</div>`:''}
+        ${imp && !dup && !mapped ? `<div class="fx-imp"><b>평가 코멘트</b>${esc(imp)}</div>`:''}
       </div>`;
     if(st==='verified'){
       const sc = (rv.score_before!=null || rv.score_after!=null)
@@ -772,7 +773,7 @@
       html += `<div class="fx-guide">
         <div class="g-h">${cur.icon} ${esc(cur.label)} — 이 매체에서 먼저 할 일</div>
         <p>${esc(cur.guide||'')}</p>
-        ${ids.length?`<div class="g-chips">${ids.map(id=>stratById[id]?`<span class="g-chip" title="${esc(stratById[id].title)}"><b>${esc(id)}</b>${esc(fxShort(stratById[id].title))}</span>`:'').join('')}</div>`:''}
+        ${ids.length?`<div class="g-chips">${ids.map(id=>stratById[id]?`<span class="g-chip" title="${esc(stratById[id].title)}"><b>${esc(id)}</b> ${esc(fxShort(stratById[id].title))}</span>`:'').join('')}</div>`:''}
       </div>`;
     }
 
