@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-11-30T14:07:48+09:00",
+  "updated_at": "2026-11-30T14:19:32+09:00",
   "total_items": 1344,
   "seed_items": 76,
   "auto_items": 1268,
@@ -13,6 +13,11 @@
    "youtube_short": "유튜브 쇼츠",
    "threads": "쓰레드",
    "tistory": "티스토리"
+  },
+  "business_lines": {
+   "패널": 9,
+   "CFS장비": 275,
+   "시공": 818
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
   "weights": {
@@ -158,6 +163,44 @@
     "🟢": 3,
     "🟡": 6,
     "🔴": 5
+   }
+  }
+ },
+ "by_business_line": {
+  "패널": {
+   "scored": 9,
+   "seo": 60.1,
+   "aeo": 56.2,
+   "geo": 46.4,
+   "overall": 54.2,
+   "grades": {
+    "🟢": 1,
+    "🟡": 6,
+    "🔴": 2
+   }
+  },
+  "CFS장비": {
+   "scored": 275,
+   "seo": 62.2,
+   "aeo": 53.5,
+   "geo": 37.3,
+   "overall": 51.1,
+   "grades": {
+    "🟢": 10,
+    "🟡": 203,
+    "🔴": 62
+   }
+  },
+  "시공": {
+   "scored": 818,
+   "seo": 68.8,
+   "aeo": 57.9,
+   "geo": 44.8,
+   "overall": 57.3,
+   "grades": {
+    "🟢": 83,
+    "🟡": 608,
+    "🔴": 127
    }
   }
  },
@@ -1545,6 +1588,7 @@
    ],
    "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/222808839239",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1566,6 +1610,7 @@
    ],
    "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/222456753405",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1587,6 +1632,7 @@
    ],
    "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/222473245444",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1634,6 +1680,7 @@
    ],
    "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/223054153809",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1653,6 +1700,7 @@
    ],
    "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/223067729141",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1671,6 +1719,7 @@
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/222561763765",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1689,6 +1738,7 @@
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/223211318511",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1707,6 +1757,7 @@
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/223218654944",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1725,6 +1776,7 @@
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/223228620428",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1744,6 +1796,7 @@
    ],
    "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/223229575463",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
@@ -1760,6 +1813,7 @@
    "issues": [],
    "improvement": "현재 구조가 양호합니다. 시공 사례·수치를 계속 갱신하세요.",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비",
    "url": "https://blog.naver.com/kyk123159/223694979107",
    "platform": "blog",
    "account_name": "CFS KOREA",
@@ -1778,6 +1832,7 @@
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/222861808609",
    "platform": "blog",
    "account_name": "올인원 이엔씨",

@@ -65,6 +65,31 @@
   .tag.cfs{background:var(--cfs-soft);color:var(--cfs-ink)}
   .tag.m{background:#eef1f6;color:#374151}
   .tag.small{font-size:10.5px}
+  .tag.biz{background:#eef1f6;color:#374151}
+  .tag.biz.panel{background:#f2eaff;color:#6d28d9}
+  .tag.biz.equip{background:#fdf0dc;color:#b45309}
+  .tag.biz.site{background:#e2f4f0;color:#0f766e}
+
+  .bizgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:4px 0 2px}
+  .bizcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
+  .bizcard.panel{background:linear-gradient(180deg,#faf7ff,#fff);border-color:#e9dcff}
+  .bizcard.equip{background:linear-gradient(180deg,#fffaf2,#fff);border-color:#f7e0c0}
+  .bizcard.site{background:linear-gradient(180deg,#f7fcfb,#fff);border-color:#d6e9e5}
+  .bizcard .bn{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:700}
+  .bizcard .bn .sm{font-size:11.5px;color:var(--ink-3);font-weight:600}
+  .bizcard .bd{font-size:12px;color:var(--ink-3);margin:3px 0 12px}
+  .bizcard .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .bizcard .cell .k{font-size:11.5px;color:var(--ink-3);font-weight:700}
+  .bizcard .cell .v{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .bizcard .cell .s{font-size:10.5px;color:var(--ink-3)}
+  .bizcard .scores{margin-top:13px;border-top:1px dashed var(--line);padding-top:11px;display:grid;gap:6px}
+  .bizcard .srow{display:grid;grid-template-columns:44px 1fr 42px;align-items:center;gap:9px;font-size:12px;color:var(--ink-2);font-weight:600}
+  .bizcard .srow .track{height:7px;border-radius:4px;background:#eef1f4;overflow:hidden}
+  .bizcard .srow .track i{display:block;height:100%;border-radius:4px;background:#0f766e}
+  .bizcard.panel .srow .track i{background:#6d28d9}
+  .bizcard.equip .srow .track i{background:#b45309}
+  .bizcard .srow .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+  .bizcard .srow .n small{color:var(--ink-3);font-weight:600}
 
   .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:4px 0 18px}
   .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
@@ -220,6 +245,7 @@
   }
   @media (max-width:860px){
     .brandgrid{grid-template-columns:1fr}
+    .bizgrid{grid-template-columns:1fr}
     .charts2{grid-template-columns:1fr}
     .tgrid,.tops{grid-template-columns:1fr}
     .tcard .tmetrics{grid-template-columns:repeat(2,1fr)}
@@ -296,6 +322,12 @@
     </div>
   </section>
 
+  <section class="panel" id="business">
+    <h2>📦 사업 부문별 성과 <span class="tag m" id="biz-month-tag">–</span></h2>
+    <p class="hint">선택한 달에 발행된 콘텐츠를 <strong>패널 · CFS장비 · 시공</strong> 세 부문으로 나눠 비교합니다. 조회수·반응은 <strong>값이 확인된 건</strong>의 합계이고 ‘–’는 0이 아니라 <strong>미수집(모름)</strong>입니다.</p>
+    <div class="bizgrid" id="bizcards"></div>
+  </section>
+
   <section class="panel" id="traffic">
     <h2>🌐 홈페이지 유입분석 (아임웹) <span class="tag m" id="traffic-month-tag">–</span></h2>
     <p class="hint">홈페이지(아임웹) 방문자·페이지뷰, 유입 채널그룹, 유입채널 Top 10, 입력폼 문의입니다. <strong>아임웹 자체 분석 기준</strong>이라 위 콘텐츠 지표(네이버·SNS)와는 집계 방식이 다릅니다.</p>
@@ -344,6 +376,7 @@
         <button class="chip" data-grade="green">🟢 우수</button>
       </div>
       <select id="f-brand"><option value="all">브랜드 전체</option><option value="올인원 이엔씨">올인원 이엔씨</option><option value="CFS KOREA">CFS KOREA</option></select>
+      <select id="f-business"><option value="all">사업 부문 전체</option><option value="패널">📦 패널</option><option value="CFS장비">⚙️ CFS장비</option><option value="시공">🏗️ 시공</option></select>
       <select id="f-platform"><option value="all">매체 전체</option></select>
       <select id="f-sort"><option value="date">최신순</option><option value="overall">종합 낮은 순</option><option value="views">조회수 높은 순</option></select>
       <input type="search" id="search" placeholder="제목·요약·카테고리 검색" />
@@ -352,7 +385,7 @@
       <table class="list">
         <thead>
           <tr>
-            <th>게시일</th><th>브랜드</th><th>매체</th><th>제목</th>
+            <th>게시일</th><th>브랜드</th><th>사업 부문</th><th>매체</th><th>제목</th>
             <th class="n">조회</th><th class="n">좋아요</th><th class="n">댓글</th>
             <th class="n">AEO</th><th class="n">GEO</th><th class="n">SEO</th><th class="n">종합</th><th>개선</th>
           </tr>
@@ -421,6 +454,21 @@
 (function(){
   'use strict';
   const BRANDS = ['올인원 이엔씨','CFS KOREA'];
+  /* 사업 부문 — 데이터의 business_line 우선, 없으면 같은 규칙으로 화면에서 분류 */
+  const BIZ_LABELS = ['패널','CFS장비','시공'];
+  const BIZ_EMOJI = {'패널':'📦','CFS장비':'⚙️','시공':'🏗️'};
+  const BIZ_SUB = {'패널':'건식 테라조 패널 · 올플로 · 써모플렉스','CFS장비':'연마기 · 그라인더 · 패드 · 약품 (CFS KOREA)','시공':'콘크리트 폴리싱 · 테라조 · 아트치핑 시공'};
+  const BIZ_CLS = {'패널':'panel','CFS장비':'equip','시공':'site'};
+  const BIZ_PANEL = /패널|올플로|써모플렉스|건식\s*패널|건식\s*시공/i;
+  const BIZ_MACHINE = /연마기|연삭기|그라인더|집진기|광택기|탈구기|렌탈/i;
+  const BIZ_SITE = /시공|현장|사례|비포|애프터|공장|창고|매장|카페|아파트|주택|빌딩|학교|병원|호텔|식당|베이커리|쇼룸|주방|오피스|상가|마트|체육관|주차장|대형\s*카페/i;
+  function bizOf(r){
+    const t = r.title||'', c = r.category||'', a = r.account_name||r.brand||'';
+    if(BIZ_PANEL.test(t) || BIZ_PANEL.test(c)) return '패널';
+    if(a === 'CFS KOREA') return 'CFS장비';
+    if(!BIZ_SITE.test(t) && BIZ_MACHINE.test(t)) return 'CFS장비';
+    return '시공';
+  }
   const PLATFORM = {
     blog:{label:'네이버 블로그', color:'#03c75a', media:'네이버'},
     clip:{label:'네이버 클립', color:'#c2410c', media:'네이버'},
@@ -433,7 +481,7 @@
   };
   const ORDER = ['blog','clip','instagram_reel','instagram_post','youtube_long','youtube_short','threads','tistory'];
   const COLORS = {seo:'#7c3aed', aeo:'#0891b2', geo:'#16a34a'};
-  const state = { month:null, brand:'all', platform:'all', grade:'all', sort:'date', q:'', issue:null, data:null, traffic:null, months:[], items:[] };
+  const state = { month:null, brand:'all', business:'all', platform:'all', grade:'all', sort:'date', q:'', issue:null, data:null, traffic:null, months:[], items:[] };
 
   const fmt = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR');
   const pct = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toFixed(1).replace(/\.0$/,'');
@@ -499,6 +547,7 @@
   }
 
   function brandBadge(n){ return `<span class="tag ${n==='CFS KOREA'?'cfs':'aio'}">${esc(n)}</span>`; }
+  function bizBadge(b){ return `<span class="tag biz ${BIZ_CLS[b]||''}">${BIZ_EMOJI[b]||''} ${esc(b||'–')}</span>`; }
   function platBadge(p){ const c = PLATFORM[p]||{label:p,color:'#6b7280'}; return `<span class="tag m" style="background:${c.color}18;color:${c.color}">${esc(c.label)}</span>`; }
 
   function renderBrands(){
@@ -662,6 +711,32 @@
         <td class="n">${scoreCell(d.aeo)}</td><td class="n">${scoreCell(d.geo)}</td><td class="n">${scoreCell(d.seo)}</td>
         <td class="n"><span class="grade ${gradeOf(d.overall)}">${gradeEmoji(d.overall)} ${d.overall===null?'–':Math.round(d.overall)}</span></td></tr>`).join('')}
       </tbody></table>`;
+  }
+
+  /* ---------- 사업 부문별 성과 (패널 · CFS장비 · 시공) ---------- */
+  function renderBusiness(){
+    const rows = monthRows(state.month);
+    const tag = document.getElementById('biz-month-tag');
+    if(tag) tag.textContent = monthLabel(state.month);
+    const total = rows.length || 0;
+    document.getElementById('bizcards').innerHTML = BIZ_LABELS.map(b=>{
+      const r = rows.filter(x=>x.biz===b), a = agg(r);
+      const share = total ? Math.round(r.length/total*100) : 0;
+      const plat = ORDER.map(p=>({p, n:r.filter(x=>x.platform===p).length})).filter(x=>x.n).slice(0,4);
+      return `<div class="bizcard ${BIZ_CLS[b]}">
+        <div class="bn">${bizBadge(b)} <span class="sm">${monthLabel(state.month)} · ${a.count}건 (${share}%)</span></div>
+        <div class="bd">${esc(BIZ_SUB[b])}${plat.length?`<br>${plat.map(m=>`${PLATFORM[m.p].label} ${m.n}`).join(' · ')}`:''}</div>
+        <div class="metrics">
+          <div class="cell"><div class="k">발행</div><div class="v">${fmt(a.count)}<span class="muted" style="font-size:12px">건</span></div><div class="s">이 달 콘텐츠</div></div>
+          <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
+          <div class="cell"><div class="k">반응</div><div class="v">${fmt(a.reactions)}</div><div class="s">좋아요+댓글+공유</div></div>
+        </div>
+        <div class="scores">
+          ${[['AEO',a.aeo],['GEO',a.geo],['SEO',a.seo],['종합',a.overall]].map(([k,v])=>`
+            <div class="srow"><span>${k}</span><span class="track"><i style="width:${Math.max(0,Math.min(100,v||0))}%"></i></span><span class="n">${v==null?'–':Math.round(v)+'<small>%</small>'}</span></div>`).join('')}
+        </div>
+      </div>`;
+    }).join('');
   }
 
   /* ---------- 홈페이지 유입분석(아임웹) ---------- */
@@ -837,11 +912,12 @@
     const q = state.q.trim().toLowerCase();
     return monthRows(state.month).filter(r=>{
       if(state.brand!=='all' && r.brand!==state.brand) return false;
+      if(state.business!=='all' && r.biz!==state.business) return false;
       if(state.platform!=='all' && r.platform!==state.platform) return false;
       if(state.grade==='red' && !(typeof r.overall_score==='number' && r.overall_score<45)) return false;
       if(state.grade==='green' && !(typeof r.overall_score==='number' && r.overall_score>=70)) return false;
       if(state.issue && !(r.issues||[]).includes(state.issue)) return false;
-      if(q && !([r.title,r.summary,r.category,r.brand].join(' ').toLowerCase().includes(q))) return false;
+      if(q && !([r.title,r.summary,r.category,r.brand,r.biz].join(' ').toLowerCase().includes(q))) return false;
       return true;
     }).sort((a,b)=>{
       if(state.sort==='overall'){ const av=a.overall_score==null?999:a.overall_score, bv=b.overall_score==null?999:b.overall_score; return av-bv; }
@@ -854,11 +930,12 @@
     const rows = filtered();
     document.getElementById('list-count').textContent = `${rows.length}건${state.issue?` · ‘${state.issue}’`:''}`;
     const el = document.getElementById('rows');
-    if(!rows.length){ el.innerHTML = '<tr><td colspan="12" class="empty">조건에 맞는 콘텐츠가 없습니다.</td></tr>'; return; }
+    if(!rows.length){ el.innerHTML = '<tr><td colspan="13" class="empty">조건에 맞는 콘텐츠가 없습니다.</td></tr>'; return; }
     el.innerHTML = rows.map((r,i)=>`
       <tr>
         <td class="muted" style="white-space:nowrap">${esc((r.date||'').slice(5))}</td>
         <td>${brandBadge(r.brand)}</td>
+        <td>${bizBadge(r.biz)}</td>
         <td>${platBadge(r.platform)}</td>
         <td><a class="ttl" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title||'(제목 없음)')}</a><div class="tsub">${esc((r.summary||'').replace(/\s+/g,' ').slice(0,120))}</div></td>
         <td class="n">${fmt(r.views)}</td>
@@ -870,7 +947,7 @@
         <td class="n"><span class="grade ${gradeOf(r.overall_score)}">${gradeEmoji(r.overall_score)} ${r.overall_score==null?'–':Math.round(r.overall_score)}</span></td>
         <td><button class="improve" data-i="${i}">개선안</button></td>
       </tr>
-      <tr class="detail" id="detail-${i}" style="display:none"><td colspan="12">
+      <tr class="detail" id="detail-${i}" style="display:none"><td colspan="13">
         <div class="dbox">
           ${(r.issues||[]).length?`<div class="issuechips">${r.issues.map(x=>`<span class="ichip">${esc(x)}</span>`).join('')}</div>`:'<div class="issuechips"><span class="ichip" style="border-color:#d6e9e5;color:#0f766e">표시할 이슈 없음</span></div>'}
           <div><span class="fixlabel">수정 제안</span>${esc(r.improvement||'—')}</div>
@@ -884,7 +961,7 @@
   }
 
   function renderAll(){
-    renderKpis(); renderBrands(); renderTraffic(); renderMedia(); renderTrend(); renderIssues(); renderList(); updateToolStat();
+    renderKpis(); renderBrands(); renderBusiness(); renderTraffic(); renderMedia(); renderTrend(); renderIssues(); renderList(); updateToolStat();
     const idx = state.months.indexOf(state.month);
     document.getElementById('prev').disabled = idx<0 || idx>=state.months.length-1;
     document.getElementById('next').disabled = idx<=0;
@@ -908,6 +985,7 @@
       b.classList.add('on'); state.grade=b.dataset.grade; renderList();
     }));
     document.getElementById('f-brand').addEventListener('change',e=>{ state.brand=e.target.value; renderList(); });
+    document.getElementById('f-business').addEventListener('change',e=>{ state.business=e.target.value; renderList(); });
     document.getElementById('f-platform').addEventListener('change',e=>{ state.platform=e.target.value; renderList(); });
     document.getElementById('f-sort').addEventListener('change',e=>{ state.sort=e.target.value; renderList(); });
     let t=null;
@@ -917,6 +995,7 @@
   /* ---------- 내보내기: 지금 화면 그대로 CSV · 시트 붙여넣기(TSV) ---------- */
   const EXPORT_COLS = [
     ['계정', r=>r.brand],
+    ['사업부문', r=>r.biz],
     ['매체', r=>(PLATFORM[r.platform]||{}).label||r.platform],
     ['게시일', r=>r.date||''],
     ['제목', r=>r.title||''],
@@ -1027,7 +1106,8 @@
         comments: typeof it.comments==='number'?it.comments:null, shares: typeof it.shares==='number'?it.shares:null,
         seo_score: ev?ev.seo_score:null, aeo_score: ev?ev.aeo_score:null, geo_score: ev?ev.geo_score:null,
         overall_score: ev?ev.overall_score:null, issues: ev?ev.issues:[], improvement: ev?ev.improvement:'',
-        score_source: ev?ev.source:'미평가'
+        score_source: ev?ev.source:'미평가',
+        biz: (ev && ev.business_line) || ''
       });
     });
     ((sns&&sns.items)||[]).forEach(it=>{
@@ -1038,9 +1118,11 @@
         comments: typeof it.comments==='number'?it.comments:null, shares: typeof it.shares==='number'?it.shares:null,
         seo_score: it.seo_score, aeo_score: it.aeo_score, geo_score: it.geo_score, overall_score: it.overall_score,
         issues: it.aeo_geo_seo_issues||[], improvement: it.aeo_geo_seo_improvement||'',
-        score_source: it.aeo_geo_seo_source||'자동 평가'
+        score_source: it.aeo_geo_seo_source||'자동 평가',
+        biz: it.business_line || ''
       });
     });
+    items.forEach(r=>{ if(!r.biz) r.biz = bizOf(r); });
     state.items = items;
     const monthSet = new Set(items.map(r=>r.month).filter(Boolean));
     if(traffic && traffic.meta && Array.isArray(traffic.meta.months)) traffic.meta.months.forEach(m=>monthSet.add(m));
@@ -1071,7 +1153,7 @@
     renderAll();
   }).catch(err=>{
     document.getElementById('kpis').innerHTML = `<div class="err" style="grid-column:1/-1">데이터를 불러오지 못했습니다 (${esc(err.message)}). <code>data/contents.json</code> 경로를 확인하세요. 로컬에서 열었다면 <code>python3 -m http.server</code>로 열어야 합니다.</div>`;
-    document.getElementById('rows').innerHTML = '<tr><td colspan="12" class="empty">데이터 로드 실패</td></tr>';
+    document.getElementById('rows').innerHTML = '<tr><td colspan="13" class="empty">데이터 로드 실패</td></tr>';
   });
 })();
 </script>

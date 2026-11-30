@@ -9,6 +9,8 @@ import json, re, csv, io, datetime, os, sys, subprocess
 
 BASE=os.path.dirname(os.path.abspath(__file__))
 REPO=os.path.dirname(BASE)
+sys.path.insert(0, BASE)
+from business_line import annotate as annotate_business_line
 NOW=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec='seconds')
 
 def L(p): return json.load(open(os.path.join(BASE,p), encoding='utf-8'))
@@ -199,6 +201,8 @@ for r in seeds.get('쓰레드', []):
          'note':'쓰레드는 시트에 좋아요 수가 없어 null(모름)'})
 
 # ---------- 정렬 & 집계 ----------
+for it in items:
+    annotate_business_line(it)
 items.sort(key=lambda x:(x['published_at'] or ''), reverse=True)
 def agg(rows):
     vals=lambda k:[r[k] for r in rows if isinstance(r.get(k),(int,float))]
@@ -251,8 +255,8 @@ meta={'updated_at':NOW,
 out={'meta':meta,'summary':summary,'items':items}
 json.dump(out, open(os.path.join(REPO,'data/sns_contents.json'),'w',encoding='utf-8'), ensure_ascii=False, indent=1)
 
-# CSV는 브리프가 정한 11개 컬럼만 (구글시트 Apps Script 연동용 고정 스키마)
-cols=['account_name','platform','published_at','title','category','url','views','likes','comments','shares','summary']
+# CSV는 브리프가 정한 11개 컬럼만 (구글시트 Apps Script 연동용 고정 스키마) + 사업부문
+cols=['account_name','platform','published_at','title','category','business_line','url','views','likes','comments','shares','summary']
 buf=io.StringIO(); w=csv.writer(buf, lineterminator='\n')
 w.writerow(cols)
 for i in items:

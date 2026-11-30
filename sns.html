@@ -49,6 +49,10 @@
   .tag.acct{background:#eef1f6;color:#374151}
   .tag.acct.aio{background:var(--aio-soft);color:var(--aio-ink)}
   .tag.acct.cfs{background:var(--cfs-soft);color:var(--cfs-ink)}
+  .tag.biz{background:#eef1f6;color:#374151}
+  .tag.biz.panel{background:#f2eaff;color:#6d28d9}
+  .tag.biz.equip{background:#fdf0dc;color:#b45309}
+  .tag.biz.site{background:#e2f4f0;color:#0f766e}
 
   .panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin-top:20px;border:1px solid var(--line)}
   .panel h2{margin:0 0 4px;font-size:16.5px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -77,6 +81,14 @@
   .legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px}
 
   .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 18px}
+  .brandgrid.bizgrid{grid-template-columns:repeat(3,1fr);margin:6px 0 2px}
+  .bizgrid .brandcard.panel{background:linear-gradient(180deg,#faf7ff,#fff);border-color:#e9dcff}
+  .bizgrid .brandcard.equip{background:linear-gradient(180deg,#fffaf2,#fff);border-color:#f7e0c0}
+  .bizgrid .brandcard.site{background:linear-gradient(180deg,#f7fcfb,#fff);border-color:#d6e9e5}
+  .bizgrid .brandcard .srow .track i{background:#0f766e}
+  #business .brandcard .srow .track i{background:#0f766e}
+  .bizgrid .brandcard.panel .srow .track i{background:#6d28d9}
+  .bizgrid .brandcard.equip .srow .track i{background:#b45309}
   .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
   .brandcard.cfs{background:linear-gradient(180deg,#fff7f1,#fff);border-color:#f6dcc9}
   .brandcard .bn{font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:8px}
@@ -137,7 +149,7 @@
   .gridline{stroke:#eef1f4;stroke-width:1}
 
   @media (max-width:1080px){ .kpis{grid-template-columns:repeat(3,1fr)} }
-  @media (max-width:860px){ .brandgrid{grid-template-columns:1fr} .charts2{grid-template-columns:1fr} .react3{grid-template-columns:1fr} .kpis{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:860px){ .brandgrid{grid-template-columns:1fr} .brandgrid.bizgrid{grid-template-columns:1fr} .charts2{grid-template-columns:1fr} .react3{grid-template-columns:1fr} .kpis{grid-template-columns:repeat(2,1fr)} }
 
   .controls{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:0 0 14px}
   .controls select,.controls input{font:inherit;font-size:13px;padding:8px 11px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}
@@ -224,6 +236,12 @@
     <div class="scroll"><table class="acct-table" id="acctTable"></table></div>
   </section>
 
+  <section class="panel" id="business">
+    <h2>사업 부문별 요약 <span class="tag acct">패널 · CFS장비 · 시공</span></h2>
+    <p class="hint">전 매체 콘텐츠를 사업 부문으로 나눈 요약입니다. 조회수·반응은 <strong>값이 확인된 건</strong>의 합계이고 <strong>—</strong> 는 <strong>미수집(모름)</strong>입니다.</p>
+    <div class="brandgrid bizgrid" id="bizCards"></div>
+  </section>
+
   <section class="panel">
     <h2>브랜드 한눈에 보기</h2>
     <p class="hint">전 매체 <strong id="brandHintCount">–</strong> 기준. 적합도는 0~100점 평균입니다.</p>
@@ -273,6 +291,12 @@
         <option value="올인원 이엔씨">올인원 이엔씨</option>
         <option value="CFS KOREA">CFS KOREA</option>
       </select>
+      <select id="fBusiness">
+        <option value="all">사업 부문 전체</option>
+        <option value="패널">📦 패널</option>
+        <option value="CFS장비">⚙️ CFS장비</option>
+        <option value="시공">🏗️ 시공</option>
+      </select>
       <select id="fPlatform">
         <option value="all">플랫폼 전체</option>
         <option value="blog">네이버 블로그</option>
@@ -301,6 +325,7 @@
           <tr>
             <th data-k="published_at" class="date">게시일<span class="arrow">▼</span></th>
             <th data-k="account_name">계정</th>
+            <th data-k="business_line">부문</th>
             <th data-k="platform">플랫폼</th>
             <th data-k="title">제목</th>
             <th data-k="category">주제</th>
@@ -343,7 +368,21 @@ const PLATFORM_LABEL = {
 const PLATFORM_CLASS = {blog:'nb',clip:'cl',instagram_reel:'ig',instagram_post:'ig',threads:'th',youtube_long:'yt',youtube_short:'yt',tistory:'tt'};
 const PLATFORMS = ['blog','clip','instagram_reel','instagram_post','threads','youtube_long','youtube_short','tistory'];
 const COLORS = {seo:'#7c3aed', aeo:'#0891b2', geo:'#16a34a'};
-const state = { account:'all', platform:'all', year:'all', category:'all', grade:'all', q:'', sortKey:'published_at', sortDir:-1, data:null, rows:[] };
+const BIZ_LABELS = ['패널','CFS장비','시공'];
+const BIZ_EMOJI = {'패널':'📦','CFS장비':'⚙️','시공':'🏗️'};
+const BIZ_CLS = {'패널':'panel','CFS장비':'equip','시공':'site'};
+const BIZ_SUB = {'패널':'건식 테라조 패널 · 올플로 · 써모플렉스','CFS장비':'연마기 · 그라인더 · 패드 · 약품 (CFS KOREA)','시공':'콘크리트 폴리싱 · 테라조 · 아트치핑 시공'};
+const BIZ_PANEL = /패널|올플로|써모플렉스|건식\s*패널|건식\s*시공/i;
+const BIZ_MACHINE = /연마기|연삭기|그라인더|집진기|광택기|탈구기|렌탈/i;
+const BIZ_SITE = /시공|현장|사례|비포|애프터|공장|창고|매장|카페|아파트|주택|빌딩|학교|병원|호텔|식당|베이커리|쇼룸|주방|오피스|상가|마트|체육관|주차장|대형\s*카페/i;
+function bizOf(r){
+  const t = r.title||'', c = r.category||'', a = r.account_name||'';
+  if(BIZ_PANEL.test(t) || BIZ_PANEL.test(c)) return '패널';
+  if(a === 'CFS KOREA') return 'CFS장비';
+  if(!BIZ_SITE.test(t) && BIZ_MACHINE.test(t)) return 'CFS장비';
+  return '시공';
+}
+const state = { account:'all', business:'all', platform:'all', year:'all', category:'all', grade:'all', q:'', sortKey:'published_at', sortDir:-1, data:null, rows:[] };
 
 const fmt = n => (n===null||n===undefined) ? '<span class="null" title="미수집(모름)">—</span>' : n.toLocaleString('ko-KR');
 const fmtNum = n => (n===null||n===undefined) ? '—' : n.toLocaleString('ko-KR');
@@ -355,6 +394,7 @@ const scoreCell = v => (typeof v==='number') ? `<span class="scorecell">${Math.r
 
 function platformTag(p){ return `<span class="tag ${PLATFORM_CLASS[p]||''}">${PLATFORM_LABEL[p]||p}</span>`; }
 function accountTag(a){ return `<span class="tag acct ${a==='CFS KOREA'?'cfs':'aio'}">${esc(a)}</span>`; }
+function bizTag(b){ return `<span class="tag biz ${BIZ_CLS[b]||''}">${BIZ_EMOJI[b]||''} ${esc(b||'–')}</span>`; }
 
 function agg(rows){
   const out = {count:rows.length};
@@ -375,6 +415,7 @@ function filtered(){
   const q = state.q.trim().toLowerCase();
   return (state.data.items||[]).filter(r=>{
     if(state.account!=='all' && r.account_name!==state.account) return false;
+    if(state.business!=='all' && r.business_line!==state.business) return false;
     if(state.platform!=='all' && r.platform!==state.platform) return false;
     if(state.year!=='all' && (r.published_at||'').slice(0,4)!==state.year) return false;
     if(state.category!=='all' && r.category!==state.category) return false;
@@ -382,7 +423,7 @@ function filtered(){
     if(state.grade==='y' && !(r.overall_score>=45&&r.overall_score<70)) return false;
     if(state.grade==='r' && !(typeof r.overall_score==='number'&&r.overall_score<45)) return false;
     if(q){
-      const hay = [r.title,r.summary,r.category,r.account_name,r.keywords,(r.aeo_geo_seo_issues||[]).join(' ')].join(' ').toLowerCase();
+      const hay = [r.title,r.summary,r.category,r.account_name,r.business_line,r.keywords,(r.aeo_geo_seo_issues||[]).join(' ')].join(' ').toLowerCase();
       if(!hay.includes(q)) return false;
     }
     return true;
@@ -437,6 +478,30 @@ function renderBrandCards(){
     return `<div class="brandcard ${b.c}">
       <div class="bn">${accountTag(b.n)} <span class="sm">콘텐츠 ${a.count.toLocaleString('ko-KR')}건</span></div>
       <div class="bd">${esc(b.sub)}<br>네이버 ${nv} · 인스타 ${ig} · 쓰레드 ${th} · 유튜브 ${yt} · 티스토리 ${tt}</div>
+      <div class="row">
+        <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
+        <div class="cell"><div class="k">좋아요</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
+        <div class="cell"><div class="k">댓글</div><div class="v">${fmt(a.comments)}</div><div class="s">확인 ${a.comments_known}건</div></div>
+        <div class="cell"><div class="k">건당 평균 조회</div><div class="v">${a.views_known?Math.round(a.views/a.views_known).toLocaleString('ko-KR'):'—'}</div><div class="s">확인된 콘텐츠</div></div>
+      </div>
+      <div class="scores">
+        ${[['AEO',a.aeo],['GEO',a.geo],['SEO',a.seo],['종합',a.overall]].map(([k,v])=>`
+          <div class="srow"><span>${k}</span><span class="track"><i style="width:${Math.max(0,Math.min(100,v||0))}%"></i></span><span class="n">${v==null?'—':Math.round(v)+'<small>%</small>'}</span></div>`).join('')}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function renderBusiness(){
+  const items = state.data.items;
+  const el = document.getElementById('bizCards'); if(!el) return;
+  el.innerHTML = BIZ_LABELS.map(b=>{
+    const rows = items.filter(r=>r.business_line===b);
+    const a = agg(rows);
+    const share = items.length ? Math.round(rows.length/items.length*100) : 0;
+    return `<div class="brandcard ${BIZ_CLS[b]}">
+      <div class="bn">${bizTag(b)} <span class="sm">콘텐츠 ${a.count.toLocaleString('ko-KR')}건 (${share}%)</span></div>
+      <div class="bd">${esc(BIZ_SUB[b])}</div>
       <div class="row">
         <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
         <div class="cell"><div class="k">좋아요</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
@@ -568,13 +633,14 @@ function renderTable(){
   document.getElementById('countLabel').textContent = `${rows.length.toLocaleString('ko-KR')}건`;
   const tbody = document.getElementById('rows');
   if(!rows.length){
-    tbody.innerHTML = `<tr><td colspan="13" class="empty">조건에 맞는 콘텐츠가 없습니다.</td></tr>`;
+    tbody.innerHTML = `<tr><td colspan="14" class="empty">조건에 맞는 콘텐츠가 없습니다.</td></tr>`;
     return;
   }
   tbody.innerHTML = rows.map((r,idx)=>`
     <tr>
       <td class="date">${esc(r.published_at||'—')}</td>
       <td>${accountTag(r.account_name)}</td>
+      <td>${bizTag(r.business_line)}</td>
       <td>${platformTag(r.platform)}</td>
       <td><a class="ttl" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title||r.id)}</a>
           ${r.summary?`<div class="sm">${esc(r.summary.slice(0,90))}${r.summary.length>90?'…':''}</div>`:''}</td>
@@ -588,7 +654,7 @@ function renderTable(){
       <td class="n"><span class="grade ${gcls(r.overall_score)}">${gemo(r.overall_score)} ${r.overall_score==null?'—':Math.round(r.overall_score)}</span></td>
       <td><button class="improve" data-i="${idx}">개선안</button></td>
     </tr>
-    <tr class="detail" id="d-${idx}" style="display:none"><td colspan="13">
+    <tr class="detail" id="d-${idx}" style="display:none"><td colspan="14">
       <div class="dbox">
         ${(r.aeo_geo_seo_issues||[]).length?`<div class="issuechips">${r.aeo_geo_seo_issues.map(x=>`<span class="ichip">${esc(x)}</span>`).join('')}</div>`:'<div class="issuechips"><span class="ichip" style="border-color:#d6e9e5;color:#0f766e">표시할 이슈 없음</span></div>'}
         <div><span class="fixlabel">수정 제안</span>${esc(r.aeo_geo_seo_improvement||'—')}</div>
@@ -618,6 +684,7 @@ function renderHeader(){
 /* ---------- 내보내기: 지금 화면 그대로 CSV · 시트 붙여넣기(TSV) ---------- */
 const EXPORT_COLS = [
   ['계정', r=>r.account_name],
+  ['사업부문', r=>r.business_line],
   ['매체', r=>PLATFORM_LABEL[r.platform]||r.platform],
   ['게시일', r=>r.published_at||''],
   ['제목', r=>r.title||''],
@@ -715,6 +782,7 @@ function initControls(){
   document.getElementById('fCategory').innerHTML = `<option value="all">주제 전체</option>` + cats.map(c=>`<option value="${c}">${c} (${catCount(c)})</option>`).join('');
 
   document.getElementById('fAccount').addEventListener('change', e=>{ state.account=e.target.value; renderAll(); });
+  document.getElementById('fBusiness').addEventListener('change', e=>{ state.business=e.target.value; renderAll(); });
   document.getElementById('fPlatform').addEventListener('change', e=>{ state.platform=e.target.value; renderAll(); });
   document.getElementById('fYear').addEventListener('change', e=>{ state.year=e.target.value; renderAll(); });
   document.getElementById('fCategory').addEventListener('change', e=>{ state.category=e.target.value; renderAll(); });
@@ -733,6 +801,9 @@ function initControls(){
     {label:'쓰레드', f:()=>{state.platform='threads';}},
     {label:'유튜브 쇼츠', f:()=>{state.platform='youtube_short';}},
     {label:'CFS KOREA', f:()=>{state.account='CFS KOREA';}},
+    {label:'📦 패널', f:()=>{state.business='패널';}},
+    {label:'⚙️ CFS장비', f:()=>{state.business='CFS장비';}},
+    {label:'🏗️ 시공', f:()=>{state.business='시공';}},
     {label:'올인원 이엔씨', f:()=>{state.account='올인원 이엔씨';}}
   ];
   const quick = document.getElementById('quick');
@@ -740,10 +811,11 @@ function initControls(){
   quick.addEventListener('click', e=>{
     const b=e.target.closest('.chip'); if(!b) return;
     const i=+b.dataset.i;
-    state.account='all'; state.platform='all'; state.year='all'; state.category='all'; state.grade='all';
+    state.account='all'; state.business='all'; state.platform='all'; state.year='all'; state.category='all'; state.grade='all';
     quicks[i].f();
     document.querySelectorAll('#quick .chip').forEach(c=>c.classList.toggle('on', c===b));
     document.getElementById('fAccount').value=state.account;
+    document.getElementById('fBusiness').value=state.business;
     document.getElementById('fPlatform').value=state.platform;
     document.getElementById('fGrade').value=state.grade;
     renderAll();
@@ -797,17 +869,19 @@ Promise.all([
         overall_score: ev?ev.overall_score:null,
         aeo_geo_seo_issues: ev?ev.issues:[] , aeo_geo_seo_improvement: ev?ev.improvement:'',
         aeo_geo_seo_source: ev?ev.source:'미평가',
+        business_line: (ev && ev.business_line) || '',
         source: 'contents.json + aeo_geo_seo_naver.json'
       });
     });
+    items.forEach(it=>{ if(!it.business_line) it.business_line = bizOf(it); });
     items.sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
     state.data = {...sns, items};
-    renderHeader(); renderAccountSummary(); renderBrandCards(); renderCharts();
+    renderHeader(); renderAccountSummary(); renderBusiness(); renderBrandCards(); renderCharts();
     initControls(); bindExport(); setupUrls(); renderAll();
   })
   .catch(err=>{
     document.getElementById('headSub').innerHTML = '⚠️ 데이터를 불러오지 못했습니다 — <code>data/sns_contents.json</code> 경로를 확인하세요. (로컬에서는 <code>python3 -m http.server</code>로 열어야 합니다)';
-    document.getElementById('rows').innerHTML = `<tr><td colspan="13" class="empty">${esc(err.message)}</td></tr>`;
+    document.getElementById('rows').innerHTML = `<tr><td colspan="14" class="empty">${esc(err.message)}</td></tr>`;
   });
 </script>
 </body>

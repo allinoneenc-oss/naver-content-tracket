@@ -26,6 +26,10 @@ import os
 import re
 import statistics
 
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from business_line import classify as classify_business_line, LABELS as BUSINESS_LABELS
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(BASE)
 SEED_PATH = os.path.join(BASE, 'aeo_geo_seo_seed.json')
@@ -572,7 +576,7 @@ def summary_with_scores(base_summary, items):
 
 
 def write_sns_csv(items):
-    cols = ['account_name', 'platform', 'published_at', 'title', 'category', 'url',
+    cols = ['account_name', 'platform', 'published_at', 'title', 'category', 'business_line', 'url',
             'views', 'likes', 'comments', 'shares', 'summary',
             'seo_score', 'aeo_score', 'geo_score', 'overall_score',
             'aeo_geo_seo_grade', 'aeo_geo_seo_issues', 'aeo_geo_seo_improvement']
@@ -634,6 +638,9 @@ def main():
         it['aeo_geo_seo_issues'] = ev['issues']
         it['aeo_geo_seo_improvement'] = ev['improvement']
         it['aeo_geo_seo_source'] = ev['source']
+        it['business_line'] = classify_business_line(
+            it.get('title'), it.get('category'), it.get('keywords'),
+            it.get('summary') or '', it.get('account_name'))
         for iss in ev['issues']:
             issue_counter[iss] += 1
             if len(issue_examples[iss]) < 3:
@@ -643,6 +650,11 @@ def main():
 
     sns['items'] = sns_items
     summary_with_scores(sns.get('summary') or {}, sns_items)
+    if isinstance(sns.get('summary'), dict):
+        sns['summary']['by_business_line'] = {
+            b: {'count': len([r for r in sns_items if r.get('business_line') == b]),
+                **score_block([r for r in sns_items if r.get('business_line') == b])}
+            for b in BUSINESS_LABELS}
     if isinstance(sns.get('meta', {}).get('summary'), dict):
         summary_with_scores(sns['meta']['summary'], sns_items)
     meta = sns.setdefault('meta', {})
@@ -676,6 +688,9 @@ def main():
             'geo_score': ev['geo_score'], 'overall_score': ev['overall_score'],
             'grade': ev['grade'], 'issues': ev['issues'], 'improvement': ev['improvement'],
             'source': ev['source'],
+            'business_line': classify_business_line(it.get('title'), it.get('category'),
+                                                   it.get('keywords'), it.get('content') or '',
+                                                   it.get('account_name')),
         }
         idx_items[url] = row
         nv_scored.append({**row, 'url': url, 'platform': it.get('platform'),
@@ -735,6 +750,9 @@ def main():
             },
         },
         'summary': {'total': nv_block(nv_scored), 'by_account': nv_by_account,
+                    'by_business_line': {b: {'count': len([r for r in nv_scored if r.get('business_line') == b]),
+                                             **nv_block([r for r in nv_scored if r.get('business_line') == b])}
+                                         for b in BUSINESS_LABELS},
                     'by_platform': {p: nv_block([r for r in nv_scored if r['platform'] == p])
                                     for p in ('blog', 'clip')}},
         'by_month': nv_by_month,
@@ -759,6 +777,7 @@ def main():
     for m in sorted({(r.get('published_at') or '')[:7] for r in all_rows if r.get('published_at')}):
         by_month[m] = nv_block([r for r in all_rows if (r.get('published_at') or '')[:7] == m])
     total_block = nv_block(all_rows)
+    by_business = {b: nv_block([r for r in all_rows if r.get('business_line') == b]) for b in BUSINESS_LABELS}
     issue_list = []
     for iss, n in issue_counter.most_common(20):
         issue_list.append({
@@ -777,6 +796,7 @@ def main():
             'seed_items': stats['seed_sns'] + stats['seed_naver'],
             'auto_items': stats['auto_sns'] + stats['auto_naver'],
             'platforms': PLATFORM_LABEL,
+            'business_lines': {b: len([r for r in all_rows if r.get('business_line') == b]) for b in BUSINESS_LABELS},
             'method': '시트 평가 보존 + 규칙 기반 자동 평가',
             'weights': {'seo': 34, 'aeo': 33, 'geo': 33},
             'grade_cut': {'green': 70, 'yellow': 45},
@@ -784,6 +804,7 @@ def main():
         'total': total_block,
         'by_account': by_account,
         'by_platform': by_platform,
+        'by_business_line': by_business,
         'by_month': by_month,
         'issues': issue_list,
         'worst': worst,

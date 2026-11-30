@@ -1250,7 +1250,7 @@
    "Instagram 시드의 게시일과 실제 게시일이 다른 건이 있어 published_at은 공개 페이지 기준, 시트 게시일은 seed_date로 보존합니다."
   ],
   "aeo_geo_seo": {
-   "updated_at": "2026-11-30T14:07:48+09:00",
+   "updated_at": "2026-11-30T14:19:32+09:00",
    "fields": [
     "seo_score",
     "aeo_score",
@@ -2444,6 +2444,47 @@
     "🟡": 152,
     "🔴": 81
    }
+  },
+  "by_business_line": {
+   "패널": {
+    "count": 12,
+    "scored": 12,
+    "seo": 37.2,
+    "aeo": 35.1,
+    "geo": 44.3,
+    "overall": 39.2,
+    "grades": {
+     "🟢": 0,
+     "🟡": 4,
+     "🔴": 8
+    }
+   },
+   "CFS장비": {
+    "count": 77,
+    "scored": 77,
+    "seo": 54.4,
+    "aeo": 55.9,
+    "geo": 54.1,
+    "overall": 54.9,
+    "grades": {
+     "🟢": 3,
+     "🟡": 68,
+     "🔴": 6
+    }
+   },
+   "시공": {
+    "count": 153,
+    "scored": 153,
+    "seo": 46.8,
+    "aeo": 43.6,
+    "geo": 45.2,
+    "overall": 45.4,
+    "grades": {
+     "🟢": 6,
+     "🟡": 80,
+     "🔴": 67
+    }
+   }
   }
  },
  "items": [
@@ -2475,7 +2516,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DgMTUN2jySl",
@@ -2506,7 +2548,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DgJTSPvCD9q",
@@ -2538,7 +2581,8 @@
     "AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)"
    ],
    "aeo_geo_seo_improvement": "게시물에 'AI 생성 콘텐츠' 표기를 눈에 띄게 추가(가드레일7·E-E-A-T #1)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DgKDMnsGr5H",
@@ -2569,7 +2613,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DgGuaICE_xT",
@@ -2599,7 +2644,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DgEqNRGCWk3",
@@ -2629,7 +2675,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "2NrU1e078pU",
@@ -2659,7 +2706,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DgEmn6AMNOm",
@@ -2688,7 +2736,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "xjsCL4l2Kjg",
@@ -2715,7 +2764,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "YavTHDx_Q9Q",
@@ -2742,7 +2792,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "Df9O6HIP3JI",
@@ -2771,7 +2822,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "Df9ON-tRRGW",
@@ -2804,7 +2856,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "Df6S8HJCbu-",
@@ -2834,7 +2887,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "14",
@@ -2863,7 +2917,8 @@
     "절대표현 '완벽'(가드레일2항); 제목에 '올인원이엔씨'(A-4-1/D-54)"
    ],
    "aeo_geo_seo_improvement": "본문에 공정 단계·면적·공기 등 시공 사실을 표나 문장으로 보강(AEO), 질문형 소제목(FAQ) 추가",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "패널"
   },
   {
    "id": "Df6QwABD85l",
@@ -2892,7 +2947,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "Df3Ro_0ks-5",
@@ -2922,7 +2978,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "NlCoAIkjnbk",
@@ -2954,7 +3011,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "Df1Itf3R47R",
@@ -2988,7 +3046,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfyICrYD9I4",
@@ -3018,7 +3077,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "Dfs-fL3iIdc",
@@ -3048,7 +3108,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DftujRHDyqg",
@@ -3078,7 +3139,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "K913DcNusRM",
@@ -3108,7 +3170,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfrVwQpxjal",
@@ -3141,7 +3204,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfqTLPWCdxy",
@@ -3171,7 +3235,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfqnbE1AXC5",
@@ -3201,7 +3266,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "Sle1jk7N9Zk",
@@ -3228,7 +3294,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "패널"
   },
   {
    "id": "DfqdLO8j9H3",
@@ -3257,7 +3324,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "13",
@@ -3289,7 +3357,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfoMXrGPlOn",
@@ -3318,7 +3387,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "패널"
   },
   {
    "id": "b8yXRBfW0-8",
@@ -3347,7 +3417,8 @@
     "미확인 수치 사용(D-49)"
    ],
    "aeo_geo_seo_improvement": "출처 없는 수치 표현을 삭제하거나 '자체 기준' 표기를 추가, 확인 전까지 정성적 표현으로 교체(D-49)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "패널"
   },
   {
    "id": "6fIFU6v_UTw",
@@ -3377,7 +3448,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfjcRuBPxPC",
@@ -3408,7 +3480,8 @@
     "미확인 수치 사용(D-49)"
    ],
    "aeo_geo_seo_improvement": "출처 없는 수치 표현을 삭제하거나 '자체 기준' 표기를 추가, 확인 전까지 정성적 표현으로 교체(D-49)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "패널"
   },
   {
    "id": "12",
@@ -3435,7 +3508,8 @@
    "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "본문에 공정 단계·면적·공기 등 시공 사실을 표나 문장으로 보강(AEO), 질문형 소제목(FAQ) 추가",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfjXk94xjYH",
@@ -3469,7 +3543,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "11",
@@ -3498,7 +3573,8 @@
     "제목에 '올인원이엔씨'(A-4-1/D-54)"
    ],
    "aeo_geo_seo_improvement": "[11월 3주차 소식지] '올인원E&C'에서 테라조 패널 시공까지 같이 해결하세요.",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "패널"
   },
   {
    "id": "DfgNWmME6xf",
@@ -3530,7 +3606,8 @@
     "실명/타사 상표 노출(가드레일4항)"
    ],
    "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "Dff-LnCSnBS",
@@ -3564,7 +3641,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfdoilFExHO",
@@ -3594,7 +3672,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfbRedsAo5D",
@@ -3624,7 +3703,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "2Qzdx1-sJEs",
@@ -3654,7 +3734,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "R__-AfBcmwM",
@@ -3686,7 +3767,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfZUlOGRUqh",
@@ -3718,7 +3800,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfYfBtRk_ZR",
@@ -3750,7 +3833,8 @@
     "실명/타사 상표 노출(가드레일4항)"
    ],
    "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfV0FVRiQkz",
@@ -3780,7 +3864,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "10",
@@ -3810,7 +3895,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfTVc0jgFE6",
@@ -3840,7 +3926,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfT9EZvCcjR",
@@ -3872,7 +3959,8 @@
     "실명/타사 상표 노출(가드레일4항); 미확인 수치 사용(D-49)"
    ],
    "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항) / 출처 없는 수치 표현을 삭제하거나 '자체 기준' 표기를 추가, 확인 전까지 정성적 표현으로 교체(D-49)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "9KCYpY3fdxk",
@@ -3901,7 +3989,8 @@
     "실명/타사 상표 노출(가드레일4항)"
    ],
    "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfT8gj9D8IS",
@@ -3932,7 +4021,8 @@
     "실명/타사 상표 노출(가드레일4항)"
    ],
    "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfQzpZNicfT",
@@ -3962,7 +4052,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfQwlrriv6X",
@@ -3992,7 +4083,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfQ1uMcPKAu",
@@ -4021,7 +4113,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "패널"
   },
   {
    "id": "DfOL0bCAYZI",
@@ -4051,7 +4144,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfLt46vEjJU",
@@ -4081,7 +4175,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfI7YGLjmTJ",
@@ -4111,7 +4206,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfJrePKkh4X",
@@ -4141,7 +4237,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfGZIG2iQ4H",
@@ -4171,7 +4268,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DfGXasYk05K",
@@ -4201,7 +4299,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "sd_hpvUIylI",
@@ -4232,7 +4331,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfEqVRsxvMT",
@@ -4266,7 +4366,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DfEfFeGD1q-",
@@ -4298,7 +4399,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 캡션에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DfElA_QieBt",
@@ -4330,7 +4432,8 @@
     "미확인 수치 사용(D-49)"
    ],
    "aeo_geo_seo_improvement": "출처 없는 수치 표현을 삭제하거나 '자체 기준' 표기를 추가, 확인 전까지 정성적 표현으로 교체(D-49)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "dn4SDPNF7lI",
@@ -4357,7 +4460,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "8",
@@ -4386,7 +4490,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "9",
@@ -4413,7 +4518,8 @@
    "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "De1JB4ZvQvk",
@@ -4444,7 +4550,8 @@
     "실명/타사 상표 노출(가드레일4항)"
    ],
    "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "BaEcobpx7sA",
@@ -4471,7 +4578,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "Devo5JpvxEr",
@@ -4500,7 +4608,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "ziTs5y8r7AE",
@@ -4532,7 +4641,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DejQIMIR4Ua",
@@ -4564,7 +4674,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "Znlq5v5dQOA",
@@ -4591,7 +4702,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "DeJeHadPHRq",
@@ -4622,7 +4734,8 @@
     "AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)"
    ],
    "aeo_geo_seo_improvement": "게시물에 'AI 생성 콘텐츠' 표기를 눈에 띄게 추가(가드레일7·E-E-A-T #1)",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "OEIAMuTqoJo",
@@ -4649,7 +4762,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "Dd7lsjrPPmr",
@@ -4678,7 +4792,8 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-   "aeo_geo_seo_source": "시트 평가(보존)"
+   "aeo_geo_seo_source": "시트 평가(보존)",
+   "business_line": "시공"
   },
   {
    "id": "lKIoeK_JdzQ",
@@ -4710,7 +4825,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "ONmHgjxeNJ0",
@@ -4741,7 +4857,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "Dd0zXWKRsGm",
@@ -4775,7 +4892,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "cT2gJR9A594",
@@ -4804,7 +4922,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DdlZx9Zz_iU",
@@ -4835,7 +4954,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "7",
@@ -4867,7 +4987,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "y9WZfndGYg0",
@@ -4899,7 +5020,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DdaxzeXvHNU",
@@ -4933,7 +5055,8 @@
     "문의 CTA 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 캡션에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "패널"
   },
   {
    "id": "DdYkjcGRpH4",
@@ -4967,7 +5090,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "HQaVOTdvB4M",
@@ -4999,7 +5123,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "패널"
   },
   {
    "id": "TvomglBbWJc",
@@ -5029,7 +5154,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DdI-fiJv6da",
@@ -5063,7 +5189,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "패널"
   },
   {
    "id": "DdJXvKVxYSY",
@@ -5097,7 +5224,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "6",
@@ -5126,7 +5254,8 @@
     "시공 수치·스펙 없음"
    ],
    "aeo_geo_seo_improvement": "본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "9lPWUXkkPpI",
@@ -5157,7 +5286,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "Dc3VOy4RIHC",
@@ -5191,7 +5321,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "5",
@@ -5222,7 +5353,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "패널"
   },
   {
    "id": "lssM6jLcDd4",
@@ -5254,7 +5386,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "패널"
   },
   {
    "id": "Dcss-_qs2OU",
@@ -5288,7 +5421,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "vdX-MtTeLEg",
@@ -5318,7 +5452,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DcTY_eOxuqY",
@@ -5350,7 +5485,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "6Jn3r1q8y4s",
@@ -5380,7 +5516,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DbprW7PMSal",
@@ -5413,7 +5550,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "182uR01_qj4",
@@ -5444,7 +5582,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DbRqyPGytWG",
@@ -5476,7 +5615,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "Da0KsYEv2vP",
@@ -5507,7 +5647,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "Da0GLxIx1l_",
@@ -5539,7 +5680,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "clY3UFMX40M",
@@ -5568,7 +5710,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "IiSHTn0T5ms",
@@ -5598,7 +5741,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "4MQqYAUvbLo",
@@ -5629,7 +5773,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DaMaRtdMXd4",
@@ -5662,7 +5807,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "x0TuVjmAbXk",
@@ -5692,7 +5838,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "4",
@@ -5722,7 +5869,8 @@
     "시공 수치·스펙 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DZ_QgNOFQ9l",
@@ -5754,7 +5902,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "iPD5sHlfMek",
@@ -5784,7 +5933,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DZ4CgBzsDWl",
@@ -5817,7 +5967,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "YN7gEm6Hr_I",
@@ -5848,7 +5999,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "3",
@@ -5875,7 +6027,8 @@
    "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "현재 구조가 양호합니다. 시공 사례·수치를 계속 갱신하세요.",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DZwgK78xYT1",
@@ -5909,7 +6062,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "AML3yHq4EYs",
@@ -5941,7 +6095,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DZejDo8Mi3I",
@@ -5975,7 +6130,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "2",
@@ -6007,7 +6163,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "tE4uAjIf8w0",
@@ -6038,7 +6195,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DZZWOk8RSNP",
@@ -6072,7 +6230,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "ycdY9hA8RAA",
@@ -6104,7 +6263,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DZMu_xlMzGF",
@@ -6138,7 +6298,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "1",
@@ -6170,7 +6331,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "T8D1keE8uMI",
@@ -6202,7 +6364,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "97TKEvWqql8",
@@ -6234,7 +6397,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DZEonP2x8xT",
@@ -6268,7 +6432,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "GaSyZnN2lk8",
@@ -6300,7 +6465,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DY6X2B8xRTd",
@@ -6333,7 +6499,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "5PzkkeQQYsQ",
@@ -6363,7 +6530,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DY1V9MiMAiH",
@@ -6396,7 +6564,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "K2PfYSuMscs",
@@ -6426,7 +6595,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DYonawWszTe",
@@ -6459,7 +6629,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "89BmzV9QQY0",
@@ -6488,7 +6659,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DYeOx51R4Re",
@@ -6522,7 +6694,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "pKiVrj8x4MQ",
@@ -6554,7 +6727,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DYRXDUwRNYy",
@@ -6588,7 +6762,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "5iKQoyeqIbo",
@@ -6618,7 +6793,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DYMPHFosLvY",
@@ -6651,7 +6827,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "rE991iPJdYk",
@@ -6682,7 +6859,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "k30fOQdv3u0",
@@ -6712,7 +6890,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DXs60kKDMS0",
@@ -6745,7 +6924,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DXs8cxkke3U",
@@ -6778,7 +6958,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "IABFb8f8YCM",
@@ -6808,7 +6989,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "4pFGw5xyO-E",
@@ -6839,7 +7021,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "W8Ml1zbNu28",
@@ -6871,7 +7054,8 @@
     "문의 CTA 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "GxeE1Ix13AU",
@@ -6902,7 +7086,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DXJMdL7DAE-",
@@ -6936,7 +7121,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 캡션에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "zR1QLwhRZr8",
@@ -6968,7 +7154,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "X4J5C_XsJmI",
@@ -6999,7 +7186,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DW5iM94DNaY",
@@ -7031,7 +7219,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "WNZcYuhtbVI",
@@ -7063,7 +7252,8 @@
     "문의 CTA 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "e8A_3B1U9HM",
@@ -7093,7 +7283,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DWNUT6wEkn7",
@@ -7125,7 +7316,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "5XnR1i2xEA0",
@@ -7156,7 +7348,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DV78hJvjF8j",
@@ -7190,7 +7383,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "zpRpZdYSw1w",
@@ -7222,7 +7416,8 @@
     "문의 CTA 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "AvfelsNfBJw",
@@ -7253,7 +7448,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DVxrxaDDI7F",
@@ -7287,7 +7483,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "PIJJs_UuWLQ",
@@ -7319,7 +7516,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DVsATcYjNqz",
@@ -7353,7 +7551,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "QyMSApKj-og",
@@ -7382,7 +7581,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "akqW5oSUc44",
@@ -7413,7 +7613,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DViQTjqjE56",
@@ -7446,7 +7647,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "vyjzgsJi2-w",
@@ -7475,7 +7677,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "uFawGb--PiE",
@@ -7504,7 +7707,8 @@
     "지역명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DU-S8a4D4A0",
@@ -7536,7 +7740,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DU7529sjBRo",
@@ -7570,7 +7775,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "ZHQ0m6r6o8c",
@@ -7601,7 +7807,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "9-aSh335Qq0",
@@ -7631,7 +7838,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "ZiwhNrUoEkc",
@@ -7661,7 +7869,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DUsGYxfjPiH",
@@ -7695,7 +7904,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DUpO8b6kU_C",
@@ -7728,7 +7938,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "mbIxtWHjKtg",
@@ -7758,7 +7969,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DUaDiQIDDak",
@@ -7791,7 +8003,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "q-1aEfQYKt0",
@@ -7823,7 +8036,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "mZb4J-bNK8Y",
@@ -7855,7 +8069,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "BRmyhQNLAmU",
@@ -7887,7 +8102,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "6rzq-J6IVoE",
@@ -7919,7 +8135,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DUITFNFkbt1",
@@ -7952,7 +8169,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DUC6-HzDMPP",
@@ -7986,7 +8204,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "HTWGPq6LDmI",
@@ -8016,7 +8235,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DTkKzAMDPe8",
@@ -8048,7 +8268,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "MC02iGzNxAQ",
@@ -8078,7 +8299,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "Te-EDR4VHow",
@@ -8108,7 +8330,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DTe8sSyEWyr",
@@ -8141,7 +8364,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "r4wpecxUQmQ",
@@ -8173,7 +8397,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DTM-AMwDBNS",
@@ -8207,7 +8432,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "_sT_wsQvXGc",
@@ -8237,7 +8463,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "Q8I7N1rF0SQ",
@@ -8267,7 +8494,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DTHH-9LEeIO",
@@ -8300,7 +8528,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "hqwbDoqc5Dw",
@@ -8331,7 +8560,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DTAI00YjGkz",
@@ -8364,7 +8594,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "hrfuVE-MAC0",
@@ -8394,7 +8625,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "VeBNyakthu8",
@@ -8424,7 +8656,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "8cnxdhqmHGU",
@@ -8454,7 +8687,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DS4SNn5EZf6",
@@ -8487,7 +8721,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DS4Rlf8EX7K",
@@ -8520,7 +8755,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "aC4D6TQCr9c",
@@ -8552,7 +8788,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "r5dyqZcgFa0",
@@ -8582,7 +8819,8 @@
     "브랜드명 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DSodiXrDBtK",
@@ -8616,7 +8854,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "t6wHn7KK44I",
@@ -8647,7 +8886,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "xdZeN_dMHDs",
@@ -8679,7 +8919,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DSW0zUajJ3C",
@@ -8713,7 +8954,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "X6KAGe_AjIU",
@@ -8745,7 +8987,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DSRocmiDOrv",
@@ -8778,7 +9021,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "RveGrihq3rA",
@@ -8810,7 +9054,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DSJnWuYjOEQ",
@@ -8844,7 +9089,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "VGheHt7jM4c",
@@ -8875,7 +9121,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DSErl48DPJw",
@@ -8908,7 +9155,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "mOyGx34Pr-E",
@@ -8940,7 +9188,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DR_m8LjDD0A",
@@ -8974,7 +9223,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "G6rOVUE6hzg",
@@ -9004,7 +9254,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "5lwIrff37nU",
@@ -9035,7 +9286,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DRyOz6bjP2L",
@@ -9068,7 +9320,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DQ3KLyWEjyc",
@@ -9101,7 +9354,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DQldd__knON",
@@ -9135,7 +9389,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DQTQ19WEm9w",
@@ -9169,7 +9424,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DQD9khcEqi5",
@@ -9201,7 +9457,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "CFS장비"
   },
   {
    "id": "DJakjQnPOGb",
@@ -9230,7 +9487,8 @@
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [],
    "aeo_geo_seo_improvement": "현재 구조가 양호합니다. 시공 사례·수치를 계속 갱신하세요.",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "ZKgc4p_ajdQ",
@@ -9262,7 +9520,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "jkw5igUzsGw",
@@ -9294,7 +9553,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "DCleTwpp5dS",
@@ -9328,7 +9588,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "Ac9OUTj7eu0",
@@ -9360,7 +9621,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "5Bl7bNBexso",
@@ -9392,7 +9654,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "cHarUSyAVkY",
@@ -9424,7 +9687,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "2AtUiY6Xi2s",
@@ -9456,7 +9720,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "JjAEM0rRxDk",
@@ -9488,7 +9753,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "bzpIRqoxmqU",
@@ -9520,7 +9786,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "82EubEd9P_8",
@@ -9552,7 +9819,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "e1XtWa6D74I",
@@ -9584,7 +9852,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "rYl9ZNV6er8",
@@ -9616,7 +9885,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "50ZKBupmH6Q",
@@ -9648,7 +9918,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "4l67Ag0gs-M",
@@ -9680,7 +9951,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "LnEGn2oZTms",
@@ -9712,7 +9984,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "xrfuGCWlllw",
@@ -9744,7 +10017,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "Qt0nePwC92U",
@@ -9776,7 +10050,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "P8NsFfZ9F8Q",
@@ -9808,7 +10083,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "_rpnQ4RzirQ",
@@ -9840,7 +10116,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "VXLBJ2OYPtg",
@@ -9872,7 +10149,8 @@
     "문의 CTA 없음"
    ],
    "aeo_geo_seo_improvement": "제목에 핵심 서비스어(예: 콘크리트 폴리싱·테라조)를 넣으세요 · 제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 해시태그 5~8개(지역+공법+공간 유형)를 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "CNTfggvWivQ",
@@ -9903,7 +10181,8 @@
     "오래된 콘텐츠"
    ],
    "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "GFRs9lPGgBU",
@@ -9935,7 +10214,8 @@
     "질문형 제목 없음"
    ],
    "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "7nYlt_1_D-U",
@@ -9967,7 +10247,8 @@
     "문의 CTA 없음"
    ],
    "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "CfnvjgvF_L0",
@@ -10001,7 +10282,8 @@
     "Q&A 구조 없음"
    ],
    "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   },
   {
    "id": "5P4_X2S04r0",
@@ -10033,7 +10315,8 @@
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 해시태그 5~8개(지역+공법+공간 유형)를 붙이세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)",
+   "business_line": "시공"
   }
  ]
 }
