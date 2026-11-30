@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T08:50:56+09:00",
-  "total_items": 1364,
+  "updated_at": "2026-12-01T08:54:37+09:00",
+  "total_items": 1365,
   "seed_items": 76,
-  "auto_items": 1288,
+  "auto_items": 1289,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -31,14 +31,14 @@
   }
  },
  "total": {
-  "scored": 1364,
+  "scored": 1365,
   "seo": 63.3,
   "aeo": 54.8,
-  "geo": 43.7,
-  "overall": 54.0,
+  "geo": 43.8,
+  "overall": 54.1,
   "grades": {
    "🟢": 103,
-   "🟡": 974,
+   "🟡": 975,
    "🔴": 287
   }
  },
@@ -56,14 +56,14 @@
    }
   },
   "CFS KOREA": {
-   "scored": 367,
+   "scored": 368,
    "seo": 59.3,
-   "aeo": 53.3,
-   "geo": 40.9,
+   "aeo": 53.4,
+   "geo": 41.0,
    "overall": 51.3,
    "grades": {
     "🟢": 13,
-    "🟡": 276,
+    "🟡": 277,
     "🔴": 78
    }
   }
@@ -106,14 +106,14 @@
    }
   },
   "instagram_post": {
-   "scored": 12,
-   "seo": 50.7,
-   "aeo": 53.3,
-   "geo": 54.2,
-   "overall": 52.9,
+   "scored": 13,
+   "seo": 51.5,
+   "aeo": 54.4,
+   "geo": 54.7,
+   "overall": 53.7,
    "grades": {
     "🟢": 2,
-    "🟡": 7,
+    "🟡": 8,
     "🔴": 3
    }
   },
@@ -998,14 +998,14 @@
    }
   },
   "2026-11": {
-   "scored": 88,
-   "seo": 37.2,
-   "aeo": 35.3,
-   "geo": 47.7,
-   "overall": 40.4,
+   "scored": 89,
+   "seo": 37.4,
+   "aeo": 35.7,
+   "geo": 47.8,
+   "overall": 40.7,
    "grades": {
     "🟢": 3,
-    "🟡": 26,
+    "🟡": 27,
     "🔴": 59
    }
   }
@@ -1097,9 +1097,16 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 660,
+   "count": 661,
    "share": 48.4,
    "examples": [
+    {
+     "title": "패드는 멀쩡한데 바닥에 자국이 남는다면, 패드보다 본드부터 확인해 보세요!",
+     "url": "https://www.instagram.com/p/DgW-fzImjrh/",
+     "platform": "instagram_post",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-30"
+    },
     {
      "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
      "url": "https://www.threads.com/@all_in_one_enc/post/DgWY6JIjdu3",
@@ -1113,13 +1120,6 @@
      "platform": "threads",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-29"
-    },
-    {
-     "title": "바닥시공 후 빠른 인테리어 공기 단축이 되려면 보양 작업과 꼼꼼한 마감과 청소가 기본인데요, 그 중 저희 팀의 완벽한 보양 현장 보고 가세요",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgRPVYQkwZP",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-28"
     }
    ]
   },
@@ -1153,9 +1153,16 @@
   },
   {
    "issue": "브랜드명 없음",
-   "count": 196,
+   "count": 197,
    "share": 14.4,
    "examples": [
+    {
+     "title": "패드는 멀쩡한데 바닥에 자국이 남는다면, 패드보다 본드부터 확인해 보세요!",
+     "url": "https://www.instagram.com/p/DgW-fzImjrh/",
+     "platform": "instagram_post",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-30"
+    },
     {
      "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
      "url": "https://www.threads.com/@all_in_one_enc/post/DgWY6JIjdu3",
@@ -1169,13 +1176,6 @@
      "platform": "threads",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-29"
-    },
-    {
-     "title": "바닥시공 후 빠른 인테리어 공기 단축이 되려면 보양 작업과 꼼꼼한 마감과 청소가 기본인데요, 그 중 저희 팀의 완벽한 보양 현장 보고 가세요",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgRPVYQkwZP",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-28"
     }
    ]
   },

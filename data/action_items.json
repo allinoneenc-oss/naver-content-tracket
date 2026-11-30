@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T08:47:21+09:00",
+  "generated_at": "2026-12-01T08:54:50+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(70-종합) + 🔴 가점 + 조회수(log) · 매체당 상위 60건",
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
-  "total_items": 1379
+  "total_items": 1381
  },
  "strategy": [
   {
@@ -441,8 +441,52 @@
     "E06",
     "E09"
    ],
-   "count": 1036,
+   "count": 1037,
    "items": [
+    {
+     "id": "https://blog.naver.com/kyk123159/224498171429",
+     "media": "blog",
+     "title": "철거 하루 밀리면 후속 공정 다 밀립니다. 겨울 밀폐 현장 분진과 인력난 한 번에 잡는 철거장비/집진 렌탈",
+     "url": "https://blog.naver.com/kyk123159/224498171429",
+     "published_at": "2026-11-30",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "그라인더",
+     "views": null,
+     "likes": 33,
+     "seo": 41,
+     "aeo": 41,
+     "geo": 27,
+     "overall": 36,
+     "grade": "🔴",
+     "issues": [
+      "지역명 없음",
+      "시공 수치·스펙 없음",
+      "브랜드명 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "수치",
+       "text": "면적(평/㎡)·공기(일)·장비 모델 중 1개 이상을 본문에 넣으세요."
+      },
+      {
+       "label": "브랜드",
+       "text": "브랜드명을 '올인원 이엔씨'로 통일해 본문에 넣으세요."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 103.5
+    },
     {
      "id": "https://blog.naver.com/kyk123146/224429169848",
      "media": "blog",
@@ -516,7 +560,7 @@
      "account_name": "올인원 이엔씨",
      "category": "올인원이엔씨",
      "views": 30,
-     "likes": 30,
+     "likes": 31,
      "seo": 50,
      "aeo": 47,
      "geo": 40,
@@ -545,7 +589,7 @@
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
      "views": 13,
-     "likes": 19,
+     "likes": 21,
      "seo": 52,
      "aeo": 57,
      "geo": 26,
@@ -858,7 +902,7 @@
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
      "views": 13,
-     "likes": 28,
+     "likes": 29,
      "seo": 70,
      "aeo": 55,
      "geo": 55,
@@ -2648,50 +2692,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 42.51
-    },
-    {
-     "id": "https://blog.naver.com/kyk123146/222456753405",
-     "media": "blog",
-     "title": "콘크리트 폴리싱 업체 : 주차장 콘크리트 바닥 면처리, 면갈이",
-     "url": "https://blog.naver.com/kyk123146/222456753405",
-     "published_at": "2021-08-05",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "콘크리트 폴리싱",
-     "views": null,
-     "likes": 18,
-     "seo": 44,
-     "aeo": 18,
-     "geo": 10,
-     "overall": 24,
-     "grade": "🔴",
-     "issues": [
-      "지역명 없음",
-      "시공 수치·스펙 없음",
-      "브랜드명 없음",
-      "질문형 제목 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      },
-      {
-       "label": "수치",
-       "text": "면적(평/㎡)·공기(일)·장비 모델 중 1개 이상을 본문에 넣으세요."
-      },
-      {
-       "label": "브랜드",
-       "text": "브랜드명을 '올인원 이엔씨'로 통일해 본문에 넣으세요."
-      },
-      {
-       "label": "제목",
-       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 42.5
     }
    ]
   },
@@ -2747,7 +2747,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 25,
+     "views": 28,
      "likes": 2,
      "seo": 63,
      "aeo": 60,
@@ -2765,7 +2765,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 91.99
+     "priority": 92.27
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3095,7 +3095,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 51,
+     "views": 52,
      "likes": 6,
      "seo": 63,
      "aeo": 60,
@@ -3113,7 +3113,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 78.8
+     "priority": 78.85
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3211,7 +3211,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 24,
+     "views": 25,
      "likes": 6,
      "seo": 63,
      "aeo": 60,
@@ -3229,7 +3229,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 76.89
+     "priority": 76.99
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3327,7 +3327,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 155,
+     "views": 156,
      "likes": 0,
      "seo": 63,
      "aeo": 60,
@@ -3345,7 +3345,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 51.66
+     "priority": 51.68
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3559,7 +3559,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 27,
+     "views": 28,
      "likes": 42,
      "seo": 63,
      "aeo": 60,
@@ -3577,7 +3577,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 47.18
+     "priority": 47.27
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -4162,13 +4162,13 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "이번 현장은",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=AC94664F4B96D2F6B03E198B8C5F07A0D6FB&seedMediaType=SHORT_FORM",
-     "published_at": "2026-01-28",
+     "title": "평범한 콘크리트 벽도 공간의 포인트가 될 수 있습니다.",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=24999A5E52133C7EC3C0271DD3E3FD27FFE2&seedMediaType=SHORT_FORM",
+     "published_at": "2026-05-11",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 51,
+     "views": 53,
      "likes": 0,
      "seo": 63,
      "aeo": 60,
@@ -4186,14 +4186,14 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 23.8
+     "priority": 23.89
     },
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "평범한 콘크리트 벽도 공간의 포인트가 될 수 있습니다.",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=24999A5E52133C7EC3C0271DD3E3FD27FFE2&seedMediaType=SHORT_FORM",
-     "published_at": "2026-05-11",
+     "title": "이번 현장은",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=AC94664F4B96D2F6B03E198B8C5F07A0D6FB&seedMediaType=SHORT_FORM",
+     "published_at": "2026-01-28",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
@@ -6803,7 +6803,7 @@
     "E05",
     "E06"
    ],
-   "count": 12,
+   "count": 13,
    "items": [
     {
      "id": "https://www.instagram.com/p/DfT8gj9D8IS",
@@ -6989,6 +6989,40 @@
      ],
      "score_source": "미평가",
      "priority": 80.5
+    },
+    {
+     "id": "https://www.instagram.com/p/DgW-fzImjrh",
+     "media": "instagram_post",
+     "title": "패드는 멀쩡한데 바닥에 자국이 남는다면, 패드보다 본드부터 확인해 보세요!",
+     "url": "https://www.instagram.com/p/DgW-fzImjrh/",
+     "published_at": "2026-11-30",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "장비·제품",
+     "views": null,
+     "likes": 2,
+     "seo": 61,
+     "aeo": 67,
+     "geo": 61,
+     "overall": 63,
+     "grade": "🟡",
+     "issues": [
+      "지역명 없음",
+      "브랜드명 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "브랜드",
+       "text": "브랜드명을 '올인원 이엔씨'로 통일해 본문에 넣으세요."
+      }
+     ],
+     "score_source": "미평가",
+     "priority": 75.25
     },
     {
      "id": "https://www.instagram.com/p/DQTQ19WEm9w",
