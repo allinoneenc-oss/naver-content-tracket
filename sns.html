@@ -110,13 +110,24 @@
   .reactrow .rt i{display:block;height:100%;border-radius:5px}
   .reactrow .rn{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-2)}
   .divider{height:1px;background:var(--line);margin:7px 0}
-  .scorebar{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:9px 0;font-size:12px}
-  .scorebar .lb{color:var(--ink-2);font-weight:600}
-  .scorebar .tracks{display:grid;gap:3px}
-  .strack{display:grid;grid-template-columns:32px 1fr 40px;gap:7px;align-items:center;font-size:11px;color:var(--ink-3)}
-  .strack .tr{height:8px;border-radius:4px;background:#f1f3f6;overflow:hidden}
-  .strack .tr i{display:block;height:100%;border-radius:4px}
-  .strack .sn{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-2)}
+  /* 적합도 통합 표 */
+  .fittable{min-width:720px}
+  .fittable td{padding:9px 12px}
+  .fittable th{padding:8px 12px}
+  .ft-name{font-weight:700;white-space:nowrap}
+  .ft-n{color:var(--ink-2);font-weight:600}
+  .ft-s{font-weight:700}
+  .ft-s small{font-weight:600;color:var(--ink-3);margin-left:1px}
+  .ft-group td{background:#fbfcfd;font-size:11.5px;letter-spacing:.05em;color:var(--ink-3);font-weight:700;padding:7px 12px;border-top:1px solid var(--line)}
+  .ft-group td span{font-weight:600;letter-spacing:0;margin-left:7px;color:#aab2bc}
+  .ft-brand td{background:#fcfdff}
+  .ft-brand.cfs td{background:#fffdfa}
+  .ft-brand td:first-child{box-shadow:inset 3px 0 0 var(--aio)}
+  .ft-brand.cfs td:first-child{box-shadow:inset 3px 0 0 var(--cfs)}
+  .ft-total td{border-top:2px solid var(--line);background:#fbfcfd}
+  .ft-dist{white-space:nowrap}
+  .ft-dist .dg{display:inline-block;margin-left:7px;font-size:11.5px;font-weight:700}
+  .dg.g{color:var(--green)} .dg.y{color:var(--yellow)} .dg.r{color:var(--red)}
 
   .svgchart{width:100%;height:auto;display:block}
   .axis{font-size:10.5px;fill:#8b95a1}
@@ -240,21 +251,8 @@
 
   <section class="panel" id="fit">
     <h2>AEO · GEO · SEO 적합도 <span class="tag acct">0~100점</span></h2>
-    <p class="hint">매체별·브랜드별 평균입니다. <strong>종합 = SEO 34% + AEO 33% + GEO 33%</strong> · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
-    <div class="charts2">
-      <div>
-        <h3>매체별 평균 적합도</h3>
-        <p class="sub2">SEO(보라) · AEO(청록) · GEO(초록)</p>
-        <div id="fitPlatform"></div>
-      </div>
-      <div>
-        <h3>브랜드별 평균 적합도</h3>
-        <p class="sub2">올인원 이엔씨 vs CFS KOREA</p>
-        <div id="fitBrand"></div>
-        <div class="legend"><span><i style="background:#7c3aed"></i>SEO</span><span><i style="background:#0891b2"></i>AEO</span><span><i style="background:#16a34a"></i>GEO</span></div>
-      </div>
-    </div>
-    <div class="scroll" style="margin-top:16px"><table class="acct-table" id="fitTable"></table></div>
+    <p class="hint">매체 8종과 브랜드 평균을 표 하나로 모았습니다. 칸 안의 옅은 막대가 점수 비율입니다. <strong>종합 = SEO 34% + AEO 33% + GEO 33%</strong> · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
+    <div class="scroll"><table class="acct-table fittable" id="fitTable"></table></div>
 
     <div class="trendwrap">
       <h3>월별 적합도 추이</h3>
@@ -496,35 +494,37 @@ function renderCharts(){
   renderFitCharts();
 }
 
-function fitBars(el, entries){
-  el.innerHTML = entries.map(e=>`
-    <div class="scorebar"><div class="lb">${esc(e.label)}</div><div class="tracks">
-      ${[['SEO',e.seo,COLORS.seo],['AEO',e.aeo,COLORS.aeo],['GEO',e.geo,COLORS.geo]].map(([k,v,c])=>`
-        <div class="strack"><span>${k}</span><span class="tr"><i style="width:${Math.max(0,Math.min(100,v||0))}%;background:${c}"></i></span><span class="sn">${v==null?'—':Math.round(v)}</span></div>`).join('')}
-    </div></div>`).join('');
+const FIT_TINT = {seo:'rgba(124,58,237,.15)', aeo:'rgba(8,145,178,.15)', geo:'rgba(22,163,74,.15)'};
+function fitScoreTd(v, key){
+  if(typeof v!=='number') return `<td class="n ft-s"><span class="null">—</span></td>`;
+  const w = Math.max(0,Math.min(100,v));
+  return `<td class="n ft-s" style="background:linear-gradient(90deg, ${FIT_TINT[key]} ${w}%, transparent ${w}%)">${Math.round(v)}<small>%</small></td>`;
+}
+function fitDist(a){
+  return `<td class="n ft-dist"><span class="dg g">🟢 ${a.g}</span><span class="dg y">🟡 ${a.y}</span><span class="dg r">🔴 ${a.r}</span></td>`;
+}
+function fitRow(nameHtml, a, cls){
+  return `<tr class="${cls||''}">
+    <td class="ft-name">${nameHtml}</td>
+    <td class="n ft-n">${a.count.toLocaleString('ko-KR')}</td>
+    ${fitScoreTd(a.seo,'seo')}${fitScoreTd(a.aeo,'aeo')}${fitScoreTd(a.geo,'geo')}
+    <td class="n"><span class="grade ${gcls(a.overall)}">${gemo(a.overall)} ${a.overall==null?'—':Math.round(a.overall)}</span></td>
+    ${fitDist(a)}
+  </tr>`;
 }
 
 function renderFitCharts(){
   const items = state.data.items;
-  fitBars(document.getElementById('fitPlatform'), PLATFORMS.map(p=>{
-    const a = agg(items.filter(r=>r.platform===p));
-    return {label:PLATFORM_LABEL[p], seo:a.seo, aeo:a.aeo, geo:a.geo};
-  }));
-  fitBars(document.getElementById('fitBrand'), ['올인원 이엔씨','CFS KOREA'].map(b=>{
-    const a = agg(items.filter(r=>r.account_name===b));
-    return {label:b, seo:a.seo, aeo:a.aeo, geo:a.geo};
-  }));
-
-  let html = `<thead><tr><th>매체</th><th class="n">콘텐츠</th><th class="n">SEO</th><th class="n">AEO</th><th class="n">GEO</th><th class="n">종합</th><th class="n">등급 분포</th></tr></thead><tbody>`;
+  let html = `<thead><tr><th>구분</th><th class="n">콘텐츠</th><th class="n">SEO</th><th class="n">AEO</th><th class="n">GEO</th><th class="n">종합</th><th class="n">등급 분포</th></tr></thead><tbody>`;
+  html += `<tr class="ft-group"><td colspan="7">매체별 평균<span>8개 매체</span></td></tr>`;
   PLATFORMS.forEach(p=>{
-    const r = items.filter(x=>x.platform===p), a = agg(r);
-    html += `<tr><td>${platformTag(p)}</td><td class="n">${a.count}</td><td class="n">${scoreCell(a.seo)}</td><td class="n">${scoreCell(a.aeo)}</td><td class="n">${scoreCell(a.geo)}</td>
-      <td class="n"><span class="grade ${gcls(a.overall)}">${gemo(a.overall)} ${a.overall==null?'—':Math.round(a.overall)}</span></td>
-      <td class="n as"><span class="sm">🟢${a.g} · 🟡${a.y} · 🔴${a.r}</span></td></tr>`;
+    html += fitRow(platformTag(p), agg(items.filter(r=>r.platform===p)));
   });
-  const t = agg(items);
-  html += `<tr><td class="an">전체</td><td class="n">${t.count}</td><td class="n">${scoreCell(t.seo)}</td><td class="n">${scoreCell(t.aeo)}</td><td class="n">${scoreCell(t.geo)}</td>
-    <td class="n"><span class="grade ${gcls(t.overall)}">${gemo(t.overall)} ${t.overall==null?'—':Math.round(t.overall)}</span></td><td class="n sm">🟢${t.g} · 🟡${t.y} · 🔴${t.r}</td></tr></tbody>`;
+  html += `<tr class="ft-group"><td colspan="7">브랜드별 평균<span>계정 전체</span></td></tr>`;
+  ['올인원 이엔씨','CFS KOREA'].forEach(b=>{
+    html += fitRow(accountTag(b), agg(items.filter(r=>r.account_name===b)), 'ft-brand'+(b==='CFS KOREA'?' cfs':''));
+  });
+  html += fitRow('전체', agg(items), 'ft-total') + '</tbody>';
   document.getElementById('fitTable').innerHTML = html;
 
   const months = [...new Set(items.map(r=>(r.published_at||'').slice(0,7)).filter(Boolean))].sort().slice(-12);
