@@ -9,7 +9,7 @@
   :root{
     --bg:#f4f6f8; --card:#fff; --ink:#111827; --ink-2:#4b5563; --ink-3:#8b95a1;
     --line:#e5e8ec; --brand:#0f766e; --brand-soft:#e6f4f1;
-    --aio:#0f766e; --aio-soft:#d9efeb; --cfs:#e57373; --cfs-soft:#fdecea; --cfs-ink:#c62828;
+    --aio:#2563eb; --aio-soft:#e8efff; --aio-ink:#1d4ed8; --cfs:#ea580c; --cfs-soft:#fdeee6; --cfs-ink:#c2410c;
     --green:#15803d; --green-soft:#e8f7ee; --yellow:#a16207; --yellow-soft:#fdf6e3;
     --red:#b91c1c; --red-soft:#fdeceb;
     --radius:16px; --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
@@ -61,14 +61,14 @@
   .panel .hint{color:var(--ink-3);font-size:12.8px;margin:0 0 16px}
   .panel .hint strong{color:var(--ink-2)}
   .tag{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap}
-  .tag.aio{background:var(--aio-soft);color:#0b5f59}
+  .tag.aio{background:var(--aio-soft);color:var(--aio-ink)}
   .tag.cfs{background:var(--cfs-soft);color:var(--cfs-ink)}
   .tag.m{background:#eef1f6;color:#374151}
   .tag.small{font-size:10.5px}
 
   .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:4px 0 18px}
   .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
-  .brandcard.cfs{background:linear-gradient(180deg,#fff7f7,#fff);border-color:#f5dada}
+  .brandcard.cfs{background:linear-gradient(180deg,#fff7f1,#fff);border-color:#f6dcc9}
   .brandcard .bn{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:700}
   .brandcard .bn .sm{font-size:11.5px;color:var(--ink-3);font-weight:600}
   .brandcard .bd{font-size:12px;color:var(--ink-3);margin:2px 0 12px}
@@ -108,7 +108,7 @@
   .charts2 h3{font-size:13.5px;margin:0 0 2px}
   .charts2 .sub2{font-size:11.8px;color:var(--ink-3);margin:0 0 10px}
   .bars{display:grid;gap:9px}
-  .bar{display:grid;grid-template-columns:112px 1fr 76px;align-items:center;gap:10px;font-size:12.5px}
+  .bar{display:grid;grid-template-columns:158px 1fr 72px;align-items:center;gap:10px;font-size:12.5px}
   .bar .bl{color:var(--ink-2);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .bar .track{background:#f1f3f6;border-radius:999px;height:14px;overflow:hidden;display:flex}
   .bar .fill{height:100%}
@@ -255,7 +255,7 @@
     <div class="charts2">
       <div>
         <h3>매체별 발행 건수</h3>
-        <p class="sub2">진한색 올인원 이엔씨 · 주황색 CFS KOREA</p>
+        <p class="sub2">파랑 올인원 이엔씨 · 주황 CFS KOREA — 매체마다 두 줄로 비교</p>
         <div class="bars" id="bars-count"></div>
         <div class="legend"><span><i style="background:var(--aio)"></i>올인원 이엔씨</span><span><i style="background:var(--cfs)"></i>CFS KOREA</span></div>
       </div>
@@ -270,7 +270,7 @@
 
   <section class="panel" id="trend">
     <h2>최근 12개월 추이</h2>
-    <p class="hint">막대는 발행 건수(브랜드 합산), 선은 전 매체 AEO·GEO·SEO 평균(%)입니다. 선택한 달까지의 12개월을 보여줍니다.</p>
+    <p class="hint">막대는 발행 건수(파랑 올인원 · 주황 CFS), 선은 전 매체 SEO·AEO·GEO 평균(%)입니다. 선택한 달까지의 12개월을 보여줍니다.</p>
     <div id="trend-chart"></div>
     <div class="tablewrap trendtable" id="trend-table"></div>
   </section>
@@ -372,7 +372,7 @@
     tistory:{label:'티스토리', color:'#ea580c', media:'티스토리'}
   };
   const ORDER = ['blog','clip','instagram_reel','instagram_post','youtube_long','youtube_short','tistory'];
-  const COLORS = {seo:'#2563eb', aeo:'#7c3aed', geo:'#0891b2'};
+  const COLORS = {seo:'#7c3aed', aeo:'#0891b2', geo:'#16a34a'};
   const state = { month:null, brand:'all', platform:'all', grade:'all', sort:'date', q:'', issue:null, data:null, months:[], items:[] };
 
   const fmt = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR');
@@ -427,7 +427,7 @@
       {label:'AEO 적합도', value:a.aeo==null?'–':Math.round(a.aeo)+`<small>%</small>`, grade:gradeEmoji(a.aeo), foot:`평가 ${a.scored}건`, delta:delta(a.aeo,p.aeo,'aeo'), cls:'score', score:a.aeo, color:COLORS.aeo},
       {label:'GEO 적합도', value:a.geo==null?'–':Math.round(a.geo)+`<small>%</small>`, grade:gradeEmoji(a.geo), foot:`지역·사실 기반 인용`, delta:delta(a.geo,p.geo,'geo'), cls:'score', score:a.geo, color:COLORS.geo},
       {label:'SEO 적합도', value:a.seo==null?'–':Math.round(a.seo)+`<small>%</small>`, grade:gradeEmoji(a.seo), foot:`검색 노출 기본기`, delta:delta(a.seo,p.seo,'seo'), cls:'score', score:a.seo, color:COLORS.seo},
-      {label:'종합 적합도', value:a.overall==null?'–':Math.round(a.overall)+`<small>%</small>`, grade:gradeEmoji(a.overall), foot:`🟢${a.grades.g} 🟡${a.grades.y} 🔴${a.grades.r}`, delta:delta(a.overall,p.overall,'overall'), cls:'score', score:a.overall, color:'#0f766e'}
+      {label:'종합 적합도', value:a.overall==null?'–':Math.round(a.overall)+`<small>%</small>`, grade:gradeEmoji(a.overall), foot:`🟢${a.grades.g} 🟡${a.grades.y} 🔴${a.grades.r}`, delta:delta(a.overall,p.overall,'overall'), cls:'score', score:a.overall, color:'#334155'}
     ];
     document.getElementById('kpis').innerHTML = cards.map(c=>`
       <div class="kpi ${c.cls||''}">
@@ -505,22 +505,29 @@
   function renderMedia(){
     const rows = monthRows(state.month);
     const rowsByP = ORDER.map(p=>({p, rows:rows.filter(r=>r.platform===p)}));
-    const maxC = Math.max(1, ...rowsByP.map(x=>x.rows.length));
-    document.getElementById('bars-count').innerHTML = rowsByP.map(({p,rows:r})=>{
-      const a = r.filter(x=>x.brand==='올인원 이엔씨').length, b = r.filter(x=>x.brand==='CFS KOREA').length;
-      return `<div class="bar"><div class="bl">${PLATFORM[p].label}</div>
-        <div class="track"><div class="fill a" style="width:${a/maxC*100}%"></div><div class="fill b" style="width:${b/maxC*100}%"></div></div>
-        <div class="bv">${a+b}<small>건</small></div></div>`;
-    }).join('');
+    const pairs = rowsByP.map(({p,rows:r})=>{
+      const a = r.filter(x=>x.brand==='올인원 이엔씨'), b = r.filter(x=>x.brand==='CFS KOREA');
+      return {p, a, b,
+        ac:a.length, bc:b.length,
+        av:a.map(x=>x.views||0).reduce((x,y)=>x+y,0), bv:b.map(x=>x.views||0).reduce((x,y)=>x+y,0)};
+    });
+    const maxC = Math.max(1, ...pairs.flatMap(x=>[x.ac,x.bc]));
+    document.getElementById('bars-count').innerHTML = pairs.map(x=>`
+      <div class="bar"><div class="bl">${PLATFORM[x.p].label} · <b style="color:var(--aio-ink)">올인원</b></div>
+        <div class="track"><div class="fill a" style="width:${x.ac/maxC*100}%"></div></div>
+        <div class="bv">${x.ac}<small>건</small></div></div>
+      <div class="bar"><div class="bl">${PLATFORM[x.p].label} · <b style="color:var(--cfs-ink)">CFS</b></div>
+        <div class="track"><div class="fill b" style="width:${x.bc/maxC*100}%"></div></div>
+        <div class="bv">${x.bc}<small>건</small></div></div>`).join('');
 
-    const maxV = Math.max(1, ...rowsByP.map(x=>x.rows.map(r=>r.views||0).reduce((a,b)=>a+b,0)));
-    document.getElementById('bars-views').innerHTML = rowsByP.map(({p,rows:r})=>{
-      const a = r.filter(x=>x.brand==='올인원 이엔씨').map(x=>x.views||0).reduce((x,y)=>x+y,0);
-      const b = r.filter(x=>x.brand==='CFS KOREA').map(x=>x.views||0).reduce((x,y)=>x+y,0);
-      return `<div class="bar"><div class="bl">${PLATFORM[p].label}</div>
-        <div class="track"><div class="fill a" style="width:${a/maxV*100}%"></div><div class="fill b" style="width:${b/maxV*100}%"></div></div>
-        <div class="bv">${fmt(a+b)}</div></div>`;
-    }).join('');
+    const maxV = Math.max(1, ...pairs.flatMap(x=>[x.av,x.bv]));
+    document.getElementById('bars-views').innerHTML = pairs.map(x=>`
+      <div class="bar"><div class="bl">${PLATFORM[x.p].label} · <b style="color:var(--aio-ink)">올인원</b></div>
+        <div class="track"><div class="fill a" style="width:${x.av/maxV*100}%"></div></div>
+        <div class="bv">${fmt(x.av)}</div></div>
+      <div class="bar"><div class="bl">${PLATFORM[x.p].label} · <b style="color:var(--cfs-ink)">CFS</b></div>
+        <div class="track"><div class="fill b" style="width:${x.bv/maxV*100}%"></div></div>
+        <div class="bv">${fmt(x.bv)}</div></div>`).join('');
 
     document.getElementById('media-table').innerHTML = `<table>
       <thead><tr><th>매체</th><th class="n">발행</th><th class="n">조회수</th><th class="n">좋아요</th><th class="n">댓글</th><th class="n">AEO</th><th class="n">GEO</th><th class="n">SEO</th><th class="n">종합</th></tr></thead>
@@ -561,8 +568,8 @@
       const x0 = x(i)-bw/2;
       const hA = (B - yC(d.aio)), hB = (B - yC(d.cfs));
       svg += `<g><title>${monthLabel(d.m)} · 발행 ${d.count}건 · AEO ${pct(d.aeo)}% · GEO ${pct(d.geo)}% · SEO ${pct(d.seo)}%</title>
-        <rect x="${x0}" y="${B-hA}" width="${bw}" height="${hA}" fill="#0f766e" rx="3"></rect>
-        <rect x="${x0}" y="${B-hA-hB}" width="${bw}" height="${hB}" fill="#e57373" rx="3"></rect>
+        <rect x="${x0}" y="${B-hA}" width="${bw}" height="${hA}" fill="#2563eb" rx="3"></rect>
+        <rect x="${x0}" y="${B-hA-hB}" width="${bw}" height="${hB}" fill="#ea580c" rx="3"></rect>
         ${d.count?`<text class="axis" x="${x(i)}" y="${B-hA-hB-5}" text-anchor="middle" style="fill:#4b5563;font-weight:700">${d.count}</text>`:''}
       </g>`;
       svg += `<text class="axis" x="${x(i)}" y="${B+16}" text-anchor="middle">${Number(d.m.slice(5,7))}월</text>`;
@@ -576,8 +583,8 @@
     });
     svg += `</svg>`;
     svg += `<div class="legend">
-      <span><i style="background:#0f766e"></i>올인원 발행</span>
-      <span><i style="background:#e57373"></i>CFS 발행</span>
+      <span><i style="background:#2563eb"></i>올인원 발행</span>
+      <span><i style="background:#ea580c"></i>CFS 발행</span>
       <span><i style="background:${COLORS.seo}"></i>SEO %</span>
       <span><i style="background:${COLORS.aeo}"></i>AEO %</span>
       <span><i style="background:${COLORS.geo}"></i>GEO %</span>

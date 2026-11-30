@@ -10,7 +10,7 @@
     --bg:#f4f6f8; --card:#ffffff; --ink:#111827; --ink-2:#4b5563; --ink-3:#8b95a1;
     --line:#e5e8ec; --brand:#0f766e; --brand-soft:#e6f4f1;
     --ig:#a21caf; --ig-soft:#fbe9ff; --yt:#dc2626; --yt-soft:#fdeaea; --tt:#ea580c; --tt-soft:#fdf0e6;
-    --aio:#0f766e; --cfs:#e57373; --cfs-soft:#fdecea; --cfs-ink:#c62828;
+    --aio:#2563eb; --aio-soft:#e8efff; --aio-ink:#1d4ed8; --cfs:#ea580c; --cfs-soft:#fdeee6; --cfs-ink:#c2410c;
     --green:#15803d; --green-soft:#e8f7ee; --yellow:#a16207; --yellow-soft:#fdf6e3; --red:#b91c1c; --red-soft:#fdeceb;
     --radius:16px; --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
   }
@@ -44,6 +44,7 @@
   .tag.yt{background:var(--yt-soft);color:var(--yt)}
   .tag.tt{background:var(--tt-soft);color:var(--tt)}
   .tag.acct{background:#eef1f6;color:#374151}
+  .tag.acct.aio{background:var(--aio-soft);color:var(--aio-ink)}
   .tag.acct.cfs{background:var(--cfs-soft);color:var(--cfs-ink)}
 
   .panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin-top:20px;border:1px solid var(--line)}
@@ -61,7 +62,7 @@
   .acct-table .as{font-size:11.5px;color:var(--ink-3);font-weight:500}
 
   .bars{display:grid;gap:9px}
-  .bar{display:grid;grid-template-columns:118px 1fr 84px;align-items:center;gap:10px;font-size:12.5px}
+  .bar{display:grid;grid-template-columns:150px 1fr 84px;align-items:center;gap:10px;font-size:12.5px}
   .bar .lb{color:var(--ink-2);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .bar .track{background:#f1f3f6;border-radius:999px;height:14px;overflow:hidden;display:flex}
   .bar .fill{height:100%}
@@ -74,7 +75,7 @@
 
   .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 18px}
   .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
-  .brandcard.cfs{background:linear-gradient(180deg,#fff7f7,#fff);border-color:#f5dada}
+  .brandcard.cfs{background:linear-gradient(180deg,#fff7f1,#fff);border-color:#f6dcc9}
   .brandcard .bn{font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:8px}
   .brandcard .bd{font-size:12px;color:var(--ink-3);margin:2px 0 12px}
   .brandcard .row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
@@ -94,6 +95,18 @@
   .charts2 .sub2,.trendwrap .sub2{font-size:11.8px;color:var(--ink-3);margin:0 0 12px}
   .trendwrap{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}
 
+  .react3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .reactcol h4{margin:0 0 8px;font-size:12.5px;color:var(--ink-2);letter-spacing:.02em}
+  .reactcol h4 span{font-weight:600;color:var(--ink-3);font-size:11px}
+  .reactrow{display:grid;grid-template-columns:104px 1fr 52px;gap:7px;align-items:center;font-size:11px;margin:4px 0;color:var(--ink-2)}
+  .reactrow .rl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .reactrow .rl b{font-weight:700}
+  .reactrow .rl b.aio{color:var(--aio-ink)}
+  .reactrow .rl b.cfs{color:var(--cfs-ink)}
+  .reactrow .rt{height:10px;border-radius:5px;background:#f1f3f6;overflow:hidden}
+  .reactrow .rt i{display:block;height:100%;border-radius:5px}
+  .reactrow .rn{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-2)}
+  .divider{height:1px;background:var(--line);margin:7px 0}
   .scorebar{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:9px 0;font-size:12px}
   .scorebar .lb{color:var(--ink-2);font-weight:600}
   .scorebar .tracks{display:grid;gap:3px}
@@ -107,7 +120,7 @@
   .gridline{stroke:#eef1f4;stroke-width:1}
 
   @media (max-width:1080px){ .kpis{grid-template-columns:repeat(3,1fr)} }
-  @media (max-width:860px){ .brandgrid{grid-template-columns:1fr} .charts2{grid-template-columns:1fr} .kpis{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:860px){ .brandgrid{grid-template-columns:1fr} .charts2{grid-template-columns:1fr} .react3{grid-template-columns:1fr} .kpis{grid-template-columns:repeat(2,1fr)} }
 
   .controls{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:0 0 14px}
   .controls select,.controls input{font:inherit;font-size:13px;padding:8px 11px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}
@@ -194,10 +207,18 @@
         <div class="legend"><span><i style="background:var(--aio)"></i>올인원 이엔씨</span><span><i style="background:var(--cfs)"></i>CFS KOREA</span></div>
       </div>
       <div>
-        <h3>매체별 반응 비교</h3>
-        <p class="sub2">건당 평균 조회수 · 좋아요 · 댓글</p>
+        <h3>브랜드별 반응 합계</h3>
+        <p class="sub2">조회수 · 좋아요 · 댓글 — 파랑 올인원 / 주황 CFS</p>
         <div class="bars" id="barsReact"></div>
+        <div class="legend"><span><i style="background:var(--aio)"></i>올인원 이엔씨</span><span><i style="background:var(--cfs)"></i>CFS KOREA</span></div>
       </div>
+    </div>
+
+    <div class="trendwrap">
+      <h3>매체별 반응 비교 — 건당 평균</h3>
+      <p class="sub2">매체·지표마다 <b style="color:var(--aio-ink)">올인원 이엔씨(파랑)</b>와 <b style="color:var(--cfs-ink)">CFS KOREA(주황)</b>를 나란히 비교합니다.</p>
+      <div class="react3" id="barsReactByMedia"></div>
+      <div class="legend"><span><i style="background:var(--aio)"></i>올인원 이엔씨</span><span><i style="background:var(--cfs)"></i>CFS KOREA</span></div>
     </div>
   </section>
 
@@ -207,14 +228,14 @@
     <div class="charts2">
       <div>
         <h3>매체별 평균 적합도</h3>
-        <p class="sub2">SEO(파랑) · AEO(보라) · GEO(청록)</p>
+        <p class="sub2">SEO(보라) · AEO(청록) · GEO(초록)</p>
         <div id="fitPlatform"></div>
       </div>
       <div>
         <h3>브랜드별 평균 적합도</h3>
         <p class="sub2">올인원 이엔씨 vs CFS KOREA</p>
         <div id="fitBrand"></div>
-        <div class="legend"><span><i style="background:#2563eb"></i>SEO</span><span><i style="background:#7c3aed"></i>AEO</span><span><i style="background:#0891b2"></i>GEO</span></div>
+        <div class="legend"><span><i style="background:#7c3aed"></i>SEO</span><span><i style="background:#0891b2"></i>AEO</span><span><i style="background:#16a34a"></i>GEO</span></div>
       </div>
     </div>
     <div class="scroll" style="margin-top:16px"><table class="acct-table" id="fitTable"></table></div>
@@ -298,7 +319,7 @@ const PLATFORM_LABEL = {
 };
 const PLATFORM_CLASS = {instagram_reel:'ig',instagram_post:'ig',youtube_long:'yt',youtube_short:'yt',tistory:'tt'};
 const PLATFORMS = ['instagram_reel','instagram_post','youtube_long','youtube_short','tistory'];
-const COLORS = {seo:'#2563eb', aeo:'#7c3aed', geo:'#0891b2'};
+const COLORS = {seo:'#7c3aed', aeo:'#0891b2', geo:'#16a34a'};
 const state = { account:'all', platform:'all', year:'all', category:'all', grade:'all', q:'', sortKey:'published_at', sortDir:-1, data:null, rows:[] };
 
 const fmt = n => (n===null||n===undefined) ? '<span class="null" title="미수집(모름)">—</span>' : n.toLocaleString('ko-KR');
@@ -310,7 +331,7 @@ const avgOf = (rows,k) => { const v = rows.map(r=>r[k]).filter(x=>typeof x==='nu
 const scoreCell = v => (typeof v==='number') ? `<span class="scorecell">${Math.round(v)}<small>%</small></span>` : '<span class="null">—</span>';
 
 function platformTag(p){ return `<span class="tag ${PLATFORM_CLASS[p]||''}">${PLATFORM_LABEL[p]||p}</span>`; }
-function accountTag(a){ return `<span class="tag acct ${a==='CFS KOREA'?'cfs':''}">${esc(a)}</span>`; }
+function accountTag(a){ return `<span class="tag acct ${a==='CFS KOREA'?'cfs':'aio'}">${esc(a)}</span>`; }
 
 function agg(rows){
   const out = {count:rows.length};
@@ -407,30 +428,43 @@ function renderBrandCards(){
 
 function renderCharts(){
   const items = state.data.items;
-  const maxP = Math.max(...PLATFORMS.map(p=>items.filter(r=>r.platform===p).length),1);
-  document.getElementById('barsPlatform').innerHTML = PLATFORMS.map(p=>{
-    const a = items.filter(r=>r.platform===p && r.account_name==='올인원 이엔씨').length;
-    const b = items.filter(r=>r.platform===p && r.account_name==='CFS KOREA').length;
-    return `<div class="bar"><div class="lb">${PLATFORM_LABEL[p]}</div>
-      <div class="track"><div class="fill a" style="width:${a/maxP*100}%"></div><div class="fill b" style="width:${b/maxP*100}%"></div></div>
-      <div class="num">${(a+b).toLocaleString('ko-KR')}<small>건</small></div></div>`;
-  }).join('');
+  const pairRows = PLATFORMS.map(p=>({
+    p,
+    aio: items.filter(r=>r.platform===p && r.account_name==='올인원 이엔씨'),
+    cfs: items.filter(r=>r.platform===p && r.account_name==='CFS KOREA')
+  }));
+  const maxP = Math.max(1, ...pairRows.flatMap(x=>[x.aio.length, x.cfs.length]));
+  document.getElementById('barsPlatform').innerHTML = pairRows.map(x=>`
+    <div class="bar"><div class="lb">${PLATFORM_LABEL[x.p]} · <b style="color:var(--aio-ink)">올인원</b></div>
+      <div class="track"><div class="fill a" style="width:${x.aio.length/maxP*100}%"></div></div>
+      <div class="num">${x.aio.length}<small>건</small></div></div>
+    <div class="bar"><div class="lb">${PLATFORM_LABEL[x.p]} · <b style="color:var(--cfs-ink)">CFS</b></div>
+      <div class="track"><div class="fill b" style="width:${x.cfs.length/maxP*100}%"></div></div>
+      <div class="num">${x.cfs.length}<small>건</small></div></div>`).join('');
 
-  const react = [];
-  PLATFORMS.forEach(p=>{
-    const rows = items.filter(r=>r.platform===p);
-    const v = rows.map(r=>r.views).filter(x=>typeof x==='number');
-    const l = rows.map(r=>r.likes).filter(x=>typeof x==='number');
-    const c = rows.map(r=>r.comments).filter(x=>typeof x==='number');
-    react.push({label:`${PLATFORM_LABEL[p]} · 조회`, value:v.length?Math.round(v.reduce((x,y)=>x+y,0)/v.length):0, cls:'a'});
-    react.push({label:`${PLATFORM_LABEL[p]} · 좋아요`, value:l.length?Math.round(l.reduce((x,y)=>x+y,0)/l.length):0, cls:'b'});
-    react.push({label:`${PLATFORM_LABEL[p]} · 댓글`, value:c.length?Math.round(c.reduce((x,y)=>x+y,0)/c.length):0, cls:'b'});
-  });
-  const maxR = Math.max(1, ...react.map(r=>r.value));
-  document.getElementById('barsReact').innerHTML = react.map(r=>`
-    <div class="bar"><div class="lb">${r.label}</div>
-      <div class="track"><div class="fill ${r.cls}" style="width:${r.value/maxR*100}%;opacity:${r.cls==='b'?.7:1}"></div></div>
-      <div class="num">${r.value.toLocaleString('ko-KR')}</div></div>`).join('');
+  // 브랜드별 반응 합계 (조회·좋아요·댓글)
+  const bsum = b => { const rows = items.filter(r=>r.account_name===b); const a = agg(rows); return {views:a.views, likes:a.likes, comments:a.comments}; };
+  const B = {'올인원 이엔씨':bsum('올인원 이엔씨'), 'CFS KOREA':bsum('CFS KOREA')};
+  const metrics = [['views','조회수'],['likes','좋아요'],['comments','댓글']];
+  const maxR = Math.max(1, ...metrics.flatMap(([k])=>[B['올인원 이엔씨'][k], B['CFS KOREA'][k]]));
+  document.getElementById('barsReact').innerHTML = metrics.map(([k,label])=>`
+    <div class="bar"><div class="lb">${label} · <b style="color:var(--aio-ink)">올인원</b></div>
+      <div class="track"><div class="fill a" style="width:${B['올인원 이엔씨'][k]/maxR*100}%"></div></div>
+      <div class="num">${fmtNum(B['올인원 이엔씨'][k])}</div></div>
+    <div class="bar"><div class="lb">${label} · <b style="color:var(--cfs-ink)">CFS</b></div>
+      <div class="track"><div class="fill b" style="width:${B['CFS KOREA'][k]/maxR*100}%"></div></div>
+      <div class="num">${fmtNum(B['CFS KOREA'][k])}</div></div>`).join('');
+
+  // 매체별 반응 비교 — 매체·지표마다 올인원/CFS 두 줄
+  const avgVal = (rows,k) => { const v = rows.map(r=>r[k]).filter(x=>typeof x==='number'); return v.length ? Math.round(v.reduce((x,y)=>x+y,0)/v.length) : 0; };
+  document.getElementById('barsReactByMedia').innerHTML = metrics.map(([k,label])=>{
+    const mx = Math.max(1, ...pairRows.flatMap(x=>[avgVal(x.aio,k), avgVal(x.cfs,k)]));
+    return `<div class="reactcol"><h4>${label} <span>건당 평균</span></h4>` + pairRows.map(x=>{
+      const a = avgVal(x.aio,k), c = avgVal(x.cfs,k);
+      return `<div class="reactrow"><span class="rl">${PLATFORM_LABEL[x.p]} · <b class="aio">올인원</b></span><span class="rt"><i style="width:${a/mx*100}%;background:var(--aio)"></i></span><span class="rn">${a.toLocaleString('ko-KR')}</span></div>
+        <div class="reactrow"><span class="rl">${PLATFORM_LABEL[x.p]} · <b class="cfs">CFS</b></span><span class="rt"><i style="width:${c/mx*100}%;background:var(--cfs)"></i></span><span class="rn">${c.toLocaleString('ko-KR')}</span></div>`;
+    }).join('') + `</div>`;
+  }).join('');
 
   renderFitCharts();
 }
