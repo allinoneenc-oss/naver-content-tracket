@@ -232,15 +232,15 @@ python3 -m http.server 8000
 
 - 대시보드: `sns.html` (**전 매체 8종**: 네이버 블로그·클립 + 인스타 릴스·캐러셀 + 쓰레드 + 유튜브 영상·쇼츠 + 티스토리) — `sns_contents.json`에 더해 `data/contents.json`·`data/aeo_geo_seo_naver.json`도 읽어 네이버를 함께 보여줍니다. 파일 자체는 SNS 전용 스키마 그대로입니다.
 - `index.html` 상단에는 네이버 + SNS를 합친 **전 매체 통합 브랜드 비교**(브랜드 카드·매체별 차트·월별 추이)와 **전 매체 콘텐츠 목록**(매체/브랜드/연도 필터)이 있습니다.
-- 수집 시점: **2026-11-30** · 총 **242건**
+- 수집 시점: **2026-11-30** · 총 **261건**
 
 | 브랜드 | 인스타 릴스 | 인스타 캐러셀 | 쓰레드 | 유튜브 영상 | 유튜브 쇼츠 | 티스토리 | 합계 |
 |---|---|---|---|---|---|---|---|
-| 올인원 이엔씨 | 46 | 6 | 27 | 18 | 58 | 10 | 165 |
-| CFS KOREA | 29 | 6 | 0 | 9 | 29 | 4 | 77 |
-| **합계** | **75** | **12** | **27** | **27** | **87** | **14** | **242** |
+| 올인원 이엔씨 | 46 | 6 | 31 | 18 | 58 | 10 | 169 |
+| CFS KOREA | 29 | 6 | 15 | 9 | 29 | 4 | 92 |
+| **합계** | **75** | **12** | **46** | **27** | **87** | **14** | **261** |
 
-채널: 인스타 `@all_in_one_enc`(1,070 팔로워·게시물 507) · `@cfs_korea_`(129) / 쓰레드 `@all_in_one_enc`(27건) / 유튜브 `@all_in_one_enc`(76개·조회 855,152) · `@CFSKOREA`(38개·조회 28,754) / 티스토리 `allinoneenc.tistory.com`(14편, 두 브랜드 공용)
+채널: 인스타 `@all_in_one_enc`(1,070 팔로워·게시물 507) · `@cfs_korea_`(129) / 쓰레드 `@all_in_one_enc`(31건)·`@cfs_korea_`(15건) / 유튜브 `@all_in_one_enc`(76개·조회 855,152) · `@CFSKOREA`(38개·조회 28,754) / 티스토리 `allinoneenc.tistory.com`(14편, 두 브랜드 공용)
 
 ### 수집 방법과 한계
 
@@ -248,14 +248,14 @@ python3 -m http.server 8000
 |---|---|---|
 | 유튜브 | 채널 동영상·Shorts 탭 + innertube `next` (비로그인, KST 기준 게시일) | 제목·게시일·조회수·좋아요 수집. 댓글 수는 댓글 첫 페이지(최대 20개) 기준 |
 | 인스타그램 | 시트 시드 84건(인사이트 조회수·공유·저장·댓글) + 공개 페이지 보강(좋아요·댓글·실제 게시일·캡션) + 비로그인 피드 추가 수집 | **비로그인은 프로필 피드가 일부만 노출되고(계정별 24~36건), 릴스 조회수·저장·공유가 보이지 않습니다.** 그래서 조회수·저장·공유는 시트 값, 나머지는 공개 페이지 값 |
-| 쓰레드 | 시트 `쓰레드` 탭 27건(게시일·주제·링크·조회수·공유·저장·댓글·인사이트) | 시트에 **좋아요 수 컬럼이 없어 `likes`는 null(모름)**. 공유·저장·댓글은 시트에 적힌 값만 |
+| 쓰레드 | 프로필 페이지를 Googlebot UA로 받아 서버가 렌더한 JSON에서 게시물 추출 + 게시물 페이지로 댓글 확인(`.collect_sns/threads/collect_threads.py`) · 시트 `쓰레드` 탭 시드와 병합 | **비로그인은 최신 15건까지만 노출되고 그 아래는 로그인 벽입니다.** 좋아요·댓글·리포스트는 공개 화면 최신값, **조회수는 비로그인 화면에 없어 시트 값이 없으면 null(모름)**. 목록에 없는 계정 글은 시트 시드 27건이 그대로 남습니다 |
 | 티스토리 | sitemap + 글 페이지(JSON-LD) | 제목·게시일·요약 수집. **조회수·댓글은 티스토리가 비로그인에 노출하지 않아 시트 값**(일부만 값 있음 → 나머지 null) |
 
 - 값이 없으면 0이 아니라 `null`(화면에서는 `–`)입니다. 합계 옆 `확인 N건`이 실제 값이 있는 건수입니다.
 - 인스타 시트의 게시일과 실제 게시일이 다른 건이 있어 `published_at`은 공개 페이지 기준, 시트 게시일은 `seed_date`(JSON)에 보존했습니다.
 - `sns_contents.csv`는 12컬럼(`account_name,platform,published_at,title,category,business_line,url,views,likes,comments,shares,summary`) 뒤에 평가 7컬럼(`seo_score,aeo_score,geo_score,overall_score,aeo_geo_seo_grade,aeo_geo_seo_issues,aeo_geo_seo_improvement`)이 붙은 19컬럼입니다. `saves`·`keywords`·`source`·`note` 등은 JSON에만 있습니다.
 - **사업 부문 `business_line`**: 모든 콘텐츠를 `패널` / `CFS장비` / `시공` 셋으로 나눕니다. 패널 키워드(테라조 패널·올플로·써모플렉스·건식 패널)가 제목·카테고리에 있으면 `패널`, CFS KOREA 계정 글이면 `CFS장비`, 나머지(올인원 시공·현장·일반)는 `시공`입니다. 분류 함수는 `.collect_sns/business_line.py` 하나이고 `build_sns.py`·`score_aeo_geo_seo.py`가 매 실행마다 다시 채웁니다(JSON·CSV·`aeo_geo_seo_naver.json` 저장). 화면(`index.html`·`sns.html`)에도 같은 규칙의 fallback 분류가 있어, 값이 없으면 제목·카테고리·계정으로 그 자리에서 분류합니다.
-- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV), `score_aeo_geo_seo.py`(AEO/GEO/SEO 평가), `import_traffic.py`(아임웹 유입분석 → traffic.json)
+- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `threads/collect_threads.py`(쓰레드 공개 게시물), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV), `score_aeo_geo_seo.py`(AEO/GEO/SEO 평가), `import_traffic.py`(아임웹 유입분석 → traffic.json)
 
 ## AEO · GEO · SEO 평가 — 2026-11-30 추가
 
@@ -279,7 +279,7 @@ python3 -m http.server 8000
   - GEO: 지역 정보, 사실 수치, 시공 경험, 브랜드 일관성, 출처·링크, 구조, 연락처, 최신성
   - **종합 = SEO 34% + AEO 33% + GEO 33%**, 등급 **🟢 70↑ / 🟡 45~69 / 🔴 45↓**
 - **측정 불가 처리**: 네이버 글은 수집 본문이 260자(티스토리·유튜브 설명 400자)로 잘려 있어, 글 끝의 해시태그·CTA·링크·연락처는 점수 분모에서 제외했습니다(없다고 단정하지 않음).
-- **자동 실행**: `build_sns.py`가 빌드 끝에 `score_aeo_geo_seo.py`를 호출하고(끄려면 `SKIP_AEO_SCORE=1`), `run_daily.sh`는 [5/6] 단계에서 평가를 돌린 뒤 요약을 출력합니다.
+- **자동 실행**: `build_sns.py`가 빌드 끝에 `score_aeo_geo_seo.py`를 호출하고(끄려면 `SKIP_AEO_SCORE=1`), `run_daily.sh`는 [7/8] 단계에서 평가를 돌린 뒤 요약을 출력합니다.
 
 ### 화면 반영
 
