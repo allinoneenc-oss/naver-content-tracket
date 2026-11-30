@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>올인원 이엔씨 · CFS KOREA · SNS 콘텐츠 트래커</title>
-<meta name="description" content="인스타그램·유튜브·티스토리 SNS 콘텐츠 성과 + AEO·GEO·SEO 적합도 대시보드 (올인원 이엔씨 · CFS KOREA)" />
+<title>올인원 이엔씨 · CFS KOREA · 전 매체 콘텐츠 트래커</title>
+<meta name="description" content="네이버 블로그·클립·인스타·쓰레드·유튜브·티스토리 콘텐츠 성과 + AEO·GEO·SEO 적합도 대시보드 (올인원 이엔씨 · CFS KOREA)" />
 <style>
   :root{
     --bg:#f4f6f8; --card:#ffffff; --ink:#111827; --ink-2:#4b5563; --ink-3:#8b95a1;
@@ -43,6 +43,9 @@
   .tag.ig{background:var(--ig-soft);color:var(--ig)}
   .tag.yt{background:var(--yt-soft);color:var(--yt)}
   .tag.tt{background:var(--tt-soft);color:var(--tt)}
+  .tag.nb{background:#e6f8ee;color:#0a8f45}
+  .tag.cl{background:#e6f8ee;color:#0b7a45}
+  .tag.th{background:#eceef1;color:#111827}
   .tag.acct{background:#eef1f6;color:#374151}
   .tag.acct.aio{background:var(--aio-soft);color:var(--aio-ink)}
   .tag.acct.cfs{background:var(--cfs-soft);color:var(--cfs-ink)}
@@ -53,7 +56,7 @@
   .panel .hint strong{color:var(--ink-2)}
   .scroll{overflow-x:auto}
 
-  .acct-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:760px}
+  .acct-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:1080px}
   .acct-table th{text-align:left;font-size:12px;color:var(--ink-3);font-weight:700;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
   .acct-table td{padding:11px 10px;border-bottom:1px solid #f0f2f5;font-variant-numeric:tabular-nums}
   .acct-table td.n,.acct-table th.n{text-align:right}
@@ -158,13 +161,19 @@
   .ichip{background:#fff;border:1px solid #f0d9d7;color:#b91c1c;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:600}
   .fixlabel{font-weight:700;color:var(--ink);margin-right:6px}
 
-  .urls{display:grid;gap:10px}
-  .urlrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .urls{display:grid;gap:10px}  .urlrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
   .urlrow code{flex:1;min-width:220px;background:#f6f8fa;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:12.5px;overflow-x:auto;white-space:nowrap}
   .copy{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:9px 14px;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
   .copy:hover{background:#0b5f59}
   .copy.done{background:#10b981}
   footer.foot{margin-top:28px;color:var(--ink-3);font-size:12.3px;text-align:center}
+  .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
+  .tbtn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:12.8px;font-weight:700;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;text-decoration:none;box-shadow:var(--shadow);white-space:nowrap}
+  .tbtn:hover{border-color:var(--brand);color:var(--brand)}
+  .tbtn.primary{background:#0f3d3a;border-color:#0f3d3a;color:#fff}
+  .tbtn.primary:hover{background:#14514d;border-color:#14514d;color:#fff}
+  .tbtn.done{background:#10b981;border-color:#10b981;color:#fff}
+  .toolbar .tstat{margin-left:auto;font-size:12px;color:var(--ink-3);line-height:1.4}
 </style>
 </head>
 <body>
@@ -179,14 +188,21 @@
 
 <header class="top">
   <div class="wrap">
-    <div class="eyebrow">Instagram · YouTube · Tistory · AEO/GEO/SEO</div>
-    <h1>SNS 콘텐츠 트래커</h1>
+    <div class="eyebrow">NAVER · Instagram · Threads · YouTube · Tistory · AEO/GEO/SEO</div>
+    <h1>전 매체 콘텐츠 트래커</h1>
     <div class="sub" id="headSub">데이터 불러오는 중…</div>
   </div>
 </header>
 
 <div class="wrap">
   <section class="kpis" id="kpis"></section>
+
+  <div class="toolbar">
+    <a class="tbtn primary" href="https://docs.google.com/spreadsheets/d/1Fj8SYpqvZdCo1YpSfh2FF7QW1lBOK-YO3IowhrUJGFY/edit" target="_blank" rel="noopener">📊 구글 시트 열기</a>
+    <button class="tbtn" id="btn-csv" type="button">📥 현재 화면 CSV 다운로드</button>
+    <button class="tbtn" id="btn-tsv" type="button">📋 시트 붙여넣기 복사</button>
+    <span class="tstat" id="tool-stat">필터를 바꾸면 내려받는 목록도 함께 바뀝니다.</span>
+  </div>
 
   <section class="panel">
     <h2>계정별 요약</h2>
@@ -196,7 +212,7 @@
 
   <section class="panel">
     <h2>브랜드 한눈에 보기</h2>
-    <p class="hint">인스타그램 · 유튜브 · 티스토리 전체 <strong id="brandHintCount">–</strong> 기준. 적합도는 0~100점 평균입니다.</p>
+    <p class="hint">전 매체 <strong id="brandHintCount">–</strong> 기준. 적합도는 0~100점 평균입니다.</p>
     <div class="brandgrid" id="brandCards"></div>
 
     <div class="charts2">
@@ -258,8 +274,11 @@
       </select>
       <select id="fPlatform">
         <option value="all">플랫폼 전체</option>
+        <option value="blog">네이버 블로그</option>
+        <option value="clip">네이버 클립</option>
         <option value="instagram_reel">인스타 릴스</option>
         <option value="instagram_post">인스타 캐러셀·포스트</option>
+        <option value="threads">쓰레드</option>
         <option value="youtube_long">유튜브 영상</option>
         <option value="youtube_short">유튜브 쇼츠</option>
         <option value="tistory">티스토리</option>
@@ -306,6 +325,8 @@
       <div class="urlrow"><code id="url-json"></code><button class="copy" data-target="url-json">복사</button></div>
       <div class="urlrow"><code id="url-csv"></code><button class="copy" data-target="url-csv">복사</button></div>
       <div class="urlrow"><code id="url-fit"></code><button class="copy" data-target="url-fit">복사</button></div>
+      <div class="urlrow"><code id="url-naver-json"></code><button class="copy" data-target="url-naver-json">복사</button></div>
+      <div class="urlrow"><code id="url-naver-fit"></code><button class="copy" data-target="url-naver-fit">복사</button></div>
     </div>
   </section>
 
@@ -314,11 +335,12 @@
 
 <script>
 const PLATFORM_LABEL = {
+  blog:'네이버 블로그', clip:'네이버 클립',
   instagram_reel:'인스타 릴스', instagram_post:'인스타 캐러셀',
-  youtube_long:'유튜브 영상', youtube_short:'유튜브 쇼츠', tistory:'티스토리'
+  threads:'쓰레드', youtube_long:'유튜브 영상', youtube_short:'유튜브 쇼츠', tistory:'티스토리'
 };
-const PLATFORM_CLASS = {instagram_reel:'ig',instagram_post:'ig',youtube_long:'yt',youtube_short:'yt',tistory:'tt'};
-const PLATFORMS = ['instagram_reel','instagram_post','youtube_long','youtube_short','tistory'];
+const PLATFORM_CLASS = {blog:'nb',clip:'cl',instagram_reel:'ig',instagram_post:'ig',threads:'th',youtube_long:'yt',youtube_short:'yt',tistory:'tt'};
+const PLATFORMS = ['blog','clip','instagram_reel','instagram_post','threads','youtube_long','youtube_short','tistory'];
 const COLORS = {seo:'#7c3aed', aeo:'#0891b2', geo:'#16a34a'};
 const state = { account:'all', platform:'all', year:'all', category:'all', grade:'all', q:'', sortKey:'published_at', sortDir:-1, data:null, rows:[] };
 
@@ -369,7 +391,7 @@ function filtered(){
 function renderKpis(rows){
   const a = agg(rows);
   const cards = [
-    {label:'콘텐츠 수', value:a.count.toLocaleString('ko-KR'), foot:`인스타 ${rows.filter(r=>r.platform.startsWith('instagram')).length} · 유튜브 ${rows.filter(r=>r.platform.startsWith('youtube')).length} · 티스토리 ${rows.filter(r=>r.platform==='tistory').length}`},
+    {label:'콘텐츠 수', value:a.count.toLocaleString('ko-KR'), foot:`네이버 ${rows.filter(r=>r.platform==='blog'||r.platform==='clip').length} · 인스타 ${rows.filter(r=>r.platform.startsWith('instagram')).length} · 쓰레드 ${rows.filter(r=>r.platform==='threads').length} · 유튜브 ${rows.filter(r=>r.platform.startsWith('youtube')).length} · 티스토리 ${rows.filter(r=>r.platform==='tistory').length}`},
     {label:'총 조회수', value:fmtNum(a.views), foot:`확인 ${a.views_known}건 / ${a.count}건`},
     {label:'좋아요', value:fmtNum(a.likes), foot:`확인 ${a.likes_known}건`},
     {label:'댓글', value:fmtNum(a.comments), foot:`확인 ${a.comments_known}건`},
@@ -387,7 +409,7 @@ function renderAccountSummary(){
   accounts.forEach(a=>{
     const rows = state.data.items.filter(r=>r.account_name===a);
     const t = agg(rows);
-    html += `<tr><td><div class="an">${esc(a)}</div><div class="as">${a==='올인원 이엔씨'?'@all_in_one_enc · @all_in_one_enc':'@cfs_korea_ · @CFSKOREA'}</div></td>`;
+    html += `<tr><td><div class="an">${esc(a)}</div><div class="as">${a==='올인원 이엔씨'?'네이버 kyk123146 · @all_in_one_enc · Threads @all_in_one_enc':'네이버 kyk123159 · @cfs_korea_ · @CFSKOREA'}</div></td>`;
     PLATFORMS.forEach(p=>{ const n = rows.filter(r=>r.platform===p).length; html += `<td class="n">${n?n.toLocaleString('ko-KR'):'<span class="null">0</span>'}</td>`; });
     html += `<td class="n"><b>${t.count}</b></td><td class="n">${fmt(t.views)}</td><td class="n">${fmt(t.likes)}</td><td class="n">${fmt(t.comments)}</td>
       <td class="n">${scoreCell(t.aeo)}</td><td class="n">${scoreCell(t.geo)}</td><td class="n">${scoreCell(t.seo)}</td><td class="n"><span class="grade ${gcls(t.overall)}">${gemo(t.overall)} ${t.overall==null?'—':Math.round(t.overall)}</span></td></tr>`;
@@ -402,16 +424,18 @@ function renderAccountSummary(){
 function renderBrandCards(){
   const items = state.data.items;
   const hc = document.getElementById('brandHintCount'); if(hc) hc.textContent = items.length.toLocaleString('ko-KR')+'건';
-  const brands = [{n:'올인원 이엔씨', c:'', sub:'@all_in_one_enc · @all_in_one_enc'},{n:'CFS KOREA', c:'cfs', sub:'@cfs_korea_ · @CFSKOREA'}];
+  const brands = [{n:'올인원 이엔씨', c:'', sub:'네이버 kyk123146 · 인스타·쓰레드 @all_in_one_enc'},{n:'CFS KOREA', c:'cfs', sub:'네이버 kyk123159 · 인스타 @cfs_korea_'}];
   document.getElementById('brandCards').innerHTML = brands.map(b=>{
     const rows = items.filter(r=>r.account_name===b.n);
     const a = agg(rows);
+    const nv = rows.filter(r=>r.platform==='blog'||r.platform==='clip').length;
     const ig = rows.filter(r=>r.platform.startsWith('instagram')).length;
+    const th = rows.filter(r=>r.platform==='threads').length;
     const yt = rows.filter(r=>r.platform.startsWith('youtube')).length;
     const tt = rows.filter(r=>r.platform==='tistory').length;
     return `<div class="brandcard ${b.c}">
       <div class="bn">${accountTag(b.n)} <span class="sm">콘텐츠 ${a.count.toLocaleString('ko-KR')}건</span></div>
-      <div class="bd">${esc(b.sub)} · 인스타 ${ig} · 유튜브 ${yt} · 티스토리 ${tt}</div>
+      <div class="bd">${esc(b.sub)}<br>네이버 ${nv} · 인스타 ${ig} · 쓰레드 ${th} · 유튜브 ${yt} · 티스토리 ${tt}</div>
       <div class="row">
         <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
         <div class="cell"><div class="k">좋아요</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
@@ -458,7 +482,7 @@ function renderCharts(){
   }).join('');
 
   // 매체별 반응 비교 — 매체·지표마다 올인원/CFS 두 줄
-  const SHORT = {instagram_reel:'릴스', instagram_post:'캐러셀', youtube_long:'유튜브', youtube_short:'쇼츠', tistory:'티스토리'};
+  const SHORT = {blog:'블로그', clip:'클립', instagram_reel:'릴스', instagram_post:'캐러셀', threads:'쓰레드', youtube_long:'유튜브', youtube_short:'쇼츠', tistory:'티스토리'};
   const avgVal = (rows,k) => { const v = rows.map(r=>r[k]).filter(x=>typeof x==='number'); return v.length ? Math.round(v.reduce((x,y)=>x+y,0)/v.length) : 0; };
   document.getElementById('barsReactByMedia').innerHTML = metrics.map(([k,label])=>{
     const mx = Math.max(1, ...pairRows.flatMap(x=>[avgVal(x.aio,k), avgVal(x.cfs,k)]));
@@ -576,13 +600,92 @@ function renderTable(){
 }
 
 function renderHeader(){
-  const m = state.data.meta, s = state.data.summary;
+  const m = state.data.meta;
+  const items = state.data.items || [];
+  const t = agg(items);
+  const nb = items.filter(r=>r.platform==='blog'||r.platform==='clip').length;
   document.getElementById('headSub').innerHTML =
     `<strong>${esc(m.period.label)}</strong><span class="dot">·</span>수집 ${esc((m.updated_at||'').replace('T',' ').slice(0,16))} KST` +
-    `<span class="dot">·</span>총 <strong>${s.count.toLocaleString('ko-KR')}건</strong>` +
-    `<span class="dot">·</span>평균 종합 적합도 <strong>${s.aeo_geo_seo&&s.aeo_geo_seo.overall!=null?Math.round(s.aeo_geo_seo.overall)+'%':'—'}</strong>`;
-  document.getElementById('foot').textContent =
-    `SNS 트래커 · 데이터 갱신 ${(m.updated_at||'').slice(0,10)} · 조회수 등 일부 지표는 공개 화면에서 확인되지 않아 ‘—’로 표시됩니다. · AEO/GEO/SEO는 시트 평가 보존 + 규칙 자동 평가`;
+    `<span class="dot">·</span>전 매체 <strong>${items.length.toLocaleString('ko-KR')}건</strong> (네이버 ${nb} + SNS ${items.length-nb})` +
+    `<span class="dot">·</span>평균 종합 적합도 <strong>${t.overall==null?'—':Math.round(t.overall)+'%'}</strong>`;
+  document.getElementById('foot').innerHTML =
+    `전 매체 트래커 · 네이버 ${nb}건은 data/contents.json + data/aeo_geo_seo_naver.json에서 함께 읽어옵니다 · SNS는 data/sns_contents.json` +
+    `<br>조회수 등 일부 지표는 공개 화면에서 확인되지 않아 ‘—’로 표시됩니다 · AEO/GEO/SEO는 시트 평가 보존 + 규칙 자동 평가`;
+}
+
+/* ---------- 내보내기: 지금 화면 그대로 CSV · 시트 붙여넣기(TSV) ---------- */
+const EXPORT_COLS = [
+  ['계정', r=>r.account_name],
+  ['매체', r=>PLATFORM_LABEL[r.platform]||r.platform],
+  ['게시일', r=>r.published_at||''],
+  ['제목', r=>r.title||''],
+  ['조회수', r=>r.views],
+  ['좋아요', r=>r.likes],
+  ['댓글', r=>r.comments],
+  ['공유', r=>r.shares],
+  ['SEO %', r=>r.seo_score],
+  ['AEO %', r=>r.aeo_score],
+  ['GEO %', r=>r.geo_score],
+  ['종합 %', r=>r.overall_score],
+  ['등급', r=>gemo(r.overall_score)],
+  ['개선방안', r=>r.aeo_geo_seo_improvement||''] ,
+  ['URL', r=>r.url||'']
+];
+const cellText = v => (v===null||v===undefined) ? '' : (typeof v==='number' ? String(Math.round(v)) : String(v));
+function exportMatrix(){
+  return [EXPORT_COLS.map(c=>c[0])].concat(filtered().map(r=>EXPORT_COLS.map(c=>cellText(c[1](r)))));
+}
+function toCSV(m){
+  const q = s => '"'+String(s).replace(/"/g,'""')+'"';
+  return '\ufeff' + m.map(row=>row.map(q).join(',')).join('\r\n') + '\r\n';
+}
+function toTSV(m){
+  const clean = s => String(s).replace(/[\t\r\n]+/g,' ').trim();
+  return m.map(row=>row.map(clean).join('\t')).join('\n');
+}
+function flashBtn(btn, text, back){
+  if(!btn) return;
+  btn.textContent = text; btn.classList.add('done');
+  setTimeout(()=>{ btn.textContent = back; btn.classList.remove('done'); }, 1600);
+}
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(text).then(()=>true).catch(()=>copyTextFallback(text));
+  }
+  return Promise.resolve(copyTextFallback(text));
+}
+function copyTextFallback(text){
+  try{
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='-1000px'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.focus(); ta.select();
+    const ok = document.execCommand('copy'); ta.remove(); return ok;
+  }catch(_){ return false; }
+}
+function bindExport(){
+  const csv = document.getElementById('btn-csv'), tsv = document.getElementById('btn-tsv');
+  if(csv) csv.addEventListener('click', ()=>{
+    const rows = filtered();
+    const blob = new Blob([toCSV(exportMatrix())], {type:'text/csv;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `전매체_콘텐츠_${new Date().toISOString().slice(0,10)}.csv`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url), 3000);
+    flashBtn(csv, `✅ ${rows.length}건 내려받음`, '📥 현재 화면 CSV 다운로드');
+  });
+  if(tsv) tsv.addEventListener('click', ()=>{
+    const rows = filtered();
+    copyText(toTSV(exportMatrix())).then(ok=>{
+      flashBtn(tsv, ok?`✅ ${rows.length}건 복사됨`:'⚠️ 복사 실패', '📋 시트 붙여넣기 복사');
+    });
+  });
+}
+function updateToolStat(){
+  const el = document.getElementById('tool-stat'); if(!el) return;
+  el.innerHTML = `지금 화면 <b>${filtered().length}건</b> — 내려받기·복사는 이 목록 그대로입니다.`;
 }
 
 function syncSortArrows(){
@@ -597,6 +700,7 @@ function renderAll(){
   renderKpis(rows);
   renderTable();
   syncSortArrows();
+  updateToolStat();
 }
 
 function initControls(){
@@ -621,9 +725,11 @@ function initControls(){
   const quicks = [
     {label:'전체', f:()=>{}},
     {label:'🔴 개선 필요', f:()=>{state.grade='r';}},
+    {label:'네이버 블로그', f:()=>{state.platform='blog';}},
+    {label:'네이버 클립', f:()=>{state.platform='clip';}},
     {label:'인스타 릴스', f:()=>{state.platform='instagram_reel';}},
+    {label:'쓰레드', f:()=>{state.platform='threads';}},
     {label:'유튜브 쇼츠', f:()=>{state.platform='youtube_short';}},
-    {label:'티스토리', f:()=>{state.platform='tistory';}},
     {label:'CFS KOREA', f:()=>{state.account='CFS KOREA';}},
     {label:'올인원 이엔씨', f:()=>{state.account='올인원 이엔씨';}}
   ];
@@ -654,6 +760,8 @@ function setupUrls(){
   document.getElementById('url-json').textContent = base + 'data/sns_contents.json';
   document.getElementById('url-csv').textContent = base + 'data/sns_contents.csv';
   document.getElementById('url-fit').textContent = base + 'data/aeo_geo_seo_summary.json';
+  document.getElementById('url-naver-json').textContent = base + 'data/contents.json';
+  document.getElementById('url-naver-fit').textContent = base + 'data/aeo_geo_seo_naver.json';
   document.querySelectorAll('button.copy').forEach(btn=>{
     btn.addEventListener('click', async ()=>{
       const el = document.getElementById(btn.dataset.target);
@@ -666,12 +774,34 @@ function setupUrls(){
   });
 }
 
-fetch('./data/sns_contents.json', {cache:'no-store'})
-  .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-  .then(data=>{
-    state.data = data;
+Promise.all([
+  fetch('./data/sns_contents.json', {cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('sns_contents.json HTTP '+r.status); return r.json(); }),
+  fetch('./data/contents.json', {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
+  fetch('./data/aeo_geo_seo_naver.json', {cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+])
+  .then(([sns, naver, aeo])=>{
+    const items = (sns.items || []).map(i=>({...i}));
+    // 네이버 블로그·클립도 같은 모양으로 합치기 (contents.json + aeo_geo_seo_naver.json)
+    ((naver && naver.items) || []).forEach(it=>{
+      const ev = (aeo && aeo.items && aeo.items[it.url]) || null;
+      items.push({
+        id: it.log_no || it.url,
+        account_name: it.account_name || (it.account_id==='kyk123159' ? 'CFS KOREA' : '올인원 이엔씨'),
+        platform: it.platform, published_at: it.published_at||'', title: it.title, category: it.category,
+        url: it.url, views: typeof it.views==='number'?it.views:null, likes: typeof it.likes==='number'?it.likes:null,
+        comments: typeof it.comments==='number'?it.comments:null, shares: typeof it.shares==='number'?it.shares:null,
+        saves: null, summary: it.content||'', keywords: it.keywords||null, track: null,
+        seo_score: ev?ev.seo_score:null, aeo_score: ev?ev.aeo_score:null, geo_score: ev?ev.geo_score:null,
+        overall_score: ev?ev.overall_score:null,
+        aeo_geo_seo_issues: ev?ev.issues:[] , aeo_geo_seo_improvement: ev?ev.improvement:'',
+        aeo_geo_seo_source: ev?ev.source:'미평가',
+        source: 'contents.json + aeo_geo_seo_naver.json'
+      });
+    });
+    items.sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
+    state.data = {...sns, items};
     renderHeader(); renderAccountSummary(); renderBrandCards(); renderCharts();
-    initControls(); setupUrls(); renderAll();
+    initControls(); bindExport(); setupUrls(); renderAll();
   })
   .catch(err=>{
     document.getElementById('headSub').innerHTML = '⚠️ 데이터를 불러오지 못했습니다 — <code>data/sns_contents.json</code> 경로를 확인하세요. (로컬에서는 <code>python3 -m http.server</code>로 열어야 합니다)';

@@ -176,6 +176,28 @@ for p in tt:
          'source':'티스토리 공개 페이지 + 시트 시드(조회·댓글)','collected_at':NOW,
          'note':'비로그인 화면에 조회·댓글이 없어 시트 값 유지' if s else '조회·댓글 미확인'})
 
+# ---------- Threads (시트 시트 '쓰레드' 탭) ----------
+# 시트에는 좋아요 컬럼이 없어 likes는 null(=모름)로 둔다.
+TH_HANDLE={'all_in_one_enc':'올인원 이엔씨','cfs_korea_':'CFS KOREA'}
+for r in seeds.get('쓰레드', []):
+    url=(r.get('콘텐츠 링크') or r.get('콘텐츠 표지') or '').strip()
+    if not url: continue
+    m=re.search(r'threads\.com/@([A-Za-z0-9_.]+)/post/([A-Za-z0-9_-]+)', url)
+    handle=m.group(1) if m else ''
+    code=m.group(2) if m else url.rstrip('/').split('/')[-1]
+    title=r.get('콘텐츠 주제')
+    add({'id':code,'account_name':TH_HANDLE.get(handle) or acc(r.get('브랜드')),'platform':'threads',
+         'published_at':r.get('게시일'),'title':title,
+         'category':categorize(title, r.get('핵심 키워드')),
+         'url':url if m else f'https://www.threads.com/@{handle}/post/{code}',
+         'views':num(r.get('조회수')),'likes':None,'comments':num(r.get('댓글')),
+         'shares':num(r.get('공유')),'saves':num(r.get('저장')),
+         'summary':r.get('인사이트') or '',
+         'keywords':r.get('핵심 키워드'),'track':r.get('타깃'),
+         'status':r.get('상태'),'handle':'@'+handle if handle else None,
+         'source':'시트 시드(쓰레드 탭)','collected_at':NOW,
+         'note':'쓰레드는 시트에 좋아요 수가 없어 null(모름)'})
+
 # ---------- 정렬 & 집계 ----------
 items.sort(key=lambda x:(x['published_at'] or ''), reverse=True)
 def agg(rows):
@@ -186,11 +208,12 @@ def agg(rows):
             'comments':sum(vals('comments')) if vals('comments') else 0,'comments_known':len(vals('comments')),
             'shares':sum(vals('shares')) if vals('shares') else 0,'shares_known':len(vals('shares')),
             'saves':sum(vals('saves')) if vals('saves') else 0,'saves_known':len(vals('saves'))}
-by_plat={p:agg([i for i in items if i['platform']==p]) for p in ['instagram_reel','instagram_post','youtube_long','youtube_short','tistory']}
+PLATS=['instagram_reel','instagram_post','youtube_long','youtube_short','threads','tistory']
+by_plat={p:agg([i for i in items if i['platform']==p]) for p in PLATS}
 by_acc={}
 for a in ['올인원 이엔씨','CFS KOREA']:
     rows=[i for i in items if i['account_name']==a]
-    d=agg(rows); d['by_platform']={p:agg([i for i in rows if i['platform']==p]) for p in ['instagram_reel','instagram_post','youtube_long','youtube_short','tistory']}
+    d=agg(rows); d['by_platform']={p:agg([i for i in rows if i['platform']==p]) for p in PLATS}
     by_acc[a]=d
 by_year={}; by_month={}
 for i in items:
@@ -215,13 +238,14 @@ accounts=[
 meta={'updated_at':NOW,
       'period':{'start':min(dates),'end':max(dates),'label':f"SNS 전체 기간 ({min(dates)} ~ {max(dates)})"},
       'accounts':accounts,'summary':summary,'schema_version':'3.1',
-      'platforms':['instagram_reel','instagram_post','youtube_long','youtube_short','tistory'],
+      'platforms':PLATS,
       'notes':[
         '조회수·좋아요·댓글·공유·저장이 null이면 0이 아니라 "모름"입니다. 합계는 *_known(값이 있는 건수)과 함께 보세요.',
         'YouTube: 비로그인 innertube 수집. 조회수·좋아요는 현재 값, 댓글 수는 댓글 첫 페이지(최대 20개) 기준입니다.',
         'Instagram: 비로그인 상태에서는 프로필 피드가 일부만 노출되고 릴스 조회수·저장·공유가 보이지 않습니다. 조회수·저장·공유는 시트(인스타 인사이트) 값이고, 좋아요·댓글·실제 게시일·캡션은 공개 페이지에서 보강했습니다.',
         'Instagram 캐러셀/릴스 구분은 게시물 URL(/p/ = instagram_post, /reel/ = instagram_reel) 기준입니다.',
         'Tistory: 글 목록·제목·게시일은 공개 페이지, 조회수·댓글은 시트 값입니다(티스토리는 비로그인 조회수를 노출하지 않음).',
+        'Threads: 시트(쓰레드 탭) 값 기준입니다. 조회수·공유·저장·댓글만 있고 좋아요 수는 시트에 없어 null(모름)입니다.',
         'Instagram 시드의 게시일과 실제 게시일이 다른 건이 있어 published_at은 공개 페이지 기준, 시트 게시일은 seed_date로 보존합니다.',
       ]}
 out={'meta':meta,'summary':summary,'items':items}

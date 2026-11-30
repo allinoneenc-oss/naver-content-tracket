@@ -1,0 +1,429 @@
+{
+ "schema": 1,
+ "meta": {
+  "generated_at": "2026-11-30T14:04:47+09:00",
+  "source": {
+   "file": "downloads/tracker_sheet.xlsx",
+   "sheet": "유입분석"
+  },
+  "title": "홈페이지(아임웹) 유입분석 — 올인원 이엔씨 · CFS KOREA",
+  "brands": {
+   "올인원 이엔씨": {
+    "color": "#2563eb",
+    "site": "allinonepolishing.imweb.me",
+    "sheet_label": "올인원E&C"
+   },
+   "CFS KOREA": {
+    "color": "#ea580c",
+    "site": "cfskorea.co.kr",
+    "sheet_label": "CFS KOREA"
+   }
+  },
+  "months": [
+   "2026-10",
+   "2026-11"
+  ],
+  "month_labels": {
+   "2026-10": "2026년 10월",
+   "2026-11": "2026년 11월"
+  },
+  "notes": {
+   "올인원 이엔씨": [
+    "① '직접방문'에는 Threads·Instagram 등 인앱브라우저 유입이 섮여 있을 가능성 있음 (리퍼러 미전달)",
+    "② 네이버블로그(blogId=kyk123146) 은 사용자가 별도 분석 사이트를 만들어 연결 예정 — 완성되면 연결해서 보완",
+    "③ 입력폼에 유입경로 필드가 없어 개별 문의-채널 1:1 연결은 UTM 도입 전까지 불가"
+   ],
+   "CFS KOREA": [
+    "① CFS KOREA는 아임웹 '유입 경로 분석' 페이지 기준 수치이며, 상단 올인원E&C 섹션(방문자 요약 위젯 기준)과 집계 방식이 달라 방문자 수가 완전히 일치하지 않을 수 있음",
+    "② 채널그룹 분류 기준: 검색엔진(구글·네이버·다음·빙 및 광고 네트워크 doubleclick·syndicatedsearch·googlesyndication 포함), 직접방문(리퍼러 없음), 유튜브, 네이버블로그(UTM 캠페인에 '_blog' 포함 건), 인스타그램(UTM 캠페인에 'insta' 포함 건), 기타(위 분류에 해당하지 않는 소규모·불명 도메인, ChatGPT 유입 포함)",
+    "③ 입력폼 문의는 '문의하기(장비 구입)'·'문의하기(기타)'·'문의하기(메인페이지)' 3개 폼 기준 실제 문의 건수(테스트 제출 제외). '대리점'·'시공 문의'·'아카데미 신청' 폼은 해당 기간 실제 문의 0건(테스트 제출만 존재)"
+   ]
+  },
+  "method": [
+   "아임웹 자체 분석(유입 경로 분석) 기준 수치이며, 구글애널리틱스·네이버 애널리틱스와는 집계 방식이 달라 숫자가 다를 수 있습니다.",
+   "월 키는 YYYY-MM으로 정규화하고, '(~26일)'·'(~30일)' 같은 기준일 표기는 period_note에 보존했습니다.",
+   "빈칸은 0이 아니라 null(미집계·모름)입니다. 올인원 이엔씨 2026-10 페이지뷰가 그 예입니다.",
+   "입력폼 문의는 테스트 제출을 제외한 실제 문의 건수입니다."
+  ]
+ },
+ "brands": {
+  "올인원 이엔씨": {
+   "brand": "올인원 이엔씨",
+   "sheet_title": "올인원E&C 유입분석 (아임웹 · allinonepolishing.imweb.me, CFS KOREA 제외)",
+   "intro": "월별 현황은 매월 자동 갱신 대상 영역입니다. 11월은 11/26까지의 누적치입니다.",
+   "site": "allinonepolishing.imweb.me",
+   "sheet_label": "올인원E&C",
+   "color": "#2563eb",
+   "notes": [
+    "① '직접방문'에는 Threads·Instagram 등 인앱브라우저 유입이 섮여 있을 가능성 있음 (리퍼러 미전달)",
+    "② 네이버블로그(blogId=kyk123146) 은 사용자가 별도 분석 사이트를 만들어 연결 예정 — 완성되면 연결해서 보완",
+    "③ 입력폼에 유입경로 필드가 없어 개별 문의-채널 1:1 연결은 UTM 도입 전까지 불가"
+   ],
+   "months": {
+    "2026-10": {
+     "period_note": null,
+     "visit_note": "전체월",
+     "visitors": 3051,
+     "pageviews": null,
+     "channel_groups": {
+      "검색엔진": 2056,
+      "직접방문": 1152,
+      "유튜브": 155,
+      "네이버블로그": 37,
+      "인스타그램": 13,
+      "기타": 20,
+      "합계": 3433
+     },
+     "channel_total": 3433,
+     "channel_sum_check": 3433,
+     "top_channels": [
+      {
+       "rank": 1,
+       "channel": "직접방문(allinone-enc.com)",
+       "clicks": 951,
+       "category": "직접방문"
+      },
+      {
+       "rank": 2,
+       "channel": "www.google.com",
+       "clicks": 720,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 3,
+       "channel": "google 앱/음성검색",
+       "clicks": 566,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 4,
+       "channel": "m.search.naver.com",
+       "clicks": 316,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 5,
+       "channel": "search.naver.com",
+       "clicks": 222,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 6,
+       "channel": "직접방문(imweb 백엔드)",
+       "clicks": 201,
+       "category": "직접방문"
+      },
+      {
+       "rank": 7,
+       "channel": "youtube.com",
+       "clicks": 110,
+       "category": "유튜브"
+      },
+      {
+       "rank": 8,
+       "channel": "syndicatedsearch.goog",
+       "clicks": 91,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 9,
+       "channel": "www.youtube.com",
+       "clicks": 45,
+       "category": "유튜브"
+      },
+      {
+       "rank": 10,
+       "channel": "m.search.daum.net",
+       "clicks": 42,
+       "category": "검색엔진"
+      }
+     ],
+     "inquiries": {
+      "fields": {
+       "견적문의/상담": 4,
+       "패널 문의": 0,
+       "메인 견적문의": 0
+      },
+      "total": 4
+     }
+    },
+    "2026-11": {
+     "period_note": "~26일",
+     "visit_note": "11/26까지 누적",
+     "visitors": 3002,
+     "pageviews": 7001,
+     "channel_groups": {
+      "검색엔진": 2298,
+      "직접방문": 879,
+      "유튜브": 56,
+      "네이버블로그": 46,
+      "인스타그램": 14,
+      "기타": 8,
+      "합계": 3301
+     },
+     "channel_total": 3301,
+     "channel_sum_check": 3301,
+     "top_channels": [
+      {
+       "rank": 1,
+       "channel": "google 앱/음성검색",
+       "clicks": 930,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 2,
+       "channel": "www.google.com",
+       "clicks": 831,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 3,
+       "channel": "직접방문(allinone-enc.com)",
+       "clicks": 655,
+       "category": "직접방문"
+      },
+      {
+       "rank": 4,
+       "channel": "직접방문(imweb 백엔드)",
+       "clicks": 224,
+       "category": "직접방문"
+      },
+      {
+       "rank": 5,
+       "channel": "m.search.naver.com",
+       "clicks": 195,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 6,
+       "channel": "search.naver.com",
+       "clicks": 158,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 7,
+       "channel": "syndicatedsearch.goog",
+       "clicks": 93,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 8,
+       "channel": "youtube.com",
+       "clicks": 43,
+       "category": "유튜브"
+      },
+      {
+       "rank": 9,
+       "channel": "네이버블로그 위젯(blogId=kyk123146)",
+       "clicks": 23,
+       "category": "네이버블로그"
+      },
+      {
+       "rank": 10,
+       "channel": "m.ad.search.naver.com",
+       "clicks": 20,
+       "category": "검색엔진(광고)"
+      }
+     ],
+     "inquiries": {
+      "fields": {
+       "견적문의/상담": 8,
+       "패널 문의": 2,
+       "메인 견적문의": 0
+      },
+      "total": 10
+     }
+    }
+   }
+  },
+  "CFS KOREA": {
+   "brand": "CFS KOREA",
+   "sheet_title": "CFS KOREA 유입분석 (아임웹 · cfskorea.co.kr)",
+   "intro": "월별 현황은 매월 자동 갱신 대상 영역입니다. 11월은 11/30까지의 누적치입니다. (입력폼 문의는 테스트 제출 제외)",
+   "site": "cfskorea.co.kr",
+   "sheet_label": "CFS KOREA",
+   "color": "#ea580c",
+   "notes": [
+    "① CFS KOREA는 아임웹 '유입 경로 분석' 페이지 기준 수치이며, 상단 올인원E&C 섹션(방문자 요약 위젯 기준)과 집계 방식이 달라 방문자 수가 완전히 일치하지 않을 수 있음",
+    "② 채널그룹 분류 기준: 검색엔진(구글·네이버·다음·빙 및 광고 네트워크 doubleclick·syndicatedsearch·googlesyndication 포함), 직접방문(리퍼러 없음), 유튜브, 네이버블로그(UTM 캠페인에 '_blog' 포함 건), 인스타그램(UTM 캠페인에 'insta' 포함 건), 기타(위 분류에 해당하지 않는 소규모·불명 도메인, ChatGPT 유입 포함)",
+    "③ 입력폼 문의는 '문의하기(장비 구입)'·'문의하기(기타)'·'문의하기(메인페이지)' 3개 폼 기준 실제 문의 건수(테스트 제출 제외). '대리점'·'시공 문의'·'아카데미 신청' 폼은 해당 기간 실제 문의 0건(테스트 제출만 존재)"
+   ],
+   "months": {
+    "2026-10": {
+     "period_note": null,
+     "visit_note": "전체월",
+     "visitors": 6138,
+     "pageviews": 9619,
+     "channel_groups": {
+      "검색엔진": 2348,
+      "직접방문": 5947,
+      "유튜브": 978,
+      "네이버블로그": 2,
+      "인스타그램": 5,
+      "기타": 97,
+      "합계": 9377
+     },
+     "channel_total": 9377,
+     "channel_sum_check": 9377,
+     "top_channels": [
+      {
+       "rank": 1,
+       "channel": "직접유입(UTM:google)",
+       "clicks": 3685,
+       "category": "직접방문"
+      },
+      {
+       "rank": 2,
+       "channel": "직접유입",
+       "clicks": 2262,
+       "category": "직접방문"
+      },
+      {
+       "rank": 3,
+       "channel": "naver.com",
+       "clicks": 1106,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 4,
+       "channel": "youtube.com(UTM:google)",
+       "clicks": 975,
+       "category": "유튜브"
+      },
+      {
+       "rank": 5,
+       "channel": "doubleclick.net(UTM:google)",
+       "clicks": 329,
+       "category": "검색엔진(광고)"
+      },
+      {
+       "rank": 6,
+       "channel": "syndicatedsearch.goog(UTM:google)",
+       "clicks": 242,
+       "category": "검색엔진(광고)"
+      },
+      {
+       "rank": 7,
+       "channel": "google.com(UTM:google)",
+       "clicks": 163,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 8,
+       "channel": "doubleclick.net",
+       "clicks": 115,
+       "category": "검색엔진(광고)"
+      },
+      {
+       "rank": 9,
+       "channel": "daum.net",
+       "clicks": 105,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 10,
+       "channel": "google.com",
+       "clicks": 76,
+       "category": "검색엔진"
+      }
+     ],
+     "inquiries": {
+      "fields": {
+       "장비 구입 문의": 1,
+       "기타 문의": 1,
+       "메인페이지 문의": 1
+      },
+      "total": 3
+     }
+    },
+    "2026-11": {
+     "period_note": "~30일",
+     "visit_note": "11/30까지 누적",
+     "visitors": 4807,
+     "pageviews": 8355,
+     "channel_groups": {
+      "검색엔진": 1913,
+      "직접방문": 5270,
+      "유튜브": 380,
+      "네이버블로그": 160,
+      "인스타그램": 0,
+      "기타": 149,
+      "합계": 7872
+     },
+     "channel_total": 7872,
+     "channel_sum_check": 7872,
+     "top_channels": [
+      {
+       "rank": 1,
+       "channel": "직접유입(UTM:google)",
+       "clicks": 3465,
+       "category": "직접방문"
+      },
+      {
+       "rank": 2,
+       "channel": "직접유입",
+       "clicks": 1804,
+       "category": "직접방문"
+      },
+      {
+       "rank": 3,
+       "channel": "naver.com",
+       "clicks": 1021,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 4,
+       "channel": "youtube.com(UTM:google)",
+       "clicks": 380,
+       "category": "유튜브"
+      },
+      {
+       "rank": 5,
+       "channel": "google.com(UTM:google)",
+       "clicks": 315,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 6,
+       "channel": "doubleclick.net(UTM:google)",
+       "clicks": 233,
+       "category": "검색엔진(광고)"
+      },
+      {
+       "rank": 7,
+       "channel": "google.com",
+       "clicks": 99,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 8,
+       "channel": "직접유입(UTM:PW-N_blog)",
+       "clicks": 89,
+       "category": "네이버블로그"
+      },
+      {
+       "rank": 9,
+       "channel": "daum.net",
+       "clicks": 84,
+       "category": "검색엔진"
+      },
+      {
+       "rank": 10,
+       "channel": "doubleclick.net",
+       "clicks": 71,
+       "category": "검색엔진(광고)"
+      }
+     ],
+     "inquiries": {
+      "fields": {
+       "장비 구입 문의": 1,
+       "기타 문의": 2,
+       "메인페이지 문의": 0
+      },
+      "total": 3
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated_at": "2026-11-30T13:47:31+09:00",
-  "total_items": 1317,
-  "seed_items": 49,
+  "updated_at": "2026-11-30T14:07:48+09:00",
+  "total_items": 1344,
+  "seed_items": 76,
   "auto_items": 1268,
   "platforms": {
    "blog": "네이버 블로그",
@@ -11,6 +11,7 @@
    "instagram_post": "인스타 캐러셀",
    "youtube_long": "유튜브 영상",
    "youtube_short": "유튜브 쇼츠",
+   "threads": "쓰레드",
    "tistory": "티스토리"
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
@@ -25,28 +26,28 @@
   }
  },
  "total": {
-  "scored": 1317,
-  "seo": 64.5,
-  "aeo": 55.8,
-  "geo": 43.7,
-  "overall": 54.8,
+  "scored": 1344,
+  "seo": 63.8,
+  "aeo": 55.1,
+  "geo": 43.9,
+  "overall": 54.3,
   "grades": {
    "🟢": 103,
    "🟡": 969,
-   "🔴": 245
+   "🔴": 272
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 966,
-   "seo": 65.9,
-   "aeo": 56.4,
-   "geo": 44.7,
-   "overall": 55.8,
+   "scored": 993,
+   "seo": 64.9,
+   "aeo": 55.4,
+   "geo": 44.9,
+   "overall": 55.2,
    "grades": {
     "🟢": 90,
     "🟡": 698,
-    "🔴": 178
+    "🔴": 205
    }
   },
   "CFS KOREA": {
@@ -132,6 +133,18 @@
    "grades": {
     "🟢": 2,
     "🟡": 58,
+    "🔴": 27
+   }
+  },
+  "threads": {
+   "scored": 27,
+   "seo": 28.0,
+   "aeo": 18.4,
+   "geo": 50.6,
+   "overall": 33.2,
+   "grades": {
+    "🟢": 0,
+    "🟡": 0,
     "🔴": 27
    }
   },
@@ -930,27 +943,27 @@
    }
   },
   "2026-10": {
-   "scored": 25,
-   "seo": 45.9,
-   "aeo": 42.4,
-   "geo": 53.4,
-   "overall": 47.6,
+   "scored": 30,
+   "seo": 42.9,
+   "aeo": 38.4,
+   "geo": 53.1,
+   "overall": 45.3,
    "grades": {
     "🟢": 3,
     "🟡": 10,
-    "🔴": 12
+    "🔴": 17
    }
   },
   "2026-11": {
-   "scored": 46,
-   "seo": 43.8,
-   "aeo": 43.0,
-   "geo": 51.2,
-   "overall": 46.3,
+   "scored": 68,
+   "seo": 38.7,
+   "aeo": 35.0,
+   "geo": 50.9,
+   "overall": 42.0,
    "grades": {
     "🟢": 3,
     "🟡": 21,
-    "🔴": 22
+    "🔴": 44
    }
   }
  },
@@ -958,7 +971,7 @@
   {
    "issue": "Q&A 구조 없음",
    "count": 852,
-   "share": 64.7,
+   "share": 63.4,
    "examples": [
     {
      "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
@@ -986,7 +999,7 @@
   {
    "issue": "시공 수치·스펙 없음",
    "count": 718,
-   "share": 54.5,
+   "share": 53.4,
    "examples": [
     {
      "title": "재시공 없는 바닥, 약품 선택에서 시작됩니다",
@@ -1014,7 +1027,7 @@
   {
    "issue": "오래된 콘텐츠",
    "count": 701,
-   "share": 53.2,
+   "share": 52.2,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1042,7 +1055,7 @@
   {
    "issue": "지역명 없음",
    "count": 641,
-   "share": 48.7,
+   "share": 47.7,
    "examples": [
     {
      "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
@@ -1070,7 +1083,7 @@
   {
    "issue": "질문형 제목 없음",
    "count": 526,
-   "share": 39.9,
+   "share": 39.1,
    "examples": [
     {
      "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
@@ -1098,7 +1111,7 @@
   {
    "issue": "브랜드명 없음",
    "count": 176,
-   "share": 13.4,
+   "share": 13.1,
    "examples": [
     {
      "title": "연마·철거 사장님 드림카, 자동화연마 탑승형 연마기 CFS-1000",
@@ -1126,7 +1139,7 @@
   {
    "issue": "원문·시공사례 링크 없음",
    "count": 123,
-   "share": 9.3,
+   "share": 9.2,
    "examples": [
     {
      "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
@@ -1154,7 +1167,7 @@
   {
    "issue": "서비스 키워드 없음",
    "count": 22,
-   "share": 1.7,
+   "share": 1.6,
    "examples": [
     {
      "title": "속시원~~~한 외벽청소",
@@ -1236,6 +1249,34 @@
    ]
   },
   {
+   "issue": "실명/타사 상표 노출(가드레일4항)",
+   "count": 5,
+   "share": 0.4,
+   "examples": [
+    {
+     "title": "쿠팬물류창고 바닥 퀴즈형",
+     "url": "https://www.threads.com/@all_in_one_enc/post/DfgNWmME6xf",
+     "platform": "threads",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-09"
+    },
+    {
+     "title": "올리브영 계단 시공",
+     "url": "https://www.threads.com/@all_in_one_enc/post/DfYfBtRk_ZR",
+     "platform": "threads",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-06"
+    },
+    {
+     "title": "에르메스 매장 바닥의 비밀",
+     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-03"
+    }
+   ]
+  },
+  {
    "issue": "본문 텍스트 부족",
    "count": 5,
    "share": 0.4,
@@ -1292,6 +1333,34 @@
    ]
   },
   {
+   "issue": "미확인 수치 사용(D-49)",
+   "count": 3,
+   "share": 0.2,
+   "examples": [
+    {
+     "title": "겨울철 바닥시공, 현장타설 대신 올플로테라조패널을 쓰는 이유 #바닥시공 #테라조바닥시공 #올플로테라조 #테라조바닥 #콘크리트바닥",
+     "url": "https://www.youtube.com/shorts/b8yXRBfW0-8",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-10"
+    },
+    {
+     "title": "겨울철 올플로 테라조 패널 시공(영하 8도에도 현장 중단 없음)",
+     "url": "https://www.instagram.com/reel/DfjcRuBPxPC/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-10"
+    },
+    {
+     "title": "계정 소개글(10년+ 전국 시공, 폴리싱·테라조·치핑 올인원솔루션)",
+     "url": "https://www.threads.com/@all_in_one_enc/post/DfElA_QieBt",
+     "platform": "threads",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-10-29"
+    }
+   ]
+  },
+  {
    "issue": "제목에 '올인원이엔씨'(A-4-1/D-54)",
    "count": 3,
    "share": 0.2,
@@ -1320,51 +1389,23 @@
    ]
   },
   {
-   "issue": "실명/타사 상표 노출(가드레일4항)",
-   "count": 3,
-   "share": 0.2,
-   "examples": [
-    {
-     "title": "에르메스 매장 바닥의 비밀",
-     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-03"
-    },
-    {
-     "title": "6,000평 쿠팡 물류창고 콘크리트 폴리싱 시공",
-     "url": "https://www.instagram.com/p/DfT8gj9D8IS/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-03"
-    },
-    {
-     "title": "6,000평 쿠팡 물류센터 폴리싱(대규모+완성도 유지)",
-     "url": "https://www.instagram.com/reel/De1JB4ZvQvk/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-10-23"
-    }
-   ]
-  },
-  {
-   "issue": "미확인 수치 사용(D-49)",
+   "issue": "AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)",
    "count": 2,
-   "share": 0.2,
+   "share": 0.1,
    "examples": [
     {
-     "title": "겨울철 바닥시공, 현장타설 대신 올플로테라조패널을 쓰는 이유 #바닥시공 #테라조바닥시공 #올플로테라조 #테라조바닥 #콘크리트바닥",
-     "url": "https://www.youtube.com/shorts/b8yXRBfW0-8",
-     "platform": "youtube_short",
+     "title": "공장바닥 폴리싱 완료(AI 콘텐츠 표시)",
+     "url": "https://www.threads.com/@all_in_one_enc/post/DgJTSPvCD9q",
+     "platform": "threads",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-10"
+     "published_at": "2026-11-25"
     },
     {
-     "title": "겨울철 올플로 테라조 패널 시공(영하 8도에도 현장 중단 없음)",
-     "url": "https://www.instagram.com/reel/DfjcRuBPxPC/",
+     "title": "폐자원 업사이클링 ESG 커스텀 테라조(안경테·와인병 등)",
+     "url": "https://www.instagram.com/reel/DeJeHadPHRq/",
      "platform": "instagram_reel",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-10"
+     "published_at": "2026-10-06"
     }
    ]
   },
@@ -1383,16 +1424,16 @@
    ]
   },
   {
-   "issue": "AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)",
+   "issue": "실명/타사 상표 노출(가드레일4항); 미확인 수치 사용(D-49)",
    "count": 1,
    "share": 0.1,
    "examples": [
     {
-     "title": "폐자원 업사이클링 ESG 커스텀 테라조(안경테·와인병 등)",
-     "url": "https://www.instagram.com/reel/DeJeHadPHRq/",
-     "platform": "instagram_reel",
+     "title": "6,000평 쿠팬바닥 퀴즈형(공기 맞추면 선물)",
+     "url": "https://www.threads.com/@all_in_one_enc/post/DfT9EZvCcjR",
+     "platform": "threads",
      "account": "올인원 이엔씨",
-     "published_at": "2026-10-06"
+     "published_at": "2026-11-04"
     }
    ]
   },
@@ -1413,11 +1454,50 @@
  ],
  "worst": [
   {
+   "platform": "threads",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-11-04",
+   "title": "6,000평 쿠팬바닥 퀴즈형(공기 맞추면 선물)",
+   "url": "https://www.threads.com/@all_in_one_enc/post/DfT9EZvCcjR",
+   "seo_score": 5,
+   "aeo_score": 5,
+   "geo_score": 15,
+   "overall_score": 8,
+   "grade": "🔴",
+   "source": "시트 평가(보존)"
+  },
+  {
    "platform": "youtube_short",
    "account_name": "올인원 이엔씨",
    "published_at": "2026-11-03",
    "title": "에르메스 매장 바닥의 비밀",
    "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+   "seo_score": 10,
+   "aeo_score": 5,
+   "geo_score": 25,
+   "overall_score": 14,
+   "grade": "🔴",
+   "source": "시트 평가(보존)"
+  },
+  {
+   "platform": "threads",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-11-06",
+   "title": "올리브영 계단 시공",
+   "url": "https://www.threads.com/@all_in_one_enc/post/DfYfBtRk_ZR",
+   "seo_score": 10,
+   "aeo_score": 5,
+   "geo_score": 25,
+   "overall_score": 14,
+   "grade": "🔴",
+   "source": "시트 평가(보존)"
+  },
+  {
+   "platform": "threads",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-11-09",
+   "title": "쿠팬물류창고 바닥 퀴즈형",
+   "url": "https://www.threads.com/@all_in_one_enc/post/DfgNWmME6xf",
    "seo_score": 10,
    "aeo_score": 5,
    "geo_score": 25,
@@ -1524,53 +1604,6 @@
    "aeo_score": 17,
    "geo_score": 35,
    "overall_score": 24,
-   "grade": "🔴",
-   "source": "자동 평가(규칙 기반 v1)"
-  },
-  {
-   "seo_score": 44,
-   "aeo_score": 24,
-   "geo_score": 10,
-   "overall_score": 26,
-   "grade": "🔴",
-   "issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
-    "브랜드명 없음",
-    "질문형 제목 없음"
-   ],
-   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "source": "자동 평가(규칙 기반 v1)",
-   "url": "https://blog.naver.com/kyk123146/222875506537",
-   "platform": "blog",
-   "account_name": "올인원 이엔씨",
-   "title": "콘크리트폴리싱 예시와 결과들",
-   "category": "콘크리트 폴리싱",
-   "published_at": "2022-09-15"
-  },
-  {
-   "platform": "youtube_short",
-   "account_name": "올인원 이엔씨",
-   "published_at": "2026-03-30",
-   "title": "학교 바닥 본드 제거 작업",
-   "url": "https://www.youtube.com/shorts/WNZcYuhtbVI",
-   "seo_score": 33,
-   "aeo_score": 28,
-   "geo_score": 18,
-   "overall_score": 26,
-   "grade": "🔴",
-   "source": "자동 평가(규칙 기반 v1)"
-  },
-  {
-   "platform": "instagram_reel",
-   "account_name": "올인원 이엔씨",
-   "published_at": "2026-04-15",
-   "title": "테라조 설계 요소(골재·반사율·로고)",
-   "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
-   "seo_score": 32,
-   "aeo_score": 28,
-   "geo_score": 18,
-   "overall_score": 26,
    "grade": "🔴",
    "source": "자동 평가(규칙 기반 v1)"
   }

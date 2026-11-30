@@ -38,12 +38,13 @@ PLATFORM_LABEL = {
     'blog': '네이버 블로그', 'clip': '네이버 클립',
     'instagram_reel': '인스타 릴스', 'instagram_post': '인스타 캐러셀',
     'youtube_long': '유튜브 영상', 'youtube_short': '유튜브 쇼츠',
+    'threads': '쓰레드',
     'tistory': '티스토리',
 }
 VIDEO_PLATFORMS = {'instagram_reel', 'instagram_post', 'youtube_long', 'youtube_short', 'clip'}
-SOCIAL_PLATFORMS = {'instagram_reel', 'instagram_post', 'youtube_long', 'youtube_short'}
+SOCIAL_PLATFORMS = {'instagram_reel', 'instagram_post', 'youtube_long', 'youtube_short', 'threads'}
 TEXT_NAME = {'blog': '본문', 'clip': '캡션', 'instagram_reel': '캡션', 'instagram_post': '캡션',
-             'youtube_long': '영상 설명', 'youtube_short': '영상 설명', 'tistory': '본문'}
+             'youtube_long': '영상 설명', 'youtube_short': '영상 설명', 'threads': '본문', 'tistory': '본문'}
 
 # ── 지역명 ──────────────────────────────────────────────
 REGIONS = [
