@@ -30,7 +30,10 @@ naver-content-tracker/
 │   ├── sns_contents.json # SNS(인스타·쓰레드·유튜브·티스토리) 통합 데이터 (schema 3.1)
 │   ├── sns_contents.csv  # SNS CSV (UTF-8 BOM, 12컬럼 + 평가 7컬럼)
 │   ├── traffic.json    # 홈페이지(아임웹) 유입분석 — 브랜드별 월 방문·페이지뷰·채널그룹·Top10·입력폼 문의
-│   └── intelligence.json # 전략 페이지 데이터 (액션·키워드·경쟁사·트렌드·사이트 진단)
+│   ├── intelligence.json # 전략 페이지 데이터 (액션·키워드·경쟁사·트렌드·사이트 진단)
+│   ├── action_items.json # ① 지금 당장 실행 — 매체별 수정 대상(우선순위·이슈·수정안·체크리스트)
+│   ├── review_status.json # 피클 검토 확정 상태 (verified / needs_fix) — 비어 있으면 전부 미검토
+│   └── review_status.example.json # review_status.json 작성 예시(2건)
 └── README.md
 ```
 
@@ -51,6 +54,8 @@ GitHub Pages 기준:
 | SNS CSV | `https://allinoneenc-oss.github.io/naver-content-tracket/data/sns_contents.csv` |
 | 유입분석 JSON | `https://allinoneenc-oss.github.io/naver-content-tracket/data/traffic.json` |
 | 네이버 AEO/GEO/SEO | `https://allinoneenc-oss.github.io/naver-content-tracket/data/aeo_geo_seo_naver.json` |
+| 매체별 수정 목록 JSON | `https://allinoneenc-oss.github.io/naver-content-tracket/data/action_items.json` |
+| 검토 확정 상태 JSON | `https://allinoneenc-oss.github.io/naver-content-tracket/data/review_status.json` |
 
 ## 홈페이지 유입분석 (`data/traffic.json`)
 
@@ -78,8 +83,55 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 - 데이터는 전부 `data/intelligence.json`에서 옵니다: `actions`(실행 항목 20개), `keywords`(10개, `match` 배열로 contents.json과 대조), `competitors.items`(13곳), `trends`(10건), `site_audit`, `channel_plan`, `glossary`.
 - 키워드별 '전체 콘텐츠' 건수와 KPI는 `data/contents.json`을 실시간으로 읽어 계산합니다(키워드 추가 시 `match` 동의어만 채우면 됨). 이제 2021년 글까지 대조합니다.
 - '왜 이 10개인가'의 '이미 이기는 축 / 비어 있는 축'도 데이터에서 자동 계산합니다.
-- 액션 체크 상태는 브라우저 `localStorage` 키 `strategy-actions-v1`에 저장됩니다(사람별·기기별).
 - 내용을 고칠 때는 `intelligence.json`만 수정하면 페이지 코드는 건드릴 필요가 없습니다. `meta.updated_at`도 함께 갱신하세요.
+
+### ① 지금 당장 실행 — 매체별 수정 목록 (2026-11-30 개편)
+
+탭을 매체별로 나누고, 콘텐츠 한 건마다 ‘무엇이 부족한지 → 무엇을 넣을지’를 펼쳐 보는 화면입니다.
+
+- 구성: `전체` + `네이버 블로그`·`네이버 클립`·`인스타 릴스`·`인스타 캐러셀`·`쓰레드`·`유튜브 영상`·`유튜브 쇼츠`·`티스토리`·`홈페이지(사이트 진단)` 9개 매체.
+- 목록 순서 = 최근 글(2026-10~11 우대) + 점수 낮은 글 + 조회수 높은 글. 매체당 상위 60건을 담고, 화면은 12건씩 보여주며 `더 보기`로 펼칩니다.
+- 생성: `python3 .collect_sns/build_action_items.py` → `data/action_items.json`(약 470KB). 입력은 `contents.json` + `aeo_geo_seo_naver.json` + `sns_contents.json` + `intelligence.json`이라 평가·수집이 갱신되면 같이 다시 만들면 됩니다.
+- `intelligence.json`의 전략 액션 29개(E01~E09 · A01~A07 · B01~B07 · C01~C06)는 화면 위 `🧭 전략 요약` 접이식과 매체별 상단 `이 매체에서 먼저 할 일` 칩으로 남겨 두었습니다.
+
+### 수정 → 검토 워크플로
+
+| 상태 | 화면 표기 | 어디에 저장되나 |
+|---|---|---|
+| 미착수 | ⬜ 수정 필요 | — |
+| 사용자가 체크 | 🟡 수정됨 · 검토 대기 | 브라우저 `localStorage` `strategy-review-v1`(사람·기기별) |
+| 피클 검토 통과 | ✅ 수정완료 · 검토완료 (체크 잠금, 초록 배지) | `data/review_status.json` → `status: "verified"` |
+| 피클이 보완 요구 | 🟠 보완 필요 | `data/review_status.json` → `status: "needs_fix"` |
+
+검토 대기 항목이 1건 이상이면 상단 **🔍 선택한 수정 건 피클에게 검토 요청하기 (N건)** 버튼이 켜지고, 누르면 아래 형식이 클립보드에 복사됩니다(복사 후 채팅에 붙여넣기).
+
+```
+[수정 검토 요청] 3건 · 2026-11-30
+네이버 블로그 | 글 제목 | https://blog.naver.com/...
+인스타 릴스 | 릴스 제목 | https://www.instagram.com/reel/...
+```
+
+**`data/review_status.json` 스키마** — 키는 `action_items.json`의 항목 `id`(콘텐츠는 URL, 사이트 진단은 `URL|사이트|항목`), 값은 아래 필드입니다.
+
+```jsonc
+{
+  "items": {
+    "https://blog.naver.com/kyk123146/224429169848": {
+      "status": "verified",          // "verified"(검토완료) | "needs_fix"(보완 필요)
+      "reviewed_at": "2026-12-01",  // 검토일 (YYYY-MM-DD)
+      "reviewer": "피클",
+      "score_before": 47,            // 선택 · 수정 전 종합 점수
+      "score_after": 78,             // 선택 · 수정 후 재평가 점수
+      "note": "제목·첫 문단에 평택 추가, 면적 1,200평 반영 확인. FAQ 3문항 추가됨."
+    }
+  },
+  "updated_at": "2026-11-30T15:10:00+09:00"
+}
+```
+
+- 검토 절차: 복사된 목록의 URL을 실제로 열어 수정 반영을 확인 → 점수를 다시 매기고 → `review_status.json`에 항목을 추가 → `main`·`gh-pages`에 커밋·푸시. 새로고침하면 해당 행이 ✅로 잠깁니다.
+- `needs_fix`는 체크가 풀리지 않습니다. 다시 고친 뒤 사용자가 체크하면 🟡 검토 대기로 돌아가 재검토를 요청할 수 있습니다.
+- 예시는 `data/review_status.example.json`(실제 항목 2건) 참고. `items`가 빈 `{ "items": {}, "updated_at": "..." }`가 초기 상태입니다.
 
 ## 데이터 스키마 (schema_version 3.1)
 
