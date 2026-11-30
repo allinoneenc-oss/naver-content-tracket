@@ -1,0 +1,1756 @@
+{
+ "meta": {
+  "updated_at": "2026-11-30T13:35:30+09:00",
+  "total_items": 1317,
+  "seed_items": 49,
+  "auto_items": 1268,
+  "platforms": {
+   "blog": "네이버 블로그",
+   "clip": "네이버 클립",
+   "instagram_reel": "인스타 릴스",
+   "instagram_post": "인스타 캐러셀",
+   "youtube_long": "유튜브 영상",
+   "youtube_short": "유튜브 쇼츠",
+   "tistory": "티스토리"
+  },
+  "method": "시트 평가 보존 + 규칙 기반 자동 평가",
+  "weights": {
+   "seo": 34,
+   "aeo": 33,
+   "geo": 33
+  },
+  "grade_cut": {
+   "green": 70,
+   "yellow": 45
+  }
+ },
+ "total": {
+  "scored": 1317,
+  "seo": 64.5,
+  "aeo": 55.8,
+  "geo": 43.7,
+  "overall": 54.8,
+  "grades": {
+   "🟢": 103,
+   "🟡": 969,
+   "🔴": 245
+  }
+ },
+ "by_account": {
+  "올인원 이엔씨": {
+   "scored": 966,
+   "seo": 65.9,
+   "aeo": 56.4,
+   "geo": 44.7,
+   "overall": 55.8,
+   "grades": {
+    "🟢": 90,
+    "🟡": 698,
+    "🔴": 178
+   }
+  },
+  "CFS KOREA": {
+   "scored": 351,
+   "seo": 60.5,
+   "aeo": 54.1,
+   "geo": 41.0,
+   "overall": 52.0,
+   "grades": {
+    "🟢": 13,
+    "🟡": 271,
+    "🔴": 67
+   }
+  }
+ },
+ "by_platform": {
+  "blog": {
+   "scored": 1036,
+   "seo": 68.3,
+   "aeo": 57.4,
+   "geo": 42.8,
+   "overall": 56.3,
+   "grades": {
+    "🟢": 93,
+    "🟡": 786,
+    "🔴": 157
+   }
+  },
+  "clip": {
+   "scored": 66,
+   "seo": 46.9,
+   "aeo": 47.3,
+   "geo": 44.9,
+   "overall": 46.5,
+   "grades": {
+    "🟢": 1,
+    "🟡": 31,
+    "🔴": 34
+   }
+  },
+  "instagram_reel": {
+   "scored": 75,
+   "seo": 50.1,
+   "aeo": 47.8,
+   "geo": 49.6,
+   "overall": 49.3,
+   "grades": {
+    "🟢": 0,
+    "🟡": 60,
+    "🔴": 15
+   }
+  },
+  "instagram_post": {
+   "scored": 12,
+   "seo": 50.7,
+   "aeo": 53.3,
+   "geo": 54.2,
+   "overall": 52.9,
+   "grades": {
+    "🟢": 2,
+    "🟡": 7,
+    "🔴": 3
+   }
+  },
+  "youtube_long": {
+   "scored": 27,
+   "seo": 56.4,
+   "aeo": 55.5,
+   "geo": 46.6,
+   "overall": 52.8,
+   "grades": {
+    "🟢": 2,
+    "🟡": 21,
+    "🔴": 4
+   }
+  },
+  "youtube_short": {
+   "scored": 87,
+   "seo": 50.2,
+   "aeo": 49.6,
+   "geo": 46.4,
+   "overall": 48.8,
+   "grades": {
+    "🟢": 2,
+    "🟡": 58,
+    "🔴": 27
+   }
+  },
+  "tistory": {
+   "scored": 14,
+   "seo": 56.0,
+   "aeo": 60.9,
+   "geo": 41.4,
+   "overall": 52.6,
+   "grades": {
+    "🟢": 3,
+    "🟡": 6,
+    "🔴": 5
+   }
+  }
+ },
+ "by_month": {
+  "2021-02": {
+   "scored": 16,
+   "seo": 78.6,
+   "aeo": 66.7,
+   "geo": 52.1,
+   "overall": 65.8,
+   "grades": {
+    "🟢": 5,
+    "🟡": 11,
+    "🔴": 0
+   }
+  },
+  "2021-03": {
+   "scored": 9,
+   "seo": 70.1,
+   "aeo": 58.6,
+   "geo": 44.0,
+   "overall": 57.7,
+   "grades": {
+    "🟢": 1,
+    "🟡": 7,
+    "🔴": 1
+   }
+  },
+  "2021-04": {
+   "scored": 4,
+   "seo": 76.8,
+   "aeo": 65.2,
+   "geo": 56.8,
+   "overall": 66.2,
+   "grades": {
+    "🟢": 1,
+    "🟡": 3,
+    "🔴": 0
+   }
+  },
+  "2021-05": {
+   "scored": 10,
+   "seo": 72.6,
+   "aeo": 52.3,
+   "geo": 55.5,
+   "overall": 60.2,
+   "grades": {
+    "🟢": 1,
+    "🟡": 7,
+    "🔴": 2
+   }
+  },
+  "2021-06": {
+   "scored": 10,
+   "seo": 80.6,
+   "aeo": 49.2,
+   "geo": 54.0,
+   "overall": 61.7,
+   "grades": {
+    "🟢": 3,
+    "🟡": 6,
+    "🔴": 1
+   }
+  },
+  "2021-07": {
+   "scored": 6,
+   "seo": 74.0,
+   "aeo": 55.2,
+   "geo": 54.5,
+   "overall": 61.5,
+   "grades": {
+    "🟢": 1,
+    "🟡": 5,
+    "🔴": 0
+   }
+  },
+  "2021-08": {
+   "scored": 12,
+   "seo": 69.6,
+   "aeo": 49.2,
+   "geo": 44.8,
+   "overall": 54.6,
+   "grades": {
+    "🟢": 0,
+    "🟡": 9,
+    "🔴": 3
+   }
+  },
+  "2021-09": {
+   "scored": 17,
+   "seo": 74.9,
+   "aeo": 57.1,
+   "geo": 54.8,
+   "overall": 62.4,
+   "grades": {
+    "🟢": 3,
+    "🟡": 14,
+    "🔴": 0
+   }
+  },
+  "2021-10": {
+   "scored": 19,
+   "seo": 79.2,
+   "aeo": 54.9,
+   "geo": 54.1,
+   "overall": 62.9,
+   "grades": {
+    "🟢": 2,
+    "🟡": 17,
+    "🔴": 0
+   }
+  },
+  "2021-11": {
+   "scored": 22,
+   "seo": 78.1,
+   "aeo": 52.9,
+   "geo": 53.5,
+   "overall": 61.7,
+   "grades": {
+    "🟢": 1,
+    "🟡": 21,
+    "🔴": 0
+   }
+  },
+  "2022-01": {
+   "scored": 1,
+   "seo": 90.0,
+   "aeo": 41.0,
+   "geo": 64.0,
+   "overall": 65.0,
+   "grades": {
+    "🟢": 0,
+    "🟡": 1,
+    "🔴": 0
+   }
+  },
+  "2022-02": {
+   "scored": 1,
+   "seo": 69.0,
+   "aeo": 41.0,
+   "geo": 43.0,
+   "overall": 51.0,
+   "grades": {
+    "🟢": 0,
+    "🟡": 1,
+    "🔴": 0
+   }
+  },
+  "2022-03": {
+   "scored": 1,
+   "seo": 55.0,
+   "aeo": 34.0,
+   "geo": 23.0,
+   "overall": 38.0,
+   "grades": {
+    "🟢": 0,
+    "🟡": 0,
+    "🔴": 1
+   }
+  },
+  "2022-05": {
+   "scored": 1,
+   "seo": 59.0,
+   "aeo": 34.0,
+   "geo": 37.0,
+   "overall": 43.0,
+   "grades": {
+    "🟢": 0,
+    "🟡": 0,
+    "🔴": 1
+   }
+  },
+  "2022-06": {
+   "scored": 1,
+   "seo": 44.0,
+   "aeo": 34.0,
+   "geo": 10.0,
+   "overall": 29.0,
+   "grades": {
+    "🟢": 0,
+    "🟡": 0,
+    "🔴": 1
+   }
+  },
+  "2022-07": {
+   "scored": 12,
+   "seo": 55.7,
+   "aeo": 43.9,
+   "geo": 34.6,
+   "overall": 44.8,
+   "grades": {
+    "🟢": 0,
+    "🟡": 6,
+    "🔴": 6
+   }
+  },
+  "2022-08": {
+   "scored": 22,
+   "seo": 66.1,
+   "aeo": 52.7,
+   "geo": 44.7,
+   "overall": 54.6,
+   "grades": {
+    "🟢": 1,
+    "🟡": 18,
+    "🔴": 3
+   }
+  },
+  "2022-09": {
+   "scored": 26,
+   "seo": 61.0,
+   "aeo": 52.3,
+   "geo": 35.3,
+   "overall": 49.6,
+   "grades": {
+    "🟢": 3,
+    "🟡": 15,
+    "🔴": 8
+   }
+  },
+  "2022-10": {
+   "scored": 35,
+   "seo": 65.9,
+   "aeo": 61.5,
+   "geo": 38.3,
+   "overall": 55.2,
+   "grades": {
+    "🟢": 3,
+    "🟡": 26,
+    "🔴": 6
+   }
+  },
+  "2022-11": {
+   "scored": 23,
+   "seo": 66.5,
+   "aeo": 60.7,
+   "geo": 36.3,
+   "overall": 54.6,
+   "grades": {
+    "🟢": 2,
+    "🟡": 17,
+    "🔴": 4
+   }
+  },
+  "2023-01": {
+   "scored": 3,
+   "seo": 78.0,
+   "aeo": 73.0,
+   "geo": 50.3,
+   "overall": 67.3,
+   "grades": {
+    "🟢": 1,
+    "🟡": 2,
+    "🔴": 0
+   }
+  },
+  "2023-02": {
+   "scored": 13,
+   "seo": 70.7,
+   "aeo": 63.7,
+   "geo": 44.8,
+   "overall": 59.8,
+   "grades": {
+    "🟢": 1,
+    "🟡": 12,
+    "🔴": 0
+   }
+  },
+  "2023-03": {
+   "scored": 15,
+   "seo": 73.3,
+   "aeo": 57.2,
+   "geo": 52.8,
+   "overall": 61.0,
+   "grades": {
+    "🟢": 3,
+    "🟡": 9,
+    "🔴": 3
+   }
+  },
+  "2023-04": {
+   "scored": 15,
+   "seo": 72.1,
+   "aeo": 54.8,
+   "geo": 49.3,
+   "overall": 58.8,
+   "grades": {
+    "🟢": 2,
+    "🟡": 12,
+    "🔴": 1
+   }
+  },
+  "2023-05": {
+   "scored": 20,
+   "seo": 72.7,
+   "aeo": 57.5,
+   "geo": 43.0,
+   "overall": 57.9,
+   "grades": {
+    "🟢": 2,
+    "🟡": 15,
+    "🔴": 3
+   }
+  },
+  "2023-06": {
+   "scored": 21,
+   "seo": 70.9,
+   "aeo": 58.2,
+   "geo": 45.5,
+   "overall": 58.2,
+   "grades": {
+    "🟢": 2,
+    "🟡": 17,
+    "🔴": 2
+   }
+  },
+  "2023-07": {
+   "scored": 16,
+   "seo": 73.4,
+   "aeo": 61.1,
+   "geo": 48.0,
+   "overall": 60.9,
+   "grades": {
+    "🟢": 1,
+    "🟡": 15,
+    "🔴": 0
+   }
+  },
+  "2023-08": {
+   "scored": 15,
+   "seo": 75.6,
+   "aeo": 56.5,
+   "geo": 50.8,
+   "overall": 61.1,
+   "grades": {
+    "🟢": 2,
+    "🟡": 12,
+    "🔴": 1
+   }
+  },
+  "2023-09": {
+   "scored": 17,
+   "seo": 73.8,
+   "aeo": 68.5,
+   "geo": 53.2,
+   "overall": 65.1,
+   "grades": {
+    "🟢": 7,
+    "🟡": 8,
+    "🔴": 2
+   }
+  },
+  "2023-10": {
+   "scored": 20,
+   "seo": 73.2,
+   "aeo": 74.8,
+   "geo": 54.8,
+   "overall": 67.6,
+   "grades": {
+    "🟢": 10,
+    "🟡": 10,
+    "🔴": 0
+   }
+  },
+  "2023-11": {
+   "scored": 44,
+   "seo": 67.9,
+   "aeo": 65.5,
+   "geo": 50.9,
+   "overall": 61.5,
+   "grades": {
+    "🟢": 7,
+    "🟡": 33,
+    "🔴": 4
+   }
+  },
+  "2023-12": {
+   "scored": 32,
+   "seo": 63.4,
+   "aeo": 59.7,
+   "geo": 48.1,
+   "overall": 57.1,
+   "grades": {
+    "🟢": 2,
+    "🟡": 28,
+    "🔴": 2
+   }
+  },
+  "2024-01": {
+   "scored": 31,
+   "seo": 67.6,
+   "aeo": 53.3,
+   "geo": 48.1,
+   "overall": 56.4,
+   "grades": {
+    "🟢": 2,
+    "🟡": 25,
+    "🔴": 4
+   }
+  },
+  "2024-02": {
+   "scored": 19,
+   "seo": 74.0,
+   "aeo": 59.9,
+   "geo": 54.3,
+   "overall": 62.8,
+   "grades": {
+    "🟢": 3,
+    "🟡": 16,
+    "🔴": 0
+   }
+  },
+  "2024-03": {
+   "scored": 20,
+   "seo": 73.2,
+   "aeo": 60.1,
+   "geo": 47.5,
+   "overall": 60.4,
+   "grades": {
+    "🟢": 0,
+    "🟡": 19,
+    "🔴": 1
+   }
+  },
+  "2024-04": {
+   "scored": 40,
+   "seo": 66.0,
+   "aeo": 49.1,
+   "geo": 35.8,
+   "overall": 50.5,
+   "grades": {
+    "🟢": 1,
+    "🟡": 26,
+    "🔴": 13
+   }
+  },
+  "2024-05": {
+   "scored": 30,
+   "seo": 66.5,
+   "aeo": 50.9,
+   "geo": 37.7,
+   "overall": 52.0,
+   "grades": {
+    "🟢": 2,
+    "🟡": 20,
+    "🔴": 8
+   }
+  },
+  "2024-06": {
+   "scored": 27,
+   "seo": 66.7,
+   "aeo": 54.1,
+   "geo": 38.2,
+   "overall": 53.1,
+   "grades": {
+    "🟢": 0,
+    "🟡": 23,
+    "🔴": 4
+   }
+  },
+  "2024-07": {
+   "scored": 28,
+   "seo": 68.9,
+   "aeo": 56.0,
+   "geo": 39.5,
+   "overall": 55.0,
+   "grades": {
+    "🟢": 1,
+    "🟡": 24,
+    "🔴": 3
+   }
+  },
+  "2024-08": {
+   "scored": 30,
+   "seo": 70.6,
+   "aeo": 54.3,
+   "geo": 43.5,
+   "overall": 56.2,
+   "grades": {
+    "🟢": 0,
+    "🟡": 28,
+    "🔴": 2
+   }
+  },
+  "2024-09": {
+   "scored": 27,
+   "seo": 68.1,
+   "aeo": 54.7,
+   "geo": 39.9,
+   "overall": 54.2,
+   "grades": {
+    "🟢": 0,
+    "🟡": 24,
+    "🔴": 3
+   }
+  },
+  "2024-10": {
+   "scored": 28,
+   "seo": 69.0,
+   "aeo": 53.0,
+   "geo": 43.3,
+   "overall": 55.1,
+   "grades": {
+    "🟢": 2,
+    "🟡": 25,
+    "🔴": 1
+   }
+  },
+  "2024-11": {
+   "scored": 33,
+   "seo": 66.1,
+   "aeo": 51.3,
+   "geo": 38.8,
+   "overall": 52.2,
+   "grades": {
+    "🟢": 0,
+    "🟡": 26,
+    "🔴": 7
+   }
+  },
+  "2024-12": {
+   "scored": 29,
+   "seo": 63.8,
+   "aeo": 66.0,
+   "geo": 35.2,
+   "overall": 55.0,
+   "grades": {
+    "🟢": 3,
+    "🟡": 22,
+    "🔴": 4
+   }
+  },
+  "2025-01": {
+   "scored": 25,
+   "seo": 62.8,
+   "aeo": 55.7,
+   "geo": 32.1,
+   "overall": 50.2,
+   "grades": {
+    "🟢": 1,
+    "🟡": 16,
+    "🔴": 8
+   }
+  },
+  "2025-02": {
+   "scored": 19,
+   "seo": 66.3,
+   "aeo": 57.4,
+   "geo": 33.7,
+   "overall": 52.6,
+   "grades": {
+    "🟢": 1,
+    "🟡": 14,
+    "🔴": 4
+   }
+  },
+  "2025-03": {
+   "scored": 15,
+   "seo": 70.7,
+   "aeo": 57.3,
+   "geo": 39.6,
+   "overall": 56.2,
+   "grades": {
+    "🟢": 0,
+    "🟡": 12,
+    "🔴": 3
+   }
+  },
+  "2025-04": {
+   "scored": 15,
+   "seo": 66.2,
+   "aeo": 59.9,
+   "geo": 35.9,
+   "overall": 54.2,
+   "grades": {
+    "🟢": 0,
+    "🟡": 12,
+    "🔴": 3
+   }
+  },
+  "2025-05": {
+   "scored": 12,
+   "seo": 67.3,
+   "aeo": 57.8,
+   "geo": 36.4,
+   "overall": 54.0,
+   "grades": {
+    "🟢": 0,
+    "🟡": 9,
+    "🔴": 3
+   }
+  },
+  "2025-06": {
+   "scored": 6,
+   "seo": 73.3,
+   "aeo": 55.5,
+   "geo": 34.3,
+   "overall": 54.5,
+   "grades": {
+    "🟢": 0,
+    "🟡": 5,
+    "🔴": 1
+   }
+  },
+  "2025-07": {
+   "scored": 10,
+   "seo": 71.8,
+   "aeo": 64.2,
+   "geo": 36.1,
+   "overall": 57.6,
+   "grades": {
+    "🟢": 0,
+    "🟡": 10,
+    "🔴": 0
+   }
+  },
+  "2025-08": {
+   "scored": 10,
+   "seo": 71.8,
+   "aeo": 55.1,
+   "geo": 34.2,
+   "overall": 53.9,
+   "grades": {
+    "🟢": 0,
+    "🟡": 8,
+    "🔴": 2
+   }
+  },
+  "2025-09": {
+   "scored": 11,
+   "seo": 56.5,
+   "aeo": 58.0,
+   "geo": 24.8,
+   "overall": 46.5,
+   "grades": {
+    "🟢": 0,
+    "🟡": 8,
+    "🔴": 3
+   }
+  },
+  "2025-10": {
+   "scored": 18,
+   "seo": 55.1,
+   "aeo": 54.2,
+   "geo": 25.5,
+   "overall": 45.1,
+   "grades": {
+    "🟢": 1,
+    "🟡": 8,
+    "🔴": 9
+   }
+  },
+  "2025-11": {
+   "scored": 15,
+   "seo": 55.4,
+   "aeo": 49.5,
+   "geo": 25.5,
+   "overall": 43.5,
+   "grades": {
+    "🟢": 0,
+    "🟡": 5,
+    "🔴": 10
+   }
+  },
+  "2025-12": {
+   "scored": 31,
+   "seo": 51.1,
+   "aeo": 48.0,
+   "geo": 43.4,
+   "overall": 47.5,
+   "grades": {
+    "🟢": 0,
+    "🟡": 24,
+    "🔴": 7
+   }
+  },
+  "2026-01": {
+   "scored": 33,
+   "seo": 54.6,
+   "aeo": 56.5,
+   "geo": 44.5,
+   "overall": 51.9,
+   "grades": {
+    "🟢": 2,
+    "🟡": 26,
+    "🔴": 5
+   }
+  },
+  "2026-02": {
+   "scored": 28,
+   "seo": 60.2,
+   "aeo": 61.1,
+   "geo": 44.8,
+   "overall": 55.4,
+   "grades": {
+    "🟢": 3,
+    "🟡": 21,
+    "🔴": 4
+   }
+  },
+  "2026-03": {
+   "scored": 29,
+   "seo": 61.0,
+   "aeo": 56.8,
+   "geo": 45.5,
+   "overall": 54.4,
+   "grades": {
+    "🟢": 2,
+    "🟡": 24,
+    "🔴": 3
+   }
+  },
+  "2026-04": {
+   "scored": 28,
+   "seo": 55.2,
+   "aeo": 55.7,
+   "geo": 36.2,
+   "overall": 49.1,
+   "grades": {
+    "🟢": 1,
+    "🟡": 17,
+    "🔴": 10
+   }
+  },
+  "2026-05": {
+   "scored": 27,
+   "seo": 57.1,
+   "aeo": 53.1,
+   "geo": 44.5,
+   "overall": 51.6,
+   "grades": {
+    "🟢": 1,
+    "🟡": 20,
+    "🔴": 6
+   }
+  },
+  "2026-06": {
+   "scored": 37,
+   "seo": 55.8,
+   "aeo": 54.7,
+   "geo": 48.7,
+   "overall": 53.1,
+   "grades": {
+    "🟢": 3,
+    "🟡": 26,
+    "🔴": 8
+   }
+  },
+  "2026-07": {
+   "scored": 10,
+   "seo": 57.3,
+   "aeo": 69.1,
+   "geo": 53.2,
+   "overall": 59.8,
+   "grades": {
+    "🟢": 0,
+    "🟡": 9,
+    "🔴": 1
+   }
+  },
+  "2026-08": {
+   "scored": 14,
+   "seo": 47.8,
+   "aeo": 50.5,
+   "geo": 50.0,
+   "overall": 49.4,
+   "grades": {
+    "🟢": 0,
+    "🟡": 10,
+    "🔴": 4
+   }
+  },
+  "2026-09": {
+   "scored": 32,
+   "seo": 49.8,
+   "aeo": 53.0,
+   "geo": 47.8,
+   "overall": 50.3,
+   "grades": {
+    "🟢": 1,
+    "🟡": 19,
+    "🔴": 12
+   }
+  },
+  "2026-10": {
+   "scored": 25,
+   "seo": 45.9,
+   "aeo": 42.4,
+   "geo": 53.4,
+   "overall": 47.6,
+   "grades": {
+    "🟢": 3,
+    "🟡": 10,
+    "🔴": 12
+   }
+  },
+  "2026-11": {
+   "scored": 46,
+   "seo": 43.8,
+   "aeo": 43.0,
+   "geo": 51.2,
+   "overall": 46.3,
+   "grades": {
+    "🟢": 3,
+    "🟡": 21,
+    "🔴": 22
+   }
+  }
+ },
+ "issues": [
+  {
+   "issue": "Q&A 구조 없음",
+   "count": 852,
+   "share": 64.7,
+   "examples": [
+    {
+     "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
+     "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-17"
+    },
+    {
+     "title": "재시공 없는 바닥, 약품 선택에서 시작됩니다",
+     "url": "https://allinoneenc.tistory.com/13",
+     "platform": "tistory",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-12"
+    },
+    {
+     "title": "장비 반납 못하신다네요.. 렌탈 고객 80%가 결국 구매하는 이유 | CFSKOREA 리모컨·탑승형 연마기",
+     "url": "https://www.youtube.com/shorts/sd_hpvUIylI",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "issue": "시공 수치·스펙 없음",
+   "count": 718,
+   "share": 54.5,
+   "examples": [
+    {
+     "title": "재시공 없는 바닥, 약품 선택에서 시작됩니다",
+     "url": "https://allinoneenc.tistory.com/13",
+     "platform": "tistory",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-12"
+    },
+    {
+     "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
+     "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-06"
+    },
+    {
+     "title": "🧱 바닥 하나 바꿨을 뿐인데, 공간 전체가 달라졌습니다 ✨",
+     "url": "https://www.instagram.com/p/DfEfFeGD1q-/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "issue": "오래된 콘텐츠",
+   "count": 701,
+   "share": 53.2,
+   "examples": [
+    {
+     "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
+     "url": "https://www.instagram.com/reel/DCleTwpp5dS/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2024-11-19"
+    },
+    {
+     "title": "울산 공장 콘크리트 폴리싱!",
+     "url": "https://www.youtube.com/watch?v=5Bl7bNBexso",
+     "platform": "youtube_long",
+     "account": "올인원 이엔씨",
+     "published_at": "2024-11-04"
+    },
+    {
+     "title": "제주 주차장 콘크리트 폴리싱",
+     "url": "https://www.youtube.com/watch?v=cHarUSyAVkY",
+     "platform": "youtube_long",
+     "account": "올인원 이엔씨",
+     "published_at": "2024-10-25"
+    }
+   ]
+  },
+  {
+   "issue": "지역명 없음",
+   "count": 641,
+   "share": 48.7,
+   "examples": [
+    {
+     "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
+     "url": "https://www.instagram.com/p/DgMTUN2jySl/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-25"
+    },
+    {
+     "title": "연마기 선택 시 확인할 질문 3가지",
+     "url": "https://www.instagram.com/p/DgKDMnsGr5H/",
+     "platform": "instagram_post",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-24"
+    },
+    {
+     "title": "연마·철거 사장님 드림카, 자동화연마 탑승형 연마기 CFS-1000",
+     "url": "https://www.youtube.com/shorts/2NrU1e078pU",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "issue": "질문형 제목 없음",
+   "count": 526,
+   "share": 39.9,
+   "examples": [
+    {
+     "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
+     "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-17"
+    },
+    {
+     "title": "연마기 렌탈 안내",
+     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-16"
+    },
+    {
+     "title": "500평 현장 장비별 소요일 비교",
+     "url": "https://www.instagram.com/reel/DfjXk94xjYH/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "issue": "브랜드명 없음",
+   "count": 176,
+   "share": 13.4,
+   "examples": [
+    {
+     "title": "연마·철거 사장님 드림카, 자동화연마 탑승형 연마기 CFS-1000",
+     "url": "https://www.youtube.com/shorts/2NrU1e078pU",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-23"
+    },
+    {
+     "title": "CFS-1000 탑승형 연마기 소개",
+     "url": "https://www.instagram.com/reel/Df9ON-tRRGW/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-20"
+    },
+    {
+     "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
+     "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "issue": "원문·시공사례 링크 없음",
+   "count": 123,
+   "share": 9.3,
+   "examples": [
+    {
+     "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
+     "url": "https://www.instagram.com/p/DgMTUN2jySl/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-25"
+    },
+    {
+     "title": "CFS-1000 탑승형 연마기 소개",
+     "url": "https://www.instagram.com/reel/Df9ON-tRRGW/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-20"
+    },
+    {
+     "title": "연마기 렌탈 안내",
+     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "issue": "서비스 키워드 없음",
+   "count": 22,
+   "share": 1.7,
+   "examples": [
+    {
+     "title": "속시원~~~한 외벽청소",
+     "url": "https://www.youtube.com/shorts/VXLBJ2OYPtg",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2022-08-02"
+    },
+    {
+     "title": "2026 휴가 안내 (배송 및 제품 출고)",
+     "url": "https://blog.naver.com/kyk123159/224371231245",
+     "platform": "blog",
+     "account": "CFS KOREA",
+     "published_at": "2026-08-07"
+    },
+    {
+     "title": "2026 휴가로 인한 상담 순차 진행 안내",
+     "url": "https://blog.naver.com/kyk123146/224371217368",
+     "platform": "blog",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-08-07"
+    }
+   ]
+  },
+  {
+   "issue": "문의 CTA 없음",
+   "count": 19,
+   "share": 1.4,
+   "examples": [
+    {
+     "title": "에폭시 철거 인건비 절감 소구",
+     "url": "https://www.instagram.com/reel/Dff-LnCSnBS/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-08"
+    },
+    {
+     "title": "브랜드의 소재를, 공간의 시그니처로, 올인원이엔씨 테라조",
+     "url": "https://www.youtube.com/shorts/lKIoeK_JdzQ",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-09-28"
+    },
+    {
+     "title": "재활용 테라조(올플로 브랜드 소재 재구성)",
+     "url": "https://www.instagram.com/reel/DdaxzeXvHNU/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-09-17"
+    }
+   ]
+  },
+  {
+   "issue": "해시태그·키워드 부족",
+   "count": 8,
+   "share": 0.6,
+   "examples": [
+    {
+     "title": "속시원~~~한 외벽청소",
+     "url": "https://www.youtube.com/shorts/VXLBJ2OYPtg",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2022-08-02"
+    },
+    {
+     "title": "양산 콘크리트 외벽 청소 스케치 영상",
+     "url": "https://www.youtube.com/watch?v=5P4_X2S04r0",
+     "platform": "youtube_long",
+     "account": "올인원 이엔씨",
+     "published_at": "2021-09-07"
+    },
+    {
+     "title": "브랜드의 소재를, 공간의 시그니처로",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=DC6D3103EC33CE7868CAD8149F18927EFCF3&seedMediaType=SHORT_FORM",
+     "platform": "clip",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "issue": "본문 텍스트 부족",
+   "count": 5,
+   "share": 0.4,
+   "examples": [
+    {
+     "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
+     "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-06"
+    },
+    {
+     "title": "테라조 설계 요소(골재·반사율·로고)",
+     "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-04-15"
+    },
+    {
+     "title": "카페 콘크리트 폴리싱 마감 #카페콘크리트폴리싱 #카페콘크리트바닥 #카페바닥인테리어 #노출콘크리트인테리어 #콘크리트폴리싱 #콘크리트바닥광택 #올인원이엔씨 #shorts",
+     "url": "https://www.youtube.com/shorts/ZKgc4p_ajdQ",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2025-04-23"
+    }
+   ]
+  },
+  {
+   "issue": "첫 문단 결론 없음",
+   "count": 5,
+   "share": 0.4,
+   "examples": [
+    {
+     "title": "워터젯 차선제거 작업은 어느 상황에서 필요할까요?",
+     "url": "https://blog.naver.com/kyk123146/223315990927",
+     "platform": "blog",
+     "account": "올인원 이엔씨",
+     "published_at": "2024-01-08"
+    },
+    {
+     "title": "통영 선박도장제거 작업이 필요한 상황과 해결 방법은 무엇일까요?",
+     "url": "https://blog.naver.com/kyk123146/223292511136",
+     "platform": "blog",
+     "account": "올인원 이엔씨",
+     "published_at": "2023-12-14"
+    },
+    {
+     "title": "장안 철근녹제거를 위한 고압세척 작업시 주의사항은 무엇일까요?",
+     "url": "https://blog.naver.com/kyk123146/223289222431",
+     "platform": "blog",
+     "account": "올인원 이엔씨",
+     "published_at": "2023-12-11"
+    }
+   ]
+  },
+  {
+   "issue": "제목에 '올인원이엔씨'(A-4-1/D-54)",
+   "count": 3,
+   "share": 0.2,
+   "examples": [
+    {
+     "title": "올인원이엔씨 건식 패널(건식 시공)과 현장 타설 비교",
+     "url": "https://allinoneenc.tistory.com/11",
+     "platform": "tistory",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-09"
+    },
+    {
+     "title": "콘크리트 솔루션 전문 '올인원이엔씨' 건식 패널 시공까지 가능합니다! [11월 셋째 주 소식지]",
+     "url": "https://blog.naver.com/kyk123146/224482073593",
+     "platform": "blog",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-18"
+    },
+    {
+     "title": "올인원이엔씨 건식 패널(건식 시공)과 현장 타설 비교",
+     "url": "https://blog.naver.com/kyk123146/224467428707",
+     "platform": "blog",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "issue": "실명/타사 상표 노출(가드레일4항)",
+   "count": 3,
+   "share": 0.2,
+   "examples": [
+    {
+     "title": "에르메스 매장 바닥의 비밀",
+     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-03"
+    },
+    {
+     "title": "6,000평 쿠팡 물류창고 콘크리트 폴리싱 시공",
+     "url": "https://www.instagram.com/p/DfT8gj9D8IS/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-03"
+    },
+    {
+     "title": "6,000평 쿠팡 물류센터 폴리싱(대규모+완성도 유지)",
+     "url": "https://www.instagram.com/reel/De1JB4ZvQvk/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-10-23"
+    }
+   ]
+  },
+  {
+   "issue": "미확인 수치 사용(D-49)",
+   "count": 2,
+   "share": 0.2,
+   "examples": [
+    {
+     "title": "겨울철 바닥시공, 현장타설 대신 올플로테라조패널을 쓰는 이유 #바닥시공 #테라조바닥시공 #올플로테라조 #테라조바닥 #콘크리트바닥",
+     "url": "https://www.youtube.com/shorts/b8yXRBfW0-8",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-10"
+    },
+    {
+     "title": "겨울철 올플로 테라조 패널 시공(영하 8도에도 현장 중단 없음)",
+     "url": "https://www.instagram.com/reel/DfjcRuBPxPC/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "issue": "절대표현 '완벽'(가드레일2항); 제목에 '올인원이엔씨'(A-4-1/D-54)",
+   "count": 1,
+   "share": 0.1,
+   "examples": [
+    {
+     "title": "[11월 3주차 소식지] '올인원이엔씨'에서 테라조 패널 시공까지 같이 해결하세요.",
+     "url": "https://allinoneenc.tistory.com/14",
+     "platform": "tistory",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "issue": "AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)",
+   "count": 1,
+   "share": 0.1,
+   "examples": [
+    {
+     "title": "폐자원 업사이클링 ESG 커스텀 테라조(안경테·와인병 등)",
+     "url": "https://www.instagram.com/reel/DeJeHadPHRq/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-10-06"
+    }
+   ]
+  },
+  {
+   "issue": "절대표현 '완벽'(가드레일2항)",
+   "count": 1,
+   "share": 0.1,
+   "examples": [
+    {
+     "title": "겨울철 얼어붙어 바스라지는 공장바닥?! 완벽하게 복구하는 콘크리트폴리싱 솔루션 (feat. 액상하드너)",
+     "url": "https://blog.naver.com/kyk123146/224429169848",
+     "platform": "blog",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-10-02"
+    }
+   ]
+  }
+ ],
+ "worst": [
+  {
+   "platform": "youtube_short",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-11-03",
+   "title": "에르메스 매장 바닥의 비밀",
+   "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+   "seo_score": 10,
+   "aeo_score": 5,
+   "geo_score": 25,
+   "overall_score": 14,
+   "grade": "🔴",
+   "source": "시트 평가(보존)"
+  },
+  {
+   "platform": "instagram_reel",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-10-23",
+   "title": "6,000평 쿠팡 물류센터 폴리싱(대규모+완성도 유지)",
+   "url": "https://www.instagram.com/reel/De1JB4ZvQvk/",
+   "seo_score": 10,
+   "aeo_score": 5,
+   "geo_score": 30,
+   "overall_score": 16,
+   "grade": "🔴",
+   "source": "시트 평가(보존)"
+  },
+  {
+   "platform": "instagram_post",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-11-03",
+   "title": "6,000평 쿠팡 물류창고 콘크리트 폴리싱 시공",
+   "url": "https://www.instagram.com/p/DfT8gj9D8IS/",
+   "seo_score": 10,
+   "aeo_score": 5,
+   "geo_score": 30,
+   "overall_score": 16,
+   "grade": "🔴",
+   "source": "시트 평가(보존)"
+  },
+  {
+   "seo_score": 22,
+   "aeo_score": 28,
+   "geo_score": 0,
+   "overall_score": 17,
+   "grade": "🔴",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "본문 텍스트 부족",
+    "브랜드명 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/222808839239",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "콘크리트폴리싱",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2022-07-12"
+  },
+  {
+   "seo_score": 44,
+   "aeo_score": 18,
+   "geo_score": 10,
+   "overall_score": 24,
+   "grade": "🔴",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/222456753405",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "콘크리트 폴리싱 업체 : 주차장 콘크리트 바닥 면처리, 면갈이",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2021-08-05"
+  },
+  {
+   "seo_score": 44,
+   "aeo_score": 18,
+   "geo_score": 10,
+   "overall_score": 24,
+   "grade": "🔴",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/222473245444",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "공장 에폭시 라이닝/논슬립 제거, 콘크리트 폴리싱 바닥 시공",
+   "category": "에폭시/우레탄 면갈이",
+   "published_at": "2021-08-17"
+  },
+  {
+   "platform": "youtube_short",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2022-08-02",
+   "title": "속시원~~~한 외벽청소",
+   "url": "https://www.youtube.com/shorts/VXLBJ2OYPtg",
+   "seo_score": 20,
+   "aeo_score": 17,
+   "geo_score": 35,
+   "overall_score": 24,
+   "grade": "🔴",
+   "source": "자동 평가(규칙 기반 v1)"
+  },
+  {
+   "seo_score": 44,
+   "aeo_score": 24,
+   "geo_score": 10,
+   "overall_score": 26,
+   "grade": "🔴",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/222875506537",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "콘크리트폴리싱 예시와 결과들",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2022-09-15"
+  },
+  {
+   "platform": "youtube_short",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-03-30",
+   "title": "학교 바닥 본드 제거 작업",
+   "url": "https://www.youtube.com/shorts/WNZcYuhtbVI",
+   "seo_score": 33,
+   "aeo_score": 28,
+   "geo_score": 18,
+   "overall_score": 26,
+   "grade": "🔴",
+   "source": "자동 평가(규칙 기반 v1)"
+  },
+  {
+   "platform": "instagram_reel",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-04-15",
+   "title": "테라조 설계 요소(골재·반사율·로고)",
+   "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
+   "seo_score": 32,
+   "aeo_score": 28,
+   "geo_score": 18,
+   "overall_score": 26,
+   "grade": "🔴",
+   "source": "자동 평가(규칙 기반 v1)"
+  }
+ ],
+ "best": [
+  {
+   "platform": "tistory",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-06-19",
+   "title": "테라조란 무엇일까? 경기도 동탄신도시 테라조바닥 시공사례",
+   "url": "https://allinoneenc.tistory.com/3",
+   "seo_score": 87,
+   "aeo_score": 91,
+   "geo_score": 83,
+   "overall_score": 87,
+   "grade": "🟢",
+   "source": "자동 평가(규칙 기반 v1)"
+  },
+  {
+   "seo_score": 97,
+   "aeo_score": 63,
+   "geo_score": 86,
+   "overall_score": 82,
+   "grade": "🟢",
+   "issues": [
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/223054153809",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "울산 콘크리트폴리싱 시공을 거치면 인테리어의 완성도를 높일 수 있습니다!",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2023-03-24"
+  },
+  {
+   "seo_score": 97,
+   "aeo_score": 63,
+   "geo_score": 86,
+   "overall_score": 82,
+   "grade": "🟢",
+   "issues": [
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/223067729141",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "울산 콘크리트폴리싱으로 공간을 새롭게 만들어 보세요~",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2023-04-07"
+  },
+  {
+   "seo_score": 90,
+   "aeo_score": 78,
+   "geo_score": 76,
+   "overall_score": 81,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/222561763765",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "진주 콘크리트 면갈이-부산 콘크리트 폴리싱 업체, 올인원폴리싱",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2021-11-08"
+  },
+  {
+   "seo_score": 83,
+   "aeo_score": 91,
+   "geo_score": 69,
+   "overall_score": 81,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/223211318511",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "부산 마루샌딩이 필요한 경우? (해운대 신도중학교 시공 사례)",
+   "category": "마루샌딩",
+   "published_at": "2023-09-14"
+  },
+  {
+   "seo_score": 83,
+   "aeo_score": 91,
+   "geo_score": 69,
+   "overall_score": 81,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/223218654944",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "양산 에폭시제거 작업이 필요한 경우?",
+   "category": "에폭시/우레탄 면갈이",
+   "published_at": "2023-09-22"
+  },
+  {
+   "seo_score": 83,
+   "aeo_score": 91,
+   "geo_score": 69,
+   "overall_score": 81,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/223228620428",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "창원 콘크리트폴리싱이 인기 있는 바닥재인 이유?",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2023-10-05"
+  },
+  {
+   "seo_score": 90,
+   "aeo_score": 76,
+   "geo_score": 76,
+   "overall_score": 81,
+   "grade": "🟢",
+   "issues": [
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/223229575463",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "부산 에폭시제거 업체가 안내해 드리는 바닥 보수 방법",
+   "category": "에폭시/우레탄 면갈이",
+   "published_at": "2023-10-06"
+  },
+  {
+   "seo_score": 84,
+   "aeo_score": 83,
+   "geo_score": 76,
+   "overall_score": 81,
+   "grade": "🟢",
+   "issues": [],
+   "improvement": "현재 구조가 양호합니다. 시공 사례·수치를 계속 갱신하세요.",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123159/223694979107",
+   "platform": "blog",
+   "account_name": "CFS KOREA",
+   "title": "연삭작업 과정에서 발생하는 분진이 고민이시라면?",
+   "category": "시공 완료 모습",
+   "published_at": "2024-12-16"
+  },
+  {
+   "seo_score": 97,
+   "aeo_score": 70,
+   "geo_score": 74,
+   "overall_score": 80,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "url": "https://blog.naver.com/kyk123146/222861808609",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "포항 에폭시(본드)제거 및 콘크리트폴리싱(도끼다시폴리싱) 새바닥시공법",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2022-08-30"
+  }
+ ]
+}

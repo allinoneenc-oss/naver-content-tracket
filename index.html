@@ -3,903 +3,772 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>올인원 이엔씨 · CFS KOREA · 전체 콘텐츠 대시보드</title>
-<meta name="description" content="네이버 블로그·클립 두 계정(올인원 이엔씨 · CFS KOREA)의 전체 기간 콘텐츠 성과 대시보드" />
+<title>올인원 이엔씨 · CFS KOREA · 월별 콘텐츠 리포트</title>
+<meta name="description" content="월별 콘텐츠 성과 + AEO·GEO·SEO 적합도 리포트 (올인원 이엔씨 · CFS KOREA)" />
 <style>
   :root{
-    --bg:#f4f6f8;
-    --card:#ffffff;
-    --ink:#111827;
-    --ink-2:#4b5563;
-    --ink-3:#8b95a1;
-    --line:#e5e8ec;
-    --brand:#0f766e;
-    --brand-soft:#e6f4f1;
-    --blog:#2563eb;
-    --blog-soft:#e8efff;
-    --clip:#c2410c;
-    --clip-soft:#fdeee6;
-    --radius:16px;
-    --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
+    --bg:#f4f6f8; --card:#fff; --ink:#111827; --ink-2:#4b5563; --ink-3:#8b95a1;
+    --line:#e5e8ec; --brand:#0f766e; --brand-soft:#e6f4f1;
+    --aio:#0f766e; --aio-soft:#d9efeb; --cfs:#d97706; --cfs-soft:#fdf0dc;
+    --green:#15803d; --green-soft:#e8f7ee; --yellow:#a16207; --yellow-soft:#fdf6e3;
+    --red:#b91c1c; --red-soft:#fdeceb;
+    --radius:16px; --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
-  body{
-    background:var(--bg);
-    color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
-    -webkit-font-smoothing:antialiased;
-    line-height:1.5;
-    font-size:15px;
-  }
-  .wrap{max-width:1200px;margin:0 auto;padding:0 20px 64px}
-  .sitenav{background:#0f3d3a;color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 1px 0 rgba(255,255,255,.06)}
-  .sitenav .wrap{padding:0 20px;display:flex;align-items:center;gap:6px;height:52px}
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5;font-size:15px}
+  .wrap{max-width:1220px;margin:0 auto;padding:0 20px 64px}
+  .sitenav{background:#0f3d3a;color:#fff;position:sticky;top:0;z-index:60;box-shadow:0 1px 0 rgba(255,255,255,.06)}
+  .sitenav .wrap{padding:0 20px;display:flex;align-items:center;gap:6px;height:52px;overflow-x:auto}
   .sitenav .brandmark{font-size:13px;font-weight:700;letter-spacing:.04em;opacity:.75;margin-right:10px;white-space:nowrap}
   .sitenav a{color:#cfe6e1;text-decoration:none;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
   .sitenav a:hover{background:rgba(255,255,255,.1);color:#fff}
   .sitenav a.active{background:#fff;color:#0f3d3a}
-  header.top{
-    background:linear-gradient(135deg,#0f3d3a 0%, #0f766e 55%, #157f74 100%);
-    color:#fff;
-    padding:34px 0 74px;
-    margin-bottom:-46px;
-  }
+  header.top{background:linear-gradient(135deg,#0f3d3a 0%,#0f766e 58%,#158a7d 100%);color:#fff;padding:32px 0 82px;margin-bottom:-52px}
   header.top .wrap{padding-bottom:0}
-  .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.8;font-weight:600}
+  .eyebrow{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.8;font-weight:700}
   h1{margin:8px 0 6px;font-size:27px;line-height:1.3;letter-spacing:-.02em;font-weight:700}
   .sub{opacity:.9;font-size:14px}
   .sub strong{font-weight:600}
   .sub .dot{margin:0 8px;opacity:.5}
 
-  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-  .kpi{
-    background:var(--card);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);
-    border:1px solid rgba(255,255,255,.6);
-  }
-  .kpi .label{font-size:12.5px;color:var(--ink-3);font-weight:600;letter-spacing:.01em}
-  .kpi .value{font-size:28px;font-weight:700;letter-spacing:-.03em;margin-top:6px;font-variant-numeric:tabular-nums}
-  .kpi .value small{font-size:14px;font-weight:600;color:var(--ink-3);margin-left:3px}
-  .kpi .foot{margin-top:8px;font-size:12.5px;color:var(--ink-2);display:flex;gap:6px;flex-wrap:wrap}
-  .tag{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap}
-  .tag.blog{background:var(--blog-soft);color:var(--blog)}
-  .tag.clip{background:var(--clip-soft);color:var(--clip)}
-  .tag.acct{background:#eef1f6;color:#374151}
-  .tag.acct.a159{background:var(--brand-soft);color:var(--brand)}
+  .monthbar{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);padding:14px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;position:relative;z-index:5}
+  .monthbar .mlabel{font-size:12.5px;color:var(--ink-3);font-weight:700;letter-spacing:.04em}
+  .monthctl{display:flex;align-items:center;gap:6px}
+  .monthctl button{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:16px;cursor:pointer}
+  .monthctl button:hover{border-color:var(--brand);color:var(--brand)}
+  .monthctl button:disabled{opacity:.35;cursor:default}
+  .monthctl select{font:inherit;font-size:16px;font-weight:700;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}
+  .monthctl select:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .monthbar .meta{font-size:12.5px;color:var(--ink-3);margin-left:auto;text-align:right;line-height:1.45}
+  .monthbar .meta b{color:var(--ink-2)}
 
-  .acct-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
-  .acct-table th{text-align:left;font-size:12.5px;color:var(--ink-3);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
-  .acct-table td{padding:11px 10px;border-bottom:1px solid #f0f2f5;font-variant-numeric:tabular-nums}
-  .acct-table td.n, .acct-table th.n{text-align:right}
-  .acct-table tr:last-child td{border-bottom:0}
-  .acct-table .an{font-weight:700;white-space:nowrap}
-  .acct-table .as{font-size:12px;color:var(--ink-3);font-weight:500}
+  .kpis{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:20px}
+  .kpi{background:var(--card);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .kpi .label{font-size:12px;color:var(--ink-3);font-weight:700}
+  .kpi .value{font-size:26px;font-weight:700;letter-spacing:-.03em;margin-top:4px;font-variant-numeric:tabular-nums}
+  .kpi .value small{font-size:13px;font-weight:700;color:var(--ink-3);margin-left:2px}
+  .kpi .foot{margin-top:4px;font-size:11.5px;color:var(--ink-3);display:flex;gap:6px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+  .kpi .delta{font-weight:700}
+  .up{color:var(--green)} .down{color:var(--red)} .flat{color:var(--ink-3)}
+  .kpi.score .value{display:flex;align-items:baseline;gap:6px}
+  .kpi.score .grade{font-size:13px}
+  .kpi.score .mini{height:5px;border-radius:3px;background:#eef1f4;margin-top:6px;overflow:hidden}
+  .kpi.score .mini i{display:block;height:100%;border-radius:3px}
 
   .panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin-top:20px;border:1px solid var(--line)}
-  .panel h2{margin:0 0 4px;font-size:16px;letter-spacing:-.01em}
-  .panel .hint{color:var(--ink-3);font-size:13px;margin:0 0 16px}
+  .panel h2{margin:0 0 4px;font-size:16.5px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .panel .hint{color:var(--ink-3);font-size:12.8px;margin:0 0 16px}
+  .panel .hint strong{color:var(--ink-2)}
+  .tag{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap}
+  .tag.aio{background:var(--aio-soft);color:#0b5f59}
+  .tag.cfs{background:var(--cfs-soft);color:#9a5a08}
+  .tag.m{background:#eef1f6;color:#374151}
+  .tag.small{font-size:10.5px}
 
-  .toolbar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-  .groups{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
-  .group{display:flex;align-items:center;gap:8px}
-  .group .glabel{font-size:12.5px;color:var(--ink-3);font-weight:600}
-  .chips{display:flex;gap:6px;background:#f1f3f6;padding:3px;border-radius:999px}
-  .chip{border:0;background:transparent;padding:7px 14px;border-radius:999px;font:inherit;font-size:13px;font-weight:600;color:var(--ink-2);cursor:pointer;white-space:nowrap}
-  .chip:hover{color:var(--ink)}
-  .chip.active{background:#fff;color:var(--brand);box-shadow:0 1px 2px rgba(16,24,40,.12)}
-  .search{position:relative;flex:1 1 240px;max-width:320px}
-  .search input{
-    width:100%;padding:10px 14px 10px 36px;border:1px solid var(--line);border-radius:10px;
-    font:inherit;font-size:14px;background:#fbfcfd;color:var(--ink)
-  }
-  .search input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand);background:#fff}
-  .search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.45}
-
-  .charts{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-  .bars{margin-top:8px}
-  .barrow{display:grid;grid-template-columns:74px 1fr 62px;align-items:center;gap:10px;margin:10px 0;font-size:13px}
-  .barrow .bl{color:var(--ink-2);font-weight:600;white-space:nowrap}
-  .bar{height:14px;border-radius:7px;background:#eef1f4;overflow:hidden}
-  .bar span{display:block;height:100%;border-radius:7px;background:var(--brand);transition:width .5s ease}
-  .bar span.blog{background:linear-gradient(90deg,#2563eb,#3b82f6)}
-  .bar span.clip{background:linear-gradient(90deg,#c2410c,#f97316)}
-  .barrow .bv{text-align:right;color:var(--ink-2);font-variant-numeric:tabular-nums;font-weight:600}
+  .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:4px 0 18px}
+  .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
+  .brandcard.cfs{background:linear-gradient(180deg,#fffaf2,#fff);border-color:#f0e1c6}
+  .brandcard .bn{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:700}
+  .brandcard .bn .sm{font-size:11.5px;color:var(--ink-3);font-weight:600}
+  .brandcard .bd{font-size:12px;color:var(--ink-3);margin:2px 0 12px}
+  .brandcard .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .brandcard .cell .k{font-size:11.5px;color:var(--ink-3);font-weight:700}
+  .brandcard .cell .v{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .brandcard .cell .s{font-size:10.5px;color:var(--ink-3)}
+  .brandcard .scores{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:7px}
+  .srow{display:grid;grid-template-columns:44px 1fr 42px;align-items:center;gap:9px;font-size:12px;color:var(--ink-2);font-weight:600}
+  .srow .track{height:7px;border-radius:4px;background:#eef1f4;overflow:hidden}
+  .srow .track i{display:block;height:100%;border-radius:4px;background:var(--aio)}
+  .brandcard.cfs .srow .track i{background:var(--cfs)}
+  .srow .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+  .srow .n small{color:var(--ink-3);font-weight:600}
 
   .tablewrap{overflow-x:auto;margin:0 -6px}
-  table{border-collapse:collapse;width:100%;font-size:14px;min-width:960px}
-  thead th{
-    text-align:left;font-size:12.5px;color:var(--ink-3);font-weight:600;letter-spacing:.02em;
-    padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap;
-  }
-  thead th.sortable{cursor:pointer;user-select:none}
-  thead th.sortable:hover{color:var(--ink)}
-  thead th .arrow{opacity:.35;font-size:10px;margin-left:4px}
-  thead th.sorted{color:var(--brand)}
-  thead th.sorted .arrow{opacity:1}
-  tbody td{padding:13px 12px;border-bottom:1px solid #f0f2f5;vertical-align:top}
-  tbody td.pf{white-space:nowrap}
-  tbody tr:hover{background:#fafbfc}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:760px}
+  thead th{text-align:left;font-size:12px;color:var(--ink-3);font-weight:700;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+  thead th.n{text-align:right}
+  tbody td{padding:11px 10px;border-bottom:1px solid #f1f3f6;vertical-align:middle}
+  tbody td.n{text-align:right;font-variant-numeric:tabular-nums}
   tbody tr:last-child td{border-bottom:0}
-  .t-title a{color:var(--ink);text-decoration:none;font-weight:600;letter-spacing:-.01em}
-  .t-title a:hover{color:var(--brand);text-decoration:underline}
-  .t-sub{color:var(--ink-3);font-size:12.5px;margin-top:3px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;max-width:520px}
-  .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600;color:var(--ink-2)}
-  .date{white-space:nowrap;color:var(--ink-2);font-variant-numeric:tabular-nums}
-  .dur{font-size:12px;color:var(--ink-3);margin-top:4px;font-variant-numeric:tabular-nums}
-  .cat{font-size:12.5px;color:var(--ink-2);background:#f3f5f7;padding:2px 8px;border-radius:6px;display:inline-block;white-space:nowrap;max-width:170px;overflow:hidden;text-overflow:ellipsis}
-  .empty{padding:36px;text-align:center;color:var(--ink-3)}
+  tbody tr:hover td{background:#fafcfb}
+  .muted{color:var(--ink-3);font-size:11.5px;font-weight:500}
+  .an{font-weight:700;white-space:nowrap}
 
-  .links{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
-  .linkbox{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fbfcfd}
-  .linkbox .lb-title{font-size:13px;font-weight:700;margin-bottom:2px}
-  .linkbox .lb-desc{font-size:12.5px;color:var(--ink-3);margin-bottom:10px}
-  .urlrow{display:flex;gap:8px}
-  .urlrow input{
-    flex:1;min-width:0;padding:9px 11px;border:1px solid var(--line);border-radius:8px;
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--ink-2);background:#fff
-  }
-  .copy{
-    border:0;background:var(--brand);color:#fff;font:inherit;font-size:13px;font-weight:600;
-    padding:9px 14px;border-radius:8px;cursor:pointer;white-space:nowrap
-  }
-  .copy:hover{background:#0b5f59}
-  .copy.done{background:#10b981}
-  a.raw{font-size:12.5px;color:var(--brand);text-decoration:none;font-weight:600}
-  a.raw:hover{text-decoration:underline}
+  .grade{display:inline-flex;align-items:center;justify-content:center;min-width:34px;padding:2px 7px;border-radius:999px;font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums}
+  .grade.g{background:var(--green-soft);color:var(--green)}
+  .grade.y{background:var(--yellow-soft);color:var(--yellow)}
+  .grade.r{background:var(--red-soft);color:var(--red)}
+  .scorecell{font-variant-numeric:tabular-nums;font-weight:700}
+  .scorecell small{font-weight:600;color:var(--ink-3)}
+  .dots{display:inline-flex;gap:3px;margin-left:4px;vertical-align:middle}
+  .dots i{width:6px;height:6px;border-radius:50%;display:inline-block}
 
-  footer{margin-top:26px;color:var(--ink-3);font-size:12.5px}
-  footer ul{margin:8px 0 0;padding-left:18px}
-  footer li{margin:3px 0}
-  .status{font-size:13px;color:var(--ink-2)}
+  .charts2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:6px}
+  .charts2 h3{font-size:13.5px;margin:0 0 2px}
+  .charts2 .sub2{font-size:11.8px;color:var(--ink-3);margin:0 0 10px}
+  .bars{display:grid;gap:9px}
+  .bar{display:grid;grid-template-columns:112px 1fr 76px;align-items:center;gap:10px;font-size:12.5px}
+  .bar .bl{color:var(--ink-2);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar .track{background:#f1f3f6;border-radius:999px;height:14px;overflow:hidden;display:flex}
+  .bar .fill{height:100%}
+  .bar .fill.a{background:var(--aio)}
+  .bar .fill.b{background:var(--cfs)}
+  .bar .bv{text-align:right;color:var(--ink-2);font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+  .bar .bv small{color:var(--ink-3);font-weight:600}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-2);margin-top:8px}
+  .legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px}
+
+  .trendwrap{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+  .svgchart{width:100%;height:auto;display:block}
+  .svgchart text{font-family:inherit}
+  .axis{font-size:10.5px;fill:#8b95a1}
+  .gridline{stroke:#eef1f4;stroke-width:1}
+  .trendtable{margin-top:12px}
+
+  .issues{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:4px 0 6px}
+  .issue{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:#fbfcfd;cursor:pointer;text-align:left;font:inherit}
+  .issue:hover{border-color:var(--brand);background:#f6fbfa}
+  .issue.on{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);background:#fff}
+  .issue .il{font-size:12.5px;font-weight:700;color:var(--ink)}
+  .issue .ic{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+  .issue .is{font-size:11px;color:var(--ink-3)}
+
+  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:2px 0 12px}
+  .controls select,.controls input{font:inherit;font-size:13px;padding:8px 11px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}
+  .controls input[type=search]{min-width:220px;flex:1;max-width:360px}
+  .controls select:focus,.controls input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .chiprow{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:#fff;font:inherit;font-size:12px;font-weight:600;padding:6px 11px;border-radius:999px;color:var(--ink-2);cursor:pointer}
+  .chip.on{background:#0f3d3a;border-color:#0f3d3a;color:#fff}
+
+  table.list{min-width:1050px;font-size:12.8px}
+  table.list td{padding:10px 8px;vertical-align:top}
+  table.list td.n{white-space:nowrap}
+  .ttl{font-weight:600;color:var(--ink);text-decoration:none;display:block;max-width:430px}
+  .ttl:hover{color:var(--brand);text-decoration:underline}
+  .tsub{color:var(--ink-3);font-size:11.3px;margin-top:2px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;max-width:430px}
+  .improve{color:var(--brand);background:var(--brand-soft);border:0;font:inherit;font-size:11px;font-weight:700;padding:3px 8px;border-radius:8px;cursor:pointer;white-space:nowrap}
+  .improve:hover{background:#d3ece8}
+  .detail td{background:#f8fbfa!important;border-bottom:1px solid var(--line)}
+  .detail .dbox{font-size:12.3px;color:var(--ink-2);line-height:1.6}
+  .detail .issuechips{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:7px}
+  .detail .ichip{background:#fff;border:1px solid #f0d9d7;color:#b91c1c;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:600}
+  .detail .fixlabel{font-weight:700;color:var(--ink);margin-right:6px}
+  .empty{padding:34px;text-align:center;color:var(--ink-3)}
   .err{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;padding:14px 16px;border-radius:12px;font-size:13.5px}
 
-  @media (max-width:900px){
-    .kpis{grid-template-columns:repeat(2,1fr)}
-    .charts{grid-template-columns:1fr}
+  .links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+  .linkbox{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fbfcfd}
+  .linkbox .lb-title{font-size:12.8px;font-weight:700}
+  .linkbox .lb-desc{font-size:11.8px;color:var(--ink-3);margin-bottom:8px}
+  .urlrow{display:flex;gap:8px}
+  .urlrow input{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;color:var(--ink-2);background:#fff}
+  .copy{border:0;background:var(--brand);color:#fff;font:inherit;font-size:12.5px;font-weight:600;padding:8px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+  .copy:hover{background:#0b5f59}
+  .copy.done{background:#10b981}
+  a.raw{font-size:12px;color:var(--brand);text-decoration:none;font-weight:600}
+  a.raw:hover{text-decoration:underline}
+
+  .notebar{display:flex;gap:10px;align-items:flex-start;background:#f0f7f6;border:1px solid #d6e9e5;border-radius:12px;padding:11px 14px;font-size:12.3px;color:#0b5f59;margin-top:14px}
+  .notebar b{color:#0f3d3a}
+  footer{margin-top:24px;color:var(--ink-3);font-size:12.3px}
+  footer ul{margin:8px 0 0;padding-left:18px}
+  footer li{margin:3px 0}
+
+  @media (max-width:1080px){
+    .kpis{grid-template-columns:repeat(4,1fr)}
+    .issues{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (max-width:860px){
+    .brandgrid{grid-template-columns:1fr}
+    .charts2{grid-template-columns:1fr}
     .links{grid-template-columns:1fr}
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .issues{grid-template-columns:repeat(2,1fr)}
     h1{font-size:22px}
+    .monthbar .meta{margin-left:0;text-align:left}
   }
-  @media (max-width:560px){
+  @media (max-width:520px){
+    .wrap{padding:0 13px 48px}
+    .panel{padding:17px 15px}
+    .kpi .value{font-size:22px}
     .sitenav .brandmark{display:none}
-    .wrap{padding:0 14px 48px}
-    .panel{padding:18px 16px}
-    .kpi .value{font-size:23px}
   }
-  /* ---------- 전 매체 통합 ---------- */
-  .brandgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 18px}
-  .brandcard{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:linear-gradient(180deg,#fbfcfd,#fff)}
-  .brandcard.cfs{background:linear-gradient(180deg,#f4faf9,#fff);border-color:#d7e9e5}
-  .brandcard .bn{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
-  .brandcard .bd{font-size:12px;color:var(--ink-3);margin:2px 0 12px}
-  .brandcard .row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-  .brandcard .cell .k{font-size:11.5px;color:var(--ink-3);font-weight:600}
-  .brandcard .cell .v{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-  .brandcard .cell .s{font-size:11px;color:var(--ink-3)}
-  .brandcard .row2{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
-  .trendwrap{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
-  .trend{display:flex;gap:8px;align-items:flex-end;height:180px;padding-top:6px;overflow-x:auto}
-  .trend .col{flex:1;min-width:26px;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
-  .trend .col .stack{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
-  .trend .col .seg{width:100%}
-  .trend .col .seg.a{background:#0f766e}
-  .trend .col .seg.b{background:#9bc0b9}
-  .trend .col .seg.a:first-child{border-radius:4px 4px 0 0}
-  .trend .col .lab{font-size:10.5px;color:var(--ink-3);text-align:center;margin-top:6px;white-space:nowrap}
-  .trend .col .val{font-size:10.5px;color:var(--ink-2);text-align:center;margin-bottom:3px}
-  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin-top:8px}
-  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}
-  .mini-note{font-size:11.5px;color:var(--ink-3)}
-  .scope-note{font-size:12.5px;color:var(--ink-3);margin:22px 0 -4px;font-weight:600;letter-spacing:.02em}
-  #u-media .barrow, #u-react .barrow{grid-template-columns:108px 1fr 120px}
-  #u-media .barrow .bl, #u-react .barrow .bl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  #u-react .barrow .bv{font-size:12.5px}
-  #scopeNote1{margin:58px 0 8px}
-  @media (max-width:820px){ .brandgrid{grid-template-columns:1fr} .brandcard .row{grid-template-columns:repeat(2,1fr)} }
 </style>
 </head>
 <body>
 <nav class="sitenav">
   <div class="wrap">
     <span class="brandmark">ALL IN ONE E&amp;C · CFS KOREA</span>
-    <a href="./index.html" class="active">📊 콘텐츠 트래커</a>
+    <a href="./index.html" class="active">📊 월별 리포트</a>
     <a href="./strategy.html">🧭 브랜드 전략·시장 분석</a>
     <a href="./sns.html">🎬 SNS 트래커</a>
   </div>
 </nav>
+
 <header class="top">
   <div class="wrap">
-    <div class="eyebrow">ALL IN ONE E&amp;C · CFS KOREA · CONTENT REPORT</div>
-    <h1>올인원 이엔씨 · CFS KOREA 전체 콘텐츠 성과</h1>
+    <div class="eyebrow">ALL IN ONE E&amp;C · CFS KOREA · MONTHLY REPORT</div>
+    <h1>월별 콘텐츠 리포트</h1>
     <div class="sub">
-      <strong>네이버 블로그</strong> @kyk123146 · @kyk123159 <span class="dot">·</span>
-      <strong>네이버 클립</strong> @allinone_enc · cfs_korea_ <span class="dot">·</span>
-      <span id="period-line">전체 기간</span> <span class="dot">·</span> <span style="opacity:.75">상단 KPI·계정 요약은 네이버 기준</span>
+      <strong>네이버 블로그·클립</strong> + <strong>인스타그램·유튜브·티스토리</strong>를 한 달 단위로 묶어,
+      발행·조회·반응과 <strong>AEO · GEO · SEO 적합도</strong>를 함께 봅니다.
     </div>
   </div>
 </header>
 
 <div class="wrap">
-  <section class="kpis">
-    <div class="kpi">
-      <div class="label">전체 콘텐츠</div>
-      <div class="value" id="k-count">–<small>건</small></div>
-      <div class="foot" id="k-count-foot"></div>
+  <div class="monthbar" id="monthbar">
+    <span class="mlabel">보고 월</span>
+    <div class="monthctl">
+      <button id="prev" aria-label="이전 달">‹</button>
+      <select id="month" aria-label="월 선택"></select>
+      <button id="next" aria-label="다음 달">›</button>
     </div>
-    <div class="kpi">
-      <div class="label">총 조회수</div>
-      <div class="value" id="k-views">–</div>
-      <div class="foot" id="k-views-foot"></div>
-    </div>
-    <div class="kpi">
-      <div class="label">총 공감 · 좋아요</div>
-      <div class="value" id="k-likes">–</div>
-      <div class="foot" id="k-likes-foot"></div>
-    </div>
-    <div class="kpi">
-      <div class="label">총 댓글</div>
-      <div class="value" id="k-comments">–</div>
-      <div class="foot" id="k-comments-foot"></div>
-    </div>
-    <div class="kpi">
-      <div class="label">총 공유</div>
-      <div class="value" id="k-shares">–</div>
-      <div class="foot" id="k-shares-foot"></div>
+    <div class="meta" id="monthmeta">데이터 불러오는 중…</div>
+  </div>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="panel" id="brands">
+    <h2>이 달 브랜드 성과 <span class="tag m" id="brand-month-tag">–</span></h2>
+    <p class="hint">선택한 달에 발행된 콘텐츠만 집계했습니다. 조회수·반응은 <strong>값이 확인된 건</strong>의 합계이고, ‘–’는 0이 아니라 <strong>미수집(모름)</strong>입니다.</p>
+    <div class="brandgrid" id="brandcards"></div>
+
+    <h2 style="font-size:14px;margin:18px 0 2px">성과 비교</h2>
+    <p class="hint">발행 건수 · 조회수 · 반응(좋아요+댓글+공유)</p>
+    <div class="tablewrap" id="perf-table"></div>
+
+    <h2 style="font-size:14px;margin:20px 0 2px">AEO · GEO · SEO 적합도 비교</h2>
+    <p class="hint">항목별 0~100점 평균 · 종합 = SEO 34% + AEO 33% + GEO 33% · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
+    <div class="tablewrap" id="score-table"></div>
+    <div class="notebar">
+      <span>💡</span>
+      <div><b>AEO</b>는 AI·음성 검색이 바로 인용할 수 있는 질문-답변 구조, <b>GEO</b>는 생성형 AI가 ‘지역·사실’을 근거로 답할 때 인용되는 힘, <b>SEO</b>는 네이버·구글 검색 노출의 기본기입니다. 낮은 항목은 아래 <b>이 달 개선 과제</b>와 <a href="./strategy.html#actions" style="color:#0f3d3a;font-weight:700">전략 페이지 액션</a>에서 바로 이어집니다.</div>
     </div>
   </section>
 
-  <section class="panel" id="unified">
-    <h2>전 매체 통합 — 올인원 이엔씨 vs CFS KOREA <span class="tag" style="background:#e6f4f1;color:#0f766e;vertical-align:middle">전 매체</span></h2>
-    <p class="hint" id="u-hint">네이버 블로그·클립 + 인스타그램·유튜브·티스토리를 합쳐 두 브랜드를 한 번에 비교합니다. ‘–’는 0이 아니라 <strong>미수집(모름)</strong>입니다.</p>
-    <div class="brandgrid" id="u-cards"></div>
-    <div class="tablewrap" id="u-table"></div>
-    <div class="charts" style="margin-top:20px">
+  <section class="panel" id="media">
+    <h2>이 달 매체별 성과</h2>
+    <p class="hint">매체별 발행 건수와 조회수, 그리고 매체별 AEO·GEO·SEO 평균입니다.</p>
+    <div class="charts2">
       <div>
-        <h2>매체별 콘텐츠 수</h2>
-        <p class="hint">진한색 올인원 이엔씨 · 연한색 CFS KOREA</p>
-        <div class="bars" id="u-media"></div>
-        <div class="legend"><span><i style="background:#0f766e"></i>올인원 이엔씨</span><span><i style="background:#9bc0b9"></i>CFS KOREA</span></div>
+        <h3>매체별 발행 건수</h3>
+        <p class="sub2">진한색 올인원 이엔씨 · 주황색 CFS KOREA</p>
+        <div class="bars" id="bars-count"></div>
+        <div class="legend"><span><i style="background:var(--aio)"></i>올인원 이엔씨</span><span><i style="background:var(--cfs)"></i>CFS KOREA</span></div>
       </div>
       <div>
-        <h2>브랜드별 반응 비교</h2>
-        <p class="hint">지표별로 두 브랜드를 나란히 비교 (값이 확인된 건 합계)</p>
-        <div class="bars" id="u-react"></div>
+        <h3>매체별 조회수</h3>
+        <p class="sub2">값이 확인된 콘텐츠의 합계</p>
+        <div class="bars" id="bars-views"></div>
       </div>
     </div>
-    <div class="trendwrap">
-      <h2>월별 콘텐츠 발행 추이</h2>
-      <p class="hint">최근 12개월 · 전 매체 · 위쪽 진한색이 올인원 이엔씨, 아래 연한색이 CFS KOREA</p>
-      <div class="trend" id="u-trend"></div>
+    <div class="tablewrap" id="media-table" style="margin-top:16px"></div>
+  </section>
+
+  <section class="panel" id="trend">
+    <h2>최근 12개월 추이</h2>
+    <p class="hint">막대는 발행 건수(브랜드 합산), 선은 전 매체 AEO·GEO·SEO 평균(%)입니다. 선택한 달까지의 12개월을 보여줍니다.</p>
+    <div id="trend-chart"></div>
+    <div class="tablewrap trendtable" id="trend-table"></div>
+  </section>
+
+  <section class="panel" id="month-issues">
+    <h2>이 달 개선 과제 <span class="tag m" id="issue-month-tag">–</span></h2>
+    <p class="hint">이 달 콘텐츠에서 가장 많이 빠진 항목입니다. 카드를 누르면 해당 콘텐츠만 아래 목록에 남습니다(다시 누르면 해제).</p>
+    <div class="issues" id="issue-cards"></div>
+  </section>
+
+  <section class="panel" id="contents">
+    <h2>이 달 콘텐츠 <span class="muted" id="list-count"></span></h2>
+    <p class="hint">‘개선안’을 누르면 이슈와 수정 제안이 펼쳐집니다. 제목을 누르면 원문으로 이동합니다.</p>
+    <div class="controls">
+      <div class="chiprow" id="grade-chips">
+        <button class="chip on" data-grade="all">전체</button>
+        <button class="chip" data-grade="red">🔴 개선 필요</button>
+        <button class="chip" data-grade="green">🟢 우수</button>
+      </div>
+      <select id="f-brand"><option value="all">브랜드 전체</option><option value="올인원 이엔씨">올인원 이엔씨</option><option value="CFS KOREA">CFS KOREA</option></select>
+      <select id="f-platform"><option value="all">매체 전체</option></select>
+      <select id="f-sort"><option value="date">최신순</option><option value="overall">종합 낮은 순</option><option value="views">조회수 높은 순</option></select>
+      <input type="search" id="search" placeholder="제목·요약·카테고리 검색" />
+    </div>
+    <div class="tablewrap">
+      <table class="list">
+        <thead>
+          <tr>
+            <th>게시일</th><th>브랜드</th><th>매체</th><th>제목</th>
+            <th class="n">조회</th><th class="n">좋아요</th><th class="n">댓글</th>
+            <th class="n">AEO</th><th class="n">GEO</th><th class="n">SEO</th><th class="n">종합</th><th>개선</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
     </div>
   </section>
 
   <section class="panel">
-    <h2>AI 브리핑 인용수 <span class="tag blog" style="vertical-align:middle">신규</span></h2>
-    <p class="hint">네이버 AI 브리핑에 각 채널의 글이 인용된 횟수 — <strong>글별이 아니라 채널(블로그) 단위</strong>로 집계되고, 네이버가 로그인한 소유자에게만 보여주는 값입니다. 누적 · 당월 · 전전월(당월 대상자 선정 기준 달)을 함께 담았습니다.</p>
-    <div class="tablewrap" id="citation-summary"></div>
-  </section>
-
-  <section class="panel">
-    <h2>계정별 요약</h2>
-    <p class="hint">전체 기간 두 네이버 계정의 콘텐츠·반응 비교 (조회수는 수집된 글 기준, 공유수는 블로그 글 기준)</p>
-    <div class="tablewrap" id="account-summary"></div>
-  </section>
-
-  <section class="panel charts">
-    <div>
-      <h2>연도별 콘텐츠 수</h2>
-      <p class="hint">게시 연도 · 계정별 블로그/클립 건수</p>
-      <div class="bars" id="chart-year"></div>
-    </div>
-    <div>
-      <h2>플랫폼별 반응</h2>
-      <p class="hint">블로그 vs 클립 · 조회수(수집분) / 공감·좋아요</p>
-      <div class="bars" id="chart-platform"></div>
-    </div>
-  </section>
-
-  <section class="panel">
-    <div class="toolbar">
-      <div class="groups">
-        <div class="group">
-          <span class="glabel">계정</span>
-          <div class="chips" id="f-account">
-            <button class="chip active" data-value="all">전체</button>
-            <button class="chip" data-value="kyk123146">올인원 이엔씨</button>
-            <button class="chip" data-value="kyk123159">CFS KOREA</button>
-          </div>
-        </div>
-        <div class="group">
-          <span class="glabel">플랫폼</span>
-          <div class="chips" id="f-platform">
-            <button class="chip active" data-value="all">전체</button>
-            <button class="chip" data-value="blog">블로그</button>
-            <button class="chip" data-value="clip">클립</button>
-          </div>
-        </div>
-        <div class="group">
-          <span class="glabel">게시연도</span>
-          <div class="chips" id="f-year">
-            <button class="chip active" data-value="all">전체</button>
-          </div>
-        </div>
-      </div>
-      <div class="search">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <input id="search" type="search" placeholder="제목 · 본문 · 카테고리 검색" autocomplete="off" />
-      </div>
-    </div>
-
-    <div style="display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 6px">
-      <h2>콘텐츠 목록</h2>
-      <span class="status" id="count-line">불러오는 중…</span>
-    </div>
-    <div id="table-area"><div class="empty">데이터를 불러오는 중입니다…</div></div>
-  </section>
-
-  <div class="scope-note">② 전 매체 콘텐츠 목록 (네이버 + 인스타·유튜브·티스토리)</div>
-  <section class="panel" id="unified-list">
-    <div class="toolbar">
-      <div class="groups">
-        <div class="group">
-          <span class="glabel">매체</span>
-          <div class="chips" id="u-scope">
-            <button class="chip active" data-value="all">전체</button>
-            <button class="chip" data-value="naver">네이버</button>
-            <button class="chip" data-value="instagram">인스타</button>
-            <button class="chip" data-value="youtube">유튜브</button>
-            <button class="chip" data-value="tistory">티스토리</button>
-          </div>
-        </div>
-        <div class="group">
-          <span class="glabel">브랜드</span>
-          <div class="chips" id="u-brand">
-            <button class="chip active" data-value="all">전체</button>
-            <button class="chip" data-value="올인원 이엔씨">올인원 이엔씨</button>
-            <button class="chip" data-value="CFS KOREA">CFS KOREA</button>
-          </div>
-        </div>
-        <div class="group">
-          <span class="glabel">게시연도</span>
-          <div class="chips" id="u-year">
-            <button class="chip active" data-value="all">전체</button>
-          </div>
-        </div>
-      </div>
-      <div class="search">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <input id="u-search" type="search" placeholder="전 매체 제목 · 요약 · 키워드 검색" autocomplete="off" />
-      </div>
-    </div>
-    <div style="display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 6px">
-      <h2>전 매체 콘텐츠</h2>
-      <span class="status" id="u-count">불러오는 중…</span>
-    </div>
-    <div id="u-list"><div class="empty">데이터를 불러오는 중입니다…</div></div>
-  </section>
-
-  <section class="panel">
-    <h2>Claude · 스프레드시트에서 바로 쓰는 데이터</h2>
-    <p class="hint">아래 주소를 복사해 붙여넣으면 전체 데이터를 바로 읽을 수 있습니다.</p>
+    <h2>데이터 · 클로드·시트에서 바로 쓰기</h2>
+    <p class="hint">시트·클로드에는 JSON 하나면 됩니다. CSV는 엑셀에서 바로 열립니다(UTF-8 BOM).</p>
     <div class="links">
       <div class="linkbox">
         <div class="lb-title">contents.json</div>
-        <div class="lb-desc" id="desc-json">전체 · 메타데이터 + 요약 포함 (JSON)</div>
-        <div class="urlrow">
-          <input id="url-json" readonly />
-          <button class="copy" data-target="url-json">복사</button>
-        </div>
-        <div style="margin-top:8px"><a class="raw" id="open-json" href="data/contents.json" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>
+        <div class="lb-desc">네이버 블로그·클립 전체 + 요약 (JSON)</div>
+        <div class="urlrow"><input id="url-naver" readonly /><button class="copy" data-target="url-naver">복사</button></div>
+        <div style="margin-top:7px"><a class="raw" id="open-naver" href="data/contents.json" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>
       </div>
       <div class="linkbox">
         <div class="lb-title">contents.csv</div>
-        <div class="lb-desc">엑셀·구글시트용 · UTF-8(BOM) (CSV)</div>
-        <div class="urlrow">
-          <input id="url-csv" readonly />
-          <button class="copy" data-target="url-csv">복사</button>
-        </div>
-        <div style="margin-top:8px"><a class="raw" id="open-csv" href="data/contents.csv" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>
+        <div class="lb-desc">네이버 전체 · 엑셀·구글시트용 (CSV)</div>
+        <div class="urlrow"><input id="url-navercsv" readonly /><button class="copy" data-target="url-navercsv">복사</button></div>
+        <div style="margin-top:7px"><a class="raw" id="open-navercsv" href="data/contents.csv" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>
       </div>
       <div class="linkbox">
-        <div class="lb-title">blog.json</div>
-        <div class="lb-desc" id="desc-blog">네이버 블로그만 (JSON)</div>
-        <div class="urlrow">
-          <input id="url-blog" readonly />
-          <button class="copy" data-target="url-blog">복사</button>
-        </div>
+        <div class="lb-title">sns_contents.json</div>
+        <div class="lb-desc">인스타·유튜브·티스토리 + AEO/GEO/SEO 점수·개선안 (JSON)</div>
+        <div class="urlrow"><input id="url-sns" readonly /><button class="copy" data-target="url-sns">복사</button></div>
+        <div style="margin-top:7px"><a class="raw" id="open-sns" href="data/sns_contents.json" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>
       </div>
       <div class="linkbox">
-        <div class="lb-title">clips.json</div>
-        <div class="lb-desc" id="desc-clips">네이버 클립만 (JSON)</div>
-        <div class="urlrow">
-          <input id="url-clips" readonly />
-          <button class="copy" data-target="url-clips">복사</button>
-        </div>
+        <div class="lb-title">sns_contents.csv</div>
+        <div class="lb-desc">SNS 전체 + 평가 7개 컬럼 (CSV)</div>
+        <div class="urlrow"><input id="url-snscsv" readonly /><button class="copy" data-target="url-snscsv">복사</button></div>
+        <div style="margin-top:7px"><a class="raw" id="open-snscsv" href="data/sns_contents.csv" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>
+      </div>
+      <div class="linkbox">
+        <div class="lb-title">aeo_geo_seo_naver.json</div>
+        <div class="lb-desc">네이버 URL별 AEO/GEO/SEO 점수·개선안 + 월별 평균 (JSON)</div>
+        <div class="urlrow"><input id="url-aeo" readonly /><button class="copy" data-target="url-aeo">복사</button></div>
+        <div style="margin-top:7px"><a class="raw" id="open-aeo" href="data/aeo_geo_seo_naver.json" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>
+      </div>
+      <div class="linkbox">
+        <div class="lb-title">aeo_geo_seo_summary.json</div>
+        <div class="lb-desc">전 매체 진단 요약 · 이슈 집계·월별/브랜드별 평균 (JSON)</div>
+        <div class="urlrow"><input id="url-sum" readonly /><button class="copy" data-target="url-sum">복사</button></div>
+        <div style="margin-top:7px"><a class="raw" id="open-sum" href="data/aeo_geo_seo_summary.json" target="_blank" rel="noopener">새 탭에서 열기 ↗</a></div>
       </div>
     </div>
   </section>
 
   <footer>
-    <div><strong>수집 시점</strong> <span id="collected">–</span> · 네이버 블로그 글별 통계 · 네이버 클립 프로필 기준</div>
+    <div><strong>데이터 갱신</strong> <span id="updated">–</span> · <span id="collected">–</span></div>
     <ul id="notes"></ul>
   </footer>
 </div>
 
 <script>
 (function(){
-  const state = { account:'all', platform:'all', year:'all', q:'', sortKey:'published_at', sortDir:-1, data:null };
-
-  const fmt = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR');
-  const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-  function setChips(id, key){
-    document.querySelectorAll('#'+id+' .chip').forEach(btn=>{
-      btn.addEventListener('click', ()=>{
-        document.querySelectorAll('#'+id+' .chip').forEach(b=>b.classList.remove('active'));
-        btn.classList.add('active');
-        state[key] = btn.dataset.value;
-        render();
-      });
-    });
-  }
-
-  function buildYearChips(){
-    const el = document.getElementById('f-year');
-    if(!el) return;
-    const years = Object.keys((state.data.summary && state.data.summary.by_year) || {}).sort().reverse();
-    el.innerHTML = '<button class="chip active" data-value="all">전체</button>'
-      + years.map(y=>`<button class="chip" data-value="${y}">${y}년</button>`).join('');
-    setChips('f-year','year');
-  }
-
-  function filtered(){
-    const q = state.q.trim().toLowerCase();
-    return state.data.items.filter(it=>{
-      if(state.account!=='all' && it.account_id!==state.account) return false;
-      if(state.platform!=='all' && it.platform!==state.platform) return false;
-      if(state.year!=='all' && (it.published_at||'').slice(0,4)!==state.year) return false;
-      if(q){
-        const hay = [it.title,it.content,it.category,it.id,it.account_name].join(' ').toLowerCase();
-        if(!hay.includes(q)) return false;
-      }
-      return true;
-    });
-  }
-
-  function sortItems(rows){
-    const k = state.sortKey, d = state.sortDir;
-    return rows.slice().sort((a,b)=>{
-      let av = a[k], bv = b[k];
-      if(k==='platform'){ av = av==='blog'?0:1; bv = bv==='blog'?0:1; }
-      if(typeof av === 'string' || typeof bv === 'string'){
-        av = String(av||''); bv = String(bv||'');
-        return av.localeCompare(bv,'ko') * d;
-      }
-      return ((av||0)-(bv||0)) * d;
-    });
-  }
-
-  const sum = rows => ({
-    count: rows.length,
-    views: rows.reduce((a,r)=>a+(r.views||0),0),
-    likes: rows.reduce((a,r)=>a+(r.likes||0),0),
-    shares: rows.reduce((a,r)=>a+(r.shares||0),0),
-    comments: rows.reduce((a,r)=>a+(r.comments||0),0)
-  });
-  const sumPf = (rows,p) => sum(rows.filter(r=>r.platform===p));
-
-  function renderKpis(rows){
-    const t = sum(rows), b = sumPf(rows,'blog'), c = sumPf(rows,'clip');
-    document.getElementById('k-count').innerHTML = fmt(t.count)+'<small>건</small>';
-    document.getElementById('k-count-foot').innerHTML =
-      `<span class="tag blog">블로그 ${b.count}</span><span class="tag clip">클립 ${c.count}</span>`;
-    document.getElementById('k-views').textContent = fmt(t.views);
-    const known = rows.filter(r=>r.views!==null && r.views!==undefined).length;
-    document.getElementById('k-views-foot').innerHTML =
-      `<span>블로그 ${fmt(b.views)}</span><span style="color:#d1d5db">|</span><span>클립 ${fmt(c.views)}</span>`
-      + (known<rows.length ? `<span class="as" style="margin-left:6px">(조회수 확인 ${known}/${rows.length}건)</span>` : '');
-    document.getElementById('k-likes').textContent = fmt(t.likes);
-    document.getElementById('k-likes-foot').innerHTML =
-      `<span>블로그 ${fmt(b.likes)}</span><span style="color:#d1d5db">|</span><span>클립 ${fmt(c.likes)}</span>`;
-    document.getElementById('k-comments').textContent = fmt(t.comments);
-    document.getElementById('k-comments-foot').innerHTML =
-      `<span>블로그 ${fmt(b.comments)}</span><span style="color:#d1d5db">|</span><span>클립 ${fmt(c.comments)}</span>`;
-    document.getElementById('k-shares').textContent = fmt(t.shares);
-    const sKnown = rows.filter(r=>r.shares!==null && r.shares!==undefined).length;
-    document.getElementById('k-shares-foot').innerHTML =
-      `<span>블로그 ${fmt(b.shares)}</span><span style="color:#d1d5db">|</span><span>클립 –</span>`
-      + (sKnown<rows.length ? `<span class="as" style="margin-left:6px">(공유수 확인 ${sKnown}/${rows.length}건)</span>` : '');
-  }
-
-  function renderCitations(){
-    const el = document.getElementById('citation-summary');
-    if(!el) return;
-    const meta = (state.data && state.data.meta) || {};
-    const cites = meta.ai_briefing_citations || (state.data && state.data.ai_briefing_citations) || {};
-    const accts = meta.accounts || [];
-    if(!accts.length){ el.innerHTML = '<div class="empty">인용수 데이터가 없습니다.</div>'; return; }
-    const numCell = (v, disp) => {
-      if(v===null || v===undefined) return '<td class="n">–<span class="as"> 미노출</span></td>';
-      return `<td class="n">${disp?`<strong>${esc(disp)}</strong><span class="as"> 약 ${fmt(v)}</span>`:fmt(v)}</td>`;
-    };
-    const rows = accts.map(a=>{
-      const c = (cites[a.account_id] || {}).blog || null;
-      const cls = a.account_id==='kyk123159' ? 'acct a159' : 'acct';
-      return `<tr>
-        <td><span class="an">${esc(a.account_name)}</span> <span class="tag ${cls}">${esc(a.blog.id)}</span><div class="as">블로그 채널 · 클립은 네이버가 인용수를 제공하지 않음</div></td>
-        ${c?numCell(c.cumulative, c.cumulative_display):'<td class="n">–<span class="as"> 미수집</span></td>'}
-        ${c?numCell(c.current_month, c.current_month_display):'<td class="n">–<span class="as"> 미수집</span></td>'}
-        ${c?numCell(c.two_months_ago, c.two_months_ago_display):'<td class="n">–<span class="as"> 미수집</span></td>'}
-        <td class="as" style="text-align:right;white-space:nowrap">${c?esc((c.observed_at||'').replace('T',' ').slice(0,16)):'–'}</td>
-      </tr>`;
-    }).join('');
-    const anyC = accts.map(a=>((cites[a.account_id]||{}).blog||{}).observed_at).filter(Boolean).sort().pop();
-    el.innerHTML = `<table class="acct-table">
-      <thead><tr><th>채널</th><th class="n">누적 인용수</th><th class="n">당월 인용수</th><th class="n">전전월 인용수<span class="as"> (당월 선정 기준)</span></th><th class="n">관찰 시각</th></tr></thead>
-      <tbody>${rows}</tbody></table>
-      <p class="hint" style="margin:10px 0 0">네이버는 2026년 1월부터 집계하고 매일 갱신합니다. 화면 표기(예: 1.6만, 2.4천)를 그대로 담고 숫자는 표기에서 환산한 추정치입니다. 인용수는 글별로 쪼갤 수 없어 콘텐츠 목록에는 넣지 않았습니다.</p>`;
-  }
-
-  function renderAccountSummary(){
-    const s = state.data.summary;
-    const accts = (state.data.meta && state.data.meta.accounts) || [];
-    const rows = accts.map(a=>{
-      const st = (s.by_account && s.by_account[a.account_id]) || {count:0,views:0,likes:0,comments:0};
-      const bp = st.by_platform || {};
-      const blog = bp.blog || {count:0}, clip = bp.clip || {count:0};
-      const cls = a.account_id==='kyk123159' ? 'acct a159' : 'acct';
-      return `<tr>
-        <td><span class="an">${esc(a.account_name)}</span> <span class="tag ${cls}">${esc(a.account_id)}</span><div class="as">블로그 @${esc(a.blog.id)} · 클립 ${esc(a.clip.handle)}</div></td>
-        <td class="n">${fmt(st.count)}<span class="as"> (블로그 ${fmt(blog.count)} / 클립 ${fmt(clip.count)})</span></td>
-        <td class="n">${fmt(st.views)}</td>
-        <td class="n">${fmt(st.likes)}</td>
-        <td class="n">${fmt(st.shares)}<span class="as"> (블로그 ${fmt(blog.shares)})</span></td>
-        <td class="n">${fmt(st.comments)}</td>
-      </tr>`;
-    }).join('');
-    const tot = s.total || {};
-    document.getElementById('account-summary').innerHTML = `<table class="acct-table">
-      <thead><tr><th>계정</th><th class="n">콘텐츠</th><th class="n">조회수</th><th class="n">공감·좋아요</th><th class="n">공유</th><th class="n">댓글</th></tr></thead>
-      <tbody>${rows}
-      <tr><td class="an">합계</td><td class="n">${fmt(tot.count)}</td><td class="n">${fmt(tot.views)}</td><td class="n">${fmt(tot.likes)}</td><td class="n">${fmt(tot.shares)}</td><td class="n">${fmt(tot.comments)}</td></tr></tbody></table>`;
-  }
-
-  function bars(el, rows){
-    const max = Math.max(1, ...rows.map(r=>r.value));
-    el.innerHTML = rows.map(r=>`
-      <div class="barrow">
-        <div class="bl">${esc(r.label)}</div>
-        <div class="bar"><span class="${r.cls||''}" style="width:${Math.round(r.value/max*100)}%"></span></div>
-        <div class="bv">${fmt(r.value)}</div>
-      </div>`).join('');
-  }
-
-  function renderCharts(){
-    const s = state.data.summary;
-    const ay = s.by_account_year || {};
-    const cnt = (aid,y) => (((ay[aid]||{})[y]||{}).count) || 0;
-    const years = Object.keys(s.by_year || {}).sort().reverse();
-    const rows = [];
-    years.forEach(y=>{
-      rows.push({label:`${y} · 올인원`, value:cnt('kyk123146',y), cls:'blog'});
-      rows.push({label:`${y} · CFS`, value:cnt('kyk123159',y), cls:'clip'});
-    });
-    bars(document.getElementById('chart-year'), rows);
-    bars(document.getElementById('chart-platform'), [
-      {label:'블로그 조회', value:s.by_platform.blog.views, cls:'blog'},
-      {label:'클립 조회', value:s.by_platform.clip.views, cls:'clip'},
-      {label:'블로그 공감', value:s.by_platform.blog.likes, cls:'blog'},
-      {label:'클립 좋아요', value:s.by_platform.clip.likes, cls:'clip'}
-    ]);
-  }
-
-  const COLS = [
-    {key:'title', label:'제목', cls:''},
-    {key:'account_name', label:'계정', cls:''},
-    {key:'platform', label:'플랫폼', cls:''},
-    {key:'category', label:'카테고리', cls:''},
-    {key:'published_at', label:'게시일', cls:''},
-    {key:'views', label:'조회수', cls:'num'},
-    {key:'likes', label:'공감', cls:'num'},
-    {key:'shares', label:'공유', cls:'num'},
-    {key:'comments', label:'댓글', cls:'num'}
-  ];
-
-  function renderTable(){
-    const rows = sortItems(filtered());
-    document.getElementById('count-line').textContent = `${rows.length}건 표시 / 전체 ${state.data.items.length}건`;
-    const area = document.getElementById('table-area');
-    if(!rows.length){ area.innerHTML = '<div class="empty">조건에 맞는 콘텐츠가 없습니다.</div>'; return; }
-
-    const head = COLS.map(c=>{
-      const sorted = state.sortKey===c.key;
-      return `<th class="sortable ${c.cls} ${sorted?'sorted':''}" data-key="${c.key}">${c.label}<span class="arrow">${sorted?(state.sortDir>0?'▲':'▼'):'↕'}</span></th>`;
-    }).join('');
-
-    const body = rows.map(it=>{
-      const badge = it.platform==='blog'
-        ? '<span class="tag blog">블로그</span>'
-        : '<span class="tag clip">클립</span>';
-      const acc = it.account_name || (it.account_id==='kyk123159' ? 'CFS KOREA' : '올인원 이엔씨');
-      const accCls = it.account_id==='kyk123159' ? 'acct a159' : 'acct';
-      const dur = it.platform==='clip' && it.duration ? `<div class="dur">${esc(it.duration)}</div>` : '';
-      return `<tr>
-        <td class="t-title">
-          <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-          <div class="t-sub">${esc(it.content||'')}</div>
-        </td>
-        <td class="pf"><span class="tag ${accCls}">${esc(acc)}</span></td>
-        <td class="pf">${badge}${dur}</td>
-        <td><span class="cat" title="${esc(it.category)}">${esc(it.category)}</span></td>
-        <td class="date">${esc(it.published_at)}</td>
-        <td class="num">${fmt(it.views)}</td>
-        <td class="num">${fmt(it.likes)}</td>
-        <td class="num">${fmt(it.shares)}</td>
-        <td class="num">${fmt(it.comments)}</td>
-      </tr>`;
-    }).join('');
-
-    area.innerHTML = `<div class="tablewrap"><table>
-      <thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
-
-    area.querySelectorAll('th.sortable').forEach(th=>{
-      th.addEventListener('click', ()=>{
-        const k = th.dataset.key;
-        if(state.sortKey===k){ state.sortDir *= -1; }
-        else { state.sortKey = k; state.sortDir = (k==='views'||k==='likes'||k==='shares'||k==='comments'||k==='published_at') ? -1 : 1; }
-        renderTable();
-      });
-    });
-  }
-
-  function fillLinks(){
-    const base = location.href.replace(/[^/]*(\?.*)?(#.*)?$/,'') ;
-    const abs = p => new URL(p, base).href;
-    const map = {
-      'url-json': abs('data/contents.json'),
-      'url-csv': abs('data/contents.csv'),
-      'url-blog': abs('data/blog.json'),
-      'url-clips': abs('data/clips.json')
-    };
-    Object.entries(map).forEach(([id,v])=>{
-      const el = document.getElementById(id);
-      if(el){ el.value = v; }
-    });
-    const items = state.data.items;
-    const n = p => items.filter(i=>i.platform===p).length;
-    const dj = document.getElementById('desc-json');
-    if(dj) dj.textContent = `전체 ${items.length}건 · 메타데이터 + 요약 포함 (JSON)`;
-    const db = document.getElementById('desc-blog');
-    if(db) db.textContent = `네이버 블로그 ${n('blog')}건만 (JSON)`;
-    const dc = document.getElementById('desc-clips');
-    if(dc) dc.textContent = `네이버 클립 ${n('clip')}건만 (JSON)`;
-    document.getElementById('open-json').href = map['url-json'];
-    document.getElementById('open-csv').href = map['url-csv'];
-    document.querySelectorAll('button.copy').forEach(btn=>{
-      btn.addEventListener('click', async ()=>{
-        const input = document.getElementById(btn.dataset.target);
-        const text = input.value;
-        try{
-          await navigator.clipboard.writeText(text);
-        }catch(e){
-          input.select(); input.setSelectionRange(0, text.length);
-          try{ document.execCommand('copy'); }catch(_){}
-        }
-        const old = btn.textContent;
-        btn.textContent = '복사됨'; btn.classList.add('done');
-        setTimeout(()=>{ btn.textContent = old; btn.classList.remove('done'); }, 1400);
-      });
-    });
-  }
-
-  function render(){
-    const rows = filtered();
-    renderKpis(rows);
-    renderTable();
-  }
-
-  setChips('f-account','account');
-  setChips('f-platform','platform');
-  let t;
-  document.getElementById('search').addEventListener('input', e=>{
-    clearTimeout(t);
-    t = setTimeout(()=>{ state.q = e.target.value; renderTable(); }, 120);
-  });
-
-  fetch('data/contents.json', {cache:'no-store'})
-    .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-    .then(data=>{
-      state.data = data;
-      buildYearChips();
-      render(); renderCharts(); renderAccountSummary(); renderCitations(); renderTable(); fillLinks();
-      const pl = document.getElementById('period-line');
-      if(pl && data.meta && data.meta.period) pl.textContent = data.meta.period.label || (data.meta.period.start+' ~ '+data.meta.period.end);
-      document.getElementById('collected').textContent = (data.meta && data.meta.updated_at || data.updated_at || '').replace('T',' ').slice(0,16);
-      document.getElementById('notes').innerHTML = ((data.meta && data.meta.notes) || []).map(n=>`<li>${esc(n)}</li>`).join('');
-    })
-    .catch(err=>{
-      document.getElementById('table-area').innerHTML =
-        `<div class="err">데이터를 불러오지 못했습니다 (${esc(err.message)}).<br>
-        <code>data/contents.json</code> 경로에 파일이 있는지 확인해 주세요. 로컬 파일을 직접 열었다면 간단한 웹 서버로 열어야 합니다.<br>
-        예: <code>python3 -m http.server</code></div>`;
-      document.getElementById('count-line').textContent = '오류';
-    });
-})();
-</script>
-<script>
-/* ===== 전 매체 통합 뷰 (네이버 contents.json + SNS sns_contents.json) ===== */
-(function(){
-  const LABEL = {blog:'네이버 블로그',clip:'네이버 클립',instagram_reel:'인스타 릴스',instagram_post:'인스타 캐러셀',youtube_long:'유튜브 영상',youtube_short:'유튜브 쇼츠',tistory:'티스토리'};
+  'use strict';
+  const BRANDS = ['올인원 이엔씨','CFS KOREA'];
+  const PLATFORM = {
+    blog:{label:'네이버 블로그', color:'#03c75a', media:'네이버'},
+    clip:{label:'네이버 클립', color:'#c2410c', media:'네이버'},
+    instagram_reel:{label:'인스타 릴스', color:'#a21caf', media:'인스타'},
+    instagram_post:{label:'인스타 캐러셀', color:'#c026d3', media:'인스타'},
+    youtube_long:{label:'유튜브 영상', color:'#dc2626', media:'유튜브'},
+    youtube_short:{label:'유튜브 쇼츠', color:'#ef4444', media:'유튜브'},
+    tistory:{label:'티스토리', color:'#ea580c', media:'티스토리'}
+  };
   const ORDER = ['blog','clip','instagram_reel','instagram_post','youtube_long','youtube_short','tistory'];
-  const state = { media:'all', brand:'all', year:'all', q:'' };
-  let ALL = [];
-  const fmt = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR');
-  const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const mediaOf = p => (p==='blog'||p==='clip') ? 'naver' : p.startsWith('instagram') ? 'instagram' : p.startsWith('youtube') ? 'youtube' : 'tistory';
-  const MEDIA_LABEL = {naver:'네이버',instagram:'인스타그램',youtube:'유튜브',tistory:'티스토리'};
+  const COLORS = {seo:'#2563eb', aeo:'#7c3aed', geo:'#0891b2'};
+  const state = { month:null, brand:'all', platform:'all', grade:'all', sort:'date', q:'', issue:null, data:null, months:[], items:[] };
 
-  function sumOf(rows){
+  const fmt = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR');
+  const pct = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toFixed(1).replace(/\.0$/,'');
+  const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const avg = (rows, k) => { const v = rows.map(r=>r[k]).filter(x=>typeof x==='number'); return v.length ? v.reduce((a,b)=>a+b,0)/v.length : null; };
+  const gradeOf = s => s===null||s===undefined ? '' : (s>=70?'g':s>=45?'y':'r');
+  const gradeEmoji = s => s===null||s===undefined ? '' : (s>=70?'🟢':s>=45?'🟡':'🔴');
+  const scoreCell = (v) => {
+    if(v===null||v===undefined) return '<span class="muted">–</span>';
+    return `<span class="scorecell">${Math.round(v)}<small>%</small></span>`;
+  };
+  const monthLabel = m => m ? `${m.slice(0,4)}년 ${Number(m.slice(5,7))}월` : '–';
+
+  function agg(rows){
     const o = {count:rows.length};
     ['views','likes','comments','shares','saves'].forEach(k=>{
       const v = rows.map(r=>r[k]).filter(x=>typeof x==='number');
       o[k] = v.reduce((a,b)=>a+b,0); o[k+'_known'] = v.length;
     });
+    o.reactions = o.likes + o.comments + o.shares;
+    o.seo = avg(rows,'seo_score'); o.aeo = avg(rows,'aeo_score'); o.geo = avg(rows,'geo_score'); o.overall = avg(rows,'overall_score');
+    o.scored = rows.filter(r=>typeof r.overall_score==='number').length;
+    o.grades = {g:rows.filter(r=>r.overall_score>=70).length, y:rows.filter(r=>r.overall_score>=45&&r.overall_score<70).length, r:rows.filter(r=>typeof r.overall_score==='number'&&r.overall_score<45).length};
     return o;
   }
 
-  const BRANDS = [{n:'올인원 이엔씨', c:'', sub:'네이버 블로그·클립 + 인스타·유튜브·티스토리'},{n:'CFS KOREA', c:'cfs', sub:'네이버 블로그·클립 + 인스타·유튜브·티스토리'}];
+  function monthRows(m){ return state.items.filter(r=>r.month===m); }
 
-  function brandBadge(n){
-    return n==='CFS KOREA'
-      ? '<span class="tag" style="background:#e6f4f1;color:#0f766e">CFS KOREA</span>'
-      : '<span class="tag" style="background:#eef1f6;color:#374151">올인원 이엔씨</span>';
-  }
-  function platBadge(p){
-    const naver = p==='blog'||p==='clip';
-    const ig = p.startsWith('instagram');
-    const yt = p.startsWith('youtube');
-    const bg = naver ? '#eef1f6' : ig ? '#fbe9ff' : yt ? '#fdeaea' : '#fdf0e6';
-    const fg = naver ? '#374151' : ig ? '#a21caf' : yt ? '#dc2626' : '#ea580c';
-    return `<span class="tag" style="background:${bg};color:${fg}">${LABEL[p]||p}</span>`;
+  function delta(cur, prev, key){
+    if(typeof cur !== 'number' || typeof prev !== 'number' || !prev) return '';
+    const d = cur - prev, rev = key==='views'||key==='reactions'||key==='count';
+    const dir = d>0?'up':d<0?'down':'flat';
+    if(key==='overall'||key==='seo'||key==='aeo'||key==='geo'){
+      const diff = (cur-prev);
+      return `<span class="delta ${dir}">${diff>0?'▲':diff<0?'▼':'–'} ${Math.abs(diff).toFixed(1)}p</span>`;
+    }
+    if(!rev && d===0) return '<span class="delta flat">–</span>';
+    const p = prev ? Math.abs(d/prev*100) : 0;
+    return `<span class="delta ${dir}">${d>0?'▲':d<0?'▼':'–'} ${rev?Math.abs(d).toLocaleString('ko-KR'):p.toFixed(0)+'%'}</span>`;
   }
 
-  function renderCards(){
-    document.getElementById('u-cards').innerHTML = BRANDS.map(b=>{
-      const rows = ALL.filter(r=>r.brand===b.n);
-      const a = sumOf(rows);
-      const cnt = p => rows.filter(r=>r.platform===p).length;
-      return `<div class="brandcard ${b.c}">
-        <div class="bn">${brandBadge(b.n)}<span class="mini-note">전 매체 ${a.count.toLocaleString('ko-KR')}건</span></div>
-        <div class="bd">${esc(b.sub)} — 인스타 ${cnt('instagram_reel')+cnt('instagram_post')} · 유튜브 ${cnt('youtube_long')+cnt('youtube_short')} · 티스토리 ${cnt('tistory')}</div>
-        <div class="row">
-          <div class="cell"><div class="k">총 조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
-          <div class="cell"><div class="k">좋아요·공감</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
+  function renderKpis(){
+    const rows = monthRows(state.month);
+    const idx = state.months.indexOf(state.month);
+    const prevRows = idx>=0 && idx<state.months.length-1 ? monthRows(state.months[idx+1]) : [];
+    const a = agg(rows), p = agg(prevRows);
+    const cards = [
+      {label:'발행 콘텐츠', value:fmt(a.count), unit:'건', foot:`네이버 ${rows.filter(r=>r.platform==='blog'||r.platform==='clip').length} · SNS ${rows.filter(r=>r.platform!=='blog'&&r.platform!=='clip').length}`, delta:delta(a.count,p.count,'count')},
+      {label:'총 조회수', value:fmt(a.views), foot:`확인 ${a.views_known}/${a.count}건`, delta:delta(a.views,p.views,'views')},
+      {label:'반응 합계', value:fmt(a.reactions), foot:`좋아요 ${fmt(a.likes)} · 댓글 ${fmt(a.comments)}`, delta:delta(a.reactions,p.reactions,'reactions')},
+      {label:'AEO 적합도', value:a.aeo==null?'–':Math.round(a.aeo)+`<small>%</small>`, grade:gradeEmoji(a.aeo), foot:`평가 ${a.scored}건`, delta:delta(a.aeo,p.aeo,'aeo'), cls:'score', score:a.aeo, color:COLORS.aeo},
+      {label:'GEO 적합도', value:a.geo==null?'–':Math.round(a.geo)+`<small>%</small>`, grade:gradeEmoji(a.geo), foot:`지역·사실 기반 인용`, delta:delta(a.geo,p.geo,'geo'), cls:'score', score:a.geo, color:COLORS.geo},
+      {label:'SEO 적합도', value:a.seo==null?'–':Math.round(a.seo)+`<small>%</small>`, grade:gradeEmoji(a.seo), foot:`검색 노출 기본기`, delta:delta(a.seo,p.seo,'seo'), cls:'score', score:a.seo, color:COLORS.seo},
+      {label:'종합 적합도', value:a.overall==null?'–':Math.round(a.overall)+`<small>%</small>`, grade:gradeEmoji(a.overall), foot:`🟢${a.grades.g} 🟡${a.grades.y} 🔴${a.grades.r}`, delta:delta(a.overall,p.overall,'overall'), cls:'score', score:a.overall, color:'#0f766e'}
+    ];
+    document.getElementById('kpis').innerHTML = cards.map(c=>`
+      <div class="kpi ${c.cls||''}">
+        <div class="label">${c.label}</div>
+        <div class="value">${c.value||'–'}${c.grade?`<span class="grade">${c.grade}</span>`:''}</div>
+        ${c.score!==undefined?`<div class="mini"><i style="width:${Math.max(0,Math.min(100,c.score||0))}%;background:${c.color}"></i></div>`:''}
+        <div class="foot">${c.foot} ${c.delta||''}</div>
+      </div>`).join('');
+  }
+
+  function brandBadge(n){ return `<span class="tag ${n==='CFS KOREA'?'cfs':'aio'}">${esc(n)}</span>`; }
+  function platBadge(p){ const c = PLATFORM[p]||{label:p,color:'#6b7280'}; return `<span class="tag m" style="background:${c.color}18;color:${c.color}">${esc(c.label)}</span>`; }
+
+  function renderBrands(){
+    const rows = monthRows(state.month);
+    document.getElementById('brand-month-tag').textContent = monthLabel(state.month);
+    document.getElementById('brandcards').innerHTML = BRANDS.map(b=>{
+      const r = rows.filter(x=>x.brand===b), a = agg(r);
+      const media = ORDER.map(p=>({p, n:r.filter(x=>x.platform===p).length})).filter(x=>x.n);
+      return `<div class="brandcard ${b==='CFS KOREA'?'cfs':''}">
+        <div class="bn">${brandBadge(b)} <span class="sm">${monthLabel(state.month)} · ${a.count}건</span></div>
+        <div class="bd">${media.length?media.map(m=>`${PLATFORM[m.p].label} ${m.n}`).join(' · '):'이 달 발행 없음'}</div>
+        <div class="metrics">
+          <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
+          <div class="cell"><div class="k">좋아요</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
           <div class="cell"><div class="k">댓글</div><div class="v">${fmt(a.comments)}</div><div class="s">확인 ${a.comments_known}건</div></div>
-          <div class="cell"><div class="k">공유</div><div class="v">${fmt(a.shares)}</div><div class="s">확인 ${a.shares_known}건</div></div>
+          <div class="cell"><div class="k">반응 합계</div><div class="v">${fmt(a.reactions)}</div><div class="s">좋아요+댓글+공유</div></div>
         </div>
-        <div class="row2">
-          <div class="cell"><div class="k">건당 평균 조회</div><div class="v">${a.views_known?Math.round(a.views/a.views_known).toLocaleString('ko-KR'):'–'}</div></div>
-          <div class="cell"><div class="k">최근 30일 발행</div><div class="v">${rows.filter(r=>(r.published_at||'')>=new Date(Date.now()-30*864e5).toISOString().slice(0,10)).length.toLocaleString('ko-KR')}</div></div>
-          <div class="cell"><div class="k">최근 발행일</div><div class="v" style="font-size:15px">${esc(rows.map(r=>r.published_at||'').sort().pop()||'–')}</div></div>
+        <div class="scores">
+          ${[['AEO',a.aeo],['GEO',a.geo],['SEO',a.seo],['종합',a.overall]].map(([k,v])=>`
+            <div class="srow"><span>${k}</span><span class="track"><i style="width:${Math.max(0,Math.min(100,v||0))}%"></i></span><span class="n">${v===null?'–':Math.round(v)+'<small>%</small>'}</span></div>`).join('')}
         </div>
       </div>`;
     }).join('');
-  }
 
-  function renderTable(){
-    const rows = ORDER.map(p=>({p, aio:ALL.filter(r=>r.platform===p&&r.brand==='올인원 이엔씨'), cfs:ALL.filter(r=>r.platform===p&&r.brand==='CFS KOREA')}));
-    const tv = arr => { const v=arr.map(r=>r.views).filter(x=>typeof x==='number'); return v.reduce((a,b)=>a+b,0); };
-    const body = rows.map(r=>{
-      const A=sumOf(r.aio), C=sumOf(r.cfs);
+    const total = agg(rows);
+    const perf = BRANDS.map(b=>{
+      const r = rows.filter(x=>x.brand===b), a = agg(r);
+      const cnt = p => r.filter(x=>x.platform===p).length;
       return `<tr>
-        <td>${platBadge(r.p)}</td>
-        <td class="num">${A.count.toLocaleString('ko-KR')}</td>
-        <td class="num">${C.count.toLocaleString('ko-KR')}</td>
-        <td class="num"><b>${(A.count+C.count).toLocaleString('ko-KR')}</b></td>
-        <td class="num">${fmt(tv(r.aio))}</td>
-        <td class="num">${fmt(tv(r.cfs))}</td>
+        <td class="an">${brandBadge(b)}</td>
+        <td class="n"><b>${a.count}</b></td>
+        <td class="n">${cnt('blog')} / ${cnt('clip')}</td>
+        <td class="n">${cnt('instagram_reel')+cnt('instagram_post')}</td>
+        <td class="n">${cnt('youtube_long')+cnt('youtube_short')}</td>
+        <td class="n">${cnt('tistory')}</td>
+        <td class="n">${fmt(a.views)}</td>
+        <td class="n">${fmt(a.likes)}</td>
+        <td class="n">${fmt(a.comments)}</td>
+        <td class="n">${fmt(a.shares)}</td>
+        <td class="n"><b>${fmt(a.reactions)}</b></td>
       </tr>`;
     }).join('');
-    const T = sumOf(ALL), TA = sumOf(ALL.filter(r=>r.brand==='올인원 이엔씨')), TC = sumOf(ALL.filter(r=>r.brand==='CFS KOREA'));
-    document.getElementById('u-table').innerHTML = `<table>
-      <thead><tr><th>매체</th><th class="num">올인원 이엔씨</th><th class="num">CFS KOREA</th><th class="num">합계</th><th class="num">조회수(올인원)</th><th class="num">조회수(CFS)</th></tr></thead>
-      <tbody>${body}
-      <tr><td><b>합계</b></td><td class="num"><b>${TA.count}</b></td><td class="num"><b>${TC.count}</b></td><td class="num"><b>${T.count}</b></td><td class="num"><b>${fmt(TA.views)}</b></td><td class="num"><b>${fmt(TC.views)}</b></td></tr></tbody></table>
-      <p class="hint" style="margin:10px 0 0">조회수 합계는 수집된 건만의 합입니다(건별 미수집이 있으면 실제보다 작을 수 있음). 네이버: ${fmt(sumOf(ALL.filter(r=>r.platform==='blog'||r.platform==='clip')).views)} · SNS: ${fmt(sumOf(ALL.filter(r=>!['blog','clip'].includes(r.platform))).views)}</p>`;
-  }
+    document.getElementById('perf-table').innerHTML = `<table>
+      <thead><tr><th>브랜드</th><th class="n">발행</th><th class="n">네이버<br><span class="muted">블로그/클립</span></th><th class="n">인스타</th><th class="n">유튜브</th><th class="n">티스토리</th><th class="n">조회수</th><th class="n">좋아요</th><th class="n">댓글</th><th class="n">공유</th><th class="n">반응</th></tr></thead>
+      <tbody>${perf}
+        <tr><td class="an">합계</td><td class="n"><b>${total.count}</b></td><td class="n">${rows.filter(r=>r.platform==='blog').length} / ${rows.filter(r=>r.platform==='clip').length}</td><td class="n">${rows.filter(r=>r.platform.startsWith('instagram')).length}</td><td class="n">${rows.filter(r=>r.platform.startsWith('youtube')).length}</td><td class="n">${rows.filter(r=>r.platform==='tistory').length}</td><td class="n">${fmt(total.views)}</td><td class="n">${fmt(total.likes)}</td><td class="n">${fmt(total.comments)}</td><td class="n">${fmt(total.shares)}</td><td class="n"><b>${fmt(total.reactions)}</b></td></tr>
+      </tbody></table>`;
 
-  function barRows(el, rows, max){
-    el.innerHTML = rows.map(r=>`
-      <div class="barrow"><div class="bl">${esc(r.label)}</div>
-        <div class="bar" style="display:flex">${(r.parts||[{v:r.value,c:r.cls}]).map(pt=>`<span style="width:${Math.round((pt.v||0)/max*100)}%;background:${pt.c}"></span>`).join('')}</div>
-        <div class="bv">${fmt(r.value)}</div></div>`).join('');
-  }
-
-  function renderCharts(){
-    const aio = ALL.filter(r=>r.brand==='올인원 이엔씨'), cfs = ALL.filter(r=>r.brand==='CFS KOREA');
-    const media = ORDER.map(p=>({p, a:aio.filter(r=>r.platform===p).length, c:cfs.filter(r=>r.platform===p).length}));
-    const maxM = Math.max(1, ...media.map(m=>m.a+m.c));
-    barRows(document.getElementById('u-media'), media.map(m=>({label:LABEL[m.p], value:m.a+m.c, parts:[{v:m.a,c:'linear-gradient(90deg,#0f766e,#14b8a6)'},{v:m.c,c:'#9bc0b9'}]})), maxM);
-
-    const mk = (name, key) => {
-      const av = aio.map(r=>r[key]).filter(x=>typeof x==='number'), cv = cfs.map(r=>r[key]).filter(x=>typeof x==='number');
-      return {label:name, a:av.reduce((x,y)=>x+y,0), c:cv.reduce((x,y)=>x+y,0)};
-    };
-    const metrics = [mk('조회수','views'), mk('좋아요·공감','likes'), mk('댓글','comments'), mk('공유','shares')];
-    const maxR = Math.max(1, ...metrics.flatMap(m=>[m.a,m.c]));
-    document.getElementById('u-react').innerHTML = metrics.map(m=>`
-      <div class="barrow"><div class="bl">${m.label}</div>
-        <div class="bar" style="display:flex"><span style="width:${m.a/maxR*100}%;background:linear-gradient(90deg,#0f766e,#14b8a6)"></span><span style="width:${m.c/maxR*100}%;background:#9bc0b9"></span></div>
-        <div class="bv">${fmt(m.a)} / ${fmt(m.c)}</div></div>`).join('');
-
-    const months = [...new Set(ALL.map(r=>(r.published_at||'').slice(0,7)).filter(Boolean))].sort().slice(-12);
-    const maxMo = Math.max(1, ...months.map(m=>ALL.filter(r=>(r.published_at||'').slice(0,7)===m).length));
-    document.getElementById('u-trend').innerHTML = months.map(m=>{
-      const a = aio.filter(r=>(r.published_at||'').slice(0,7)===m).length;
-      const c = cfs.filter(r=>(r.published_at||'').slice(0,7)===m).length;
-      return `<div class="col" title="${m} · 올인원 ${a}건 · CFS ${c}건">
-        <div class="val">${a+c||''}</div>
-        <div class="stack"><div class="seg a" style="height:${a/maxMo*140}px"></div><div class="seg b" style="height:${c/maxMo*140}px"></div></div>
-        <div class="lab">${m.slice(5)}월</div></div>`;
+    const scoreRows = BRANDS.map(b=>{
+      const a = agg(rows.filter(x=>x.brand===b));
+      return `<tr><td class="an">${brandBadge(b)}</td>
+        <td class="n">${scoreCell(a.aeo)}</td><td class="n">${scoreCell(a.geo)}</td><td class="n">${scoreCell(a.seo)}</td>
+        <td class="n"><span class="grade ${gradeOf(a.overall)}">${gradeEmoji(a.overall)} ${a.overall===null?'–':Math.round(a.overall)+'%'}</span></td>
+        <td class="n"><span class="muted">🟢${a.grades.g} · 🟡${a.grades.y} · 🔴${a.grades.r}</span></td>
+        <td class="n muted">${a.scored}건</td></tr>`;
     }).join('');
+    document.getElementById('score-table').innerHTML = `<table>
+      <thead><tr><th>브랜드</th><th class="n">AEO</th><th class="n">GEO</th><th class="n">SEO</th><th class="n">종합</th><th class="n">등급 분포</th><th class="n">평가</th></tr></thead>
+      <tbody>${scoreRows}
+      <tr><td class="an">전체</td><td class="n">${scoreCell(total.aeo)}</td><td class="n">${scoreCell(total.geo)}</td><td class="n">${scoreCell(total.seo)}</td><td class="n"><span class="grade ${gradeOf(total.overall)}">${gradeEmoji(total.overall)} ${total.overall===null?'–':Math.round(total.overall)+'%'}</span></td><td class="n"><span class="muted">🟢${total.grades.g} · 🟡${total.grades.y} · 🔴${total.grades.r}</span></td><td class="n muted">${total.scored}건</td></tr>
+      </tbody></table>`;
   }
 
-  function renderList(){
+  function renderMedia(){
+    const rows = monthRows(state.month);
+    const rowsByP = ORDER.map(p=>({p, rows:rows.filter(r=>r.platform===p)}));
+    const maxC = Math.max(1, ...rowsByP.map(x=>x.rows.length));
+    document.getElementById('bars-count').innerHTML = rowsByP.map(({p,rows:r})=>{
+      const a = r.filter(x=>x.brand==='올인원 이엔씨').length, b = r.filter(x=>x.brand==='CFS KOREA').length;
+      return `<div class="bar"><div class="bl">${PLATFORM[p].label}</div>
+        <div class="track"><div class="fill a" style="width:${a/maxC*100}%"></div><div class="fill b" style="width:${b/maxC*100}%"></div></div>
+        <div class="bv">${a+b}<small>건</small></div></div>`;
+    }).join('');
+
+    const maxV = Math.max(1, ...rowsByP.map(x=>x.rows.map(r=>r.views||0).reduce((a,b)=>a+b,0)));
+    document.getElementById('bars-views').innerHTML = rowsByP.map(({p,rows:r})=>{
+      const a = r.filter(x=>x.brand==='올인원 이엔씨').map(x=>x.views||0).reduce((x,y)=>x+y,0);
+      const b = r.filter(x=>x.brand==='CFS KOREA').map(x=>x.views||0).reduce((x,y)=>x+y,0);
+      return `<div class="bar"><div class="bl">${PLATFORM[p].label}</div>
+        <div class="track"><div class="fill a" style="width:${a/maxV*100}%"></div><div class="fill b" style="width:${b/maxV*100}%"></div></div>
+        <div class="bv">${fmt(a+b)}</div></div>`;
+    }).join('');
+
+    document.getElementById('media-table').innerHTML = `<table>
+      <thead><tr><th>매체</th><th class="n">발행</th><th class="n">조회수</th><th class="n">좋아요</th><th class="n">댓글</th><th class="n">AEO</th><th class="n">GEO</th><th class="n">SEO</th><th class="n">종합</th></tr></thead>
+      <tbody>${rowsByP.filter(x=>x.rows.length).map(({p,rows:r})=>{
+        const a = agg(r);
+        return `<tr><td>${platBadge(p)}</td><td class="n">${a.count}</td><td class="n">${fmt(a.views)}</td><td class="n">${fmt(a.likes)}</td><td class="n">${fmt(a.comments)}</td>
+          <td class="n">${scoreCell(a.aeo)}</td><td class="n">${scoreCell(a.geo)}</td><td class="n">${scoreCell(a.seo)}</td><td class="n"><span class="grade ${gradeOf(a.overall)}">${gradeEmoji(a.overall)} ${a.overall===null?'–':Math.round(a.overall)}</span></td></tr>`;
+      }).join('') || '<tr><td colspan="9" class="empty">이 달 콘텐츠가 없습니다.</td></tr>'}
+      </tbody></table>`;
+  }
+
+  function renderTrend(){
+    const idx = state.months.indexOf(state.month);
+    const slice = state.months.slice(Math.max(0, idx-11), idx+1).slice().reverse(); // 오래된 → 최신
+    const data = slice.map(m=>{
+      const rows = monthRows(m), a = agg(rows);
+      return {m, count:a.count, aio:rows.filter(r=>r.brand==='올인원 이엔씨').length, cfs:rows.filter(r=>r.brand==='CFS KOREA').length,
+              seo:a.seo, aeo:a.aeo, geo:a.geo, overall:a.overall, views:a.views};
+    });
+    if(!data.length){ document.getElementById('trend-chart').innerHTML = '<div class="empty">표시할 월이 없습니다.</div>'; return; }
+    const W=760, H=280, L=46, R=730, T=18, B=228;
+    const maxC = Math.max(1, ...data.map(d=>d.count));
+    const niceMax = Math.ceil(maxC/4)*4 || 4;
+    const n = data.length, step = n>1 ? (R-L)/(n-1) : 0;
+    const bw = Math.min(34, Math.max(12, (R-L)/n*0.5));
+    const x = i => n>1 ? L + i*step : (L+R)/2;
+    const yC = v => B - (v/niceMax)*(B-T);
+    const yP = v => B - ((v||0)/100)*(B-T);
+
+    let svg = `<svg class="svgchart" viewBox="0 0 ${W} ${H+34}" role="img" aria-label="최근 12개월 발행 건수와 AEO·GEO·SEO 평균">`;
+    for(let i=0;i<=4;i++){
+      const v = niceMax*i/4;
+      svg += `<line class="gridline" x1="${L}" y1="${yC(v)}" x2="${R}" y2="${yC(v)}"></line>
+        <text class="axis" x="${L-8}" y="${yC(v)+3}" text-anchor="end">${Math.round(v)}</text>
+        <text class="axis" x="${R+8}" y="${yC(v)+3}" text-anchor="start">${Math.round(100*i/4)}%</text>`;
+    }
+    data.forEach((d,i)=>{
+      const x0 = x(i)-bw/2;
+      const hA = (B - yC(d.aio)), hB = (B - yC(d.cfs));
+      svg += `<g><title>${monthLabel(d.m)} · 발행 ${d.count}건 · AEO ${pct(d.aeo)}% · GEO ${pct(d.geo)}% · SEO ${pct(d.seo)}%</title>
+        <rect x="${x0}" y="${B-hA}" width="${bw}" height="${hA}" fill="#0f766e" rx="3"></rect>
+        <rect x="${x0}" y="${B-hA-hB}" width="${bw}" height="${hB}" fill="#f59e0b" rx="3"></rect>
+        ${d.count?`<text class="axis" x="${x(i)}" y="${B-hA-hB-5}" text-anchor="middle" style="fill:#4b5563;font-weight:700">${d.count}</text>`:''}
+      </g>`;
+      svg += `<text class="axis" x="${x(i)}" y="${B+16}" text-anchor="middle">${Number(d.m.slice(5,7))}월</text>`;
+    });
+    [['seo','SEO'],['aeo','AEO'],['geo','GEO']].forEach(([k,label])=>{
+      const pts = data.filter(d=>typeof d[k]==='number');
+      if(!pts.length) return;
+      const path = data.map((d,i)=> typeof d[k]==='number' ? `${x(i)},${yP(d[k])}` : null).filter(Boolean).join(' ');
+      svg += `<polyline points="${path}" fill="none" stroke="${COLORS[k]}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"></polyline>`;
+      data.forEach((d,i)=>{ if(typeof d[k]==='number') svg += `<circle cx="${x(i)}" cy="${yP(d[k])}" r="3.2" fill="#fff" stroke="${COLORS[k]}" stroke-width="2"></circle>`; });
+    });
+    svg += `</svg>`;
+    svg += `<div class="legend">
+      <span><i style="background:#0f766e"></i>올인원 발행</span>
+      <span><i style="background:#f59e0b"></i>CFS 발행</span>
+      <span><i style="background:${COLORS.seo}"></i>SEO %</span>
+      <span><i style="background:${COLORS.aeo}"></i>AEO %</span>
+      <span><i style="background:${COLORS.geo}"></i>GEO %</span>
+      <span class="muted">왼쪽 축 = 건수 · 오른쪽 축 = %</span>
+    </div>`;
+    document.getElementById('trend-chart').innerHTML = svg;
+
+    document.getElementById('trend-table').innerHTML = `<table>
+      <thead><tr><th>월</th><th class="n">발행</th><th class="n">조회수</th><th class="n">AEO</th><th class="n">GEO</th><th class="n">SEO</th><th class="n">종합</th></tr></thead>
+      <tbody>${data.slice().reverse().map(d=>`<tr${d.m===state.month?' style="background:#f6fbfa"':''}>
+        <td class="an">${monthLabel(d.m)}${d.m===state.month?' <span class="tag small aio">보고 월</span>':''}</td>
+        <td class="n">${d.count}</td><td class="n">${fmt(d.views)}</td>
+        <td class="n">${scoreCell(d.aeo)}</td><td class="n">${scoreCell(d.geo)}</td><td class="n">${scoreCell(d.seo)}</td>
+        <td class="n"><span class="grade ${gradeOf(d.overall)}">${gradeEmoji(d.overall)} ${d.overall===null?'–':Math.round(d.overall)}</span></td></tr>`).join('')}
+      </tbody></table>`;
+  }
+
+  function renderIssues(){
+    const rows = monthRows(state.month);
+    document.getElementById('issue-month-tag').textContent = monthLabel(state.month);
+    const cnt = {};
+    rows.forEach(r=>(r.issues||[]).forEach(i=>{ cnt[i]=(cnt[i]||0)+1; }));
+    const top = Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5);
+    if(!top.length){ document.getElementById('issue-cards').innerHTML = '<div class="empty">이 달은 집계할 이슈가 없습니다.</div>'; return; }
+    document.getElementById('issue-cards').innerHTML = top.map(([k,n])=>`
+      <button class="issue ${state.issue===k?'on':''}" data-issue="${esc(k)}">
+        <div class="il">${esc(k)}</div>
+        <div class="ic">${n}<span style="font-size:12px;font-weight:600;color:#8b95a1">건</span></div>
+        <div class="is">이 달 콘텐츠의 ${Math.round(n/rows.length*100)}%</div>
+      </button>`).join('');
+    document.querySelectorAll('.issue').forEach(b=>b.addEventListener('click',()=>{
+      state.issue = state.issue===b.dataset.issue ? null : b.dataset.issue;
+      renderIssues(); renderList();
+    }));
+  }
+
+  function filtered(){
     const q = state.q.trim().toLowerCase();
-    let rows = ALL.filter(r=>{
-      if(state.media!=='all' && mediaOf(r.platform)!==state.media) return false;
+    return monthRows(state.month).filter(r=>{
       if(state.brand!=='all' && r.brand!==state.brand) return false;
-      if(state.year!=='all' && (r.published_at||'').slice(0,4)!==state.year) return false;
-      if(q && !([r.title,r.summary,r.category,r.keywords,r.brand].join(' ').toLowerCase().includes(q))) return false;
+      if(state.platform!=='all' && r.platform!==state.platform) return false;
+      if(state.grade==='red' && !(typeof r.overall_score==='number' && r.overall_score<45)) return false;
+      if(state.grade==='green' && !(typeof r.overall_score==='number' && r.overall_score>=70)) return false;
+      if(state.issue && !(r.issues||[]).includes(state.issue)) return false;
+      if(q && !([r.title,r.summary,r.category,r.brand].join(' ').toLowerCase().includes(q))) return false;
       return true;
-    }).sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
-    document.getElementById('u-count').textContent = `${rows.length.toLocaleString('ko-KR')}건 표시 / 전체 ${ALL.length.toLocaleString('ko-KR')}건`;
-    const el = document.getElementById('u-list');
-    if(!rows.length){ el.innerHTML = '<div class="empty">조건에 맞는 콘텐츠가 없습니다.</div>'; return; }
-    el.innerHTML = `<div class="tablewrap"><table>
-      <thead><tr><th>게시일</th><th>브랜드</th><th>매체</th><th>제목</th><th>주제</th><th class="num">조회수</th><th class="num">좋아요</th><th class="num">댓글</th><th class="num">공유</th></tr></thead>
-      <tbody>${rows.slice(0,400).map(r=>`<tr>
-        <td class="date">${esc(r.published_at||'–')}</td>
-        <td class="pf">${brandBadge(r.brand)}</td>
-        <td class="pf">${platBadge(r.platform)}</td>
-        <td class="t-title"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title||'')}</a><div class="t-sub">${esc((r.summary||'').slice(0,110))}</div></td>
-        <td><span class="cat">${esc(r.category||'–')}</span></td>
-        <td class="num">${fmt(r.views)}</td>
-        <td class="num">${fmt(r.likes)}</td>
-        <td class="num">${fmt(r.comments)}</td>
-        <td class="num">${fmt(r.shares)}</td>
-      </tr>`).join('')}</tbody></table></div>` + (rows.length>400?`<p class="hint" style="margin:8px 0 0">최신 400건만 표시했습니다. 전체 ${rows.length.toLocaleString('ko-KR')}건은 아래 JSON을 사용하세요.</p>`:'');
-  }
-
-  function chips(id, key, older){
-    document.querySelectorAll('#'+id+' .chip').forEach(btn=>{
-      btn.addEventListener('click', ()=>{
-        document.querySelectorAll('#'+id+' .chip').forEach(b=>b.classList.remove('active'));
-        btn.classList.add('active');
-        state[key] = btn.dataset.value;
-        renderList();
-        if(older) older();
-      });
+    }).sort((a,b)=>{
+      if(state.sort==='overall'){ const av=a.overall_score==null?999:a.overall_score, bv=b.overall_score==null?999:b.overall_score; return av-bv; }
+      if(state.sort==='views') return (b.views||0)-(a.views||0);
+      return String(b.date||'').localeCompare(String(a.date||''));
     });
   }
 
+  function renderList(){
+    const rows = filtered();
+    document.getElementById('list-count').textContent = `${rows.length}건 / 이 달 ${monthRows(state.month).length}건`;
+    const el = document.getElementById('rows');
+    if(!rows.length){ el.innerHTML = '<tr><td colspan="12" class="empty">조건에 맞는 콘텐츠가 없습니다.</td></tr>'; return; }
+    el.innerHTML = rows.map((r,i)=>`
+      <tr>
+        <td class="muted" style="white-space:nowrap">${esc((r.date||'').slice(5))}</td>
+        <td>${brandBadge(r.brand)}</td>
+        <td>${platBadge(r.platform)}</td>
+        <td><a class="ttl" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title||'(제목 없음)')}</a><div class="tsub">${esc((r.summary||'').replace(/\s+/g,' ').slice(0,120))}</div></td>
+        <td class="n">${fmt(r.views)}</td>
+        <td class="n">${fmt(r.likes)}</td>
+        <td class="n">${fmt(r.comments)}</td>
+        <td class="n">${scoreCell(r.aeo_score)}</td>
+        <td class="n">${scoreCell(r.geo_score)}</td>
+        <td class="n">${scoreCell(r.seo_score)}</td>
+        <td class="n"><span class="grade ${gradeOf(r.overall_score)}">${gradeEmoji(r.overall_score)} ${r.overall_score==null?'–':Math.round(r.overall_score)}</span></td>
+        <td><button class="improve" data-i="${i}">개선안</button></td>
+      </tr>
+      <tr class="detail" id="detail-${i}" style="display:none"><td colspan="12">
+        <div class="dbox">
+          ${(r.issues||[]).length?`<div class="issuechips">${r.issues.map(x=>`<span class="ichip">${esc(x)}</span>`).join('')}</div>`:'<div class="issuechips"><span class="ichip" style="border-color:#d6e9e5;color:#0f766e">표시할 이슈 없음</span></div>'}
+          <div><span class="fixlabel">수정 제안</span>${esc(r.improvement||'—')}</div>
+          <div class="muted" style="margin-top:6px">평가 방식: ${esc(r.score_source||'–')} · ${r.category?('주제: '+esc(r.category)):''}</div>
+        </div>
+      </td></tr>`).join('');
+    el.querySelectorAll('.improve').forEach(btn=>btn.addEventListener('click',()=>{
+      const d = document.getElementById('detail-'+btn.dataset.i);
+      d.style.display = d.style.display==='none' ? '' : 'none';
+    }));
+  }
+
+  function renderAll(){
+    renderKpis(); renderBrands(); renderMedia(); renderTrend(); renderIssues(); renderList();
+    const idx = state.months.indexOf(state.month);
+    document.getElementById('prev').disabled = idx<0 || idx>=state.months.length-1;
+    document.getElementById('next').disabled = idx<=0;
+    const m = state.month;
+    document.getElementById('month').value = m;
+    document.getElementById('monthmeta').innerHTML = `<b>${monthLabel(m)}</b> 기준 · 전체 ${state.items.length.toLocaleString('ko-KR')}건 중 ${monthRows(m).length}건<br><span style="font-size:11.5px">평가 완료 ${monthRows(m).filter(r=>typeof r.overall_score==='number').length}건 · 시트 평가 보존 + 자동 평가</span>`;
+    if(location.search.replace(/^\?/,'')!==`month=${m}`) history.replaceState(null,'', `${location.pathname}?month=${m}${location.hash||''}`);
+  }
+
+  function buildMonthSelect(){
+    const sel = document.getElementById('month');
+    sel.innerHTML = state.months.map(m=>`<option value="${m}">${monthLabel(m)}</option>`).join('');
+    sel.addEventListener('change',()=>{ state.month = sel.value; state.issue=null; renderAll(); });
+    document.getElementById('prev').addEventListener('click',()=>{ const i=state.months.indexOf(state.month); if(i<state.months.length-1){ state.month=state.months[i+1]; state.issue=null; renderAll(); }});
+    document.getElementById('next').addEventListener('click',()=>{ const i=state.months.indexOf(state.month); if(i>0){ state.month=state.months[i-1]; state.issue=null; renderAll(); }});
+  }
+
+  function bindFilters(){
+    document.querySelectorAll('#grade-chips .chip').forEach(b=>b.addEventListener('click',()=>{
+      document.querySelectorAll('#grade-chips .chip').forEach(x=>x.classList.remove('on'));
+      b.classList.add('on'); state.grade=b.dataset.grade; renderList();
+    }));
+    document.getElementById('f-brand').addEventListener('change',e=>{ state.brand=e.target.value; renderList(); });
+    document.getElementById('f-platform').addEventListener('change',e=>{ state.platform=e.target.value; renderList(); });
+    document.getElementById('f-sort').addEventListener('change',e=>{ state.sort=e.target.value; renderList(); });
+    let t=null;
+    document.getElementById('search').addEventListener('input',e=>{ clearTimeout(t); const v=e.target.value; t=setTimeout(()=>{ state.q=v; renderList(); },140); });
+  }
+
+  function setupUrls(){
+    const base = location.origin + location.pathname.replace(/[^/]*$/,'');
+    const map = {
+      'url-naver':'data/contents.json','url-navercsv':'data/contents.csv',
+      'url-sns':'data/sns_contents.json','url-snscsv':'data/sns_contents.csv',
+      'url-aeo':'data/aeo_geo_seo_naver.json','url-sum':'data/aeo_geo_seo_summary.json'
+    };
+    Object.entries(map).forEach(([id,p])=>{ const el=document.getElementById(id); if(el) el.value = base+p; });
+    const opens={'open-naver':'data/contents.json','open-navercsv':'data/contents.csv','open-sns':'data/sns_contents.json','open-snscsv':'data/sns_contents.csv','open-aeo':'data/aeo_geo_seo_naver.json','open-sum':'data/aeo_geo_seo_summary.json'};
+    Object.entries(opens).forEach(([id,p])=>{ const el=document.getElementById(id); if(el) el.href = base+p; });
+    document.querySelectorAll('button.copy').forEach(btn=>btn.addEventListener('click',async()=>{
+      const input=document.getElementById(btn.dataset.target), text=input.value;
+      try{ await navigator.clipboard.writeText(text); }
+      catch(_){ input.select(); input.setSelectionRange(0,text.length); try{document.execCommand('copy');}catch(__){} }
+      const old=btn.textContent; btn.textContent='복사됨'; btn.classList.add('done');
+      setTimeout(()=>{ btn.textContent=old; btn.classList.remove('done'); },1400);
+    }));
+  }
+
   Promise.all([
-    fetch('data/contents.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
-    fetch('data/sns_contents.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
-  ]).then(([naver, sns])=>{
-    const out=[];
-    (naver&&naver.items||[]).forEach(it=>out.push({brand:it.account_name,platform:it.platform,title:it.title,summary:it.content,category:it.category,published_at:it.published_at,url:it.url,views:it.views,likes:it.likes,comments:it.comments,shares:it.shares,keywords:''}));
-    (sns&&sns.items||[]).forEach(it=>out.push({brand:it.account_name,platform:it.platform,title:it.title,summary:it.summary,category:it.category,published_at:it.published_at,url:it.url,views:it.views,likes:it.likes,comments:it.comments,shares:it.shares,saves:it.saves,keywords:it.keywords}));
-    ALL = out;
-    if(!ALL.length){ document.getElementById('u-list').innerHTML='<div class="err">데이터를 불러오지 못했습니다.</div>'; return; }
-    const years=[...new Set(ALL.map(r=>(r.published_at||'').slice(0,4)).filter(Boolean))].sort().reverse();
-    document.getElementById('u-year').innerHTML='<button class="chip active" data-value="all">전체</button>'+years.map(y=>`<button class="chip" data-value="${y}">${y}년</button>`).join('');
-    const snaver = (naver&&naver.items||[]).length, ssns=(sns&&sns.items||[]).length;
-    document.getElementById('u-hint').innerHTML = `네이버 ${snaver.toLocaleString('ko-KR')}건 + SNS ${ssns.toLocaleString('ko-KR')}건 = <strong>${ALL.length.toLocaleString('ko-KR')}건</strong>을 합쳐 두 브랜드를 한 번에 비교합니다. ‘–’는 0이 아니라 <strong>미수집(모름)</strong>입니다.`;
-    chips('u-scope','media'); chips('u-brand','brand'); chips('u-year','year');
-    let t; document.getElementById('u-search').addEventListener('input',e=>{clearTimeout(t); t=setTimeout(()=>{state.q=e.target.value; renderList();},120);});
-    renderCards(); renderTable(); renderCharts(); renderList();
+    fetch('data/contents.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('contents.json HTTP '+r.status); return r.json(); }),
+    fetch('data/sns_contents.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),
+    fetch('data/aeo_geo_seo_naver.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([naver, sns, aeo])=>{
+    const items = [];
+    (naver.items||[]).forEach(it=>{
+      const ev = (aeo && aeo.items && aeo.items[it.url]) || null;
+      items.push({
+        brand: it.account_name || (it.account_id==='kyk123159'?'CFS KOREA':'올인원 이엔씨'),
+        platform: it.platform, title: it.title, summary: it.content||'', category: it.category,
+        date: it.published_at||'', month: (it.published_at||'').slice(0,7), url: it.url,
+        views: typeof it.views==='number'?it.views:null, likes: typeof it.likes==='number'?it.likes:null,
+        comments: typeof it.comments==='number'?it.comments:null, shares: typeof it.shares==='number'?it.shares:null,
+        seo_score: ev?ev.seo_score:null, aeo_score: ev?ev.aeo_score:null, geo_score: ev?ev.geo_score:null,
+        overall_score: ev?ev.overall_score:null, issues: ev?ev.issues:[], improvement: ev?ev.improvement:'',
+        score_source: ev?ev.source:'미평가'
+      });
+    });
+    ((sns&&sns.items)||[]).forEach(it=>{
+      items.push({
+        brand: it.account_name, platform: it.platform, title: it.title, summary: it.summary||'', category: it.category,
+        date: it.published_at||'', month: (it.published_at||'').slice(0,7), url: it.url,
+        views: typeof it.views==='number'?it.views:null, likes: typeof it.likes==='number'?it.likes:null,
+        comments: typeof it.comments==='number'?it.comments:null, shares: typeof it.shares==='number'?it.shares:null,
+        seo_score: it.seo_score, aeo_score: it.aeo_score, geo_score: it.geo_score, overall_score: it.overall_score,
+        issues: it.aeo_geo_seo_issues||[], improvement: it.aeo_geo_seo_improvement||'',
+        score_source: it.aeo_geo_seo_source||'자동 평가'
+      });
+    });
+    state.items = items;
+    state.months = [...new Set(items.map(r=>r.month).filter(Boolean))].sort().reverse();
+    const qm = new URLSearchParams(location.search).get('month');
+    state.month = (qm && state.months.includes(qm)) ? qm : state.months[0];
+
+    buildMonthSelect();
+    const platSel = document.getElementById('f-platform');
+    platSel.innerHTML = '<option value="all">매체 전체</option>' + ORDER.filter(p=>items.some(r=>r.platform===p)).map(p=>`<option value="${p}">${PLATFORM[p].label}</option>`).join('');
+    bindFilters();
+
+    document.getElementById('updated').textContent = ((sns&&sns.meta&&sns.meta.updated_at)||(naver.meta&&naver.meta.updated_at)||'').replace('T',' ').slice(0,16);
+    document.getElementById('collected').textContent = `네이버 ${(naver.meta&&naver.meta.period&&naver.meta.period.label)||''} · SNS ${(sns&&sns.meta&&sns.meta.period&&sns.meta.period.label)||''}`;
+    const notes = [
+      '조회수·좋아요·댓글·공유가 ‘–’이면 0이 아니라 공개 화면에서 확인되지 않은 값(미수집)입니다.',
+      'AEO·GEO·SEO 점수는 0~100점이며, 종합 = SEO 34% + AEO 33% + GEO 33%입니다. 등급은 70점 이상 🟢, 45~69점 🟡, 45점 미만 🔴입니다.',
+      '시트(AEO_GEO_SEO평가 197행)에 있던 평가는 URL 기준으로 그대로 보존했고, 시트에 없는 콘텐츠는 같은 기준의 규칙 평가로 채웠습니다. 항목별 ‘평가 방식’은 개선안을 펼치면 보입니다.',
+      '네이버 블로그·클립은 수집기가 본문을 260자까지만 담기 때문에, 글 끝의 해시태그·CTA·링크는 점수에서 제외(측정 불가)했습니다. 없는 것으로 단정하지 않습니다.',
+      '월은 게시일 기준이며, 이 달에 발행된 콘텐츠만 집계합니다.'
+    ];
+    document.getElementById('notes').innerHTML = notes.map(n=>`<li>${esc(n)}</li>`).join('');
+    setupUrls();
+    renderAll();
   }).catch(err=>{
-    document.getElementById('u-list').innerHTML = `<div class="err">전 매체 데이터를 불러오지 못했습니다 (${esc(err.message)}).</div>`;
+    document.getElementById('kpis').innerHTML = `<div class="err" style="grid-column:1/-1">데이터를 불러오지 못했습니다 (${esc(err.message)}). <code>data/contents.json</code> 경로를 확인하세요. 로컬에서 열었다면 <code>python3 -m http.server</code>로 열어야 합니다.</div>`;
+    document.getElementById('rows').innerHTML = '<tr><td colspan="12" class="empty">데이터 로드 실패</td></tr>';
   });
 })();
 </script>

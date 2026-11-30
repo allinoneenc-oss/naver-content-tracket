@@ -5,7 +5,7 @@
       seeds.json(원본 시트 시드)
 출력: data/sns_contents.json, data/sns_contents.csv
 규칙: 수치를 모르면 0이 아니라 null. 매체가 실제로 준 값 우선(시트 시드 → 크롤 최신값)."""
-import json, re, csv, io, datetime, os
+import json, re, csv, io, datetime, os, sys, subprocess
 
 BASE=os.path.dirname(os.path.abspath(__file__))
 REPO=os.path.dirname(BASE)
@@ -240,3 +240,13 @@ for p,v in by_plat.items(): print(' ',p, v)
 for a,v in by_acc.items(): print(' ',a, v)
 print('period', meta['period'])
 print('nulls views', sum(1 for i in items if i['views'] is None))
+
+# ---------- AEO/GEO/SEO 평가 연결 ----------
+# 점수·등급·개선방안을 붙이고 CSV 컬럼을 확장한다.
+# (평가 스크립트가 없거나 SKIP_AEO_SCORE=1이면 건너뛴다 — 기존 11컬럼 CSV 유지)
+scorer = os.path.join(BASE, 'score_aeo_geo_seo.py')
+if os.environ.get('SKIP_AEO_SCORE') != '1' and os.path.exists(scorer):
+    print('AEO/GEO/SEO 평가 …')
+    subprocess.run([sys.executable, scorer, '--quiet'], check=True)
+else:
+    print('AEO/GEO/SEO 평가 건너뜀')

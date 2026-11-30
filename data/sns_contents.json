@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-11-30T13:21:59+09:00",
+  "updated_at": "2026-11-30T13:35:30+09:00",
   "period": {
    "start": "2021-09-07",
    "end": "2026-11-25",
@@ -82,7 +82,19 @@
      "shares": 953,
      "shares_known": 74,
      "saves": 2469,
-     "saves_known": 74
+     "saves_known": 74,
+     "aeo_geo_seo": {
+      "scored": 75,
+      "seo": 50.1,
+      "aeo": 47.8,
+      "geo": 49.6,
+      "overall": 49.3,
+      "grades": {
+       "🟢": 0,
+       "🟡": 60,
+       "🔴": 15
+      }
+     }
     },
     "instagram_post": {
      "count": 12,
@@ -95,7 +107,19 @@
      "shares": 7,
      "shares_known": 9,
      "saves": 21,
-     "saves_known": 9
+     "saves_known": 9,
+     "aeo_geo_seo": {
+      "scored": 12,
+      "seo": 50.7,
+      "aeo": 53.3,
+      "geo": 54.2,
+      "overall": 52.9,
+      "grades": {
+       "🟢": 2,
+       "🟡": 7,
+       "🔴": 3
+      }
+     }
     },
     "youtube_long": {
      "count": 27,
@@ -108,7 +132,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 27,
+      "seo": 56.4,
+      "aeo": 55.5,
+      "geo": 46.6,
+      "overall": 52.8,
+      "grades": {
+       "🟢": 2,
+       "🟡": 21,
+       "🔴": 4
+      }
+     }
     },
     "youtube_short": {
      "count": 87,
@@ -121,7 +157,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 87,
+      "seo": 50.2,
+      "aeo": 49.6,
+      "geo": 46.4,
+      "overall": 48.8,
+      "grades": {
+       "🟢": 2,
+       "🟡": 58,
+       "🔴": 27
+      }
+     }
     },
     "tistory": {
      "count": 14,
@@ -134,7 +182,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 14,
+      "seo": 56.0,
+      "aeo": 60.9,
+      "geo": 41.4,
+      "overall": 52.6,
+      "grades": {
+       "🟢": 3,
+       "🟡": 6,
+       "🔴": 5
+      }
+     }
     }
    },
    "by_account": {
@@ -162,7 +222,19 @@
        "shares": 923,
        "shares_known": 45,
        "saves": 2405,
-       "saves_known": 45
+       "saves_known": 45,
+       "aeo_geo_seo": {
+        "scored": 46,
+        "seo": 49.8,
+        "aeo": 44.5,
+        "geo": 46.3,
+        "overall": 47.0,
+        "grades": {
+         "🟢": 0,
+         "🟡": 33,
+         "🔴": 13
+        }
+       }
       },
       "instagram_post": {
        "count": 6,
@@ -175,7 +247,19 @@
        "shares": 7,
        "shares_known": 3,
        "saves": 21,
-       "saves_known": 3
+       "saves_known": 3,
+       "aeo_geo_seo": {
+        "scored": 6,
+        "seo": 39.3,
+        "aeo": 38.2,
+        "geo": 45.8,
+        "overall": 41.7,
+        "grades": {
+         "🟢": 0,
+         "🟡": 3,
+         "🔴": 3
+        }
+       }
       },
       "youtube_long": {
        "count": 18,
@@ -188,7 +272,19 @@
        "shares": 0,
        "shares_known": 0,
        "saves": 0,
-       "saves_known": 0
+       "saves_known": 0,
+       "aeo_geo_seo": {
+        "scored": 18,
+        "seo": 57.9,
+        "aeo": 57.2,
+        "geo": 45.9,
+        "overall": 53.6,
+        "grades": {
+         "🟢": 2,
+         "🟡": 13,
+         "🔴": 3
+        }
+       }
       },
       "youtube_short": {
        "count": 58,
@@ -201,7 +297,19 @@
        "shares": 0,
        "shares_known": 0,
        "saves": 0,
-       "saves_known": 0
+       "saves_known": 0,
+       "aeo_geo_seo": {
+        "scored": 58,
+        "seo": 46.8,
+        "aeo": 45.8,
+        "geo": 41.8,
+        "overall": 44.9,
+        "grades": {
+         "🟢": 1,
+         "🟡": 32,
+         "🔴": 25
+        }
+       }
       },
       "tistory": {
        "count": 10,
@@ -214,7 +322,31 @@
        "shares": 0,
        "shares_known": 0,
        "saves": 0,
-       "saves_known": 0
+       "saves_known": 0,
+       "aeo_geo_seo": {
+        "scored": 10,
+        "seo": 57.3,
+        "aeo": 62.4,
+        "geo": 42.2,
+        "overall": 53.8,
+        "grades": {
+         "🟢": 3,
+         "🟡": 3,
+         "🔴": 4
+        }
+       }
+      }
+     },
+     "aeo_geo_seo": {
+      "scored": 138,
+      "seo": 49.7,
+      "aeo": 47.7,
+      "geo": 44.0,
+      "overall": 47.2,
+      "grades": {
+       "🟢": 6,
+       "🟡": 84,
+       "🔴": 48
       }
      }
     },
@@ -242,7 +374,19 @@
        "shares": 30,
        "shares_known": 29,
        "saves": 64,
-       "saves_known": 29
+       "saves_known": 29,
+       "aeo_geo_seo": {
+        "scored": 29,
+        "seo": 50.6,
+        "aeo": 53.0,
+        "geo": 54.8,
+        "overall": 52.8,
+        "grades": {
+         "🟢": 0,
+         "🟡": 27,
+         "🔴": 2
+        }
+       }
       },
       "instagram_post": {
        "count": 6,
@@ -255,7 +399,19 @@
        "shares": 0,
        "shares_known": 6,
        "saves": 0,
-       "saves_known": 6
+       "saves_known": 6,
+       "aeo_geo_seo": {
+        "scored": 6,
+        "seo": 62.0,
+        "aeo": 68.5,
+        "geo": 62.5,
+        "overall": 64.2,
+        "grades": {
+         "🟢": 2,
+         "🟡": 4,
+         "🔴": 0
+        }
+       }
       },
       "youtube_long": {
        "count": 9,
@@ -268,7 +424,19 @@
        "shares": 0,
        "shares_known": 0,
        "saves": 0,
-       "saves_known": 0
+       "saves_known": 0,
+       "aeo_geo_seo": {
+        "scored": 9,
+        "seo": 53.6,
+        "aeo": 52.2,
+        "geo": 48.0,
+        "overall": 51.3,
+        "grades": {
+         "🟢": 0,
+         "🟡": 8,
+         "🔴": 1
+        }
+       }
       },
       "youtube_short": {
        "count": 29,
@@ -281,7 +449,19 @@
        "shares": 0,
        "shares_known": 0,
        "saves": 0,
-       "saves_known": 0
+       "saves_known": 0,
+       "aeo_geo_seo": {
+        "scored": 29,
+        "seo": 57.1,
+        "aeo": 57.2,
+        "geo": 55.6,
+        "overall": 56.8,
+        "grades": {
+         "🟢": 1,
+         "🟡": 26,
+         "🔴": 2
+        }
+       }
       },
       "tistory": {
        "count": 4,
@@ -294,7 +474,31 @@
        "shares": 0,
        "shares_known": 0,
        "saves": 0,
-       "saves_known": 0
+       "saves_known": 0,
+       "aeo_geo_seo": {
+        "scored": 4,
+        "seo": 52.8,
+        "aeo": 57.2,
+        "geo": 39.5,
+        "overall": 49.8,
+        "grades": {
+         "🟢": 0,
+         "🟡": 3,
+         "🔴": 1
+        }
+       }
+      }
+     },
+     "aeo_geo_seo": {
+      "scored": 77,
+      "seo": 54.4,
+      "aeo": 55.9,
+      "geo": 54.1,
+      "overall": 54.9,
+      "grades": {
+       "🟢": 3,
+       "🟡": 68,
+       "🔴": 6
       }
      }
     }
@@ -378,7 +582,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 1,
+      "seo": 49.0,
+      "aeo": 50.0,
+      "geo": 43.0,
+      "overall": 47.0,
+      "grades": {
+       "🟢": 0,
+       "🟡": 1,
+       "🔴": 0
+      }
+     }
     },
     "2022-07": {
      "count": 4,
@@ -391,7 +607,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 4,
+      "seo": 60.0,
+      "aeo": 38.0,
+      "geo": 45.0,
+      "overall": 47.5,
+      "grades": {
+       "🟢": 0,
+       "🟡": 2,
+       "🔴": 2
+      }
+     }
     },
     "2022-08": {
      "count": 4,
@@ -404,7 +632,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 4,
+      "seo": 51.0,
+      "aeo": 37.2,
+      "geo": 52.0,
+      "overall": 46.8,
+      "grades": {
+       "🟢": 0,
+       "🟡": 3,
+       "🔴": 1
+      }
+     }
     },
     "2022-09": {
      "count": 6,
@@ -417,7 +657,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 6,
+      "seo": 51.7,
+      "aeo": 40.3,
+      "geo": 46.0,
+      "overall": 46.0,
+      "grades": {
+       "🟢": 0,
+       "🟡": 4,
+       "🔴": 2
+      }
+     }
     },
     "2022-10": {
      "count": 4,
@@ -430,7 +682,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 4,
+      "seo": 58.0,
+      "aeo": 50.0,
+      "geo": 51.0,
+      "overall": 52.8,
+      "grades": {
+       "🟢": 0,
+       "🟡": 3,
+       "🔴": 1
+      }
+     }
     },
     "2024-10": {
      "count": 1,
@@ -443,7 +707,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 1,
+      "seo": 64.0,
+      "aeo": 57.0,
+      "geo": 48.0,
+      "overall": 56.0,
+      "grades": {
+       "🟢": 0,
+       "🟡": 1,
+       "🔴": 0
+      }
+     }
     },
     "2024-11": {
      "count": 4,
@@ -456,7 +732,19 @@
      "shares": 0,
      "shares_known": 1,
      "saves": 1,
-     "saves_known": 1
+     "saves_known": 1,
+     "aeo_geo_seo": {
+      "scored": 4,
+      "seo": 56.0,
+      "aeo": 49.5,
+      "geo": 42.8,
+      "overall": 49.2,
+      "grades": {
+       "🟢": 0,
+       "🟡": 3,
+       "🔴": 1
+      }
+     }
     },
     "2025-04": {
      "count": 1,
@@ -469,7 +757,19 @@
      "shares": 0,
      "shares_known": 0,
      "saves": 0,
-     "saves_known": 0
+     "saves_known": 0,
+     "aeo_geo_seo": {
+      "scored": 1,
+      "seo": 40.0,
+      "aeo": 35.0,
+      "geo": 20.0,
+      "overall": 32.0,
+      "grades": {
+       "🟢": 0,
+       "🟡": 0,
+       "🔴": 1
+      }
+     }
     },
     "2025-05": {
      "count": 1,
@@ -482,7 +782,19 @@
      "shares": 1,
      "shares_known": 1,
      "saves": 2,
-     "saves_known": 1
+     "saves_known": 1,
+     "aeo_geo_seo": {
+      "scored": 1,
+      "seo": 78.0,
+      "aeo": 66.0,
+      "geo": 64.0,
+      "overall": 69.0,
+      "grades": {
+       "🟢": 0,
+       "🟡": 1,
+       "🔴": 0
+      }
+     }
     },
     "2025-10": {
      "count": 2,
@@ -495,7 +807,19 @@
      "shares": 0,
      "shares_known": 2,
      "saves": 0,
-     "saves_known": 2
+     "saves_known": 2,
+     "aeo_geo_seo": {
+      "scored": 2,
+      "seo": 52.0,
+      "aeo": 71.5,
+      "geo": 65.5,
+      "overall": 63.0,
+      "grades": {
+       "🟢": 1,
+       "🟡": 1,
+       "🔴": 0
+      }
+     }
     },
     "2025-11": {
      "count": 2,
@@ -508,7 +832,19 @@
      "shares": 0,
      "shares_known": 2,
      "saves": 0,
-     "saves_known": 2
+     "saves_known": 2,
+     "aeo_geo_seo": {
+      "scored": 2,
+      "seo": 65.5,
+      "aeo": 65.5,
+      "geo": 61.5,
+      "overall": 64.0,
+      "grades": {
+       "🟢": 0,
+       "🟡": 2,
+       "🔴": 0
+      }
+     }
     },
     "2025-12": {
      "count": 22,
@@ -521,7 +857,19 @@
      "shares": 4,
      "shares_known": 9,
      "saves": 10,
-     "saves_known": 9
+     "saves_known": 9,
+     "aeo_geo_seo": {
+      "scored": 22,
+      "seo": 52.6,
+      "aeo": 48.4,
+      "geo": 45.3,
+      "overall": 48.8,
+      "grades": {
+       "🟢": 0,
+       "🟡": 20,
+       "🔴": 2
+      }
+     }
     },
     "2026-01": {
      "count": 17,
@@ -534,7 +882,19 @@
      "shares": 3,
      "shares_known": 7,
      "saves": 8,
-     "saves_known": 7
+     "saves_known": 7,
+     "aeo_geo_seo": {
+      "scored": 17,
+      "seo": 52.6,
+      "aeo": 53.9,
+      "geo": 44.7,
+      "overall": 50.5,
+      "grades": {
+       "🟢": 0,
+       "🟡": 15,
+       "🔴": 2
+      }
+     }
     },
     "2026-02": {
      "count": 12,
@@ -547,7 +907,19 @@
      "shares": 3,
      "shares_known": 4,
      "saves": 4,
-     "saves_known": 4
+     "saves_known": 4,
+     "aeo_geo_seo": {
+      "scored": 12,
+      "seo": 60.2,
+      "aeo": 59.8,
+      "geo": 50.0,
+      "overall": 56.8,
+      "grades": {
+       "🟢": 2,
+       "🟡": 10,
+       "🔴": 0
+      }
+     }
     },
     "2026-03": {
      "count": 13,
@@ -560,7 +932,19 @@
      "shares": 20,
      "shares_known": 5,
      "saves": 13,
-     "saves_known": 5
+     "saves_known": 5,
+     "aeo_geo_seo": {
+      "scored": 13,
+      "seo": 54.6,
+      "aeo": 57.5,
+      "geo": 40.2,
+      "overall": 50.7,
+      "grades": {
+       "🟢": 1,
+       "🟡": 10,
+       "🔴": 2
+      }
+     }
     },
     "2026-04": {
      "count": 11,
@@ -573,7 +957,19 @@
      "shares": 442,
      "shares_known": 4,
      "saves": 1029,
-     "saves_known": 4
+     "saves_known": 4,
+     "aeo_geo_seo": {
+      "scored": 11,
+      "seo": 49.1,
+      "aeo": 52.2,
+      "geo": 34.4,
+      "overall": 45.2,
+      "grades": {
+       "🟢": 0,
+       "🟡": 7,
+       "🔴": 4
+      }
+     }
     },
     "2026-05": {
      "count": 13,
@@ -586,7 +982,19 @@
      "shares": 161,
      "shares_known": 6,
      "saves": 483,
-     "saves_known": 6
+     "saves_known": 6,
+     "aeo_geo_seo": {
+      "scored": 13,
+      "seo": 51.2,
+      "aeo": 56.4,
+      "geo": 43.5,
+      "overall": 50.3,
+      "grades": {
+       "🟢": 0,
+       "🟡": 12,
+       "🔴": 1
+      }
+     }
     },
     "2026-06": {
      "count": 21,
@@ -599,7 +1007,19 @@
      "shares": 266,
      "shares_known": 8,
      "saves": 818,
-     "saves_known": 8
+     "saves_known": 8,
+     "aeo_geo_seo": {
+      "scored": 21,
+      "seo": 53.4,
+      "aeo": 54.6,
+      "geo": 49.5,
+      "overall": 52.6,
+      "grades": {
+       "🟢": 2,
+       "🟡": 14,
+       "🔴": 5
+      }
+     }
     },
     "2026-07": {
      "count": 6,
@@ -612,7 +1032,19 @@
      "shares": 3,
      "shares_known": 3,
      "saves": 3,
-     "saves_known": 3
+     "saves_known": 3,
+     "aeo_geo_seo": {
+      "scored": 6,
+      "seo": 58.7,
+      "aeo": 70.8,
+      "geo": 56.5,
+      "overall": 61.8,
+      "grades": {
+       "🟢": 0,
+       "🟡": 6,
+       "🔴": 0
+      }
+     }
     },
     "2026-08": {
      "count": 6,
@@ -625,7 +1057,19 @@
      "shares": 6,
      "shares_known": 3,
      "saves": 20,
-     "saves_known": 3
+     "saves_known": 3,
+     "aeo_geo_seo": {
+      "scored": 6,
+      "seo": 48.8,
+      "aeo": 56.2,
+      "geo": 49.7,
+      "overall": 51.3,
+      "grades": {
+       "🟢": 0,
+       "🟡": 5,
+       "🔴": 1
+      }
+     }
     },
     "2026-09": {
      "count": 18,
@@ -638,7 +1082,19 @@
      "shares": 17,
      "shares_known": 8,
      "saves": 29,
-     "saves_known": 8
+     "saves_known": 8,
+     "aeo_geo_seo": {
+      "scored": 18,
+      "seo": 51.7,
+      "aeo": 49.8,
+      "geo": 49.9,
+      "overall": 50.6,
+      "grades": {
+       "🟢": 0,
+       "🟡": 12,
+       "🔴": 6
+      }
+     }
     },
     "2026-10": {
      "count": 14,
@@ -651,7 +1107,19 @@
      "shares": 10,
      "shares_known": 5,
      "saves": 18,
-     "saves_known": 5
+     "saves_known": 5,
+     "aeo_geo_seo": {
+      "scored": 14,
+      "seo": 43.7,
+      "aeo": 41.3,
+      "geo": 52.4,
+      "overall": 46.2,
+      "grades": {
+       "🟢": 1,
+       "🟡": 6,
+       "🔴": 7
+      }
+     }
     },
     "2026-11": {
      "count": 32,
@@ -664,7 +1132,31 @@
      "shares": 24,
      "shares_known": 15,
      "saves": 52,
-     "saves_known": 15
+     "saves_known": 15,
+     "aeo_geo_seo": {
+      "scored": 32,
+      "seo": 42.9,
+      "aeo": 41.8,
+      "geo": 51.3,
+      "overall": 45.7,
+      "grades": {
+       "🟢": 2,
+       "🟡": 14,
+       "🔴": 16
+      }
+     }
+    }
+   },
+   "aeo_geo_seo": {
+    "scored": 215,
+    "seo": 51.4,
+    "aeo": 50.7,
+    "geo": 47.6,
+    "overall": 50.0,
+    "grades": {
+     "🟢": 9,
+     "🟡": 152,
+     "🔴": 54
     }
    }
   },
@@ -683,7 +1175,30 @@
    "Instagram 캐러셀/릴스 구분은 게시물 URL(/p/ = instagram_post, /reel/ = instagram_reel) 기준입니다.",
    "Tistory: 글 목록·제목·게시일은 공개 페이지, 조회수·댓글은 시트 값입니다(티스토리는 비로그인 조회수를 노출하지 않음).",
    "Instagram 시드의 게시일과 실제 게시일이 다른 건이 있어 published_at은 공개 페이지 기준, 시트 게시일은 seed_date로 보존합니다."
-  ]
+  ],
+  "aeo_geo_seo": {
+   "updated_at": "2026-11-30T13:35:30+09:00",
+   "fields": [
+    "seo_score",
+    "aeo_score",
+    "geo_score",
+    "overall_score",
+    "aeo_geo_seo_grade",
+    "aeo_geo_seo_issues",
+    "aeo_geo_seo_improvement"
+   ],
+   "seed_items": 25,
+   "auto_items": 190,
+   "method": "시트 197행 평가는 URL 매칭으로 보존하고, 나머지는 .collect_sns/score_aeo_geo_seo.py 규칙(제목·요약·지역·수치·Q&A·링크·CTA)으로 평가",
+   "weights": {
+    "overall": "SEO 34% + AEO 33% + GEO 33%"
+   },
+   "grades": {
+    "🟢": "70점 이상",
+    "🟡": "45~69점",
+    "🔴": "45점 미만"
+   }
+  }
  },
  "summary": {
   "count": 215,
@@ -709,7 +1224,19 @@
     "shares": 953,
     "shares_known": 74,
     "saves": 2469,
-    "saves_known": 74
+    "saves_known": 74,
+    "aeo_geo_seo": {
+     "scored": 75,
+     "seo": 50.1,
+     "aeo": 47.8,
+     "geo": 49.6,
+     "overall": 49.3,
+     "grades": {
+      "🟢": 0,
+      "🟡": 60,
+      "🔴": 15
+     }
+    }
    },
    "instagram_post": {
     "count": 12,
@@ -722,7 +1249,19 @@
     "shares": 7,
     "shares_known": 9,
     "saves": 21,
-    "saves_known": 9
+    "saves_known": 9,
+    "aeo_geo_seo": {
+     "scored": 12,
+     "seo": 50.7,
+     "aeo": 53.3,
+     "geo": 54.2,
+     "overall": 52.9,
+     "grades": {
+      "🟢": 2,
+      "🟡": 7,
+      "🔴": 3
+     }
+    }
    },
    "youtube_long": {
     "count": 27,
@@ -735,7 +1274,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 27,
+     "seo": 56.4,
+     "aeo": 55.5,
+     "geo": 46.6,
+     "overall": 52.8,
+     "grades": {
+      "🟢": 2,
+      "🟡": 21,
+      "🔴": 4
+     }
+    }
    },
    "youtube_short": {
     "count": 87,
@@ -748,7 +1299,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 87,
+     "seo": 50.2,
+     "aeo": 49.6,
+     "geo": 46.4,
+     "overall": 48.8,
+     "grades": {
+      "🟢": 2,
+      "🟡": 58,
+      "🔴": 27
+     }
+    }
    },
    "tistory": {
     "count": 14,
@@ -761,7 +1324,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 14,
+     "seo": 56.0,
+     "aeo": 60.9,
+     "geo": 41.4,
+     "overall": 52.6,
+     "grades": {
+      "🟢": 3,
+      "🟡": 6,
+      "🔴": 5
+     }
+    }
    }
   },
   "by_account": {
@@ -789,7 +1364,19 @@
       "shares": 923,
       "shares_known": 45,
       "saves": 2405,
-      "saves_known": 45
+      "saves_known": 45,
+      "aeo_geo_seo": {
+       "scored": 46,
+       "seo": 49.8,
+       "aeo": 44.5,
+       "geo": 46.3,
+       "overall": 47.0,
+       "grades": {
+        "🟢": 0,
+        "🟡": 33,
+        "🔴": 13
+       }
+      }
      },
      "instagram_post": {
       "count": 6,
@@ -802,7 +1389,19 @@
       "shares": 7,
       "shares_known": 3,
       "saves": 21,
-      "saves_known": 3
+      "saves_known": 3,
+      "aeo_geo_seo": {
+       "scored": 6,
+       "seo": 39.3,
+       "aeo": 38.2,
+       "geo": 45.8,
+       "overall": 41.7,
+       "grades": {
+        "🟢": 0,
+        "🟡": 3,
+        "🔴": 3
+       }
+      }
      },
      "youtube_long": {
       "count": 18,
@@ -815,7 +1414,19 @@
       "shares": 0,
       "shares_known": 0,
       "saves": 0,
-      "saves_known": 0
+      "saves_known": 0,
+      "aeo_geo_seo": {
+       "scored": 18,
+       "seo": 57.9,
+       "aeo": 57.2,
+       "geo": 45.9,
+       "overall": 53.6,
+       "grades": {
+        "🟢": 2,
+        "🟡": 13,
+        "🔴": 3
+       }
+      }
      },
      "youtube_short": {
       "count": 58,
@@ -828,7 +1439,19 @@
       "shares": 0,
       "shares_known": 0,
       "saves": 0,
-      "saves_known": 0
+      "saves_known": 0,
+      "aeo_geo_seo": {
+       "scored": 58,
+       "seo": 46.8,
+       "aeo": 45.8,
+       "geo": 41.8,
+       "overall": 44.9,
+       "grades": {
+        "🟢": 1,
+        "🟡": 32,
+        "🔴": 25
+       }
+      }
      },
      "tistory": {
       "count": 10,
@@ -841,7 +1464,31 @@
       "shares": 0,
       "shares_known": 0,
       "saves": 0,
-      "saves_known": 0
+      "saves_known": 0,
+      "aeo_geo_seo": {
+       "scored": 10,
+       "seo": 57.3,
+       "aeo": 62.4,
+       "geo": 42.2,
+       "overall": 53.8,
+       "grades": {
+        "🟢": 3,
+        "🟡": 3,
+        "🔴": 4
+       }
+      }
+     }
+    },
+    "aeo_geo_seo": {
+     "scored": 138,
+     "seo": 49.7,
+     "aeo": 47.7,
+     "geo": 44.0,
+     "overall": 47.2,
+     "grades": {
+      "🟢": 6,
+      "🟡": 84,
+      "🔴": 48
      }
     }
    },
@@ -869,7 +1516,19 @@
       "shares": 30,
       "shares_known": 29,
       "saves": 64,
-      "saves_known": 29
+      "saves_known": 29,
+      "aeo_geo_seo": {
+       "scored": 29,
+       "seo": 50.6,
+       "aeo": 53.0,
+       "geo": 54.8,
+       "overall": 52.8,
+       "grades": {
+        "🟢": 0,
+        "🟡": 27,
+        "🔴": 2
+       }
+      }
      },
      "instagram_post": {
       "count": 6,
@@ -882,7 +1541,19 @@
       "shares": 0,
       "shares_known": 6,
       "saves": 0,
-      "saves_known": 6
+      "saves_known": 6,
+      "aeo_geo_seo": {
+       "scored": 6,
+       "seo": 62.0,
+       "aeo": 68.5,
+       "geo": 62.5,
+       "overall": 64.2,
+       "grades": {
+        "🟢": 2,
+        "🟡": 4,
+        "🔴": 0
+       }
+      }
      },
      "youtube_long": {
       "count": 9,
@@ -895,7 +1566,19 @@
       "shares": 0,
       "shares_known": 0,
       "saves": 0,
-      "saves_known": 0
+      "saves_known": 0,
+      "aeo_geo_seo": {
+       "scored": 9,
+       "seo": 53.6,
+       "aeo": 52.2,
+       "geo": 48.0,
+       "overall": 51.3,
+       "grades": {
+        "🟢": 0,
+        "🟡": 8,
+        "🔴": 1
+       }
+      }
      },
      "youtube_short": {
       "count": 29,
@@ -908,7 +1591,19 @@
       "shares": 0,
       "shares_known": 0,
       "saves": 0,
-      "saves_known": 0
+      "saves_known": 0,
+      "aeo_geo_seo": {
+       "scored": 29,
+       "seo": 57.1,
+       "aeo": 57.2,
+       "geo": 55.6,
+       "overall": 56.8,
+       "grades": {
+        "🟢": 1,
+        "🟡": 26,
+        "🔴": 2
+       }
+      }
      },
      "tistory": {
       "count": 4,
@@ -921,7 +1616,31 @@
       "shares": 0,
       "shares_known": 0,
       "saves": 0,
-      "saves_known": 0
+      "saves_known": 0,
+      "aeo_geo_seo": {
+       "scored": 4,
+       "seo": 52.8,
+       "aeo": 57.2,
+       "geo": 39.5,
+       "overall": 49.8,
+       "grades": {
+        "🟢": 0,
+        "🟡": 3,
+        "🔴": 1
+       }
+      }
+     }
+    },
+    "aeo_geo_seo": {
+     "scored": 77,
+     "seo": 54.4,
+     "aeo": 55.9,
+     "geo": 54.1,
+     "overall": 54.9,
+     "grades": {
+      "🟢": 3,
+      "🟡": 68,
+      "🔴": 6
      }
     }
    }
@@ -1005,7 +1724,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 1,
+     "seo": 49.0,
+     "aeo": 50.0,
+     "geo": 43.0,
+     "overall": 47.0,
+     "grades": {
+      "🟢": 0,
+      "🟡": 1,
+      "🔴": 0
+     }
+    }
    },
    "2022-07": {
     "count": 4,
@@ -1018,7 +1749,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 4,
+     "seo": 60.0,
+     "aeo": 38.0,
+     "geo": 45.0,
+     "overall": 47.5,
+     "grades": {
+      "🟢": 0,
+      "🟡": 2,
+      "🔴": 2
+     }
+    }
    },
    "2022-08": {
     "count": 4,
@@ -1031,7 +1774,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 4,
+     "seo": 51.0,
+     "aeo": 37.2,
+     "geo": 52.0,
+     "overall": 46.8,
+     "grades": {
+      "🟢": 0,
+      "🟡": 3,
+      "🔴": 1
+     }
+    }
    },
    "2022-09": {
     "count": 6,
@@ -1044,7 +1799,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 6,
+     "seo": 51.7,
+     "aeo": 40.3,
+     "geo": 46.0,
+     "overall": 46.0,
+     "grades": {
+      "🟢": 0,
+      "🟡": 4,
+      "🔴": 2
+     }
+    }
    },
    "2022-10": {
     "count": 4,
@@ -1057,7 +1824,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 4,
+     "seo": 58.0,
+     "aeo": 50.0,
+     "geo": 51.0,
+     "overall": 52.8,
+     "grades": {
+      "🟢": 0,
+      "🟡": 3,
+      "🔴": 1
+     }
+    }
    },
    "2024-10": {
     "count": 1,
@@ -1070,7 +1849,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 1,
+     "seo": 64.0,
+     "aeo": 57.0,
+     "geo": 48.0,
+     "overall": 56.0,
+     "grades": {
+      "🟢": 0,
+      "🟡": 1,
+      "🔴": 0
+     }
+    }
    },
    "2024-11": {
     "count": 4,
@@ -1083,7 +1874,19 @@
     "shares": 0,
     "shares_known": 1,
     "saves": 1,
-    "saves_known": 1
+    "saves_known": 1,
+    "aeo_geo_seo": {
+     "scored": 4,
+     "seo": 56.0,
+     "aeo": 49.5,
+     "geo": 42.8,
+     "overall": 49.2,
+     "grades": {
+      "🟢": 0,
+      "🟡": 3,
+      "🔴": 1
+     }
+    }
    },
    "2025-04": {
     "count": 1,
@@ -1096,7 +1899,19 @@
     "shares": 0,
     "shares_known": 0,
     "saves": 0,
-    "saves_known": 0
+    "saves_known": 0,
+    "aeo_geo_seo": {
+     "scored": 1,
+     "seo": 40.0,
+     "aeo": 35.0,
+     "geo": 20.0,
+     "overall": 32.0,
+     "grades": {
+      "🟢": 0,
+      "🟡": 0,
+      "🔴": 1
+     }
+    }
    },
    "2025-05": {
     "count": 1,
@@ -1109,7 +1924,19 @@
     "shares": 1,
     "shares_known": 1,
     "saves": 2,
-    "saves_known": 1
+    "saves_known": 1,
+    "aeo_geo_seo": {
+     "scored": 1,
+     "seo": 78.0,
+     "aeo": 66.0,
+     "geo": 64.0,
+     "overall": 69.0,
+     "grades": {
+      "🟢": 0,
+      "🟡": 1,
+      "🔴": 0
+     }
+    }
    },
    "2025-10": {
     "count": 2,
@@ -1122,7 +1949,19 @@
     "shares": 0,
     "shares_known": 2,
     "saves": 0,
-    "saves_known": 2
+    "saves_known": 2,
+    "aeo_geo_seo": {
+     "scored": 2,
+     "seo": 52.0,
+     "aeo": 71.5,
+     "geo": 65.5,
+     "overall": 63.0,
+     "grades": {
+      "🟢": 1,
+      "🟡": 1,
+      "🔴": 0
+     }
+    }
    },
    "2025-11": {
     "count": 2,
@@ -1135,7 +1974,19 @@
     "shares": 0,
     "shares_known": 2,
     "saves": 0,
-    "saves_known": 2
+    "saves_known": 2,
+    "aeo_geo_seo": {
+     "scored": 2,
+     "seo": 65.5,
+     "aeo": 65.5,
+     "geo": 61.5,
+     "overall": 64.0,
+     "grades": {
+      "🟢": 0,
+      "🟡": 2,
+      "🔴": 0
+     }
+    }
    },
    "2025-12": {
     "count": 22,
@@ -1148,7 +1999,19 @@
     "shares": 4,
     "shares_known": 9,
     "saves": 10,
-    "saves_known": 9
+    "saves_known": 9,
+    "aeo_geo_seo": {
+     "scored": 22,
+     "seo": 52.6,
+     "aeo": 48.4,
+     "geo": 45.3,
+     "overall": 48.8,
+     "grades": {
+      "🟢": 0,
+      "🟡": 20,
+      "🔴": 2
+     }
+    }
    },
    "2026-01": {
     "count": 17,
@@ -1161,7 +2024,19 @@
     "shares": 3,
     "shares_known": 7,
     "saves": 8,
-    "saves_known": 7
+    "saves_known": 7,
+    "aeo_geo_seo": {
+     "scored": 17,
+     "seo": 52.6,
+     "aeo": 53.9,
+     "geo": 44.7,
+     "overall": 50.5,
+     "grades": {
+      "🟢": 0,
+      "🟡": 15,
+      "🔴": 2
+     }
+    }
    },
    "2026-02": {
     "count": 12,
@@ -1174,7 +2049,19 @@
     "shares": 3,
     "shares_known": 4,
     "saves": 4,
-    "saves_known": 4
+    "saves_known": 4,
+    "aeo_geo_seo": {
+     "scored": 12,
+     "seo": 60.2,
+     "aeo": 59.8,
+     "geo": 50.0,
+     "overall": 56.8,
+     "grades": {
+      "🟢": 2,
+      "🟡": 10,
+      "🔴": 0
+     }
+    }
    },
    "2026-03": {
     "count": 13,
@@ -1187,7 +2074,19 @@
     "shares": 20,
     "shares_known": 5,
     "saves": 13,
-    "saves_known": 5
+    "saves_known": 5,
+    "aeo_geo_seo": {
+     "scored": 13,
+     "seo": 54.6,
+     "aeo": 57.5,
+     "geo": 40.2,
+     "overall": 50.7,
+     "grades": {
+      "🟢": 1,
+      "🟡": 10,
+      "🔴": 2
+     }
+    }
    },
    "2026-04": {
     "count": 11,
@@ -1200,7 +2099,19 @@
     "shares": 442,
     "shares_known": 4,
     "saves": 1029,
-    "saves_known": 4
+    "saves_known": 4,
+    "aeo_geo_seo": {
+     "scored": 11,
+     "seo": 49.1,
+     "aeo": 52.2,
+     "geo": 34.4,
+     "overall": 45.2,
+     "grades": {
+      "🟢": 0,
+      "🟡": 7,
+      "🔴": 4
+     }
+    }
    },
    "2026-05": {
     "count": 13,
@@ -1213,7 +2124,19 @@
     "shares": 161,
     "shares_known": 6,
     "saves": 483,
-    "saves_known": 6
+    "saves_known": 6,
+    "aeo_geo_seo": {
+     "scored": 13,
+     "seo": 51.2,
+     "aeo": 56.4,
+     "geo": 43.5,
+     "overall": 50.3,
+     "grades": {
+      "🟢": 0,
+      "🟡": 12,
+      "🔴": 1
+     }
+    }
    },
    "2026-06": {
     "count": 21,
@@ -1226,7 +2149,19 @@
     "shares": 266,
     "shares_known": 8,
     "saves": 818,
-    "saves_known": 8
+    "saves_known": 8,
+    "aeo_geo_seo": {
+     "scored": 21,
+     "seo": 53.4,
+     "aeo": 54.6,
+     "geo": 49.5,
+     "overall": 52.6,
+     "grades": {
+      "🟢": 2,
+      "🟡": 14,
+      "🔴": 5
+     }
+    }
    },
    "2026-07": {
     "count": 6,
@@ -1239,7 +2174,19 @@
     "shares": 3,
     "shares_known": 3,
     "saves": 3,
-    "saves_known": 3
+    "saves_known": 3,
+    "aeo_geo_seo": {
+     "scored": 6,
+     "seo": 58.7,
+     "aeo": 70.8,
+     "geo": 56.5,
+     "overall": 61.8,
+     "grades": {
+      "🟢": 0,
+      "🟡": 6,
+      "🔴": 0
+     }
+    }
    },
    "2026-08": {
     "count": 6,
@@ -1252,7 +2199,19 @@
     "shares": 6,
     "shares_known": 3,
     "saves": 20,
-    "saves_known": 3
+    "saves_known": 3,
+    "aeo_geo_seo": {
+     "scored": 6,
+     "seo": 48.8,
+     "aeo": 56.2,
+     "geo": 49.7,
+     "overall": 51.3,
+     "grades": {
+      "🟢": 0,
+      "🟡": 5,
+      "🔴": 1
+     }
+    }
    },
    "2026-09": {
     "count": 18,
@@ -1265,7 +2224,19 @@
     "shares": 17,
     "shares_known": 8,
     "saves": 29,
-    "saves_known": 8
+    "saves_known": 8,
+    "aeo_geo_seo": {
+     "scored": 18,
+     "seo": 51.7,
+     "aeo": 49.8,
+     "geo": 49.9,
+     "overall": 50.6,
+     "grades": {
+      "🟢": 0,
+      "🟡": 12,
+      "🔴": 6
+     }
+    }
    },
    "2026-10": {
     "count": 14,
@@ -1278,7 +2249,19 @@
     "shares": 10,
     "shares_known": 5,
     "saves": 18,
-    "saves_known": 5
+    "saves_known": 5,
+    "aeo_geo_seo": {
+     "scored": 14,
+     "seo": 43.7,
+     "aeo": 41.3,
+     "geo": 52.4,
+     "overall": 46.2,
+     "grades": {
+      "🟢": 1,
+      "🟡": 6,
+      "🔴": 7
+     }
+    }
    },
    "2026-11": {
     "count": 32,
@@ -1291,7 +2274,31 @@
     "shares": 24,
     "shares_known": 15,
     "saves": 52,
-    "saves_known": 15
+    "saves_known": 15,
+    "aeo_geo_seo": {
+     "scored": 32,
+     "seo": 42.9,
+     "aeo": 41.8,
+     "geo": 51.3,
+     "overall": 45.7,
+     "grades": {
+      "🟢": 2,
+      "🟡": 14,
+      "🔴": 16
+     }
+    }
+   }
+  },
+  "aeo_geo_seo": {
+   "scored": 215,
+   "seo": 51.4,
+   "aeo": 50.7,
+   "geo": 47.6,
+   "overall": 50.0,
+   "grades": {
+    "🟢": 9,
+    "🟡": 152,
+    "🔴": 54
    }
   }
  },
@@ -1313,8 +2320,19 @@
    "keywords": null,
    "track": null,
    "source": "인스타그램 비로그인 공개 수집",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회수·저장·공유가 없어 null"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회수·저장·공유가 없어 null",
+   "seo_score": 57,
+   "aeo_score": 61,
+   "geo_score": 50,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DgKDMnsGr5H",
@@ -1333,9 +2351,19 @@
    "keywords": "#연마기선택",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-26"
+   "seed_date": "2026-11-26",
+   "seo_score": 77,
+   "aeo_score": 77,
+   "geo_score": 72,
+   "overall_score": 75,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "2NrU1e078pU",
@@ -1353,8 +2381,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 69,
+   "geo_score": 68,
+   "overall_score": 67,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DgEmn6AMNOm",
@@ -1373,9 +2412,17 @@
    "keywords": "#주방바닥 #유크리트바닥 #크리트바닥 #카페주방바닥 #올인원이엔씨",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-24"
+   "seed_date": "2026-11-24",
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "xjsCL4l2Kjg",
@@ -1393,8 +2440,16 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 30,
+   "aeo_score": 30,
+   "geo_score": 55,
+   "overall_score": 39,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "YavTHDx_Q9Q",
@@ -1412,8 +2467,16 @@
    "keywords": "#콘크리트폴리싱 #폴리싱바닥 #매장바닥 #카페인테리어 #쇼룸인테리어 #올인원이엔씨 #상업공간인테리어 #바닥시공 #노출콘크리트 #인테리어자재",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "Df9O6HIP3JI",
@@ -1432,9 +2495,17 @@
    "keywords": "#콘크리트폴리싱 #폴리싱바닥 #매장바닥 #카페인테리어 #올인원이엔씨",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-21"
+   "seed_date": "2026-11-21",
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "Df9ON-tRRGW",
@@ -1453,9 +2524,21 @@
    "keywords": "#CFS1000 #탑승형연마기",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-20"
+   "seed_date": "2026-11-20",
+   "seo_score": 60,
+   "aeo_score": 60,
+   "geo_score": 64,
+   "overall_score": 61,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "14",
@@ -1473,8 +2556,18 @@
    "keywords": "테라조패널, 소식지",
    "track": "데이터 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 40,
+   "aeo_score": 39,
+   "geo_score": 25,
+   "overall_score": 34,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "절대표현 '완벽'(가드레일2항); 제목에 '올인원이엔씨'(A-4-1/D-54)"
+   ],
+   "aeo_geo_seo_improvement": "본문에 공정 단계·면적·공기 등 시공 사실을 표나 문장으로 보강(AEO), 질문형 소제목(FAQ) 추가",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "Df6QwABD85l",
@@ -1493,9 +2586,17 @@
    "keywords": "#베이커리인테리어 #베이커리바닥 #테라조바닥 #유크리트바닥 #크리트바닥",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-20"
+   "seed_date": "2026-11-20",
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "NlCoAIkjnbk",
@@ -1513,8 +2614,21 @@
    "keywords": "#콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 59,
+   "aeo_score": 43,
+   "geo_score": 68,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Df1Itf3R47R",
@@ -1533,9 +2647,22 @@
    "keywords": "#연마기렌탈",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-17"
+   "seed_date": "2026-11-17",
+   "seo_score": 45,
+   "aeo_score": 48,
+   "geo_score": 49,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "K913DcNusRM",
@@ -1553,8 +2680,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 45,
+   "aeo_score": 76,
+   "geo_score": 50,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DfrVwQpxjal",
@@ -1573,9 +2711,21 @@
    "keywords": "#학교공사 #장비세팅",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-13"
+   "seed_date": "2026-11-13",
+   "seo_score": 49,
+   "aeo_score": 64,
+   "geo_score": 49,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Sle1jk7N9Zk",
@@ -1593,8 +2743,16 @@
    "keywords": "#올플로테라조 #테라조 #테라조바닥 #겨울바닥공사 #겨울바닥 #바닥공사",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "DfqdLO8j9H3",
@@ -1613,9 +2771,17 @@
    "keywords": "#아트치핑 #콘크리트치핑 #노출콘크리트디자인 #건축외장디자인 #치핑",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-13"
+   "seed_date": "2026-11-13",
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 60,
+   "overall_score": 38,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "13",
@@ -1633,8 +2799,21 @@
    "keywords": "바닥케미칼, CFS약품, 표면강화",
    "track": "제품 가이드",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 44,
+   "aeo_score": 41,
+   "geo_score": 27,
+   "overall_score": 37,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DfoMXrGPlOn",
@@ -1653,9 +2832,17 @@
    "keywords": "#올플로테라조패널 #바닥시공 #바닥 #테라조디자인 #테라조",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-16"
+   "seed_date": "2026-11-16",
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "b8yXRBfW0-8",
@@ -1673,8 +2860,18 @@
    "keywords": "#콘크리트폴리싱 #올플로테라조 #테라조패널시공 #겨울철바닥시공 #올인원이엔씨콘크리트폴리싱",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 20,
+   "aeo_score": 12,
+   "geo_score": 45,
+   "overall_score": 26,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "미확인 수치 사용(D-49)"
+   ],
+   "aeo_geo_seo_improvement": "출처 없는 수치 표현을 삭제하거나 '자체 기준' 표기를 추가, 확인 전까지 정성적 표현으로 교체(D-49)",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "6fIFU6v_UTw",
@@ -1692,8 +2889,19 @@
    "keywords": "#연마기 #콘크리트폴리싱 #연마기계 #바닥샌딩 #바닥철거",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 59,
+   "aeo_score": 66,
+   "geo_score": 63,
+   "overall_score": 63,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DfjcRuBPxPC",
@@ -1712,9 +2920,19 @@
    "keywords": "#콘크리트폴리싱 #올플로테라조 #테라조패널시공 #겨울철바닥시공 #테라조바닥",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-11"
+   "seed_date": "2026-11-11",
+   "seo_score": 20,
+   "aeo_score": 12,
+   "geo_score": 45,
+   "overall_score": 26,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "미확인 수치 사용(D-49)"
+   ],
+   "aeo_geo_seo_improvement": "출처 없는 수치 표현을 삭제하거나 '자체 기준' 표기를 추가, 확인 전까지 정성적 표현으로 교체(D-49)",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "12",
@@ -1732,8 +2950,16 @@
    "keywords": "테라조솔루션, 써모플렉스",
    "track": "데이터 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 70,
+   "aeo_score": 85,
+   "geo_score": 55,
+   "overall_score": 69,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "본문에 공정 단계·면적·공기 등 시공 사실을 표나 문장으로 보강(AEO), 질문형 소제목(FAQ) 추가",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "DfjXk94xjYH",
@@ -1752,9 +2978,22 @@
    "keywords": "#500평 #장비비교",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-10"
+   "seed_date": "2026-11-10",
+   "seo_score": 60,
+   "aeo_score": 43,
+   "geo_score": 64,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "11",
@@ -1772,8 +3011,18 @@
    "keywords": "건식패널, 현장타설비교",
    "track": "데이터 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 60,
+   "aeo_score": 62,
+   "geo_score": 40,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "제목에 '올인원이엔씨'(A-4-1/D-54)"
+   ],
+   "aeo_geo_seo_improvement": "[11월 3주차 소식지] '올인원E&C'에서 테라조 패널 시공까지 같이 해결하세요.",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "Dff-LnCSnBS",
@@ -1792,9 +3041,22 @@
    "keywords": "#에폭시철거 #인건비",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-09"
+   "seed_date": "2026-11-09",
+   "seo_score": 54,
+   "aeo_score": 53,
+   "geo_score": 63,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "2Qzdx1-sJEs",
@@ -1812,8 +3074,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 59,
+   "aeo_score": 52,
+   "geo_score": 62,
+   "overall_score": 58,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "R__-AfBcmwM",
@@ -1831,8 +3104,21 @@
    "keywords": "#철거 #연마기 #철거기계 #연마기계 #그라인딩",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 31,
+   "aeo_score": 61,
+   "geo_score": 27,
+   "overall_score": 40,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "본문 텍스트 부족",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DfZUlOGRUqh",
@@ -1851,9 +3137,20 @@
    "keywords": "#장비체급 #원가비교",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-06"
+   "seed_date": "2026-11-06",
+   "seo_score": 61,
+   "aeo_score": 52,
+   "geo_score": 57,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "10",
@@ -1871,8 +3168,19 @@
    "keywords": "CFS-K520, 연마기, 그라인더",
    "track": "제품 소개",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 49,
+   "aeo_score": 61,
+   "geo_score": 43,
+   "overall_score": 51,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "9KCYpY3fdxk",
@@ -1890,8 +3198,18 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 10,
+   "aeo_score": 5,
+   "geo_score": 25,
+   "overall_score": 14,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "실명/타사 상표 노출(가드레일4항)"
+   ],
+   "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항)",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "DfT8gj9D8IS",
@@ -1910,9 +3228,19 @@
    "keywords": "#콘크리트폴리싱 #물류창고바닥공사 #공장바닥시공 #쿠팡물류센터 #올인원이엔씨콘크리트폴리싱",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-04"
+   "seed_date": "2026-11-04",
+   "seo_score": 10,
+   "aeo_score": 5,
+   "geo_score": 30,
+   "overall_score": 16,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "실명/타사 상표 노출(가드레일4항)"
+   ],
+   "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항)",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "DfQ1uMcPKAu",
@@ -1931,9 +3259,17 @@
    "keywords": "#올플로테라조 #테라조시공 #매장인테리어 #명품매장 #바닥시공",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-11-03"
+   "seed_date": "2026-11-03",
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "sd_hpvUIylI",
@@ -1951,8 +3287,20 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 59,
+   "aeo_score": 46,
+   "geo_score": 63,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DfEqVRsxvMT",
@@ -1971,9 +3319,22 @@
    "keywords": "#렌탈 #구매전환",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-10-29"
+   "seed_date": "2026-10-29",
+   "seo_score": 60,
+   "aeo_score": 46,
+   "geo_score": 63,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DfEfFeGD1q-",
@@ -1992,8 +3353,20 @@
    "keywords": null,
    "track": null,
    "source": "인스타그램 비로그인 공개 수집",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회수·저장·공유가 없어 null"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회수·저장·공유가 없어 null",
+   "seo_score": 52,
+   "aeo_score": 61,
+   "geo_score": 31,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 캡션에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "dn4SDPNF7lI",
@@ -2011,8 +3384,16 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 60,
+   "overall_score": 38,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "8",
@@ -2030,8 +3411,18 @@
    "keywords": "CFS리튬하드너, 표면강화제, 하드너",
    "track": "제품 소개",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 63,
+   "aeo_score": 84,
+   "geo_score": 51,
+   "overall_score": 66,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "9",
@@ -2049,8 +3440,16 @@
    "keywords": "콘크리트폴리싱, 균열보수",
    "track": "데이터 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 70,
+   "aeo_score": 70,
+   "geo_score": 55,
+   "overall_score": 65,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "De1JB4ZvQvk",
@@ -2069,9 +3468,19 @@
    "keywords": "#콘크리트폴리싱 #폴리싱시공 #콘크리트폴리싱바닥시공 #콘크리트폴리싱시공 #콘크리트",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-10-24"
+   "seed_date": "2026-10-24",
+   "seo_score": 10,
+   "aeo_score": 5,
+   "geo_score": 30,
+   "overall_score": 16,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "실명/타사 상표 노출(가드레일4항)"
+   ],
+   "aeo_geo_seo_improvement": "노출된 고객사명·협력사 상표를 업종·규모 비식별 표기로 교체(예: '대형 물류센터') — 재게시 전 대표 확인 필요(가드레일4·9항)",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "BaEcobpx7sA",
@@ -2089,8 +3498,16 @@
    "keywords": "#콘크리트폴리싱 #공장바닥 #공장",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "Devo5JpvxEr",
@@ -2109,9 +3526,17 @@
    "keywords": "#콘크리트폴리싱시공 #콘크리트폴리싱 #공장바닥시공 #공장바닥 #창고바닥",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-10-21"
+   "seed_date": "2026-10-21",
+   "seo_score": 30,
+   "aeo_score": 30,
+   "geo_score": 55,
+   "overall_score": 39,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "ziTs5y8r7AE",
@@ -2129,8 +3554,21 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 65,
+   "aeo_score": 58,
+   "geo_score": 60,
+   "overall_score": 61,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DejQIMIR4Ua",
@@ -2149,9 +3587,20 @@
    "keywords": "#인건비계산",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-10-16"
+   "seed_date": "2026-10-16",
+   "seo_score": 53,
+   "aeo_score": 78,
+   "geo_score": 56,
+   "overall_score": 62,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Znlq5v5dQOA",
@@ -2169,8 +3618,16 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "DeJeHadPHRq",
@@ -2189,9 +3646,19 @@
    "keywords": "#테라조 #친환경테라조 #업사이클링 #ESG인테리어 #올인원이엔씨",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-10-06"
+   "seed_date": "2026-10-06",
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 45,
+   "overall_score": 32,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)"
+   ],
+   "aeo_geo_seo_improvement": "게시물에 'AI 생성 콘텐츠' 표기를 눈에 띄게 추가(가드레일7·E-E-A-T #1)",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "OEIAMuTqoJo",
@@ -2209,8 +3676,16 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "Dd7lsjrPPmr",
@@ -2229,9 +3704,17 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-10-01"
+   "seed_date": "2026-10-01",
+   "seo_score": 30,
+   "aeo_score": 20,
+   "geo_score": 55,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+   "aeo_geo_seo_source": "시트 평가(보존)"
   },
   {
    "id": "lKIoeK_JdzQ",
@@ -2249,8 +3732,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 39,
+   "aeo_score": 43,
+   "geo_score": 30,
+   "overall_score": 37,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "ONmHgjxeNJ0",
@@ -2268,8 +3764,20 @@
    "keywords": "#폴리싱 #바닥연마",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 77,
+   "aeo_score": 49,
+   "geo_score": 72,
+   "overall_score": 66,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Dd0zXWKRsGm",
@@ -2288,9 +3796,22 @@
    "keywords": "#현장별장비선택",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-09-28"
+   "seed_date": "2026-09-28",
+   "seo_score": 62,
+   "aeo_score": 39,
+   "geo_score": 56,
+   "overall_score": 52,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "cT2gJR9A594",
@@ -2308,8 +3829,18 @@
    "keywords": "#콘크리트폴리싱 #폴리싱 #바닥시공 #플래티넘등급 #에폭시대체",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 57,
+   "aeo_score": 80,
+   "geo_score": 50,
+   "overall_score": 62,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DdlZx9Zz_iU",
@@ -2328,9 +3859,19 @@
    "keywords": "#콘크리트폴리싱 #폴리싱 #바닥시공 #올인원이엔씨",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-09-22"
+   "seed_date": "2026-09-22",
+   "seo_score": 62,
+   "aeo_score": 63,
+   "geo_score": 51,
+   "overall_score": 59,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "7",
@@ -2348,8 +3889,21 @@
    "keywords": "바닥재 큐레이션, 노출콘크리트, 시각적 부조화",
    "track": "비주얼 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 41,
+   "aeo_score": 38,
+   "geo_score": 27,
+   "overall_score": 35,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "y9WZfndGYg0",
@@ -2367,8 +3921,21 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 62,
+   "aeo_score": 58,
+   "geo_score": 60,
+   "overall_score": 60,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DdaxzeXvHNU",
@@ -2387,9 +3954,22 @@
    "keywords": "#AllFlowTerrazzo #RecycledTerrazzo #MaterialDesign #Terrazzo #올플로테라조",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-09-18"
+   "seed_date": "2026-09-18",
+   "seo_score": 40,
+   "aeo_score": 38,
+   "geo_score": 27,
+   "overall_score": 35,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "문의 CTA 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 캡션에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DdYkjcGRpH4",
@@ -2408,9 +3988,22 @@
    "keywords": "#철거자동화",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-09-17"
+   "seed_date": "2026-09-17",
+   "seo_score": 35,
+   "aeo_score": 43,
+   "geo_score": 50,
+   "overall_score": 43,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "HQaVOTdvB4M",
@@ -2428,8 +4021,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 42,
+   "aeo_score": 50,
+   "geo_score": 51,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "TvomglBbWJc",
@@ -2447,8 +4053,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 62,
+   "aeo_score": 66,
+   "geo_score": 60,
+   "overall_score": 63,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DdI-fiJv6da",
@@ -2467,9 +4084,22 @@
    "keywords": "#올플로테라조 #테라조 #바닥시공",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-09-11"
+   "seed_date": "2026-09-11",
+   "seo_score": 45,
+   "aeo_score": 50,
+   "geo_score": 51,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DdJXvKVxYSY",
@@ -2488,9 +4118,22 @@
    "keywords": "#철거 #폴리싱",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-09-11"
+   "seed_date": "2026-09-11",
+   "seo_score": 46,
+   "aeo_score": 43,
+   "geo_score": 52,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "6",
@@ -2508,8 +4151,18 @@
    "keywords": "콘크리트 치핑, 노출콘크리트, 벽면 질감",
    "track": "비주얼 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 63,
+   "aeo_score": 67,
+   "geo_score": 50,
+   "overall_score": 60,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "시공 수치·스펙 없음"
+   ],
+   "aeo_geo_seo_improvement": "본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "9lPWUXkkPpI",
@@ -2527,8 +4180,20 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 68,
+   "aeo_score": 53,
+   "geo_score": 65,
+   "overall_score": 62,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Dc3VOy4RIHC",
@@ -2547,9 +4212,22 @@
    "keywords": "#CFS1000 #트랜스포머",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-09-04"
+   "seed_date": "2026-09-04",
+   "seo_score": 55,
+   "aeo_score": 39,
+   "geo_score": 65,
+   "overall_score": 53,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "5",
@@ -2567,8 +4245,20 @@
    "keywords": "올플로 테라조, 상업공간 바닥, 로비",
    "track": "비주얼 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 44,
+   "aeo_score": 58,
+   "geo_score": 27,
+   "overall_score": 43,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "lssM6jLcDd4",
@@ -2586,8 +4276,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 46,
+   "aeo_score": 40,
+   "geo_score": 56,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Dcss-_qs2OU",
@@ -2606,9 +4309,22 @@
    "keywords": "#테라조 #맞춤디자인 #바닥인테리어",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-08-31"
+   "seed_date": "2026-08-31",
+   "seo_score": 45,
+   "aeo_score": 39,
+   "geo_score": 49,
+   "overall_score": 44,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "vdX-MtTeLEg",
@@ -2626,8 +4342,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 57,
+   "aeo_score": 78,
+   "geo_score": 55,
+   "overall_score": 63,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DcTY_eOxuqY",
@@ -2646,9 +4373,20 @@
    "keywords": "#HARD모드 #EASY모드",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-08-21"
+   "seed_date": "2026-08-21",
+   "seo_score": 45,
+   "aeo_score": 53,
+   "geo_score": 50,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "6Jn3r1q8y4s",
@@ -2666,8 +4404,19 @@
    "keywords": "#콘크리트폴리싱 #폴리싱콘크리트 #공장바닥 #물류창고바닥",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 53,
+   "aeo_score": 74,
+   "geo_score": 44,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DbprW7PMSal",
@@ -2686,9 +4435,21 @@
    "keywords": "#콘크리트폴리싱 #폴리싱콘크리트 #공장바닥시공 #물류창고 #바닥공사 #콘크리트연마 #셀프인테리어 #창고바닥 #폴리싱 #올인원이엔씨",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-08-05"
+   "seed_date": "2026-08-05",
+   "seo_score": 47,
+   "aeo_score": 53,
+   "geo_score": 44,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "182uR01_qj4",
@@ -2706,8 +4467,20 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 57,
+   "aeo_score": 69,
+   "geo_score": 64,
+   "overall_score": 63,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DbRqyPGytWG",
@@ -2726,9 +4499,20 @@
    "keywords": "#CFSK920 #탑승형",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-07-27"
+   "seed_date": "2026-07-27",
+   "seo_score": 54,
+   "aeo_score": 69,
+   "geo_score": 69,
+   "overall_score": 64,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Da0KsYEv2vP",
@@ -2747,9 +4531,19 @@
    "keywords": "#테라조 #테라조시공 #상업공간인테리어 #인테리어디자인 #올인원이엔씨",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-07-15"
+   "seed_date": "2026-07-15",
+   "seo_score": 68,
+   "aeo_score": 69,
+   "geo_score": 50,
+   "overall_score": 62,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Da0GLxIx1l_",
@@ -2768,9 +4562,20 @@
    "keywords": "#N85 #KN86R",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-07-15"
+   "seed_date": "2026-07-15",
+   "seo_score": 47,
+   "aeo_score": 67,
+   "geo_score": 55,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "clY3UFMX40M",
@@ -2788,8 +4593,18 @@
    "keywords": "#테라조 #줄눈없는바닥 #상업공간인테리어 #shorts",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 68,
+   "aeo_score": 84,
+   "geo_score": 46,
+   "overall_score": 66,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "IiSHTn0T5ms",
@@ -2807,8 +4622,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 58,
+   "aeo_score": 67,
+   "geo_score": 55,
+   "overall_score": 60,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "4MQqYAUvbLo",
@@ -2826,8 +4652,20 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 44,
+   "aeo_score": 58,
+   "geo_score": 27,
+   "overall_score": 43,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DaMaRtdMXd4",
@@ -2846,9 +4684,21 @@
    "keywords": "#테라조 #바닥인테리어 #상가인테리어",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-06-30"
+   "seed_date": "2026-06-30",
+   "seo_score": 49,
+   "aeo_score": 58,
+   "geo_score": 43,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "x0TuVjmAbXk",
@@ -2866,8 +4716,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 46,
+   "aeo_score": 53,
+   "geo_score": 50,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "4",
@@ -2885,8 +4746,19 @@
    "keywords": "콘크리트폴리싱, 액상하드너, 바닥 분진",
    "track": "데이터 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 49,
+   "aeo_score": 71,
+   "geo_score": 30,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DZ_QgNOFQ9l",
@@ -2905,9 +4777,20 @@
    "keywords": "#리모컨그라인더 #무료교육",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-06-25"
+   "seed_date": "2026-06-25",
+   "seo_score": 60,
+   "aeo_score": 53,
+   "geo_score": 50,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "iPD5sHlfMek",
@@ -2925,8 +4808,19 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 49,
+   "aeo_score": 66,
+   "geo_score": 43,
+   "overall_score": 53,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DZ4CgBzsDWl",
@@ -2945,9 +4839,21 @@
    "keywords": "#크리트 #베이커리인테리어 #카페인테리어",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-06-22"
+   "seed_date": "2026-06-22",
+   "seo_score": 49,
+   "aeo_score": 66,
+   "geo_score": 43,
+   "overall_score": 53,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "YN7gEm6Hr_I",
@@ -2965,8 +4871,20 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 81,
+   "aeo_score": 50,
+   "geo_score": 82,
+   "overall_score": 71,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "3",
@@ -2984,8 +4902,16 @@
    "keywords": "테라조, 동탄 병원로비, 올플로커스텀",
    "track": "비주얼 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 87,
+   "aeo_score": 91,
+   "geo_score": 83,
+   "overall_score": 87,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "현재 구조가 양호합니다. 시공 사례·수치를 계속 갱신하세요.",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DZwgK78xYT1",
@@ -3004,9 +4930,22 @@
    "keywords": "#CFSK688",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-06-19"
+   "seed_date": "2026-06-19",
+   "seo_score": 56,
+   "aeo_score": 58,
+   "geo_score": 68,
+   "overall_score": 61,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "AML3yHq4EYs",
@@ -3024,8 +4963,21 @@
    "keywords": "#콘크리트폴리싱 #바닥인테리어 #바닥시공",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 49,
+   "aeo_score": 38,
+   "geo_score": 43,
+   "overall_score": 43,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DZejDo8Mi3I",
@@ -3044,9 +4996,22 @@
    "keywords": "#콘크리트폴리싱 #바닥시공 #바닥공사",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-06-12"
+   "seed_date": "2026-06-12",
+   "seo_score": 49,
+   "aeo_score": 38,
+   "geo_score": 43,
+   "overall_score": 43,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "2",
@@ -3064,8 +5029,21 @@
    "keywords": "CFS KOREA, 콘크리트폴리싱장비, 표면강화제",
    "track": "CFS 브랜드 소개",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 55,
+   "aeo_score": 43,
+   "geo_score": 37,
+   "overall_score": 45,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "tE4uAjIf8w0",
@@ -3083,8 +5061,20 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 47,
+   "aeo_score": 57,
+   "geo_score": 63,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DZZWOk8RSNP",
@@ -3103,9 +5093,22 @@
    "keywords": "#CFSKN86",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-06-10"
+   "seed_date": "2026-06-10",
+   "seo_score": 46,
+   "aeo_score": 63,
+   "geo_score": 64,
+   "overall_score": 58,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "ycdY9hA8RAA",
@@ -3123,8 +5126,21 @@
    "keywords": "#치핑 #워터젯치핑",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 32,
+   "aeo_score": 51,
+   "geo_score": 43,
+   "overall_score": 42,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DZMu_xlMzGF",
@@ -3143,9 +5159,22 @@
    "keywords": "#치핑 #콘크리트치핑 #워터젯",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-06-05"
+   "seed_date": "2026-06-05",
+   "seo_score": 49,
+   "aeo_score": 51,
+   "geo_score": 43,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "1",
@@ -3163,8 +5192,21 @@
    "keywords": "콘크리트폴리싱, 테라조, 콘크리트치핑, 크리트",
    "track": "데이터 트랙",
    "source": "티스토리 공개 페이지 + 시트 시드(조회·댓글)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
+   "seo_score": 49,
+   "aeo_score": 43,
+   "geo_score": 30,
+   "overall_score": 41,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "T8D1keE8uMI",
@@ -3182,8 +5224,21 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 53,
+   "aeo_score": 43,
+   "geo_score": 50,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "97TKEvWqql8",
@@ -3201,8 +5256,21 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 52,
+   "geo_score": 60,
+   "overall_score": 58,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DZEonP2x8xT",
@@ -3221,9 +5289,22 @@
    "keywords": "#물류창고 #K920",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-06-02"
+   "seed_date": "2026-06-02",
+   "seo_score": 60,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "GaSyZnN2lk8",
@@ -3241,8 +5322,21 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 59,
+   "aeo_score": 43,
+   "geo_score": 60,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DY6X2B8xRTd",
@@ -3261,9 +5355,21 @@
    "keywords": "#CFS1000 #신규제원",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-05-29"
+   "seed_date": "2026-05-29",
+   "seo_score": 47,
+   "aeo_score": 63,
+   "geo_score": 60,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "5PzkkeQQYsQ",
@@ -3281,8 +5387,19 @@
    "keywords": "#테라조 #병원바닥시공 #병원인테리어",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 33,
+   "aeo_score": 82,
+   "geo_score": 43,
+   "overall_score": 52,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DY1V9MiMAiH",
@@ -3301,9 +5418,21 @@
    "keywords": "#테라조 #병원인테리어 #바닥인테리어",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-05-27"
+   "seed_date": "2026-05-27",
+   "seo_score": 49,
+   "aeo_score": 71,
+   "geo_score": 42,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "K2PfYSuMscs",
@@ -3321,8 +5450,19 @@
    "keywords": "#테라조 #의류매장 #상업공간인테리어",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 49,
+   "aeo_score": 58,
+   "geo_score": 35,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DYonawWszTe",
@@ -3341,9 +5481,21 @@
    "keywords": "#테라조 #옷가게인테리어 #의류매장인테리어",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-05-22"
+   "seed_date": "2026-05-22",
+   "seo_score": 45,
+   "aeo_score": 58,
+   "geo_score": 36,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "89BmzV9QQY0",
@@ -3361,8 +5513,18 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 62,
+   "geo_score": 45,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DYeOx51R4Re",
@@ -3381,9 +5543,22 @@
    "keywords": "#건식연마패드 #대리석",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-05-18"
+   "seed_date": "2026-05-18",
+   "seo_score": 60,
+   "aeo_score": 37,
+   "geo_score": 44,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "pKiVrj8x4MQ",
@@ -3401,8 +5576,21 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 53,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DYRXDUwRNYy",
@@ -3421,9 +5609,22 @@
    "keywords": "#N85 #면갈이",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-05-13"
+   "seed_date": "2026-05-13",
+   "seo_score": 46,
+   "aeo_score": 28,
+   "geo_score": 36,
+   "overall_score": 37,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "5iKQoyeqIbo",
@@ -3441,8 +5642,19 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "댓글 수는 첫 페이지(최대 20개) 기준"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "댓글 수는 첫 페이지(최대 20개) 기준",
+   "seo_score": 49,
+   "aeo_score": 79,
+   "geo_score": 35,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DYMPHFosLvY",
@@ -3461,9 +5673,21 @@
    "keywords": "#콘크리트치핑 #치핑 #노출콘크리트",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-05-11"
+   "seed_date": "2026-05-11",
+   "seo_score": 49,
+   "aeo_score": 66,
+   "geo_score": 36,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "rE991iPJdYk",
@@ -3481,8 +5705,20 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 43,
+   "geo_score": 50,
+   "overall_score": 52,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "k30fOQdv3u0",
@@ -3500,8 +5736,19 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 49,
+   "aeo_score": 62,
+   "geo_score": 30,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DXs60kKDMS0",
@@ -3520,9 +5767,21 @@
    "keywords": "#식당바닥 #주방바닥 #크리트 #유크리트",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-04-29"
+   "seed_date": "2026-04-29",
+   "seo_score": 54,
+   "aeo_score": 67,
+   "geo_score": 50,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DXs8cxkke3U",
@@ -3541,9 +5800,21 @@
    "keywords": "#장비선택가이드",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-04-29"
+   "seed_date": "2026-04-29",
+   "seo_score": 50,
+   "aeo_score": 41,
+   "geo_score": 48,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "IABFb8f8YCM",
@@ -3561,8 +5832,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 62,
+   "aeo_score": 46,
+   "geo_score": 53,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "4pFGw5xyO-E",
@@ -3580,8 +5862,20 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 52,
+   "aeo_score": 41,
+   "geo_score": 48,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "W8Ml1zbNu28",
@@ -3599,8 +5893,21 @@
    "keywords": "#테라조 #바닥시공 #바닥인테리어",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 40,
+   "aeo_score": 51,
+   "geo_score": 18,
+   "overall_score": 36,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "문의 CTA 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "GxeE1Ix13AU",
@@ -3618,8 +5925,20 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 58,
+   "aeo_score": 57,
+   "geo_score": 44,
+   "overall_score": 53,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DXJMdL7DAE-",
@@ -3638,9 +5957,22 @@
    "keywords": "#테라조 #바닥시공 #바닥인테리어",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": "공개 페이지에서 확인 불가(삭제·비공개 추정), 시트 값 유지",
-   "seed_date": "2026-04-15"
+   "seed_date": "2026-04-15",
+   "seo_score": 32,
+   "aeo_score": 28,
+   "geo_score": 18,
+   "overall_score": 26,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "본문 텍스트 부족",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 캡션에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "zR1QLwhRZr8",
@@ -3658,8 +5990,21 @@
    "keywords": "#주차장 #주차장바닥 #바닥공사",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 44,
+   "aeo_score": 51,
+   "geo_score": 10,
+   "overall_score": 35,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "X4J5C_XsJmI",
@@ -3677,8 +6022,20 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 44,
+   "aeo_score": 61,
+   "geo_score": 10,
+   "overall_score": 38,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DW5iM94DNaY",
@@ -3697,9 +6054,20 @@
    "keywords": "#주차장 #주차장바닥 #주차장바닥시공",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-04-09"
+   "seed_date": "2026-04-09",
+   "seo_score": 55,
+   "aeo_score": 69,
+   "geo_score": 49,
+   "overall_score": 58,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "WNZcYuhtbVI",
@@ -3717,8 +6085,21 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 33,
+   "aeo_score": 28,
+   "geo_score": 18,
+   "overall_score": 26,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "문의 CTA 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "e8A_3B1U9HM",
@@ -3736,8 +6117,19 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 55,
+   "aeo_score": 84,
+   "geo_score": 44,
+   "overall_score": 61,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DWNUT6wEkn7",
@@ -3756,9 +6148,20 @@
    "keywords": "#상가시공 #CFSK688",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-03-23"
+   "seed_date": "2026-03-23",
+   "seo_score": 60,
+   "aeo_score": 60,
+   "geo_score": 49,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "5XnR1i2xEA0",
@@ -3776,8 +6179,20 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DV78hJvjF8j",
@@ -3796,9 +6211,22 @@
    "keywords": "#박물관인테리어 #박물관 #박물관바닥 #콘크리트폴리싱 #콘크리트폴리싱전문업체",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-03-16"
+   "seed_date": "2026-03-16",
+   "seo_score": 60,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "zpRpZdYSw1w",
@@ -3816,8 +6244,21 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 33,
+   "aeo_score": 38,
+   "geo_score": 18,
+   "overall_score": 30,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "문의 CTA 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "AvfelsNfBJw",
@@ -3835,8 +6276,20 @@
    "keywords": "#헬스장 #헬스장바닥 #콘크리트폴리싱",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 44,
+   "aeo_score": 79,
+   "geo_score": 28,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DVxrxaDDI7F",
@@ -3855,9 +6308,22 @@
    "keywords": "#헬스장바닥재 #헬스장리모델링 #바닥시공 #콘크리트폴리싱",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-03-12"
+   "seed_date": "2026-03-12",
+   "seo_score": 60,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "PIJJs_UuWLQ",
@@ -3875,8 +6341,21 @@
    "keywords": "#바닥공사 #인테리어 #상가인테리어",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 58,
+   "aeo_score": 52,
+   "geo_score": 37,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DVsATcYjNqz",
@@ -3895,9 +6374,22 @@
    "keywords": "#상가인테리어 #상가바닥 #콘크리트폴리싱 #콘크리트폴리싱전문업체 #매장인테리어 #카페인테리어 #카페바닥",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-03-10"
+   "seed_date": "2026-03-10",
+   "seo_score": 60,
+   "aeo_score": 52,
+   "geo_score": 49,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "QyMSApKj-og",
@@ -3915,8 +6407,18 @@
    "keywords": "#테라조 #노하우테라조공법",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 73,
+   "aeo_score": 83,
+   "geo_score": 61,
+   "overall_score": 72,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "akqW5oSUc44",
@@ -3934,8 +6436,20 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 41,
+   "aeo_score": 79,
+   "geo_score": 28,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DViQTjqjE56",
@@ -3954,9 +6468,21 @@
    "keywords": "#테라조 #바닥시공 #테라조바닥 #테라조바닥시공 #바닥시공업체 #바닥시공전문업체",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-03-06"
+   "seed_date": "2026-03-06",
+   "seo_score": 70,
+   "aeo_score": 63,
+   "geo_score": 59,
+   "overall_score": 64,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "vyjzgsJi2-w",
@@ -3974,8 +6500,18 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 73,
+   "aeo_score": 92,
+   "geo_score": 65,
+   "overall_score": 77,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "uFawGb--PiE",
@@ -3993,8 +6529,18 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 70,
+   "aeo_score": 92,
+   "geo_score": 56,
+   "overall_score": 73,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [
+    "지역명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DU-S8a4D4A0",
@@ -4013,8 +6559,20 @@
    "keywords": null,
    "track": null,
    "source": "인스타그램 비로그인 공개 수집",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": "비로그인 화면에 조회수·저장·공유가 없어 null"
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": "비로그인 화면에 조회수·저장·공유가 없어 null",
+   "seo_score": 57,
+   "aeo_score": 62,
+   "geo_score": 49,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DU7529sjBRo",
@@ -4033,9 +6591,22 @@
    "keywords": "#공장바닥 #바닥시공 #콘크리트폴리싱 #바닥관리 #공장바닥시공",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-02-19"
+   "seed_date": "2026-02-19",
+   "seo_score": 55,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "ZHQ0m6r6o8c",
@@ -4053,8 +6624,20 @@
    "keywords": "#마루샌딩 #마루 #샌딩",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 58,
+   "aeo_score": 59,
+   "geo_score": 30,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "9-aSh335Qq0",
@@ -4072,8 +6655,19 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 60,
+   "geo_score": 60,
+   "overall_score": 61,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "ZiwhNrUoEkc",
@@ -4091,8 +6685,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 60,
+   "geo_score": 60,
+   "overall_score": 61,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DUsGYxfjPiH",
@@ -4111,9 +6716,22 @@
    "keywords": "#샌딩 #마루샌딩 #마루 #바닥샌딩 #바닥샌딩전문",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-02-13"
+   "seed_date": "2026-02-13",
+   "seo_score": 60,
+   "aeo_score": 33,
+   "geo_score": 44,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DUpO8b6kU_C",
@@ -4132,9 +6750,21 @@
    "keywords": "#CFSK688",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-02-12"
+   "seed_date": "2026-02-12",
+   "seo_score": 47,
+   "aeo_score": 60,
+   "geo_score": 60,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "mbIxtWHjKtg",
@@ -4152,8 +6782,19 @@
    "keywords": "#균열 #크랙 #공장바닥",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 57,
+   "geo_score": 44,
+   "overall_score": 55,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DUaDiQIDDak",
@@ -4172,9 +6813,21 @@
    "keywords": "#바닥보수 #균열 #균열보수 #크랙 #크랙보수 #공장바닥 #바닥관리",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-02-06"
+   "seed_date": "2026-02-06",
+   "seo_score": 55,
+   "aeo_score": 57,
+   "geo_score": 44,
+   "overall_score": 52,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "q-1aEfQYKt0",
@@ -4192,8 +6845,21 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 58,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "mZb4J-bNK8Y",
@@ -4211,8 +6877,21 @@
    "keywords": "#테라조 #상가인테리어 #바닥공사",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 60,
+   "aeo_score": 33,
+   "geo_score": 44,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "BRmyhQNLAmU",
@@ -4230,8 +6909,21 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 44,
+   "aeo_score": 51,
+   "geo_score": 18,
+   "overall_score": 38,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "6rzq-J6IVoE",
@@ -4249,8 +6941,21 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 44,
+   "aeo_score": 51,
+   "geo_score": 18,
+   "overall_score": 38,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DUITFNFkbt1",
@@ -4269,9 +6974,21 @@
    "keywords": "#현장교육",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-01-30"
+   "seed_date": "2026-01-30",
+   "seo_score": 47,
+   "aeo_score": 63,
+   "geo_score": 51,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DUC6-HzDMPP",
@@ -4290,9 +7007,22 @@
    "keywords": "#바닥복원 #상가인테리어 #혼드마감 #테라조 #바닥인테리어",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-01-28"
+   "seed_date": "2026-01-28",
+   "seo_score": 60,
+   "aeo_score": 33,
+   "geo_score": 44,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "HTWGPq6LDmI",
@@ -4310,8 +7040,19 @@
    "keywords": "#콘크리트폴리싱 #실습실바닥 #바닥공사",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 57,
+   "aeo_score": 69,
+   "geo_score": 49,
+   "overall_score": 58,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DTkKzAMDPe8",
@@ -4330,9 +7071,20 @@
    "keywords": "#콘크리트폴리싱 #바닥시공 #실습실인테리어 #학교바닥 #바닥시공업체",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-01-16"
+   "seed_date": "2026-01-16",
+   "seo_score": 60,
+   "aeo_score": 69,
+   "geo_score": 49,
+   "overall_score": 59,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "MC02iGzNxAQ",
@@ -4350,8 +7102,19 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 59,
+   "aeo_score": 60,
+   "geo_score": 60,
+   "overall_score": 60,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Te-EDR4VHow",
@@ -4369,8 +7132,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 59,
+   "aeo_score": 60,
+   "geo_score": 60,
+   "overall_score": 60,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DTe8sSyEWyr",
@@ -4389,9 +7163,21 @@
    "keywords": "#CFSK920",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-01-14"
+   "seed_date": "2026-01-14",
+   "seo_score": 47,
+   "aeo_score": 60,
+   "geo_score": 60,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "r4wpecxUQmQ",
@@ -4409,8 +7195,21 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 55,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DTM-AMwDBNS",
@@ -4429,9 +7228,22 @@
    "keywords": "#바닥정리 #학교바닥 #타일제거 #바닥시공업체",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-01-07"
+   "seed_date": "2026-01-07",
+   "seo_score": 60,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "_sT_wsQvXGc",
@@ -4449,8 +7261,19 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 45,
+   "aeo_score": 56,
+   "geo_score": 43,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Q8I7N1rF0SQ",
@@ -4468,8 +7291,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 45,
+   "aeo_score": 56,
+   "geo_score": 43,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DTHH-9LEeIO",
@@ -4488,9 +7322,21 @@
    "keywords": "#CFSK320",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-01-05"
+   "seed_date": "2026-01-05",
+   "seo_score": 37,
+   "aeo_score": 56,
+   "geo_score": 45,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "hqwbDoqc5Dw",
@@ -4508,8 +7354,20 @@
    "keywords": "#테라조 #테라조시공 #병원바닥시공",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 60,
+   "aeo_score": 57,
+   "geo_score": 44,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DTAI00YjGkz",
@@ -4528,9 +7386,21 @@
    "keywords": "#테라조 #테라조시공 #병원바닥시공 #테라조바닥 #병원인테리어",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2026-01-02"
+   "seed_date": "2026-01-02",
+   "seo_score": 55,
+   "aeo_score": 57,
+   "geo_score": 44,
+   "overall_score": 52,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "hrfuVE-MAC0",
@@ -4548,8 +7418,19 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 45,
+   "aeo_score": 56,
+   "geo_score": 43,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "VeBNyakthu8",
@@ -4567,8 +7448,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 45,
+   "aeo_score": 56,
+   "geo_score": 43,
+   "overall_score": 48,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "8cnxdhqmHGU",
@@ -4586,8 +7478,19 @@
    "keywords": "(목록에서 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 52,
+   "aeo_score": 60,
+   "geo_score": 50,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DS4SNn5EZf6",
@@ -4606,9 +7509,21 @@
    "keywords": "#CFSN86",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-30"
+   "seed_date": "2025-12-30",
+   "seo_score": 37,
+   "aeo_score": 56,
+   "geo_score": 45,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DS4Rlf8EX7K",
@@ -4627,9 +7542,21 @@
    "keywords": "#CFSK520",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-30"
+   "seed_date": "2025-12-30",
+   "seo_score": 42,
+   "aeo_score": 60,
+   "geo_score": 51,
+   "overall_score": 51,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "aC4D6TQCr9c",
@@ -4647,8 +7574,21 @@
    "keywords": "#콘크리트가구 #콘크리트가구현장제작 #콘크리트가구설치",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 47,
+   "aeo_score": 33,
+   "geo_score": 56,
+   "overall_score": 45,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "r5dyqZcgFa0",
@@ -4666,8 +7606,19 @@
    "keywords": "(해시태그 미확인)",
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 52,
+   "aeo_score": 60,
+   "geo_score": 50,
+   "overall_score": 54,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DSodiXrDBtK",
@@ -4686,9 +7637,22 @@
    "keywords": "#콘크리트가구 #콘크리트가구현장제작 #콘크리트가구설치",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-24"
+   "seed_date": "2025-12-24",
+   "seo_score": 60,
+   "aeo_score": 33,
+   "geo_score": 56,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "t6wHn7KK44I",
@@ -4706,8 +7670,20 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 46,
+   "aeo_score": 46,
+   "geo_score": 44,
+   "overall_score": 45,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "xdZeN_dMHDs",
@@ -4725,8 +7701,21 @@
    "keywords": "#우레탄철거 #실내인테리어 #상가인테리어",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 60,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DSW0zUajJ3C",
@@ -4745,9 +7734,22 @@
    "keywords": "#우레탄철거 #실내인테리어 #상가인테리어 #인테리어디자인",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-17"
+   "seed_date": "2025-12-17",
+   "seo_score": 55,
+   "aeo_score": 52,
+   "geo_score": 49,
+   "overall_score": 52,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "X6KAGe_AjIU",
@@ -4765,8 +7767,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 58,
+   "aeo_score": 33,
+   "geo_score": 30,
+   "overall_score": 41,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DSRocmiDOrv",
@@ -4785,9 +7800,21 @@
    "keywords": "#테라조 #콘크리트 #폴리싱 #치핑 #콘크리트가구 #실내인테리어 #상가인테리어 #인테리어디자인",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-15"
+   "seed_date": "2025-12-15",
+   "seo_score": 60,
+   "aeo_score": 46,
+   "geo_score": 44,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "RveGrihq3rA",
@@ -4805,8 +7832,21 @@
    "keywords": "#치핑 #실내인테리어 #상가인테리어",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 45,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 44,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DSJnWuYjOEQ",
@@ -4825,9 +7865,22 @@
    "keywords": "#치핑 #실내인테리어 #상가인테리어 #인테리어디자인",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-12"
+   "seed_date": "2025-12-12",
+   "seo_score": 53,
+   "aeo_score": 43,
+   "geo_score": 44,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "VGheHt7jM4c",
@@ -4845,8 +7898,20 @@
    "keywords": "#테라조 #실내인테리어 #상가인테리어",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 55,
+   "aeo_score": 46,
+   "geo_score": 38,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DSErl48DPJw",
@@ -4865,9 +7930,21 @@
    "keywords": "#테라조 #실내인테리어 #상가인테리어 #인테리어디자인",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-10"
+   "seed_date": "2025-12-10",
+   "seo_score": 55,
+   "aeo_score": 46,
+   "geo_score": 38,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "mOyGx34Pr-E",
@@ -4885,8 +7962,21 @@
    "keywords": "#테라조 #콘크리트 #폴리싱",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 47,
+   "aeo_score": 44,
+   "geo_score": 44,
+   "overall_score": 45,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DR_m8LjDD0A",
@@ -4905,9 +7995,22 @@
    "keywords": "#폴리싱 #실내인테리어 #상가인테리어 #인테리어디자인",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-08"
+   "seed_date": "2025-12-08",
+   "seo_score": 60,
+   "aeo_score": 44,
+   "geo_score": 44,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "G6rOVUE6hzg",
@@ -4925,8 +8028,19 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 86,
+   "aeo_score": 50,
+   "geo_score": 64,
+   "overall_score": 67,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "5lwIrff37nU",
@@ -4944,8 +8058,20 @@
    "keywords": "#테라조 #콘크리트 #폴리싱",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 43,
+   "aeo_score": 57,
+   "geo_score": 38,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DRyOz6bjP2L",
@@ -4964,9 +8090,21 @@
    "keywords": "#테라조 #실내인테리어 #상가인테리어 #인테리어디자인",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-12-03"
+   "seed_date": "2025-12-03",
+   "seo_score": 55,
+   "aeo_score": 57,
+   "geo_score": 38,
+   "overall_score": 50,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DQ3KLyWEjyc",
@@ -4985,9 +8123,21 @@
    "keywords": "#CFSK1388",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-11-10"
+   "seed_date": "2025-11-10",
+   "seo_score": 65,
+   "aeo_score": 69,
+   "geo_score": 59,
+   "overall_score": 64,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "문의 CTA 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DQldd__knON",
@@ -5006,9 +8156,22 @@
    "keywords": "#장비소개",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-11-03"
+   "seed_date": "2025-11-03",
+   "seo_score": 66,
+   "aeo_score": 62,
+   "geo_score": 64,
+   "overall_score": 64,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DQTQ19WEm9w",
@@ -5027,9 +8190,22 @@
    "keywords": "#CFSKN86 #세팅",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-10-27"
+   "seed_date": "2025-10-27",
+   "seo_score": 38,
+   "aeo_score": 69,
+   "geo_score": 59,
+   "overall_score": 55,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DQD9khcEqi5",
@@ -5048,9 +8224,20 @@
    "keywords": "#장비렌탈",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-10-21"
+   "seed_date": "2025-10-21",
+   "seo_score": 66,
+   "aeo_score": 74,
+   "geo_score": 72,
+   "overall_score": 71,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DJakjQnPOGb",
@@ -5069,9 +8256,17 @@
    "keywords": "#카페콘크리트폴리싱 #카페콘크리트바닥 #카페바닥인테리어 #노출콘크리트인테리어 #콘크리트폴리싱 #콘크리트바닥광택 #올인원이엔씨",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2025-05-09"
+   "seed_date": "2025-05-09",
+   "seo_score": 78,
+   "aeo_score": 66,
+   "geo_score": 64,
+   "overall_score": 69,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "현재 구조가 양호합니다. 시공 사례·수치를 계속 갱신하세요.",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "ZKgc4p_ajdQ",
@@ -5089,8 +8284,21 @@
    "keywords": "#카페콘크리트폴리싱 #노출콘크리트인테리어 #올인원이엔씨",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 40,
+   "aeo_score": 35,
+   "geo_score": 20,
+   "overall_score": 32,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "본문 텍스트 부족",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "jkw5igUzsGw",
@@ -5108,8 +8316,21 @@
    "keywords": null,
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 46,
+   "aeo_score": 51,
+   "geo_score": 37,
+   "overall_score": 45,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "DCleTwpp5dS",
@@ -5128,9 +8349,22 @@
    "keywords": "#콘크리트폴리싱 #콘크리트표면강화 #콘크리트보수 #콘크리트면처리 #콘크리트강화제 #액상하드너 #노출콘크리트인테리어 #올인원폴리싱",
    "track": "데이터 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2024-11-20"
+   "seed_date": "2024-11-20",
+   "seo_score": 68,
+   "aeo_score": 39,
+   "geo_score": 62,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Ac9OUTj7eu0",
@@ -5148,8 +8382,21 @@
    "keywords": null,
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 46,
+   "aeo_score": 51,
+   "geo_score": 24,
+   "overall_score": 40,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "5Bl7bNBexso",
@@ -5167,8 +8414,21 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 64,
+   "aeo_score": 57,
+   "geo_score": 48,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "cHarUSyAVkY",
@@ -5186,8 +8446,21 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 64,
+   "aeo_score": 57,
+   "geo_score": 48,
+   "overall_score": 56,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "2AtUiY6Xi2s",
@@ -5205,8 +8478,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 47,
+   "aeo_score": 57,
+   "geo_score": 35,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "JjAEM0rRxDk",
@@ -5224,8 +8510,21 @@
    "keywords": "#광안리이자까야 #크랙보수",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 54,
+   "aeo_score": 43,
+   "geo_score": 35,
+   "overall_score": 44,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "bzpIRqoxmqU",
@@ -5243,8 +8542,21 @@
    "keywords": "#마산전원주택폴리싱 #주차장콘크리트폴리싱",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 69,
+   "aeo_score": 50,
+   "geo_score": 62,
+   "overall_score": 60,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "82EubEd9P_8",
@@ -5262,8 +8574,21 @@
    "keywords": "#도끼다시폴리싱 #도끼다시면처리",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 62,
+   "aeo_score": 50,
+   "geo_score": 72,
+   "overall_score": 61,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "e1XtWa6D74I",
@@ -5281,8 +8606,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 39,
+   "aeo_score": 38,
+   "geo_score": 37,
+   "overall_score": 38,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "rYl9ZNV6er8",
@@ -5300,8 +8638,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 64,
+   "aeo_score": 33,
+   "geo_score": 69,
+   "overall_score": 55,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "50ZKBupmH6Q",
@@ -5319,8 +8670,21 @@
    "keywords": "#바닥광택 #데코타일광택 #시티뷰",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 41,
+   "aeo_score": 28,
+   "geo_score": 37,
+   "overall_score": 35,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "4l67Ag0gs-M",
@@ -5338,8 +8702,21 @@
    "keywords": "#마루샌딩 #온천천데이트카페 #콘크리트폴리싱",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 51,
+   "aeo_score": 50,
+   "geo_score": 45,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "시공 수치·스펙 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "LnEGn2oZTms",
@@ -5357,8 +8734,21 @@
    "keywords": "#shorts #양산마루샌딩작업 #마루광택",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 63,
+   "aeo_score": 50,
+   "geo_score": 43,
+   "overall_score": 52,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "시공 수치·스펙 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "xrfuGCWlllw",
@@ -5376,8 +8766,21 @@
    "keywords": "#콘크리트폴리싱 #쇼츠 #침투형실러",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 52,
+   "aeo_score": 43,
+   "geo_score": 45,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "Qt0nePwC92U",
@@ -5395,8 +8798,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 50,
+   "aeo_score": 43,
+   "geo_score": 45,
+   "overall_score": 46,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "지역명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "P8NsFfZ9F8Q",
@@ -5414,8 +8830,21 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 65,
+   "aeo_score": 50,
+   "geo_score": 56,
+   "overall_score": 57,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "_rpnQ4RzirQ",
@@ -5433,8 +8862,21 @@
    "keywords": "#콘크리트폴리싱 #쇼츠",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 69,
+   "aeo_score": 39,
+   "geo_score": 72,
+   "overall_score": 60,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "VXLBJ2OYPtg",
@@ -5452,8 +8894,21 @@
    "keywords": null,
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 20,
+   "aeo_score": 17,
+   "geo_score": 35,
+   "overall_score": 24,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "서비스 키워드 없음",
+    "지역명 없음",
+    "해시태그·키워드 부족",
+    "문의 CTA 없음"
+   ],
+   "aeo_geo_seo_improvement": "제목에 핵심 서비스어(예: 콘크리트 폴리싱·테라조)를 넣으세요 · 제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 해시태그 5~8개(지역+공법+공간 유형)를 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "CNTfggvWivQ",
@@ -5471,8 +8926,20 @@
    "keywords": "(해시태그 없음)",
    "track": "데이터 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 73,
+   "aeo_score": 50,
+   "geo_score": 57,
+   "overall_score": 60,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "질문형 제목 없음",
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
+   ],
+   "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "GFRs9lPGgBU",
@@ -5490,8 +8957,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 54,
+   "aeo_score": 33,
+   "geo_score": 34,
+   "overall_score": 40,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
+   ],
+   "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "7nYlt_1_D-U",
@@ -5509,8 +8989,21 @@
    "keywords": "(해시태그 없음)",
    "track": "비주얼 트랙",
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 46,
+   "aeo_score": 33,
+   "geo_score": 33,
+   "overall_score": 37,
+   "aeo_geo_seo_grade": "🔴",
+   "aeo_geo_seo_issues": [
+    "시공 수치·스펙 없음",
+    "본문 텍스트 부족",
+    "브랜드명 없음",
+    "문의 CTA 없음"
+   ],
+   "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "CfnvjgvF_L0",
@@ -5529,9 +9022,22 @@
    "keywords": "#콘크리트폴리싱 #대구도끼다시면갈이 #테라조면갈이 #바닥본드제거",
    "track": "비주얼 트랙",
    "source": "시트 시드(인스타 인사이트) + 공개 페이지 보강",
-   "collected_at": "2026-11-30T13:21:59+09:00",
+   "collected_at": "2026-11-30T13:35:30+09:00",
    "note": null,
-   "seed_date": "2022-07-05"
+   "seed_date": "2022-07-05",
+   "seo_score": 67,
+   "aeo_score": 36,
+   "geo_score": 56,
+   "overall_score": 53,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "브랜드명 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   },
   {
    "id": "5P4_X2S04r0",
@@ -5549,8 +9055,21 @@
    "keywords": null,
    "track": null,
    "source": "YouTube 채널 크롤(비로그인, innertube)",
-   "collected_at": "2026-11-30T13:21:59+09:00",
-   "note": null
+   "collected_at": "2026-11-30T13:35:30+09:00",
+   "note": null,
+   "seo_score": 49,
+   "aeo_score": 50,
+   "geo_score": 43,
+   "overall_score": 47,
+   "aeo_geo_seo_grade": "🟡",
+   "aeo_geo_seo_issues": [
+    "시공 수치·스펙 없음",
+    "해시태그·키워드 부족",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
+   ],
+   "aeo_geo_seo_improvement": "영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 해시태그 5~8개(지역+공법+공간 유형)를 붙이세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
   }
  ]
 }

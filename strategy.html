@@ -196,6 +196,29 @@
   footer li{margin:3px 0}
   .err{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;padding:14px 16px;border-radius:12px;font-size:13.5px}
   .empty{padding:30px;text-align:center;color:var(--ink-3);font-size:13.5px}
+  /* AEO·GEO·SEO 진단 */
+  .fit-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+  .fit-card{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:#fbfcfd}
+  .fit-card .k{font-size:11.5px;color:var(--ink-3);font-weight:700}
+  .fit-card .v{font-size:25px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:2px}
+  .fit-card .v small{font-size:13px;color:var(--ink-3);font-weight:700}
+  .fit-card .t{height:6px;border-radius:3px;background:#eef1f4;margin-top:7px;overflow:hidden}
+  .fit-card .t i{display:block;height:100%;border-radius:3px}
+  .fitgrade{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:700;font-variant-numeric:tabular-nums}
+  .fitgrade.g{background:var(--ok-soft);color:var(--ok)}
+  .fitgrade.y{background:var(--warn-soft);color:var(--warn)}
+  .fitgrade.r{background:var(--danger-soft);color:var(--danger)}
+  .issuebar{display:grid;grid-template-columns:220px 1fr 92px;gap:10px;align-items:center;margin:8px 0;font-size:12.5px}
+  .issuebar .ib-l{color:var(--ink-2);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .issuebar .ib-track{height:12px;border-radius:6px;background:#f1f3f6;overflow:hidden}
+  .issuebar .ib-track i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#0f766e,#10b981)}
+  .issuebar .ib-n{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink-2);font-weight:700;white-space:nowrap}
+  .issuebar .ib-n small{color:var(--ink-3);font-weight:600}
+  .fit-ex{display:flex;gap:8px;flex-wrap:wrap;margin:-2px 0 12px 230px}
+  .fit-ex a{font-size:11px;color:var(--ink-3);text-decoration:none;background:#f8fafc;border:1px solid var(--line);border-radius:6px;padding:2px 6px;max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .fit-ex a:hover{color:var(--brand);border-color:#cfe7e1}
+  .fit-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media (max-width:900px){.fit-kpis{grid-template-columns:repeat(2,1fr)}.fit-2{grid-template-columns:1fr}.issuebar{grid-template-columns:140px 1fr 70px}.fit-ex{margin-left:150px}}
   .print-btn{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;cursor:pointer}
   .print-btn:hover{background:rgba(255,255,255,.2)}
 
@@ -282,6 +305,7 @@
     <button class="tab" data-tab="competitors">③ 경쟁사 분석</button>
     <button class="tab" data-tab="trends">④ 이슈·트렌드·뉴스</button>
     <button class="tab" data-tab="audit">⑤ 브랜드·사이트 진단</button>
+    <button class="tab" data-tab="fit">⑥ AEO·GEO·SEO 진단</button>
   </div>
 
   <main id="main"><div class="panel"><div class="empty">데이터를 불러오는 중입니다…</div></div></main>
@@ -295,7 +319,7 @@
 <script>
 (function(){
   const LS_KEY = 'strategy-actions-v1';
-  const state = { tab:'actions', urgency:'all', owner:'all', compType:'all', data:null, contents:null, done:{} };
+  const state = { tab:'actions', urgency:'all', owner:'all', compType:'all', data:null, contents:null, fit:null, done:{} };
 
   const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt = n => (n==null||isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR');
@@ -591,9 +615,85 @@
     return html;
   }
 
+
+  /* ── ⑥ AEO·GEO·SEO 진단 ── */
+  function renderFit(){
+    const s = state.fit;
+    if(!s){
+      return `<section class="panel"><div class="empty">AEO·GEO·SEO 요약을 불러오지 못했습니다 — <code>data/aeo_geo_seo_summary.json</code> 경로를 확인하세요.</div></section>`;
+    }
+    const t = s.total;
+    const badge = v => v==null ? '<span class="fitgrade y">–</span>'
+      : `<span class="fitgrade ${v>=70?'g':v>=45?'y':'r'}">${v>=70?'🟢':v>=45?'🟡':'🔴'} ${Math.round(v)}</span>`;
+    const num = v => v==null ? '–' : Math.round(v)+'<small>%</small>';
+    const color = k => k==='seo'?'#2563eb':k==='aeo'?'#7c3aed':'#0891b2';
+
+    let html = `<section class="panel">
+      <div class="section-head"><div>
+        <h2>⑥ AEO·GEO·SEO 전수 진단</h2>
+        <p class="hint" style="margin:0">전 매체 ${fmt(s.meta.total_items)}건을 같은 기준으로 평가했습니다. 시트에 있던 ${fmt(s.meta.seed_items)}건은 그대로 보존하고, 나머지 ${fmt(s.meta.auto_items)}건은 제목·요약·지역·수치·Q&A·링크·CTA를 규칙으로 분석했습니다.</p>
+      </div><div class="muted">갱신 ${esc((s.meta.updated_at||'').replace('T',' ').slice(0,16))}</div></div>
+      <div class="fit-kpis">
+        ${[['종합 적합도',t.overall,'#0f766e'],['SEO',t.seo,color('seo')],['AEO',t.aeo,color('aeo')],['GEO',t.geo,color('geo')]].map(([k,v,c])=>`
+          <div class="fit-card"><div class="k">${k} 평균</div><div class="v">${num(v)}</div>
+            <div class="t"><i style="width:${Math.max(0,Math.min(100,v||0))}%;background:${c}"></i></div></div>`).join('')}
+      </div>
+      <div class="muted" style="margin-bottom:18px">
+        평가 ${fmt(t.scored)}건 · <span class="fitgrade g">🟢 ${t.grades['🟢']}</span>
+        <span class="fitgrade y">🟡 ${t.grades['🟡']}</span>
+        <span class="fitgrade r">🔴 ${t.grades['🔴']}</span>
+        · 종합 = SEO 34% + AEO 33% + GEO 33% · 🟢 70↑ / 🟡 45~69 / 🔴 45↓
+      </div>
+
+      <div class="fit-2">
+        <div>
+          <h3 style="margin-top:0">브랜드별</h3>
+          <div class="tablewrap"><table><thead><tr><th>브랜드</th><th style="text-align:right">SEO</th><th style="text-align:right">AEO</th><th style="text-align:right">GEO</th><th style="text-align:right">종합</th><th style="text-align:right">건수</th></tr></thead>
+          <tbody>${['올인원 이엔씨','CFS KOREA'].map(b=>{const x=s.by_account[b]||{};return `<tr><td><strong>${esc(b)}</strong></td><td style="text-align:right">${num(x.seo)}</td><td style="text-align:right">${num(x.aeo)}</td><td style="text-align:right">${num(x.geo)}</td><td style="text-align:right">${badge(x.overall)}</td><td style="text-align:right" class="muted">${fmt(x.scored)}</td></tr>`;}).join('')}
+          </tbody></table></div>
+        </div>
+        <div>
+          <h3 style="margin-top:0">매체별</h3>
+          <div class="tablewrap"><table><thead><tr><th>매체</th><th style="text-align:right">SEO</th><th style="text-align:right">AEO</th><th style="text-align:right">GEO</th><th style="text-align:right">종합</th><th style="text-align:right">건수</th></tr></thead>
+          <tbody>${Object.entries(s.by_platform).map(([p,x])=>`<tr><td>${esc((s.meta.platforms||{})[p]||p)}</td><td style="text-align:right">${num(x.seo)}</td><td style="text-align:right">${num(x.aeo)}</td><td style="text-align:right">${num(x.geo)}</td><td style="text-align:right">${badge(x.overall)}</td><td style="text-align:right" class="muted">${fmt(x.scored)}</td></tr>`).join('')}
+          </tbody></table></div>
+        </div>
+      </div>
+
+      <h3>가장 많이 빠진 항목 (개선 우선순위)</h3>
+      <p class="hint" style="margin:0 0 10px">전체 ${fmt(s.meta.total_items)}건 중 해당 항목이 빠진 건수입니다. 위쪽 항목을 먼저 고치면 평균 점수가 가장 빨리 오릅니다.</p>
+      ${s.issues.slice(0,10).map(i=>`
+        <div class="issuebar">
+          <div class="ib-l">${esc(i.issue)}</div>
+          <div class="ib-track"><i style="width:${Math.max(2,i.share)}%"></i></div>
+          <div class="ib-n">${fmt(i.count)}건 <small>${i.share}%</small></div>
+        </div>
+        ${(i.examples||[]).length?`<div class="fit-ex">${i.examples.map(e=>`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc((e.title||'').slice(0,40))}</a>`).join('')}</div>`:''}`).join('')}
+
+      <div class="fit-2" style="margin-top:18px">
+        <div>
+          <h3 style="margin-top:0">가장 잘 된 콘텐츠 (🟢 참고용)</h3>
+          <ul class="topiclist">${(s.best||[]).slice(0,6).map(b=>`<li>${badge(b.overall_score)} <a href="${esc(b.url)}" target="_blank" rel="noopener" style="text-decoration:none">${esc((b.title||'').slice(0,52))}</a> <span class="muted">${esc((b.published_at||'').slice(0,7))}</span></li>`).join('')}</ul>
+        </div>
+        <div>
+          <h3 style="margin-top:0">먼저 손볼 콘텐츠 (🔴)</h3>
+          <ul class="topiclist">${(s.worst||[]).slice(0,6).map(b=>`<li>${badge(b.overall_score)} <a href="${esc(b.url)}" target="_blank" rel="noopener" style="text-decoration:none">${esc((b.title||'').slice(0,52))}</a> <span class="muted">${esc((b.published_at||'').slice(0,7))}</span></li>`).join('')}</ul>
+        </div>
+      </div>
+
+      <div class="learn-box" style="margin-top:16px">
+        <b>어떻게 평가했나</b>
+        시트(AEO_GEO_SEO평가 197행)의 평가는 URL로 매칭해 점수·등급·수정 제안을 그대로 보존했습니다. 나머지 콘텐츠는 서비스 키워드·지역명·시공 수치·브랜드 표기(SEO), 질문·Q&A·목록·결론 문장(AEO), 지역·사실·시공 경험·출처·연락처·최신성(GEO)을 규칙으로 채점했습니다.
+        네이버 글은 수집된 본문이 260자로 잘려 있어, 글 끝의 해시태그·CTA·링크는 점수에서 제외(측정 불가)했습니다.
+        원자료: <a href="./data/aeo_geo_seo_summary.json" target="_blank" rel="noopener">요약 JSON</a> · <a href="./data/aeo_geo_seo_naver.json" target="_blank" rel="noopener">네이버 점수 JSON</a> · <a href="./data/sns_contents.json" target="_blank" rel="noopener">SNS 점수 포함 JSON</a>
+      </div>
+    </section>`;
+    return html;
+  }
+
   /* ── 렌더 ── */
   function render(){
-    const map = { actions: renderActions, keywords: renderKeywords, competitors: renderCompetitors, trends: renderTrends, audit: renderAudit };
+    const map = { actions: renderActions, keywords: renderKeywords, competitors: renderCompetitors, trends: renderTrends, audit: renderAudit, fit: renderFit };
     $('main').innerHTML = map[state.tab]();
     if(state.tab==='keywords' && state.data) renderGlo(state.data.keywords);
     document.querySelectorAll('#tabs .tab').forEach(b=>b.classList.toggle('active', b.dataset.tab===state.tab));
@@ -665,14 +765,15 @@
   }
 
   const initial = (location.hash||'').replace('#','');
-  if(['actions','keywords','competitors','trends','audit'].includes(initial)) state.tab = initial;
+  if(['actions','keywords','competitors','trends','audit','fit'].includes(initial)) state.tab = initial;
 
   /* ── 데이터 로드 ── */
   Promise.all([
     fetch('data/intelligence.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('intelligence.json HTTP '+r.status); return r.json(); }),
-    fetch('data/contents.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('contents.json HTTP '+r.status); return r.json(); }).catch(()=>null)
-  ]).then(([intel, contents])=>{
-    state.data = intel; state.contents = contents;
+    fetch('data/contents.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('contents.json HTTP '+r.status); return r.json(); }).catch(()=>null),
+    fetch('data/aeo_geo_seo_summary.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+  ]).then(([intel, contents, fit])=>{
+    state.data = intel; state.contents = contents; state.fit = fit;
 
     if(contents && contents.summary){
       const s = contents.summary;

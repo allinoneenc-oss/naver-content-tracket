@@ -9,13 +9,22 @@
 # 새 시트 시드가 오면 instagram/enrich_seed.py → instagram/fetch_posts.py 순서로 갱신한다.
 set -euo pipefail
 cd "$(dirname "$0")"
-echo "[1/4] YouTube @all_in_one_enc"
+echo "[1/6] YouTube @all_in_one_enc"
 python3 youtube/collect_channel.py @all_in_one_enc youtube/aio_yt.json > /tmp/sns_aio.log 2>&1 || { echo "  실패 — /tmp/sns_aio.log"; exit 1; }
-echo "[2/4] YouTube @CFSKOREA"
+echo "[2/6] YouTube @CFSKOREA"
 python3 youtube/collect_channel.py @CFSKOREA youtube/cfs_yt.json > /tmp/sns_cfs.log 2>&1 || { echo "  실패 — /tmp/sns_cfs.log"; exit 1; }
-echo "[3/4] Tistory"
+echo "[3/6] Tistory"
 python3 tistory/collect_tistory.py > /tmp/sns_tt.log 2>&1 || { echo "  실패 — /tmp/sns_tt.log"; exit 1; }
-echo "[4/4] Build data"
-python3 build_sns.py
-echo "완료: data/sns_contents.json / data/sns_contents.csv"
+echo "[4/6] Build data"
+SKIP_AEO_SCORE=1 python3 build_sns.py
+echo "[5/6] AEO/GEO/SEO 평가 (시트 평가 보존 + 미평가분 자동 평가)"
+python3 score_aeo_geo_seo.py --quiet
+echo "[6/6] 평가 요약"
+python3 - <<'PY'
+import json
+s=json.load(open('../data/aeo_geo_seo_summary.json'))
+t=s['total']
+print('  전 매체', t['scored'], '건 · SEO', t['seo'], '· AEO', t['aeo'], '· GEO', t['geo'], '· 종합', t['overall'], '· 등급', t['grades'])
+PY
+echo "완료: data/sns_contents.json / data/sns_contents.csv / data/aeo_geo_seo_naver.json / data/aeo_geo_seo_summary.json"
 echo "배포: cd .. && git add -A && git commit -m 'chore(sns): 일일 갱신' && git push origin main && git push origin main:gh-pages"
