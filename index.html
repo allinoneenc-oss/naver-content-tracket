@@ -549,7 +549,7 @@
               seo:a.seo, aeo:a.aeo, geo:a.geo, overall:a.overall, views:a.views};
     });
     if(!data.length){ document.getElementById('trend-chart').innerHTML = '<div class="empty">표시할 월이 없습니다.</div>'; return; }
-    const W=800, H=280, L=46, R=700, T=18, B=228;
+    const W=800, H=280, L=58, R=700, T=18, B=228;
     const maxC = Math.max(1, ...data.map(d=>d.count));
     const niceMax = Math.ceil(maxC/4)*4 || 4;
     const n = data.length, step = n>1 ? (R-L)/(n-1) : 0;
@@ -562,7 +562,7 @@
     for(let i=0;i<=4;i++){
       const v = niceMax*i/4;
       svg += `<line class="gridline" x1="${L}" y1="${yC(v)}" x2="${R}" y2="${yC(v)}"></line>
-        <text class="axis" x="${L-8}" y="${yC(v)+3}" text-anchor="end">${Math.round(v)}</text>
+        <text class="axis" x="${L-12}" y="${yC(v)+3}" text-anchor="end">${Math.round(v)}</text>
         <text class="axis" x="${R+22}" y="${yC(v)+3}" text-anchor="start">${Math.round(100*i/4)}%</text>`;
     }
     data.forEach((d,i)=>{
