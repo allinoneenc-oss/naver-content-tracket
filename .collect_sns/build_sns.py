@@ -35,15 +35,26 @@ CATS=[
  ('에폭시·우레탄', r'에폭시|우레탄'),
  ('렌탈·교육', r'렌탈|교육|체험단|무료 체험'),
  ('장비·제품', r'K688|K920|K520|K320|N86|N85|KN86|K1388|CFS-?\s?1000|연마기|그라인더|집진기|패드|약품|하드너|장비'),
- ('콘크리트폴리싱', r'폴리싱|면갈이|노출콘크리트|면처리'),
+ ('콘크리트폴리싱', r'폴리싱|면갈이|노출콘크리트|면처리|크리트'),
  ('시공·현장', r'시공|현장|사례|비포|애프터'),
  ('인테리어·가구', r'인테리어|가구|오브제|공간'),
 ]
-def categorize(*texts):
-    t=' '.join(x for x in texts if x)
+def _cat(text):
     for name,pat in CATS:
-        if re.search(pat,t,re.I): return name
-    return '기타'
+        if re.search(pat,text,re.I): return name
+    return None
+def categorize(title, *rest):
+    """제목을 먼저 보고, 제목에 단서가 없을 때만 본문/키워드로 분류한다."""
+    m=_cat(title or '')
+    if m: return m
+    m=_cat(' '.join(x for x in rest if x))
+    return m or '기타'
+
+
+def _seed_note(txt):
+    t=(txt or '').strip()
+    if not t or '게시일 미확인' in t or 'Shorts 탭 기준' in t: return ''
+    return t
 
 def first_line(s):
     if not s: return ''
@@ -78,7 +89,7 @@ for ch, a in ((aio_yt,'올인원 이엔씨'), (cfs_yt,'CFS KOREA')):
              'title':title,'category':categorize(title, v.get('description')),
              'url':url,'views':num(v.get('views')),'likes':num(v.get('likes')),
              'comments':num(v.get('comments')),'shares':None,
-             'summary':sent_summary(v.get('description')) or (s.get('인사이트') or ''),
+             'summary':sent_summary(v.get('description')) or _seed_note(s.get('인사이트')),
              'keywords':s.get('핵심 키워드'),'track':s.get('타깃'),
              'source':'YouTube 채널 크롤(비로그인, innertube)','collected_at':NOW,
              'note':None if v.get('comments') is not None and (v['comments'] or 0)<20 else '댓글 수는 첫 페이지(최대 20개) 기준'})
