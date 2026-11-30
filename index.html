@@ -52,7 +52,7 @@
   .sub strong{font-weight:600}
   .sub .dot{margin:0 8px;opacity:.5}
 
-  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
   .kpi{
     background:var(--card);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);
     border:1px solid rgba(255,255,255,.6);
@@ -209,11 +209,22 @@
       <div class="value" id="k-comments">–</div>
       <div class="foot" id="k-comments-foot"></div>
     </div>
+    <div class="kpi">
+      <div class="label">총 공유</div>
+      <div class="value" id="k-shares">–</div>
+      <div class="foot" id="k-shares-foot"></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>AI 브리핑 인용수 <span class="tag blog" style="vertical-align:middle">신규</span></h2>
+    <p class="hint">네이버 AI 브리핑에 각 채널의 글이 인용된 횟수 — <strong>글별이 아니라 채널(블로그) 단위</strong>로 집계되고, 네이버가 로그인한 소유자에게만 보여주는 값입니다. 누적 · 당월 · 전전월(당월 대상자 선정 기준 달)을 함께 담았습니다.</p>
+    <div class="tablewrap" id="citation-summary"></div>
   </section>
 
   <section class="panel">
     <h2>계정별 요약</h2>
-    <p class="hint">전체 기간 두 네이버 계정의 콘텐츠·반응 비교 (조회수는 수집된 글 기준)</p>
+    <p class="hint">전체 기간 두 네이버 계정의 콘텐츠·반응 비교 (조회수는 수집된 글 기준, 공유수는 블로그 글 기준)</p>
     <div class="tablewrap" id="account-summary"></div>
   </section>
 
@@ -374,6 +385,7 @@
     count: rows.length,
     views: rows.reduce((a,r)=>a+(r.views||0),0),
     likes: rows.reduce((a,r)=>a+(r.likes||0),0),
+    shares: rows.reduce((a,r)=>a+(r.shares||0),0),
     comments: rows.reduce((a,r)=>a+(r.comments||0),0)
   });
   const sumPf = (rows,p) => sum(rows.filter(r=>r.platform===p));
@@ -394,6 +406,40 @@
     document.getElementById('k-comments').textContent = fmt(t.comments);
     document.getElementById('k-comments-foot').innerHTML =
       `<span>블로그 ${fmt(b.comments)}</span><span style="color:#d1d5db">|</span><span>클립 ${fmt(c.comments)}</span>`;
+    document.getElementById('k-shares').textContent = fmt(t.shares);
+    const sKnown = rows.filter(r=>r.shares!==null && r.shares!==undefined).length;
+    document.getElementById('k-shares-foot').innerHTML =
+      `<span>블로그 ${fmt(b.shares)}</span><span style="color:#d1d5db">|</span><span>클립 –</span>`
+      + (sKnown<rows.length ? `<span class="as" style="margin-left:6px">(공유수 확인 ${sKnown}/${rows.length}건)</span>` : '');
+  }
+
+  function renderCitations(){
+    const el = document.getElementById('citation-summary');
+    if(!el) return;
+    const meta = (state.data && state.data.meta) || {};
+    const cites = meta.ai_briefing_citations || (state.data && state.data.ai_briefing_citations) || {};
+    const accts = meta.accounts || [];
+    if(!accts.length){ el.innerHTML = '<div class="empty">인용수 데이터가 없습니다.</div>'; return; }
+    const numCell = (v, disp) => {
+      if(v===null || v===undefined) return '<td class="n">–<span class="as"> 미노출</span></td>';
+      return `<td class="n">${disp?`<strong>${esc(disp)}</strong><span class="as"> 약 ${fmt(v)}</span>`:fmt(v)}</td>`;
+    };
+    const rows = accts.map(a=>{
+      const c = (cites[a.account_id] || {}).blog || null;
+      const cls = a.account_id==='kyk123159' ? 'acct a159' : 'acct';
+      return `<tr>
+        <td><span class="an">${esc(a.account_name)}</span> <span class="tag ${cls}">${esc(a.blog.id)}</span><div class="as">블로그 채널 · 클립은 네이버가 인용수를 제공하지 않음</div></td>
+        ${c?numCell(c.cumulative, c.cumulative_display):'<td class="n">–<span class="as"> 미수집</span></td>'}
+        ${c?numCell(c.current_month, c.current_month_display):'<td class="n">–<span class="as"> 미수집</span></td>'}
+        ${c?numCell(c.two_months_ago, c.two_months_ago_display):'<td class="n">–<span class="as"> 미수집</span></td>'}
+        <td class="as" style="text-align:right;white-space:nowrap">${c?esc((c.observed_at||'').replace('T',' ').slice(0,16)):'–'}</td>
+      </tr>`;
+    }).join('');
+    const anyC = accts.map(a=>((cites[a.account_id]||{}).blog||{}).observed_at).filter(Boolean).sort().pop();
+    el.innerHTML = `<table class="acct-table">
+      <thead><tr><th>채널</th><th class="n">누적 인용수</th><th class="n">당월 인용수</th><th class="n">전전월 인용수<span class="as"> (당월 선정 기준)</span></th><th class="n">관찰 시각</th></tr></thead>
+      <tbody>${rows}</tbody></table>
+      <p class="hint" style="margin:10px 0 0">네이버는 2026년 1월부터 집계하고 매일 갱신합니다. 화면 표기(예: 1.6만, 2.4천)를 그대로 담고 숫자는 표기에서 환산한 추정치입니다. 인용수는 글별로 쪼갤 수 없어 콘텐츠 목록에는 넣지 않았습니다.</p>`;
   }
 
   function renderAccountSummary(){
@@ -409,14 +455,15 @@
         <td class="n">${fmt(st.count)}<span class="as"> (블로그 ${fmt(blog.count)} / 클립 ${fmt(clip.count)})</span></td>
         <td class="n">${fmt(st.views)}</td>
         <td class="n">${fmt(st.likes)}</td>
+        <td class="n">${fmt(st.shares)}<span class="as"> (블로그 ${fmt(blog.shares)})</span></td>
         <td class="n">${fmt(st.comments)}</td>
       </tr>`;
     }).join('');
     const tot = s.total || {};
     document.getElementById('account-summary').innerHTML = `<table class="acct-table">
-      <thead><tr><th>계정</th><th class="n">콘텐츠</th><th class="n">조회수</th><th class="n">공감·좋아요</th><th class="n">댓글</th></tr></thead>
+      <thead><tr><th>계정</th><th class="n">콘텐츠</th><th class="n">조회수</th><th class="n">공감·좋아요</th><th class="n">공유</th><th class="n">댓글</th></tr></thead>
       <tbody>${rows}
-      <tr><td class="an">합계</td><td class="n">${fmt(tot.count)}</td><td class="n">${fmt(tot.views)}</td><td class="n">${fmt(tot.likes)}</td><td class="n">${fmt(tot.comments)}</td></tr></tbody></table>`;
+      <tr><td class="an">합계</td><td class="n">${fmt(tot.count)}</td><td class="n">${fmt(tot.views)}</td><td class="n">${fmt(tot.likes)}</td><td class="n">${fmt(tot.shares)}</td><td class="n">${fmt(tot.comments)}</td></tr></tbody></table>`;
   }
 
   function bars(el, rows){
@@ -456,6 +503,7 @@
     {key:'published_at', label:'게시일', cls:''},
     {key:'views', label:'조회수', cls:'num'},
     {key:'likes', label:'공감', cls:'num'},
+    {key:'shares', label:'공유', cls:'num'},
     {key:'comments', label:'댓글', cls:'num'}
   ];
 
@@ -488,6 +536,7 @@
         <td class="date">${esc(it.published_at)}</td>
         <td class="num">${fmt(it.views)}</td>
         <td class="num">${fmt(it.likes)}</td>
+        <td class="num">${fmt(it.shares)}</td>
         <td class="num">${fmt(it.comments)}</td>
       </tr>`;
     }).join('');
@@ -499,7 +548,7 @@
       th.addEventListener('click', ()=>{
         const k = th.dataset.key;
         if(state.sortKey===k){ state.sortDir *= -1; }
-        else { state.sortKey = k; state.sortDir = (k==='views'||k==='likes'||k==='comments'||k==='published_at') ? -1 : 1; }
+        else { state.sortKey = k; state.sortDir = (k==='views'||k==='likes'||k==='shares'||k==='comments'||k==='published_at') ? -1 : 1; }
         renderTable();
       });
     });
@@ -564,7 +613,7 @@
     .then(data=>{
       state.data = data;
       buildYearChips();
-      render(); renderCharts(); renderAccountSummary(); renderTable(); fillLinks();
+      render(); renderCharts(); renderAccountSummary(); renderCitations(); renderTable(); fillLinks();
       const pl = document.getElementById('period-line');
       if(pl && data.meta && data.meta.period) pl.textContent = data.meta.period.label || (data.meta.period.start+' ~ '+data.meta.period.end);
       document.getElementById('collected').textContent = (data.meta && data.meta.updated_at || data.updated_at || '').replace('T',' ').slice(0,16);

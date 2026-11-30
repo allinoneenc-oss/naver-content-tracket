@@ -55,7 +55,7 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 - 액션 체크 상태는 브라우저 `localStorage` 키 `strategy-actions-v1`에 저장됩니다(사람별·기기별).
 - 내용을 고칠 때는 `intelligence.json`만 수정하면 페이지 코드는 건드릴 필요가 없습니다. `meta.updated_at`도 함께 갱신하세요.
 
-## 데이터 스키마 (schema_version 3.0)
+## 데이터 스키마 (schema_version 3.1)
 
 ### `contents.json`
 
@@ -80,20 +80,35 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
     ],
     "account": { ... },                 // 예전 단일 계정(kyk123146) 블록 — 하위 호환용으로 유지
     "summary": {
-      "total": { "count": 1102, "views": 32888, "likes": 106281, "comments": 52915, "views_known": 125 },
-      "by_platform": { "blog": {...}, "clip": {...} },      // 각 블록에 views_known 포함
+      "total": { "count": 1102, "views": 32888, "likes": 106281, "shares": 73, "comments": 52915, "views_known": 125, "shares_known": 1036 },
+      "total_shares": 73,                                       // 공유수 합계 (블로그 글만)
+      "by_platform": { "blog": {...}, "clip": {...} },      // 각 블록에 views_known·shares·shares_known 포함
       "by_year": { "2021": {...}, "2022": {...}, ... },      // 게시 연도별
       "by_month": { "2021-02": {...}, ... },                 // 게시 월별 (전체)
       "by_month_platform": { "2021-02": { "blog": {...}, "clip": {...} }, ... },
       "by_account": {                   // 계정별 요약 (+ by_platform, by_year 포함)
-        "kyk123146": { "account_id": "kyk123146", "account_name": "올인원 이엔씨", "count": 828, "views": 13286, "views_known": 102, "likes": 57824, "comments": 27848, "by_platform": {...}, "by_year": {...} },
+        "kyk123146": { "account_id": "kyk123146", "account_name": "올인원 이엔씨", "count": 828, "views": 13286, "views_known": 102, "likes": 57824, "shares": 54, "total_shares": 54, "comments": 27848, "by_platform": {...}, "by_year": {...} },
         "kyk123159": { ... }
       },
       "by_account_month":    { "kyk123146": { "2026-10": {...}, ... }, "kyk123159": {...} },
       "by_account_year":     { "kyk123146": { "2022": {...}, ... }, "kyk123159": {...} },
       "by_account_platform": { "kyk123146": { "blog": {...}, "clip": {...} }, "kyk123159": {...} }
     },
-    "schema_version": "3.0",
+    "schema_version": "3.1",
+    "ai_briefing_citations": {          // 채널(블로그) 단위 AI 브리핑 인용수. 글별로 나뉘지 않습니다.
+      "kyk123146": {
+        "blog": {
+          "cumulative": 16000, "cumulative_display": "1.6만",
+          "current_month": 2400, "current_month_display": "2.4천", "current_month_label": "11월",
+          "two_months_ago": 2900, "two_months_ago_display": "2.9천", "two_months_ago_label": "9월",
+          "two_months_ago_note": "11월 대상자 선정 기준",
+          "observed_at": "2026-11-30T11:24:00+09:00",
+          "scope": "channel", "source": "...", "note": "..."
+        },
+        "clip": null                   // 클립은 네이버가 인용수를 제공하지 않음
+      },
+      "kyk123159": { "blog": {...}, "clip": null }
+    },
     "notes": ["..."]
   },
   "items": [
@@ -110,6 +125,7 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
       "url": "https://blog.naver.com/kyk123159/224484438867",
       "views": 18,                     // 조회수. 블로그는 오래된 글에서 null (아래 '지표 수집 기준' 참고)
       "likes": 35,                     // 블로그 공감 / 클립 좋아요
+      "shares": 2,                     // 공유(스크랩) 수. 블로그만 숫자, 클립은 null (네이버 미제공)
       "comments": 7,
       "duration": null,                // 클립만 "01:10"
       "duration_seconds": null,        // 클립만 70
@@ -121,26 +137,28 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 }
 ```
 
-> `meta` 의 내용은 최상위에도 한 번 더 펼쳐 두었습니다(`updated_at`, `period`, `accounts`, `account`, `summary`). `meta.summary` 와 `summary` 는 같은 값입니다.
+> `meta` 의 내용은 최상위에도 한 번 더 펼쳐 두었습니다(`updated_at`, `period`, `accounts`, `account`, `summary`, `ai_briefing_citations`). `meta.summary` 와 `summary` 는 같은 값입니다.
 > `account_id` / `account_name` 은 **모든 item 에 반드시** 들어 있습니다. 이 두 필드로 계정을 구분합니다.
 > **조회수가 `null` 인 항목이 있습니다.** 0이 아니라 '모름'입니다. 합계를 낼 때는 `views_known`(값이 있는 건수)과 함께 보세요.
+> **`shares`(공유수)는 클립에서 항상 `null`** 입니다. 네이버 클립이 공유 수치를 제공하지 않아 0으로 채우지 않았습니다. 블로그 글은 네이버가 0을 포함한 실제 값을 주므로 0도 유효값입니다.
 
 ### `contents.csv`
 
-컬럼: `platform,id,account_id,account_name,title,category,published_at,url,views,likes,comments,duration,content,collected_at,note`
+컬럼: `platform,id,account_id,account_name,title,category,published_at,url,views,likes,shares,comments,duration,content,collected_at,note`
 인코딩: **UTF-8 with BOM**(엑셀에서 한글 깨짐 없음), 구분자 쉼표, 값에 쉼표·줄바꿈이 있으면 따옴표로 감쌈.
 
 ### `blog.json` / `clips.json`
 
-`{ "updated_at", "period", "accounts", "summary", "items": [...] }` 형태로, `items` 에 해당 플랫폼만 들어 있습니다(두 계정 모두 포함).
+`{ "updated_at", "period", "accounts", "summary", "items": [...] }` 형태로, `items` 에 해당 플랫폼만 들어 있습니다(두 계정 모두 포함). `accounts` 각 계정 블록에는 그 계정의 `ai_briefing_citations` 가 붙습니다.
 
 ## 지표 수집 기준 (중요)
 
 | 지표 | 출처 | 비고 |
 |---|---|---|
 | 블로그 목록·제목·카테고리·요약 | `m.blog.naver.com/api/blogs/{blogId}/post-list` (10건 단위 전체 페이지 순회) | 공개 글이면 로그인 없이 1,036건 전부 |
-| 블로그 공감(좋아요)·댓글 수 | 위 API의 `sympathyCnt`·`commentCnt` | 글마다 값 있음. 2024년 글은 공감 200~300·댓글 150~200대가 많음(서로이웃 활동 영향으로 보임) |
+| 블로그 공감(좋아요)·공유·댓글 수 | 위 API의 `sympathyCnt`·`shareCnt`·`commentCnt` | 글마다 값 있음. 2024년 글은 공감 200~300·댓글 150~200대가 많음(서로이웃 활동 영향으로 보임) |
 | 블로그 글별 누적 조회수 | 로그인한 블로그 소유자 화면의 `PostTitleListAsync.naver` 응답 `readCount` | **네이버가 소유자에게만 노출**합니다. 이번에는 올인원 이엔씨의 최근 1년(2025-11-06~2026-11-27) 59건만 수집했고, 나머지 977건은 `views: null` |
+| AI 브리핑 인용수 | 로그인한 소유자 화면의 블로그 홈 프로필 ⓘ ‘AI 브리핑 인용수’ 패널 (`blog.naver.com/{id}`) | **채널(블로그) 단위·본인에게만 공개**. 네이버는 2026년 1월부터 집계해 매일 갱신하고 `1.6만`·`2.4천`처럼 반올림해 보여줍니다. 그래서 화면 표기 문자열과 환산 추정값을 함께 저장합니다(`cumulative_display` / `cumulative`). 클립 채널은 인용수를 제공하지 않습니다(`clip: null`) |
 | 클립 조회수·좋아요·댓글·재생시간 | `creatorhub-api.naver.com` 클립 피드 API | 66건 전부. 오래된 클립은 네이버가 좋아요·댓글을 0으로 표시하는 경우가 있음(원본 유지) |
 | 클립 게시일 | 같은 API의 `publishedTime` | 분 단위까지 정확 |
 
@@ -150,12 +168,13 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 
 ## 대시보드 기능
 
-- KPI: 전체 콘텐츠 수, 총 조회수(확인 건수 표시), 총 공감·좋아요, 총 댓글 — 블로그/클립 분해, **필터에 따라 자동 재계산**
-- 계정별 요약 표 (콘텐츠 수·조회수·공감·댓글 비교)
+- KPI: 전체 콘텐츠 수, 총 조회수(확인 건수 표시), 총 공감·좋아요, 총 댓글, **총 공유** — 블로그/클립 분해, **필터에 따라 자동 재계산**
+- **AI 브리핑 인용수** 표: 계정(채널)별 누적·당월·전전월·관찰 시각 — 글별이 아니라 채널 단위임을 명시
+- 계정별 요약 표 (콘텐츠 수·조회수·공감·**공유**·댓글 비교)
 - 연도별 콘텐츠 수(계정별), 플랫폼별 반응 막대 차트
 - 필터: **계정(전체/올인원 이엔씨/CFS KOREA)** · 플랫폼(전체/블로그/클립) · **게시연도(전체/2026/2025/…/2021)**
 - 통합 검색(제목·본문·카테고리·계정)
-- 컬럼 정렬(제목·계정·플랫폼·카테고리·게시일·조회수·공감·댓글), 표에 **계정 배지** 표시
+- 컬럼 정렬(제목·계정·플랫폼·카테고리·게시일·조회수·공감·**공유**·댓글), 표에 **계정 배지** 표시
 - 원문 링크, 복사 버튼이 달린 데이터 URL(JSON/CSV)
 
 ## 배포 (GitHub Pages)

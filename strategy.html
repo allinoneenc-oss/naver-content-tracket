@@ -58,7 +58,7 @@
   .sub .dot{margin:0 7px;opacity:.5}
   .sub strong{font-weight:600}
 
-  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;position:relative}
   .kpi{background:var(--card);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.6)}
   .kpi .label{font-size:12.5px;color:var(--ink-3);font-weight:600}
   .kpi .value{font-size:26px;font-weight:700;letter-spacing:-.03em;margin-top:5px;font-variant-numeric:tabular-nums}
@@ -262,6 +262,17 @@
       <div class="value" id="k-gap">–<small>개</small></div>
       <div class="foot" id="k-gap-foot">10개 중 콘텐츠 2건 이하</div>
     </div>
+    <div class="kpi">
+      <div class="label">총 공유</div>
+      <div class="value" id="k-shares">–</div>
+      <div class="foot" id="k-shares-foot">블로그 글 기준 · 클립 미제공</div>
+    </div>
+  </section>
+
+  <section class="panel" id="reach-panel">
+    <h2>AI 브리핑 인용수 · 공유수</h2>
+    <p class="hint">인용수는 네이버 AI 브리핑이 각 채널의 글을 인용한 횟수로, <strong>글별이 아니라 채널(블로그) 단위</strong>이고 네이버가 로그인한 소유자에게만 보여줍니다. 공유수는 블로그 글별 값의 합계입니다(클립은 네이버가 공유 수치를 제공하지 않음).</p>
+    <div class="tablewrap" id="reach-table"><div class="empty">불러오는 중…</div></div>
   </section>
 
   <div class="tabs" id="tabs">
@@ -620,6 +631,38 @@
     });
   });
 
+  /* ── AI 브리핑 인용수 · 공유수 ── */
+  function renderReach(contents){
+    const el = $('reach-table');
+    if(!el) return;
+    const meta = contents.meta || {};
+    const cites = meta.ai_briefing_citations || contents.ai_briefing_citations || {};
+    const accts = meta.accounts || [];
+    const s = contents.summary || {};
+    const ba = s.by_account || {};
+    if(!accts.length){ el.innerHTML = '<div class="empty">데이터가 없습니다.</div>'; return; }
+    const cell = (v, disp) => (v==null) ? '<td class="muted" style="text-align:right">– <span style="font-size:11px">미노출</span></td>'
+      : `<td class="num" style="text-align:right"><strong>${fmt(v)}</strong>${disp?`<div style="font-size:11px;color:var(--ink-3)">화면 표기 ${esc(disp)}</div>`:''}</td>`;
+    const rows = accts.map(a=>{
+      const c = (cites[a.account_id]||{}).blog || null;
+      const k = ba[a.account_id] || {};
+      return `<tr>
+        <td><strong>${esc(a.account_name)}</strong><div style="font-size:11px;color:var(--ink-3)">@${esc(a.blog.id)}</div></td>
+        ${c?cell(c.cumulative,c.cumulative_display):'<td class="muted" style="text-align:right">–</td>'}
+        ${c?cell(c.current_month,c.current_month_display):'<td class="muted" style="text-align:right">–</td>'}
+        ${c?cell(c.two_months_ago,c.two_months_ago_display):'<td class="muted" style="text-align:right">–</td>'}
+        <td class="num" style="text-align:right">${fmt(k.shares)}</td>
+        <td style="font-size:11.5px;color:var(--ink-3);white-space:nowrap">${c?esc((c.observed_at||'').replace('T',' ').slice(0,16)):'–'}</td>
+      </tr>`;
+    }).join('');
+    el.innerHTML = `<table class="tbl" style="width:100%">
+      <thead><tr><th>채널</th><th style="text-align:right">누적 인용수</th><th style="text-align:right">당월 인용수</th><th style="text-align:right">전전월 인용수<br><span style="font-weight:400;font-size:11px">(당월 대상자 선정 기준)</span></th><th style="text-align:right">공유수</th><th style="text-align:right">관찰 시각</th></tr></thead>
+      <tbody>${rows}
+      <tr><td><strong>합계</strong></td>${accts.map(a=>((cites[a.account_id]||{}).blog||null)).reduce((acc,c)=>acc+(c&&c.cumulative||0),0) ? `<td class="num"><strong>${fmt(accts.reduce((n,a)=>n+(((cites[a.account_id]||{}).blog||{}).cumulative||0),0))}</strong></td>` : '<td class="num">–</td>'}<td class="num">–</td><td class="num">–</td><td class="num"><strong>${fmt(s.total?s.total.shares:0)}</strong></td><td></td></tr>
+      </tbody></table>
+      <p class="hint" style="margin:10px 0 0">네이버는 2026년 1월부터 집계하고 매일 갱신합니다. 인용수는 채널 단위로만 쪼갤 수 없어 글별 표에는 넣지 않았습니다.</p>`;
+  }
+
   const initial = (location.hash||'').replace('#','');
   if(['actions','keywords','competitors','trends','audit'].includes(initial)) state.tab = initial;
 
@@ -638,6 +681,9 @@
       const kt = $('kw-total'); if(kt) kt.textContent = fmt(s.total.count);
       $('k-views').textContent = fmt(s.total.views);
       $('k-views-foot').textContent = `블로그 ${fmt(s.by_platform.blog.views)} · 클립 ${fmt(s.by_platform.clip.views)} (조회수 확인 ${fmt(s.total.views_known||0)}건)`;
+      $('k-shares').textContent = fmt(s.total.shares);
+      $('k-shares-foot').textContent = `블로그 ${fmt(s.by_platform.blog.shares)} · 클립 – (글별 공유수 합계)`;
+      renderReach(contents);
     }
     const acts = intel.actions;
     $('k-actions').innerHTML = acts.length+'<small>개</small>';
