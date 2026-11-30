@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>올인원 이엔씨 · CFS KOREA · 10~11월 콘텐츠 대시보드</title>
-<meta name="description" content="네이버 블로그·클립 두 계정(올인원 이엔씨 · CFS KOREA) 2026년 10~11월 콘텐츠 성과 대시보드" />
+<title>올인원 이엔씨 · CFS KOREA · 전체 콘텐츠 대시보드</title>
+<meta name="description" content="네이버 블로그·클립 두 계정(올인원 이엔씨 · CFS KOREA)의 전체 기간 콘텐츠 성과 대시보드" />
 <style>
   :root{
     --bg:#f4f6f8;
@@ -178,11 +178,11 @@
 <header class="top">
   <div class="wrap">
     <div class="eyebrow">ALL IN ONE E&amp;C · CFS KOREA · CONTENT REPORT</div>
-    <h1>올인원 이엔씨 · CFS KOREA 10~11월 콘텐츠 성과</h1>
+    <h1>올인원 이엔씨 · CFS KOREA 전체 콘텐츠 성과</h1>
     <div class="sub">
       <strong>네이버 블로그</strong> @kyk123146 · @kyk123159 <span class="dot">·</span>
       <strong>네이버 클립</strong> @allinone_enc · cfs_korea_ <span class="dot">·</span>
-      2026-10-01 ~ 2026-11-26
+      <span id="period-line">전체 기간</span>
     </div>
   </div>
 </header>
@@ -213,19 +213,19 @@
 
   <section class="panel">
     <h2>계정별 요약</h2>
-    <p class="hint">같은 기간(2026-10-01 ~ 2026-11-26) 두 네이버 계정의 콘텐츠·반응 비교</p>
+    <p class="hint">전체 기간 두 네이버 계정의 콘텐츠·반응 비교 (조회수는 수집된 글 기준)</p>
     <div class="tablewrap" id="account-summary"></div>
   </section>
 
   <section class="panel charts">
     <div>
-      <h2>월별 조회수</h2>
-      <p class="hint">게시월 · 계정별 누적 조회수</p>
-      <div class="bars" id="chart-month"></div>
+      <h2>연도별 콘텐츠 수</h2>
+      <p class="hint">게시 연도 · 계정별 블로그/클립 건수</p>
+      <div class="bars" id="chart-year"></div>
     </div>
     <div>
       <h2>플랫폼별 반응</h2>
-      <p class="hint">블로그 vs 클립 · 조회수 / 공감·좋아요</p>
+      <p class="hint">블로그 vs 클립 · 조회수(수집분) / 공감·좋아요</p>
       <div class="bars" id="chart-platform"></div>
     </div>
   </section>
@@ -250,11 +250,9 @@
           </div>
         </div>
         <div class="group">
-          <span class="glabel">게시월</span>
-          <div class="chips" id="f-month">
+          <span class="glabel">게시연도</span>
+          <div class="chips" id="f-year">
             <button class="chip active" data-value="all">전체</button>
-            <button class="chip" data-value="2026-10">10월</button>
-            <button class="chip" data-value="2026-11">11월</button>
           </div>
         </div>
       </div>
@@ -320,7 +318,7 @@
 
 <script>
 (function(){
-  const state = { account:'all', platform:'all', month:'all', q:'', sortKey:'published_at', sortDir:-1, data:null };
+  const state = { account:'all', platform:'all', year:'all', q:'', sortKey:'published_at', sortDir:-1, data:null };
 
   const fmt = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR');
   const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -336,12 +334,21 @@
     });
   }
 
+  function buildYearChips(){
+    const el = document.getElementById('f-year');
+    if(!el) return;
+    const years = Object.keys((state.data.summary && state.data.summary.by_year) || {}).sort().reverse();
+    el.innerHTML = '<button class="chip active" data-value="all">전체</button>'
+      + years.map(y=>`<button class="chip" data-value="${y}">${y}년</button>`).join('');
+    setChips('f-year','year');
+  }
+
   function filtered(){
     const q = state.q.trim().toLowerCase();
     return state.data.items.filter(it=>{
       if(state.account!=='all' && it.account_id!==state.account) return false;
       if(state.platform!=='all' && it.platform!==state.platform) return false;
-      if(state.month!=='all' && (it.published_at||'').slice(0,7)!==state.month) return false;
+      if(state.year!=='all' && (it.published_at||'').slice(0,4)!==state.year) return false;
       if(q){
         const hay = [it.title,it.content,it.category,it.id,it.account_name].join(' ').toLowerCase();
         if(!hay.includes(q)) return false;
@@ -377,8 +384,10 @@
     document.getElementById('k-count-foot').innerHTML =
       `<span class="tag blog">블로그 ${b.count}</span><span class="tag clip">클립 ${c.count}</span>`;
     document.getElementById('k-views').textContent = fmt(t.views);
+    const known = rows.filter(r=>r.views!==null && r.views!==undefined).length;
     document.getElementById('k-views-foot').innerHTML =
-      `<span>블로그 ${fmt(b.views)}</span><span style="color:#d1d5db">|</span><span>클립 ${fmt(c.views)}</span>`;
+      `<span>블로그 ${fmt(b.views)}</span><span style="color:#d1d5db">|</span><span>클립 ${fmt(c.views)}</span>`
+      + (known<rows.length ? `<span class="as" style="margin-left:6px">(조회수 확인 ${known}/${rows.length}건)</span>` : '');
     document.getElementById('k-likes').textContent = fmt(t.likes);
     document.getElementById('k-likes-foot').innerHTML =
       `<span>블로그 ${fmt(b.likes)}</span><span style="color:#d1d5db">|</span><span>클립 ${fmt(c.likes)}</span>`;
@@ -422,14 +431,15 @@
 
   function renderCharts(){
     const s = state.data.summary;
-    const am = s.by_account_month || {};
-    const v = (aid,m) => ((am[aid]||{})[m]||{}).views || 0;
-    bars(document.getElementById('chart-month'), [
-      {label:'10월 · 올인원', value:v('kyk123146','2026-10'), cls:'blog'},
-      {label:'10월 · CFS', value:v('kyk123159','2026-10'), cls:'clip'},
-      {label:'11월 · 올인원', value:v('kyk123146','2026-11'), cls:'blog'},
-      {label:'11월 · CFS', value:v('kyk123159','2026-11'), cls:'clip'}
-    ]);
+    const ay = s.by_account_year || {};
+    const cnt = (aid,y) => (((ay[aid]||{})[y]||{}).count) || 0;
+    const years = Object.keys(s.by_year || {}).sort().reverse();
+    const rows = [];
+    years.forEach(y=>{
+      rows.push({label:`${y} · 올인원`, value:cnt('kyk123146',y), cls:'blog'});
+      rows.push({label:`${y} · CFS`, value:cnt('kyk123159',y), cls:'clip'});
+    });
+    bars(document.getElementById('chart-year'), rows);
     bars(document.getElementById('chart-platform'), [
       {label:'블로그 조회', value:s.by_platform.blog.views, cls:'blog'},
       {label:'클립 조회', value:s.by_platform.clip.views, cls:'clip'},
@@ -543,7 +553,6 @@
 
   setChips('f-account','account');
   setChips('f-platform','platform');
-  setChips('f-month','month');
   let t;
   document.getElementById('search').addEventListener('input', e=>{
     clearTimeout(t);
@@ -554,7 +563,10 @@
     .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
     .then(data=>{
       state.data = data;
+      buildYearChips();
       render(); renderCharts(); renderAccountSummary(); renderTable(); fillLinks();
+      const pl = document.getElementById('period-line');
+      if(pl && data.meta && data.meta.period) pl.textContent = data.meta.period.label || (data.meta.period.start+' ~ '+data.meta.period.end);
       document.getElementById('collected').textContent = (data.meta && data.meta.updated_at || data.updated_at || '').replace('T',' ').slice(0,16);
       document.getElementById('notes').innerHTML = ((data.meta && data.meta.notes) || []).map(n=>`<li>${esc(n)}</li>`).join('');
     })

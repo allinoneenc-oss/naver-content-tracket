@@ -233,7 +233,7 @@
     <h1>브랜드 전략 · 경쟁사 분석 · 콘크리트 업계 인텔리전스</h1>
     <div class="sub">
       올인원 E&amp;C · CFS KOREA <span class="dot">·</span>
-      10~11월 콘텐츠 24건 성과 + 홈페이지 2곳 + 경쟁사 13곳 + 업계 자료 10건을 한 장에 정리했습니다.
+      전체 콘텐츠 <span id="sub-total">–</span>건 성과 + 홈페이지 2곳 + 경쟁사 13곳 + 업계 자료 10건을 한 장에 정리했습니다.
       <span class="dot">·</span> 데이터는 <code>data/intelligence.json</code>에서 고치면 이 페이지에 바로 반영됩니다.
     </div>
     <div style="margin-top:14px"><button class="print-btn" id="print-btn">🖨 인쇄 / PDF</button></div>
@@ -243,7 +243,7 @@
 <div class="wrap">
   <section class="kpis">
     <div class="kpi">
-      <div class="label">10~11월 콘텐츠</div>
+      <div class="label">전체 콘텐츠</div>
       <div class="value" id="k-items">–<small>건</small></div>
       <div class="foot" id="k-items-foot">블로그·클립</div>
     </div>
@@ -275,7 +275,7 @@
   <main id="main"><div class="panel"><div class="empty">데이터를 불러오는 중입니다…</div></div></main>
 
   <footer>
-    <div><strong>조사 시점</strong> <span id="updated">–</span> · 자사 콘텐츠 수치는 네이버 수집 데이터(2026-11-26 16:10 기준), 홈페이지·경쟁사 정보는 2026-11-27 라이브 페이지 확인</div>
+    <div><strong>조사 시점</strong> <span id="updated">–</span> · 자사 콘텐츠 수치는 네이버 전체 기간 수집 데이터(2026-11-30 기준), 홈페이지·경쟁사 정보는 2026-11-27 라이브 페이지 확인</div>
     <ul id="notes"></ul>
   </footer>
 </div>
@@ -379,6 +379,20 @@
   }
 
   /* ── ② 키워드 ── */
+  function renderGlo(kws){
+    const items = (state.contents && state.contents.items) || [];
+    const cat = {};
+    items.filter(i=>i.platform==='blog').forEach(i=>{ cat[i.category] = (cat[i.category]||0)+1; });
+    const top = Object.entries(cat).sort((a,b)=>b[1]-a[1]).slice(0,3)
+      .map(([k,v])=>`${esc(k)}(${v}건)`).join(' · ');
+    const weak = kws.map(k=>({k, n:coverageOf(k).total})).sort((a,b)=>a.n-b.n).slice(0,3)
+      .map(({k,n})=>`${esc(k.keyword)}(${n}건)`).join(' · ');
+    const el = document.getElementById('glo');
+    if(!el) return;
+    el.innerHTML = `<div><b>이미 이기는 축</b>${top} — 여기서는 '비교표·단가·검수'로 깊이를 더합니다.</div>`
+      + `<div><b>비어 있는 축</b>${weak} — 검색 수요는 있는데 우리 글이 적은 축입니다.</div>`;
+  }
+
   function renderKeywords(){
     const kws = state.data.keywords.slice().sort((a,b)=> (a.priority===b.priority?0:(a.priority==='S'?-1:1)));
     const max = 12;
@@ -386,13 +400,13 @@
       <div class="section-head">
         <div>
           <h2>② 키워드별 콘텐츠·시장 기회 매트릭스</h2>
-          <p class="hint" style="margin:0">'10~11월 콘텐츠' 숫자는 <code>data/contents.json</code> 24건에서 제목·본문·카테고리에 키워드(동의어 포함)가 나온 건수입니다. 회색 막대가 짧을수록 빈틈입니다.</p>
+          <p class="hint" style="margin:0">'전체 콘텐츠' 숫자는 <code>data/contents.json</code> ${((state.contents&&state.contents.summary&&state.contents.summary.total.count)||'–')}건(2021~2026 전체)에서 제목·본문·카테고리에 키워드(동의어 포함)가 나온 건수입니다. 회색 막대가 짧을수록 빈틈입니다.</p>
         </div>
         <div class="muted">S = 지금 집중 · A = 다음</div>
       </div>
       <div class="tablewrap"><table class="kw-table">
         <thead><tr>
-          <th>키워드</th><th>담당</th><th>10~11월 콘텐츠</th><th>검색 의도 / 검색하는 사람</th><th>빈틈 &amp; 추천 주제</th>
+          <th>키워드</th><th>담당</th><th>전체 콘텐츠</th><th>검색 의도 / 검색하는 사람</th><th>빈틈 &amp; 추천 주제</th>
         </tr></thead><tbody>`;
     kws.forEach(k=>{
       const c = coverageOf(k);
@@ -421,11 +435,8 @@
 
     html += `<section class="panel">
       <h2>왜 이 10개인가</h2>
-      <p class="hint">10~11월 성과 상위 3건이 전부 '겨울·동해·테라조'였고, 반응(공감·댓글) 상위는 '비교·선택' 글이었습니다. 그래서 (1) 계절 이슈(동해·한중콘크리트), (2) 비교·선택(약품·패드·공법), (3) 규제 검색(집진기·분진)에 무게를 뒀습니다.</p>
-      <div class="glo">
-        <div><b>이미 이기는 축</b>콘크리트 폴리싱(10건) · 테라조 바닥(6건) · 바닥시공약품(7건) — 여기서는 '비교표·단가·검수'로 깊이를 더합니다.</div>
-        <div><b>비어 있는 축</b>광택기(0건) · 연마패드(1건) · 집진기(2건, 곁다리) · 철거(2건, 곁다리) — 검색 수요는 있는데 우리 글이 없습니다.</div>
-      </div>
+      <p class="hint">조회수·반응 상위 글은 '겨울·동해·테라조'와 '비교·선택' 계열이었습니다. 그래서 (1) 계절 이슈(동해·한중콘크리트), (2) 비교·선택(약품·패드·공법), (3) 규제 검색(집진기·분진)에 무게를 뒀습니다.</p>
+      <div class="glo" id="glo"></div>
     </section>`;
 
     return html;
@@ -546,7 +557,7 @@
 
     html += `<section class="panel">
       <h2>채널 운영안 — 어디에 무엇을 올릴까</h2>
-      <p class="hint">10~11월 데이터를 보면 블로그가 조회의 88%를 만들고, 클립은 조회보다 '신뢰 보조' 역할입니다. 채널마다 역할을 나눠 같은 소재를 재활용하는 쪽이 현실적입니다.</p>
+      <p class="hint">블로그 글은 검색 유입 자산, 클립은 짧은 노출과 신뢰 보조 역할입니다. 같은 소재를 두 채널에 맞게 나눠 재활용하는 쪽이 현실적입니다.</p>
       <div class="tablewrap"><table class="ctable">
         <thead><tr><th>채널</th><th>역할</th><th>지금 상태</th><th>할 일</th><th>볼 지표</th></tr></thead>
         <tbody>${state.data.channel_plan.map(c=>`<tr>
@@ -572,6 +583,7 @@
   function render(){
     const map = { actions: renderActions, keywords: renderKeywords, competitors: renderCompetitors, trends: renderTrends, audit: renderAudit };
     $('main').innerHTML = map[state.tab]();
+    if(state.tab==='keywords' && state.data) renderGlo(state.data.keywords);
     document.querySelectorAll('#tabs .tab').forEach(b=>b.classList.toggle('active', b.dataset.tab===state.tab));
     bindFilters();
     bindChecks();
@@ -622,8 +634,10 @@
       const s = contents.summary;
       $('k-items').innerHTML = fmt(s.total.count)+'<small>건</small>';
       $('k-items-foot').textContent = `블로그 ${s.by_platform.blog.count} · 클립 ${s.by_platform.clip.count}`;
+      const st = $('sub-total'); if(st) st.textContent = fmt(s.total.count);
+      const kt = $('kw-total'); if(kt) kt.textContent = fmt(s.total.count);
       $('k-views').textContent = fmt(s.total.views);
-      $('k-views-foot').textContent = `블로그 ${fmt(s.by_platform.blog.views)} · 클립 ${fmt(s.by_platform.clip.views)}`;
+      $('k-views-foot').textContent = `블로그 ${fmt(s.by_platform.blog.views)} · 클립 ${fmt(s.by_platform.clip.views)} (조회수 확인 ${fmt(s.total.views_known||0)}건)`;
     }
     const acts = intel.actions;
     $('k-actions').innerHTML = acts.length+'<small>개</small>';
