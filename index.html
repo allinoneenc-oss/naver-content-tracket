@@ -541,7 +541,8 @@
 
   function renderTrend(){
     const idx = state.months.indexOf(state.month);
-    const slice = state.months.slice(Math.max(0, idx-11), idx+1).slice().reverse(); // 오래된 → 최신
+    // months는 최신순 → 선택한 달부터 과거 12개월을 잘라 오래된 순으로 뒤집는다
+    const slice = state.months.slice(idx, idx+12).slice().reverse();
     const data = slice.map(m=>{
       const rows = monthRows(m), a = agg(rows);
       return {m, count:a.count, aio:rows.filter(r=>r.brand==='올인원 이엔씨').length, cfs:rows.filter(r=>r.brand==='CFS KOREA').length,
@@ -640,7 +641,7 @@
 
   function renderList(){
     const rows = filtered();
-    document.getElementById('list-count').textContent = `${rows.length}건 / 이 달 ${monthRows(state.month).length}건`;
+    document.getElementById('list-count').textContent = `${rows.length}건${state.issue?` · ‘${state.issue}’`:''}`;
     const el = document.getElementById('rows');
     if(!rows.length){ el.innerHTML = '<tr><td colspan="12" class="empty">조건에 맞는 콘텐츠가 없습니다.</td></tr>'; return; }
     el.innerHTML = rows.map((r,i)=>`
