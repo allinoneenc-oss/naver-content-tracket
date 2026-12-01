@@ -617,7 +617,8 @@
 
   /* ── 콘텐츠 데이터에서 키워드 커버리지 계산 ── */
   function coverageOf(kw){
-    const items = (state.contents && state.contents.items) || [];
+    // 쓰레드는 AEO·GEO·SEO·키워드 분석 제외 대상이라 커버리지에서도 뺀다.
+    const items = ((state.contents && state.contents.items) || []).filter(it=>it.platform!=='threads');
     const terms = (kw.match||[kw.keyword]).map(t=>t.toLowerCase());
     const hits = items.filter(it=>{
       const hay = [it.title, it.content, it.category].join(' ').toLowerCase();
@@ -1267,7 +1268,7 @@
     let html = `<section class="panel">
       <div class="section-head"><div>
         <h2>⑥ AEO·GEO·SEO 전수 진단</h2>
-        <p class="hint" style="margin:0">전 매체 ${fmt(s.meta.total_items)}건을 같은 기준으로 평가했습니다. 시트에 있던 ${fmt(s.meta.seed_items)}건은 그대로 보존하고, 나머지 ${fmt(s.meta.auto_items)}건은 제목·요약·지역·수치·Q&A·링크·CTA를 규칙으로 분석했습니다.</p>
+        <p class="hint" style="margin:0">전 매체 ${fmt(s.meta.total_items)}건 중 평가 ${fmt(t.scored)}건을 같은 기준으로 평가했습니다(쓰레드는 <strong>평가 제외 · 조회수 전용</strong>). 시트에 있던 ${fmt(s.meta.seed_items)}건은 그대로 보존하고, 나머지 ${fmt(s.meta.auto_items)}건은 제목·요약·지역·수치·Q&A·링크·CTA를 규칙으로 분석했습니다.</p>
       </div><div class="muted">갱신 ${esc((s.meta.updated_at||'').replace('T',' ').slice(0,16))}</div></div>
       <div class="fit-kpis">
         ${[['종합 적합도',t.overall,'#0f766e'],['SEO',t.seo,color('seo')],['AEO',t.aeo,color('aeo')],['GEO',t.geo,color('geo')]].map(([k,v,c])=>`
@@ -1290,8 +1291,9 @@
         <div>
           <h3 style="margin-top:0">매체별</h3>
           <div class="tablewrap"><table><thead><tr><th>매체</th><th style="text-align:right">SEO</th><th style="text-align:right">AEO</th><th style="text-align:right">GEO</th><th style="text-align:right">종합</th><th style="text-align:right">건수</th></tr></thead>
-          <tbody>${Object.entries(s.by_platform).map(([p,x])=>`<tr><td>${esc((s.meta.platforms||{})[p]||p)}</td><td style="text-align:right">${num(x.seo)}</td><td style="text-align:right">${num(x.aeo)}</td><td style="text-align:right">${num(x.geo)}</td><td style="text-align:right">${badge(x.overall)}</td><td style="text-align:right" class="muted">${fmt(x.scored)}</td></tr>`).join('')}
+          <tbody>${Object.entries(s.by_platform).filter(([p,x])=>!x.excluded).map(([p,x])=>`<tr><td>${esc((s.meta.platforms||{})[p]||p)}</td><td style="text-align:right">${num(x.seo)}</td><td style="text-align:right">${num(x.aeo)}</td><td style="text-align:right">${num(x.geo)}</td><td style="text-align:right">${badge(x.overall)}</td><td style="text-align:right" class="muted">${fmt(x.scored)}</td></tr>`).join('')}
           </tbody></table></div>
+          <p class="muted" style="margin:8px 0 0;font-size:11.5px">🧵 쓰레드는 AEO·GEO·SEO 평가 제외(조회수·기본 반응·발행 건수만 집계) — 이 표에서 뺐습니다.</p>
         </div>
       </div>
 
@@ -1318,7 +1320,7 @@
 
       <div class="learn-box" style="margin-top:16px">
         <b>어떻게 평가했나</b>
-        시트(AEO_GEO_SEO평가 197행)의 평가는 URL로 매칭해 점수·등급·수정 제안을 그대로 보존했습니다. 나머지 콘텐츠는 서비스 키워드·지역명·시공 수치·브랜드 표기(SEO), 질문·Q&A·목록·결론 문장(AEO), 지역·사실·시공 경험·출처·연락처·최신성(GEO)을 규칙으로 채점했습니다.
+        시트(AEO_GEO_SEO평가)의 평가는 URL로 매칭해 점수·등급·수정 제안을 그대로 보존했습니다(쓰레드는 2026-12-02 평가 제외로 시트에서도 정리). 나머지 콘텐츠는 서비스 키워드·지역명·시공 수치·브랜드 표기(SEO), 질문·Q&A·목록·결론 문장(AEO), 지역·사실·시공 경험·출처·연락처·최신성(GEO)을 규칙으로 채점했습니다.
         네이버 글은 수집된 본문이 260자로 잘려 있어, 글 끝의 해시태그·CTA·링크는 점수에서 제외(측정 불가)했습니다.
         원자료: <a href="./data/aeo_geo_seo_summary.json" target="_blank" rel="noopener">요약 JSON</a> · <a href="./data/aeo_geo_seo_naver.json" target="_blank" rel="noopener">네이버 점수 JSON</a> · <a href="./data/sns_contents.json" target="_blank" rel="noopener">SNS 점수 포함 JSON</a>
       </div>

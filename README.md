@@ -102,7 +102,7 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 
 탭을 매체별로 나누고, 콘텐츠 한 건마다 ‘무엇이 부족한지 → 무엇을 넣을지’를 펼쳐 보는 화면입니다.
 
-- 구성: `전체` + `네이버 블로그`·`네이버 클립`·`인스타 릴스`·`인스타 캐러셀`·`쓰레드`·`유튜브 영상`·`유튜브 쇼츠`·`티스토리`·`홈페이지`·`홈페이지 구조 진단` 10개 매체.
+- 구성: `전체` + `네이버 블로그`·`네이버 클립`·`인스타 릴스`·`인스타 캐러셀`·`유튜브 영상`·`유튜브 쇼츠`·`티스토리`·`홈페이지`·`홈페이지 구조 진단` 9개 매체. 쓰레드는 AEO·GEO·SEO 평가 제외라 2026-12-02부터 이 수정 목록·매체 탭에서 뺐습니다(대시보드에서 조회수·기본 반응·발행 건수만 측정).
 - 목록 순서 = 최근 글(2026-10~11 우대) + 점수 낮은 글 + 조회수 높은 글. 매체당 상위 60건을 담고, 화면은 12건씩 보여주며 `더 보기`로 펼칩니다.
 - 생성: `python3 .collect_sns/build_action_items.py` → `data/action_items.json`(약 470KB). 입력은 `contents.json` + `aeo_geo_seo_naver.json` + `sns_contents.json` + `intelligence.json`이라 평가·수집이 갱신되면 같이 다시 만들면 됩니다.
 - `intelligence.json`의 전략 액션 29개(E01~E09 · A01~A07 · B01~B07 · C01~C06)는 화면 위 `🧭 전략 요약` 접이식과 매체별 상단 `이 매체에서 먼저 할 일` 칩으로 남겨 두었습니다.
@@ -331,14 +331,15 @@ python3 -m http.server 8000
 |---|---|
 | `.collect_sns/aeo_geo_seo_seed.json` | 시트 `AEO_GEO_SEO평가` 197행을 그대로 뽑아 둔 시드(채널·브랜드·게시일·주제·링크·SEO/AEO/GEO/종합·등급·이슈·수정 제안) |
 | `.collect_sns/score_aeo_geo_seo.py` | 평가 엔진. `--import-xlsx <xlsx>`로 시드 재생성, `--dry-run`으로 분포 확인 |
-| `data/sns_contents.json` | 각 항목에 `seo_score, aeo_score, geo_score, overall_score, aeo_geo_seo_grade, aeo_geo_seo_issues, aeo_geo_seo_improvement, aeo_geo_seo_source` 추가. `meta.summary`·`summary.by_month`에 `aeo_geo_seo` 평균 블록 |
+| `data/sns_contents.json` | 각 항목에 `seo_score, aeo_score, geo_score, overall_score, aeo_geo_seo_grade, aeo_geo_seo_issues, aeo_geo_seo_improvement, aeo_geo_seo_source` 추가. 쓰레드는 이 값들이 모두 null(`aeo_geo_seo_excluded: true`). `meta.summary`·`summary.by_month`에 `aeo_geo_seo` 평균 블록(쓰레드 제외) |
 | `data/sns_contents.csv` | 위 7개 컬럼 추가(18컬럼) |
 | `data/aeo_geo_seo_naver.json` | 네이버 `contents.json` **URL별** 점수·이슈·개선안(`items`) + 월별/브랜드별/매체별 평균(`by_month`, `summary`) + 시트에만 있는 121행(`sheet_only`: 홈페이지) |
 | `data/aeo_geo_seo_summary.json` | 전 매체 진단 요약: 브랜드/매체/월 평균, 이슈 집계(건수·비율·예시), 상·하위 콘텐츠 |
 
 ### 평가 방법
 
-- **시트 평가 보존**: 시트 197행 중 수집 데이터와 맞는 197건(릴스9·캐러셀3·유튜브9·쓰레드27·블로그13·클립11·티스토리4·홈페이지121)은 점수·등급·이슈·수정 제안을 **재평가하지 않고 그대로** 씁니다. 홈페이지 121행은 목록 URL을 공유해서 URL이 아니라 (브랜드·게시일·제목)으로 매칭합니다. `sheet_only`는 빈 배열입니다.
+- **시트 평가 보존**: 시트 197행 중 AEO·GEO·SEO 평가 대상 170건(릴스9·캐러셀3·유튜브9·블로그13·클립11·티스토리4·홈페이지121)은 점수·등급·이슈·수정 제안을 **재평가하지 않고 그대로** 씁니다(시트의 쓰레드 27행은 2026-12-02 삭제 — 쓰레드 평가 제외). 홈페이지 121행은 목록 URL을 공유해서 URL이 아니라 (브랜드·게시일·제목)으로 매칭합니다. `sheet_only`는 빈 배열입니다.
+- **쓰레드 평가 제외(2026-12-02)**: 쓰레드는 `SCORE_EXCLUDED_PLATFORMS = {'threads'}`로 AEO·GEO·SEO 채점 대상에서 뺐습니다. `seo_score·aeo_score·geo_score·overall_score = null`, `aeo_geo_seo_excluded = true`, `aeo_geo_seo_source = '평가 제외 · 조회수 전용 …'`으로 남기고, 평균·등급 합산(`score_block`)과 매체별 요약(`by_platform.threads.aeo_geo_seo`는 `excluded: true`), `action_items.json`, 키워드 커버리지에서 모두 빠집니다. 대시보드에는 **발행 건수·조회수·기본 반응**만 표시하고 적합도 칸은 `제외`로 보입니다.
 - **자동 평가(규칙 기반 v2)**: 나머지 항목은 제목·요약·카테고리·해시태그·수치·Q&A 구조·링크·CTA를 규칙으로 채점하며, **사업 부문에 따라 기준을 나눕니다.**
   - **시공·패널**: SEO = 서비스 키워드·**지역명**·시공 수치·본문량, AEO = 질문형 제목·Q&A·첫 문단 결론, GEO = **지역 정보**·사실 수치·시공 경험 등
   - **CFS장비(장비·패드·약품·렌탈 지식형)**: 지역·평수 대신 장비 근거로 채점 — SEO = 장비명(`연마기·연삭기·광택기·집진기·연마패드`)·모델명(`CFS-K520·KN86·KP-70`)·스펙(`입도 #·RPM·kW·mm·kg`)·소모품·약품명, GEO = **서비스 범위(`전국·수도권` + `렌탈·데모·AS·출장·배송·설치`)**. 장비 글에는 '지역명 없음' 감점이 붙지 않습니다.

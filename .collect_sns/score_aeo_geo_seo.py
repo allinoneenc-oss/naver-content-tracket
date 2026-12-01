@@ -71,6 +71,13 @@ PLATFORM_LABEL = {
 }
 VIDEO_PLATFORMS = {'instagram_reel', 'instagram_post', 'youtube_long', 'youtube_short', 'clip'}
 SOCIAL_PLATFORMS = {'instagram_reel', 'instagram_post', 'youtube_long', 'youtube_short', 'threads'}
+
+# ── AEO·GEO·SEO 평가 제외 매체 (2026-12-02 사용자 요청) ──────────
+# 쓰레드는 짧은 글·이미지 위주라 검색(AEO/SEO)·지역 인용(GEO) 자로 잴 대상이 아니다.
+# 점수는 null로 두고, 조회수·기본 반응·발행 건수만 측정한다.
+# → score_block/요약 평균·등급 합산에서 자동으로 빠진다(null은 평균에서 제외).
+SCORE_EXCLUDED_PLATFORMS = {'threads'}
+SCORE_EXCLUDED_NOTE = '평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)'
 TEXT_NAME = {'blog': '본문', 'clip': '캡션', 'instagram_reel': '캡션', 'instagram_post': '캡션',
              'youtube_long': '영상 설명', 'youtube_short': '영상 설명', 'threads': '본문', 'tistory': '본문',
              'homepage': '본문'}
@@ -699,6 +706,8 @@ def grade_counts(rows):
 
 
 def score_block(rows):
+    # 평가 제외 매체(쓰레드)는 점수가 없어도 명시적으로 빼 둔다.
+    rows = [r for r in rows if r.get('platform') not in SCORE_EXCLUDED_PLATFORMS]
     scored = [r for r in rows if isinstance(r.get('overall_score'), (int, float))]
     if not scored:
         return {'scored': 0, 'seo': None, 'aeo': None, 'geo': None, 'overall': None, 'grades': {}}
@@ -720,6 +729,8 @@ def summary_with_scores(base_summary, items):
     base_summary['aeo_geo_seo'] = score_block(items)
     for p in by_plat:
         by_plat[p]['aeo_geo_seo'] = score_block([r for r in items if r.get('platform') == p])
+        if p in SCORE_EXCLUDED_PLATFORMS:
+            by_plat[p]['aeo_geo_seo'].update({'excluded': True, 'note': SCORE_EXCLUDED_NOTE})
     for a in by_acc:
         rows = [r for r in items if r.get('account_name') == a]
         by_acc[a]['aeo_geo_seo'] = score_block(rows)
@@ -779,6 +790,24 @@ def main():
     # ── SNS ─────────────────────────────────────────────
     sns_items = sns.get('items') or []
     for it in sns_items:
+        # 쓰레드는 채점하지 않고 조회수·반응·발행 건수만 남긴다.
+        if it.get('platform') in SCORE_EXCLUDED_PLATFORMS:
+            it['seo_score'] = None
+            it['aeo_score'] = None
+            it['geo_score'] = None
+            it['overall_score'] = None
+            it['aeo_geo_seo_grade'] = ''
+            it['aeo_geo_seo_raw'] = None
+            it['aeo_geo_seo_issues'] = []
+            it['aeo_geo_seo_improvement'] = '쓰레드는 AEO·GEO·SEO 평가 제외 — 조회수·인스타 유입 전환용으로만 봅니다.'
+            it['aeo_geo_seo_source'] = SCORE_EXCLUDED_NOTE
+            it['aeo_geo_seo_excluded'] = True
+            it['business_line'] = classify_business_line(
+                it.get('title'), it.get('category'), it.get('keywords'),
+                it.get('summary') or '', it.get('account_name'))
+            stats['excluded_sns'] += 1
+            continue
+        it.pop('aeo_geo_seo_excluded', None)
         key = norm_key(it.get('url')) or ('id:' + str(it.get('id')))
         ev = None
         # 홈페이지(아임웹)는 목록 URL을 공유해 URL 매칭이 안 되므로 (브랜드·게시일·제목)으로 먼저 찾는다.
@@ -837,6 +866,8 @@ def main():
         'grades': {'🟢': '70점 이상', '🟡': '45~69점', '🔴': '45점 미만'},
         'calibration': {'note': CALIBRATION_NOTE, 'formula': 'min(100, round(원점수 ÷ 0.7))',
                         'raw_field': 'aeo_geo_seo_raw', 'applies_to': 'seo · aeo · geo · overall'},
+        'score_excluded_platforms': sorted(SCORE_EXCLUDED_PLATFORMS),
+        'score_excluded_note': SCORE_EXCLUDED_NOTE,
     }
 
     # ── 네이버 ───────────────────────────────────────────
@@ -882,6 +913,10 @@ def main():
         if k in naver_keys or k in sns_keys:
             continue
         for r in rows:
+            # 시트에 남아 있는 쓰레드 평가는 무시한다(대시보드 평가 제외 대상).
+            if (r.get('channel') or '').startswith('쓰레드') or 'threads.com' in (r.get('url') or ''):
+                stats['excluded_sheet'] += 1
+                continue
             s_seo, s_aeo, s_geo = r.get('seo'), r.get('aeo'), r.get('geo')
             c_seo = calibrate(None if s_seo is None else int(round(s_seo)))
             c_aeo = calibrate(None if s_aeo is None else int(round(s_aeo)))
@@ -953,6 +988,9 @@ def main():
                          'source': it.get('aeo_geo_seo_source')})
     all_rows += nv_scored
     by_platform = {p: nv_block([r for r in all_rows if r['platform'] == p]) for p in PLATFORM_LABEL}
+    for p in SCORE_EXCLUDED_PLATFORMS:
+        if p in by_platform:
+            by_platform[p].update({'excluded': True, 'note': SCORE_EXCLUDED_NOTE})
     by_account = {a: nv_block([r for r in all_rows if r['account_name'] == a])
                   for a in ('올인원 이엔씨', 'CFS KOREA')}
     by_month = {}
@@ -961,10 +999,11 @@ def main():
     total_block = nv_block(all_rows)
     by_business = {b: nv_block([r for r in all_rows if r.get('business_line') == b]) for b in BUSINESS_LABELS}
     issue_list = []
+    issue_total = len([r for r in all_rows if isinstance(r.get('overall_score'), (int, float))])
     for iss, n in issue_counter.most_common(20):
         issue_list.append({
             'issue': iss, 'count': n,
-            'share': round(n / len(all_rows) * 100, 1) if all_rows else 0,
+            'share': round(n / issue_total * 100, 1) if issue_total else 0,
             'examples': issue_examples[iss],
         })
     worst = sorted([r for r in all_rows if isinstance(r.get('overall_score'), (int, float))],
@@ -982,6 +1021,9 @@ def main():
             'method': '시트 평가 보존 + 규칙 기반 자동 평가',
             'weights': {'seo': 34, 'aeo': 33, 'geo': 33},
             'grade_cut': {'green': 70, 'yellow': 45},
+            'score_excluded_platforms': sorted(SCORE_EXCLUDED_PLATFORMS),
+            'score_excluded_items': stats['excluded_sns'] + stats['excluded_sheet'],
+            'score_excluded_note': SCORE_EXCLUDED_NOTE,
             'calibration': {'note': CALIBRATION_NOTE, 'formula': 'min(100, round(원점수 ÷ 0.7))',
                             'applies_to': 'seo · aeo · geo · overall (시트 시드 포함 전 매체)'},
         },

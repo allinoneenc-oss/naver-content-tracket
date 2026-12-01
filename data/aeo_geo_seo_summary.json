@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T21:04:11+09:00",
+  "updated_at": "2026-12-02T08:49:20+09:00",
   "total_items": 1486,
-  "seed_items": 76,
-  "auto_items": 1289,
+  "seed_items": 49,
+  "auto_items": 1270,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -30,6 +30,11 @@
    "green": 70,
    "yellow": 45
   },
+  "score_excluded_platforms": [
+   "threads"
+  ],
+  "score_excluded_items": 46,
+  "score_excluded_note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)",
   "calibration": {
    "note": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
    "formula": "min(100, round(원점수 ÷ 0.7))",
@@ -37,40 +42,40 @@
   }
  },
  "total": {
-  "scored": 1486,
-  "seo": 88.4,
-  "aeo": 77.1,
-  "geo": 64.5,
-  "overall": 76.8,
+  "scored": 1440,
+  "seo": 89.7,
+  "aeo": 78.3,
+  "geo": 64.4,
+  "overall": 77.6,
   "grades": {
-   "🟢": 1074,
-   "🟡": 383,
-   "🔴": 29
+   "🟢": 1067,
+   "🟡": 352,
+   "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1091,
-   "seo": 86.0,
-   "aeo": 76.1,
-   "geo": 64.9,
-   "overall": 75.7,
+   "scored": 1060,
+   "seo": 87.3,
+   "aeo": 77.5,
+   "geo": 64.8,
+   "overall": 76.6,
    "grades": {
     "🟢": 749,
-    "🟡": 315,
-    "🔴": 27
+    "🟡": 290,
+    "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 395,
-   "seo": 95.0,
-   "aeo": 79.7,
-   "geo": 63.5,
-   "overall": 79.6,
+   "scored": 380,
+   "seo": 96.2,
+   "aeo": 80.6,
+   "geo": 63.4,
+   "overall": 80.2,
    "grades": {
-    "🟢": 325,
-    "🟡": 68,
-    "🔴": 2
+    "🟢": 318,
+    "🟡": 62,
+    "🔴": 0
    }
   }
  },
@@ -148,16 +153,14 @@
    }
   },
   "threads": {
-   "scored": 46,
-   "seo": 47.9,
-   "aeo": 38.6,
-   "geo": 67.1,
-   "overall": 51.1,
-   "grades": {
-    "🟢": 7,
-    "🟡": 31,
-    "🔴": 8
-   }
+   "scored": 0,
+   "seo": null,
+   "aeo": null,
+   "geo": null,
+   "overall": null,
+   "grades": {},
+   "excluded": true,
+   "note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)"
   },
   "tistory": {
    "scored": 14,
@@ -959,8 +962,8 @@
    "scored": 49,
    "seo": 87.2,
    "aeo": 77.0,
-   "geo": 71.3,
-   "overall": 78.6,
+   "geo": 70.9,
+   "overall": 78.4,
    "grades": {
     "🟢": 38,
     "🟡": 10,
@@ -1004,63 +1007,63 @@
    }
   },
   "2026-10": {
-   "scored": 34,
-   "seo": 66.8,
-   "aeo": 57.7,
-   "geo": 77.1,
-   "overall": 67.1,
+   "scored": 29,
+   "seo": 71.4,
+   "aeo": 63.1,
+   "geo": 77.6,
+   "overall": 70.6,
    "grades": {
     "🟢": 15,
-    "🟡": 17,
-    "🔴": 2
+    "🟡": 13,
+    "🔴": 1
    }
   },
   "2026-11": {
-   "scored": 95,
-   "seo": 62.2,
-   "aeo": 54.3,
-   "geo": 71.5,
-   "overall": 62.6,
+   "scored": 54,
+   "seo": 72.4,
+   "aeo": 65.1,
+   "geo": 75.4,
+   "overall": 70.9,
    "grades": {
-    "🟢": 38,
-    "🟡": 46,
-    "🔴": 11
+    "🟢": 31,
+    "🟡": 19,
+    "🔴": 4
    }
   }
  },
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 863,
-   "share": 58.1,
+   "count": 861,
+   "share": 59.8,
    "examples": [
-    {
-     "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgRq3HkAuJ-",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-28"
-    },
-    {
-     "title": "시공일정 1일 줄이고 인건비도 2인 줄이는 방법",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgJn0WHEe_A",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-25"
-    },
     {
      "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
      "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-17"
+    },
+    {
+     "title": "연마기 렌탈 안내",
+     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-16"
+    },
+    {
+     "title": "재시공 없는 바닥, 약품 선택에서 시작됩니다",
+     "url": "https://allinoneenc.tistory.com/13",
+     "platform": "tistory",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-12"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
    "count": 705,
-   "share": 47.4,
+   "share": 49.0,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1087,92 +1090,92 @@
   },
   {
    "issue": "시공 수치·스펙 없음",
-   "count": 616,
-   "share": 41.5,
+   "count": 612,
+   "share": 42.5,
    "examples": [
     {
-     "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgWY6JIjdu3",
-     "platform": "threads",
+     "title": "🧱 바닥 하나 바꿨을 뿐인데, 공간 전체가 달라졌습니다 ✨",
+     "url": "https://www.instagram.com/p/DfEfFeGD1q-/",
+     "platform": "instagram_post",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-30"
+     "published_at": "2026-10-29"
     },
     {
-     "title": "이건 어떤 바닥 시공인지 맞춰보세요~!",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgTtPFuAA_Z",
-     "platform": "threads",
+     "title": "브랜드의 소재를, 공간의 시그니처로, 올인원이엔씨 테라조",
+     "url": "https://www.youtube.com/shorts/lKIoeK_JdzQ",
+     "platform": "youtube_short",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-29"
+     "published_at": "2026-09-28"
     },
     {
-     "title": "바닥시공 후 빠른 인테리어 공기 단축이 되려면 보양 작업과 꼼꼼한 마감과 청소가 기본인데요, 그 중 저희 팀의 완벽한 보양 현장 보고 가세요",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgRPVYQkwZP",
-     "platform": "threads",
+     "title": "공간 연출 방향과 겉도는 바닥재 선택은 그만! 장소별 최적의 바닥재 큐레이션은 노출콘크리트와 함께",
+     "url": "https://allinoneenc.tistory.com/7",
+     "platform": "tistory",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-28"
+     "published_at": "2026-09-22"
     }
    ]
   },
   {
    "issue": "질문형 제목 없음",
-   "count": 534,
-   "share": 35.9,
+   "count": 528,
+   "share": 36.7,
    "examples": [
     {
-     "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgRq3HkAuJ-",
-     "platform": "threads",
+     "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
+     "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
+     "platform": "youtube_short",
      "account": "CFS KOREA",
-     "published_at": "2026-11-28"
+     "published_at": "2026-11-17"
     },
     {
-     "title": "부산 바닥 시공 업체 대표님께서 보내주신 가게 바닥 광택기 2배 살려주는",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgO_H07jS5F",
-     "platform": "threads",
+     "title": "연마기 렌탈 안내",
+     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
+     "platform": "instagram_reel",
      "account": "CFS KOREA",
-     "published_at": "2026-11-27"
+     "published_at": "2026-11-16"
     },
     {
-     "title": "학교처럼 협소하고 문이 좁은 곳에 시공할 때 사용하기 좋은",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgMhOcrgpUT",
-     "platform": "threads",
+     "title": "500평 현장 장비별 소요일 비교",
+     "url": "https://www.instagram.com/reel/DfjXk94xjYH/",
+     "platform": "instagram_reel",
      "account": "CFS KOREA",
-     "published_at": "2026-11-26"
+     "published_at": "2026-11-09"
     }
    ]
   },
   {
    "issue": "지역명 없음",
-   "count": 345,
-   "share": 23.2,
+   "count": 341,
+   "share": 23.7,
    "examples": [
     {
-     "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgWY6JIjdu3",
-     "platform": "threads",
+     "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
+     "url": "https://www.instagram.com/p/DgMTUN2jySl/",
+     "platform": "instagram_post",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-30"
+     "published_at": "2026-11-25"
     },
     {
-     "title": "이건 어떤 바닥 시공인지 맞춰보세요~!",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgTtPFuAA_Z",
-     "platform": "threads",
+     "title": "🧱 바닥 하나 바꿨을 뿐인데, 공간 전체가 달라졌습니다 ✨",
+     "url": "https://www.instagram.com/p/DfEfFeGD1q-/",
+     "platform": "instagram_post",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-29"
+     "published_at": "2026-10-29"
     },
     {
-     "title": "바닥시공 후 빠른 인테리어 공기 단축이 되려면 보양 작업과 꼼꼼한 마감과 청소가 기본인데요, 그 중 저희 팀의 완벽한 보양 현장 보고 가세요",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgRPVYQkwZP",
-     "platform": "threads",
+     "title": "브랜드의 소재를, 공간의 시그니처로, 올인원이엔씨 테라조",
+     "url": "https://www.youtube.com/shorts/lKIoeK_JdzQ",
+     "platform": "youtube_short",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-28"
+     "published_at": "2026-09-28"
     }
    ]
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 270,
-   "share": 18.2,
+   "count": 268,
+   "share": 18.6,
    "examples": [
     {
      "title": "패드는 멀쩡한데 바닥에 자국이 남는다면, 패드보다 본드부터 확인해 보세요!",
@@ -1182,137 +1185,109 @@
      "published_at": "2026-11-30"
     },
     {
-     "title": "시공일정 1일 줄이고 인건비도 2인 줄이는 방법",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgJn0WHEe_A",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-25"
-    },
-    {
      "title": "연마·철거 사장님 드림카, 자동화연마 탑승형 연마기 CFS-1000",
      "url": "https://www.youtube.com/shorts/2NrU1e078pU",
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-23"
+    },
+    {
+     "title": "CFS-1000 탑승형 연마기 소개",
+     "url": "https://www.instagram.com/reel/Df9ON-tRRGW/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-20"
     }
    ]
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 136,
-   "share": 9.2,
+   "count": 124,
+   "share": 8.6,
    "examples": [
     {
-     "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgRq3HkAuJ-",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-28"
+     "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
+     "url": "https://www.instagram.com/p/DgMTUN2jySl/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-25"
     },
     {
-     "title": "부산 바닥 시공 업체 대표님께서 보내주신 가게 바닥 광택기 2배 살려주는",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgO_H07jS5F",
-     "platform": "threads",
+     "title": "CFS-1000 탑승형 연마기 소개",
+     "url": "https://www.instagram.com/reel/Df9ON-tRRGW/",
+     "platform": "instagram_reel",
      "account": "CFS KOREA",
-     "published_at": "2026-11-27"
+     "published_at": "2026-11-20"
     },
     {
-     "title": "학교처럼 협소하고 문이 좁은 곳에 시공할 때 사용하기 좋은",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgMhOcrgpUT",
-     "platform": "threads",
+     "title": "연마기 렌탈 안내",
+     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
+     "platform": "instagram_reel",
      "account": "CFS KOREA",
-     "published_at": "2026-11-26"
+     "published_at": "2026-11-16"
     }
    ]
   },
   {
    "issue": "브랜드명 없음",
-   "count": 131,
-   "share": 8.8,
+   "count": 117,
+   "share": 8.1,
    "examples": [
     {
-     "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgWY6JIjdu3",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-30"
+     "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
+     "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-06"
     },
     {
-     "title": "이건 어떤 바닥 시공인지 맞춰보세요~!",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgTtPFuAA_Z",
-     "platform": "threads",
+     "title": "공간 연출 방향과 겉도는 바닥재 선택은 그만! 장소별 최적의 바닥재 큐레이션은 노출콘크리트와 함께",
+     "url": "https://allinoneenc.tistory.com/7",
+     "platform": "tistory",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-29"
+     "published_at": "2026-09-22"
     },
     {
-     "title": "바닥시공 후 빠른 인테리어 공기 단축이 되려면 보양 작업과 꼼꼼한 마감과 청소가 기본인데요, 그 중 저희 팀의 완벽한 보양 현장 보고 가세요",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgRPVYQkwZP",
-     "platform": "threads",
+     "title": "재활용 테라조(올플로 브랜드 소재 재구성)",
+     "url": "https://www.instagram.com/reel/DdaxzeXvHNU/",
+     "platform": "instagram_reel",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-28"
+     "published_at": "2026-09-17"
     }
    ]
   },
   {
    "issue": "장비 모델·스펙 없음",
-   "count": 68,
-   "share": 4.6,
+   "count": 63,
+   "share": 4.4,
    "examples": [
     {
-     "title": "힘들이며 연마하는 시대 끝났다...! 부드럽게 한번에 쫙-연마되는거 보이지?!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgEXWEcAksZ",
-     "platform": "threads",
+     "title": "장비 구매가 부담된다면? 단기/장기 맞춤 장비 대여로 시공 사업 확장의 문턱을 낮추는CFS KOREA 장비 임대 솔루션",
+     "url": "https://blog.naver.com/kyk123159/224418486088",
+     "platform": "blog",
      "account": "CFS KOREA",
-     "published_at": "2026-11-23"
+     "published_at": "2026-09-21"
     },
     {
-     "title": "'사장님 리모콘으로 연마하니까 진짜 개편해요'",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgEoHmBD5SK",
-     "platform": "threads",
+     "title": "콘크리트 폴리싱 작업 후 찾아오는 극심한 어깨와 허리 통증...",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=F5D66671201548D3165323D30750521ACF59&seedMediaType=SHORT_FORM",
+     "platform": "clip",
      "account": "CFS KOREA",
-     "published_at": "2026-11-23"
+     "published_at": "2026-07-16"
     },
     {
-     "title": "얘들아~! 우리 제품 해외에도 진출했어!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgCirOzAl08",
-     "platform": "threads",
+     "title": "수원 콘크리트폴리싱 바닥철거! 여름에도 발열 걱정없는 바닥시공장비 [CFS KOREA]",
+     "url": "https://blog.naver.com/kyk123159/224263922860",
+     "platform": "blog",
      "account": "CFS KOREA",
-     "published_at": "2026-11-22"
-    }
-   ]
-  },
-  {
-   "issue": "문의 CTA 없음",
-   "count": 34,
-   "share": 2.3,
-   "examples": [
-    {
-     "title": "바닥시공 후 빠른 인테리어 공기 단축이 되려면 보양 작업과 꼼꼼한 마감과 청소가 기본인데요, 그 중 저희 팀의 완벽한 보양 현장 보고 가세요",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgRPVYQkwZP",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-28"
-    },
-    {
-     "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgRq3HkAuJ-",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-28"
-    },
-    {
-     "title": "안녕하십니까 테라조 타설 장인 듀오입니다.",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgOqhm6ihxS",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-27"
+     "published_at": "2026-04-24"
     }
    ]
   },
   {
    "issue": "사이트 메타타이틀 '올인원이엔씨'(D-61)",
    "count": 26,
-   "share": 1.7,
+   "share": 1.8,
    "examples": [
     {
      "title": "바닥에 생긴 먼지와 패임, 겨울철 동해의 신호일 수 있습니다.",
@@ -1339,16 +1314,9 @@
   },
   {
    "issue": "서비스 키워드 없음",
-   "count": 23,
+   "count": 22,
    "share": 1.5,
    "examples": [
-    {
-     "title": "얘들아~! 우리 제품 해외에도 진출했어!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgCirOzAl08",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-22"
-    },
     {
      "title": "속시원~~~한 외벽청소",
      "url": "https://www.youtube.com/shorts/VXLBJ2OYPtg",
@@ -1362,62 +1330,69 @@
      "platform": "blog",
      "account": "CFS KOREA",
      "published_at": "2026-08-07"
+    },
+    {
+     "title": "2026 휴가로 인한 상담 순차 진행 안내",
+     "url": "https://blog.naver.com/kyk123146/224371217368",
+     "platform": "blog",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-08-07"
+    }
+   ]
+  },
+  {
+   "issue": "문의 CTA 없음",
+   "count": 20,
+   "share": 1.4,
+   "examples": [
+    {
+     "title": "에폭시 철거 인건비 절감 소구",
+     "url": "https://www.instagram.com/reel/Dff-LnCSnBS/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-08"
+    },
+    {
+     "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
+     "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-06"
+    },
+    {
+     "title": "브랜드의 소재를, 공간의 시그니처로, 올인원이엔씨 테라조",
+     "url": "https://www.youtube.com/shorts/lKIoeK_JdzQ",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-09-28"
     }
    ]
   },
   {
    "issue": "해시태그·키워드 부족",
-   "count": 16,
-   "share": 1.1,
-   "examples": [
-    {
-     "title": "힘들이며 연마하는 시대 끝났다...! 부드럽게 한번에 쫙-연마되는거 보이지?!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgEXWEcAksZ",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-23"
-    },
-    {
-     "title": "에폭시철거 CFS와 함께라면 아주 쉽고 빠르게 작업 끝- 렌탈가능!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgByhgtCbjN",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-22"
-    },
-    {
-     "title": "얘들아~! 우리 제품 해외에도 진출했어!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgCirOzAl08",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-22"
-    }
-   ]
-  },
-  {
-   "issue": "본문 텍스트 부족",
-   "count": 9,
+   "count": 8,
    "share": 0.6,
    "examples": [
     {
-     "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgWY6JIjdu3",
-     "platform": "threads",
+     "title": "속시원~~~한 외벽청소",
+     "url": "https://www.youtube.com/shorts/VXLBJ2OYPtg",
+     "platform": "youtube_short",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-30"
+     "published_at": "2022-08-02"
     },
     {
-     "title": "이건 어떤 바닥 시공인지 맞춰보세요~!",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgTtPFuAA_Z",
-     "platform": "threads",
+     "title": "양산 콘크리트 외벽 청소 스케치 영상",
+     "url": "https://www.youtube.com/watch?v=5P4_X2S04r0",
+     "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-29"
+     "published_at": "2021-09-07"
     },
     {
-     "title": "에폭시철거 CFS와 함께라면 아주 쉽고 빠르게 작업 끝- 렌탈가능!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgByhgtCbjN",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-22"
+     "title": "브랜드의 소재를, 공간의 시그니처로",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=DC6D3103EC33CE7868CAD8149F18927EFCF3&seedMediaType=SHORT_FORM",
+     "platform": "clip",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-09-28"
     }
    ]
   },
@@ -1450,30 +1425,30 @@
    ]
   },
   {
-   "issue": "실명/타사 상표 노출(가드레일4항)",
+   "issue": "본문 텍스트 부족",
    "count": 5,
    "share": 0.3,
    "examples": [
     {
-     "title": "쿠팬물류창고 바닥 퀴즈형",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DfgNWmME6xf",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-09"
-    },
-    {
-     "title": "올리브영 계단 시공",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DfYfBtRk_ZR",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
+     "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
+     "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
      "published_at": "2026-11-06"
     },
     {
-     "title": "에르메스 매장 바닥의 비밀",
-     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+     "title": "테라조 설계 요소(골재·반사율·로고)",
+     "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-04-15"
+    },
+    {
+     "title": "카페 콘크리트 폴리싱 마감 #카페콘크리트폴리싱 #카페콘크리트바닥 #카페바닥인테리어 #노출콘크리트인테리어 #콘크리트폴리싱 #콘크리트바닥광택 #올인원이엔씨 #shorts",
+     "url": "https://www.youtube.com/shorts/ZKgc4p_ajdQ",
      "platform": "youtube_short",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-03"
+     "published_at": "2025-04-23"
     }
    ]
   },
@@ -1506,34 +1481,6 @@
    ]
   },
   {
-   "issue": "미확인 수치 사용(D-49)",
-   "count": 3,
-   "share": 0.2,
-   "examples": [
-    {
-     "title": "겨울철 바닥시공, 현장타설 대신 올플로테라조패널을 쓰는 이유 #바닥시공 #테라조바닥시공 #올플로테라조 #테라조바닥 #콘크리트바닥",
-     "url": "https://www.youtube.com/shorts/b8yXRBfW0-8",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-10"
-    },
-    {
-     "title": "겨울철 올플로 테라조 패널 시공(영하 8도에도 현장 중단 없음)",
-     "url": "https://www.instagram.com/reel/DfjcRuBPxPC/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-10"
-    },
-    {
-     "title": "계정 소개글(10년+ 전국 시공, 폴리싱·테라조·치핑 올인원솔루션)",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DfElA_QieBt",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-10-29"
-    }
-   ]
-  },
-  {
    "issue": "제목에 '올인원이엔씨'(A-4-1/D-54)",
    "count": 3,
    "share": 0.2,
@@ -1558,6 +1505,34 @@
      "platform": "blog",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-06"
+    }
+   ]
+  },
+  {
+   "issue": "실명/타사 상표 노출(가드레일4항)",
+   "count": 3,
+   "share": 0.2,
+   "examples": [
+    {
+     "title": "에르메스 매장 바닥의 비밀",
+     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-03"
+    },
+    {
+     "title": "6,000평 쿠팡 물류창고 콘크리트 폴리싱 시공",
+     "url": "https://www.instagram.com/p/DfT8gj9D8IS/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-03"
+    },
+    {
+     "title": "6,000평 쿠팡 물류센터 폴리싱(대규모+완성도 유지)",
+     "url": "https://www.instagram.com/reel/De1JB4ZvQvk/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-10-23"
     }
    ]
   },
@@ -1588,54 +1563,36 @@
      "published_at": "2026-02-20"
     }
    ]
+  },
+  {
+   "issue": "미확인 수치 사용(D-49)",
+   "count": 2,
+   "share": 0.1,
+   "examples": [
+    {
+     "title": "겨울철 바닥시공, 현장타설 대신 올플로테라조패널을 쓰는 이유 #바닥시공 #테라조바닥시공 #올플로테라조 #테라조바닥 #콘크리트바닥",
+     "url": "https://www.youtube.com/shorts/b8yXRBfW0-8",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-10"
+    },
+    {
+     "title": "겨울철 올플로 테라조 패널 시공(영하 8도에도 현장 중단 없음)",
+     "url": "https://www.instagram.com/reel/DfjcRuBPxPC/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-10"
+    }
+   ]
   }
  ],
  "worst": [
-  {
-   "platform": "threads",
-   "account_name": "올인원 이엔씨",
-   "published_at": "2026-11-04",
-   "title": "6,000평 쿠팬바닥 퀴즈형(공기 맞추면 선물)",
-   "url": "https://www.threads.com/@all_in_one_enc/post/DfT9EZvCcjR",
-   "seo_score": 7,
-   "aeo_score": 7,
-   "geo_score": 21,
-   "overall_score": 12,
-   "grade": "🔴",
-   "source": "시트 평가(보존 · 70=100 보정)"
-  },
   {
    "platform": "youtube_short",
    "account_name": "올인원 이엔씨",
    "published_at": "2026-11-03",
    "title": "에르메스 매장 바닥의 비밀",
    "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
-   "seo_score": 14,
-   "aeo_score": 7,
-   "geo_score": 36,
-   "overall_score": 19,
-   "grade": "🔴",
-   "source": "시트 평가(보존 · 70=100 보정)"
-  },
-  {
-   "platform": "threads",
-   "account_name": "올인원 이엔씨",
-   "published_at": "2026-11-06",
-   "title": "올리브영 계단 시공",
-   "url": "https://www.threads.com/@all_in_one_enc/post/DfYfBtRk_ZR",
-   "seo_score": 14,
-   "aeo_score": 7,
-   "geo_score": 36,
-   "overall_score": 19,
-   "grade": "🔴",
-   "source": "시트 평가(보존 · 70=100 보정)"
-  },
-  {
-   "platform": "threads",
-   "account_name": "올인원 이엔씨",
-   "published_at": "2026-11-09",
-   "title": "쿠팬물류창고 바닥 퀴즈형",
-   "url": "https://www.threads.com/@all_in_one_enc/post/DfgNWmME6xf",
    "seo_score": 14,
    "aeo_score": 7,
    "geo_score": 36,
@@ -1670,19 +1627,6 @@
    "source": "시트 평가(보존 · 70=100 보정)"
   },
   {
-   "platform": "threads",
-   "account_name": "CFS KOREA",
-   "published_at": "2026-11-22",
-   "title": "얘들아~! 우리 제품 해외에도 진출했어!",
-   "url": "https://www.threads.com/@cfs_korea_/post/DgCirOzAl08",
-   "seo_score": 13,
-   "aeo_score": 19,
-   "geo_score": 30,
-   "overall_score": 21,
-   "grade": "🔴",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)"
-  },
-  {
    "seo_score": 31,
    "aeo_score": 40,
    "geo_score": 0,
@@ -1710,19 +1654,6 @@
    "published_at": "2022-07-12"
   },
   {
-   "platform": "threads",
-   "account_name": "올인원 이엔씨",
-   "published_at": "2026-11-30",
-   "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
-   "url": "https://www.threads.com/@all_in_one_enc/post/DgWY6JIjdu3",
-   "seo_score": 24,
-   "aeo_score": 24,
-   "geo_score": 39,
-   "overall_score": 29,
-   "grade": "🔴",
-   "source": "자동 평가(규칙 기반 v1)"
-  },
-  {
    "platform": "youtube_short",
    "account_name": "올인원 이엔씨",
    "published_at": "2022-08-02",
@@ -1732,6 +1663,113 @@
    "aeo_score": 24,
    "geo_score": 50,
    "overall_score": 34,
+   "grade": "🔴",
+   "source": "자동 평가(규칙 기반 v1)"
+  },
+  {
+   "platform": "homepage",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-02-04",
+   "title": "겨울철 바닥 동해 및 분진 해결을 위한 콘크리트 폴리싱! 올인원이엔씨가 완벽하게 복원합니다.",
+   "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=169855589&t=board",
+   "seo_score": 43,
+   "aeo_score": 44,
+   "geo_score": 14,
+   "overall_score": 34,
+   "grade": "🔴",
+   "source": "시트 평가(보존 · 70=100 보정)"
+  },
+  {
+   "seo_score": 63,
+   "aeo_score": 26,
+   "geo_score": 14,
+   "overall_score": 35,
+   "grade": "🔴",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 44,
+    "aeo": 18,
+    "geo": 10
+   },
+   "business_line": "시공",
+   "url": "https://blog.naver.com/kyk123146/222456753405",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "콘크리트 폴리싱 업체 : 주차장 콘크리트 바닥 면처리, 면갈이",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2021-08-05"
+  },
+  {
+   "seo_score": 63,
+   "aeo_score": 26,
+   "geo_score": 14,
+   "overall_score": 35,
+   "grade": "🔴",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 44,
+    "aeo": 18,
+    "geo": 10
+   },
+   "business_line": "시공",
+   "url": "https://blog.naver.com/kyk123146/222473245444",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "공장 에폭시 라이닝/논슬립 제거, 콘크리트 폴리싱 바닥 시공",
+   "category": "에폭시/우레탄 면갈이",
+   "published_at": "2021-08-17"
+  },
+  {
+   "seo_score": 63,
+   "aeo_score": 34,
+   "geo_score": 14,
+   "overall_score": 37,
+   "grade": "🔴",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음",
+    "브랜드명 없음",
+    "질문형 제목 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 44,
+    "aeo": 24,
+    "geo": 10
+   },
+   "business_line": "시공",
+   "url": "https://blog.naver.com/kyk123146/222875506537",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "콘크리트폴리싱 예시와 결과들",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2022-09-15"
+  },
+  {
+   "platform": "instagram_reel",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-04-15",
+   "title": "테라조 설계 요소(골재·반사율·로고)",
+   "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
+   "seo_score": 46,
+   "aeo_score": 40,
+   "geo_score": 26,
+   "overall_score": 37,
    "grade": "🔴",
    "source": "자동 평가(규칙 기반 v1)"
   }

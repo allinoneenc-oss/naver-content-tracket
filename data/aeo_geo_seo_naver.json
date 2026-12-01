@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T21:04:11+09:00",
+  "updated_at": "2026-12-02T08:49:20+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -3850,8 +3850,8 @@
     "scored": 16,
     "seo": 86.6,
     "aeo": 78.0,
-    "geo": 68.1,
-    "overall": 77.6,
+    "geo": 67.4,
+    "overall": 77.4,
     "grades": {
      "🟢": 12,
      "🟡": 3,
@@ -3875,8 +3875,8 @@
      "scored": 8,
      "seo": 96.6,
      "aeo": 78.1,
-     "geo": 77.5,
-     "overall": 84.2,
+     "geo": 76.0,
+     "overall": 83.8,
      "grades": {
       "🟢": 7,
       "🟡": 1,
@@ -3889,8 +3889,8 @@
      "scored": 8,
      "seo": 98.2,
      "aeo": 85.5,
-     "geo": 73.2,
-     "overall": 85.9,
+     "geo": 71.8,
+     "overall": 85.4,
      "grades": {
       "🟢": 8,
       "🟡": 0,
@@ -5466,8 +5466,8 @@
   "https://blog.naver.com/kyk123159/224305873117": {
    "seo_score": 100,
    "aeo_score": 100,
-   "geo_score": 99,
-   "overall_score": 100,
+   "geo_score": 87,
+   "overall_score": 96,
    "grade": "🟢",
    "issues": [
     "Q&A 구조 없음",
@@ -5478,7 +5478,7 @@
    "raw": {
     "seo": 97,
     "aeo": 76,
-    "geo": 69
+    "geo": 61
    },
    "business_line": "CFS장비"
   },

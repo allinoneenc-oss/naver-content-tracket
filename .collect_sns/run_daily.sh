@@ -38,6 +38,8 @@ import json
 s=json.load(open('../data/aeo_geo_seo_summary.json'))
 t=s['total']
 print('  전 매체', t['scored'], '건 · SEO', t['seo'], '· AEO', t['aeo'], '· GEO', t['geo'], '· 종합', t['overall'], '· 등급', t['grades'])
+th=(s.get('by_platform') or {}).get('threads') or {}
+print('  쓰레드는 평가 제외(점수 합산 안 함) · 조회수·기본 반응·발행 건수만 집계:', th.get('note'))
 hw=(s.get('by_platform') or {}).get('homepage') or {}
 print('  홈페이지', hw.get('scored'), '건 · SEO', hw.get('seo'), '· AEO', hw.get('aeo'), '· GEO', hw.get('geo'), '· 종합', hw.get('overall'))
 PY

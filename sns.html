@@ -280,12 +280,13 @@
 
   <section class="panel" id="fit">
     <h2>AEO · GEO · SEO 적합도 <span class="tag acct">0~100점</span></h2>
-    <p class="hint">매체 9종과 브랜드 평균을 표 하나로 모았습니다. 숫자 색은 SEO(보라) · AEO(청록) · GEO(초록)입니다. <strong>종합 = SEO 34% + AEO 33% + GEO 33%</strong> · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
+    <p class="hint">매체 8종과 브랜드 평균을 표 하나로 모았습니다(쓰레드는 <strong>평가 제외 · 조회수 전용</strong>). 숫자 색은 SEO(보라) · AEO(청록) · GEO(초록)입니다. <strong>종합 = SEO 34% + AEO 33% + GEO 33%</strong> · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
     <div class="scroll"><table class="acct-table fittable" id="fitTable"></table></div>
+    <p class="hint" id="fitNote" style="margin-top:8px"></p>
 
     <div class="trendwrap">
       <h3>월별 적합도 추이</h3>
-      <p class="sub2">최근 12개월 · 매체 전체 평균(%)</p>
+      <p class="sub2">최근 12개월 · 매체 전체 평균(%) · 쓰레드 제외</p>
       <div id="fitTrend"></div>
     </div>
   </section>
@@ -399,7 +400,10 @@ const esc = s => String(s==null?'':s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&
 const gcls = s => s==null ? '' : (s>=70?'g':s>=45?'y':'r');
 const gemo = s => s==null ? '' : (s>=70?'🟢':s>=45?'🟡':'🔴');
 const avgOf = (rows,k) => { const v = rows.map(r=>r[k]).filter(x=>typeof x==='number'); return v.length ? v.reduce((a,b)=>a+b,0)/v.length : null; };
-const scoreCell = v => (typeof v==='number') ? `<span class="scorecell">${Math.round(v)}<small>%</small></span>` : '<span class="null">—</span>';
+/* 쓰레드는 AEO·GEO·SEO 평가 제외(2026-12-02) — 조회수·기본 반응·발행 건수만 측정 */
+const SCORE_EXCLUDED = new Set(['threads']);
+const isScoreExcluded = r => !!(r && (r.aeo_geo_seo_excluded || SCORE_EXCLUDED.has(r.platform)));
+const scoreCell = (v, ex) => ex ? '<span class="null" title="AEO·GEO·SEO 평가 제외 · 조회수 전용">제외</span>' : ((typeof v==='number') ? `<span class="scorecell">${Math.round(v)}<small>%</small></span>` : '<span class="null">—</span>');
 
 function platformTag(p){ return `<span class="tag ${PLATFORM_CLASS[p]||''}">${PLATFORM_LABEL[p]||p}</span>`; }
 function accountTag(a){ return `<span class="tag acct ${a==='CFS KOREA'?'cfs':'aio'}">${esc(a)}</span>`; }
@@ -412,11 +416,12 @@ function agg(rows){
     out[k] = vals.reduce((a,b)=>a+b,0);
     out[k+'_known'] = vals.length;
   });
-  out.seo = avgOf(rows,'seo_score'); out.aeo = avgOf(rows,'aeo_score'); out.geo = avgOf(rows,'geo_score'); out.overall = avgOf(rows,'overall_score');
-  out.scored = rows.filter(r=>typeof r.overall_score==='number').length;
-  out.g = rows.filter(r=>r.overall_score>=70).length;
-  out.y = rows.filter(r=>r.overall_score>=45&&r.overall_score<70).length;
-  out.r = rows.filter(r=>typeof r.overall_score==='number'&&r.overall_score<45).length;
+  out.seo = avgOf(rows.filter(r=>!isScoreExcluded(r)),'seo_score'); out.aeo = avgOf(rows.filter(r=>!isScoreExcluded(r)),'aeo_score'); out.geo = avgOf(rows.filter(r=>!isScoreExcluded(r)),'geo_score'); out.overall = avgOf(rows.filter(r=>!isScoreExcluded(r)),'overall_score');
+  const srows = rows.filter(r=>!isScoreExcluded(r));
+  out.scored = srows.filter(r=>typeof r.overall_score==='number').length;
+  out.g = srows.filter(r=>r.overall_score>=70).length;
+  out.y = srows.filter(r=>r.overall_score>=45&&r.overall_score<70).length;
+  out.r = srows.filter(r=>typeof r.overall_score==='number'&&r.overall_score<45).length;
   return out;
 }
 
@@ -592,8 +597,8 @@ function fitRow(nameHtml, a, cls){
 function renderFitCharts(){
   const items = state.data.items;
   let html = `<thead><tr><th>구분</th><th class="n">콘텐츠</th><th class="n">SEO</th><th class="n">AEO</th><th class="n">GEO</th><th class="n">종합</th><th class="n">등급 분포</th></tr></thead><tbody>`;
-  html += `<tr class="ft-group"><td colspan="7">매체별 평균<span>8개 매체</span></td></tr>`;
-  PLATFORMS.forEach(p=>{
+  html += `<tr class="ft-group"><td colspan="7">매체별 평균<span>쓰레드 제외 8개 매체</span></td></tr>`;
+  PLATFORMS.filter(p=>!SCORE_EXCLUDED.has(p)).forEach(p=>{
     html += fitRow(platformTag(p), agg(items.filter(r=>r.platform===p)));
   });
   html += `<tr class="ft-group"><td colspan="7">브랜드별 평균<span>계정 전체</span></td></tr>`;
@@ -601,7 +606,10 @@ function renderFitCharts(){
     html += fitRow(accountTag(b), agg(items.filter(r=>r.account_name===b)), 'ft-brand'+(b==='CFS KOREA'?' cfs':''));
   });
   html += fitRow('전체', agg(items), 'ft-total') + '</tbody>';
+  const thN = items.filter(r=>r.platform==='threads').length;
   document.getElementById('fitTable').innerHTML = html;
+  const noteEl = document.getElementById('fitNote');
+  if(noteEl) noteEl.innerHTML = `🧵 쓰레드 ${thN}건은 AEO·GEO·SEO 평가에서 제외했습니다 — 조회수·기본 반응·발행 건수만 집계하고, 위 평균·등급 합산에는 넣지 않습니다.`;
 
   const months = [...new Set(items.map(r=>(r.published_at||'').slice(0,7)).filter(Boolean))].sort().slice(-12);
   const data = months.map(m=>{
@@ -657,10 +665,10 @@ function renderTable(){
       <td class="n">${fmt(r.views)}</td>
       <td class="n">${fmt(r.likes)}</td>
       <td class="n">${fmt(r.comments)}</td>
-      <td class="n">${scoreCell(r.seo_score)}</td>
-      <td class="n">${scoreCell(r.aeo_score)}</td>
-      <td class="n">${scoreCell(r.geo_score)}</td>
-      <td class="n"><span class="grade ${gcls(r.overall_score)}">${gemo(r.overall_score)} ${r.overall_score==null?'—':Math.round(r.overall_score)}</span></td>
+      <td class="n">${scoreCell(r.seo_score, isScoreExcluded(r))}</td>
+      <td class="n">${scoreCell(r.aeo_score, isScoreExcluded(r))}</td>
+      <td class="n">${scoreCell(r.geo_score, isScoreExcluded(r))}</td>
+      <td class="n">${isScoreExcluded(r)?'<span class="null" title="AEO·GEO·SEO 평가 제외">제외</span>':`<span class="grade ${gcls(r.overall_score)}">${gemo(r.overall_score)} ${r.overall_score==null?'—':Math.round(r.overall_score)}</span>`}</td>
       <td><button class="improve" data-i="${idx}">개선안</button></td>
     </tr>
     <tr class="detail" id="d-${idx}" style="display:none"><td colspan="14">
@@ -687,7 +695,7 @@ function renderHeader(){
     `<span class="dot">·</span>평균 종합 적합도 <strong>${t.overall==null?'—':Math.round(t.overall)+'%'}</strong>`;
   document.getElementById('foot').innerHTML =
     `전 매체 트래커 · 네이버 ${nb}건은 data/contents.json + data/aeo_geo_seo_naver.json에서 함께 읽어옵니다 · SNS는 data/sns_contents.json` +
-    `<br>조회수 등 일부 지표는 공개 화면에서 확인되지 않아 ‘—’로 표시됩니다 · AEO/GEO/SEO는 시트 평가 보존 + 규칙 자동 평가`;
+    `<br>조회수 등 일부 지표는 공개 화면에서 확인되지 않아 ‘—’로 표시됩니다 · AEO/GEO/SEO는 시트 평가 보존 + 규칙 자동 평가 · 쓰레드는 AEO·GEO·SEO 평가 제외(조회수·반응만 측정)`;
 }
 
 /* ---------- 내보내기: 지금 화면 그대로 CSV · 시트 붙여넣기(TSV) ---------- */

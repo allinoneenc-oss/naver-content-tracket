@@ -342,7 +342,7 @@
 
   <section class="panel" id="media">
     <h2>이 달 매체별 성과</h2>
-    <p class="hint">매체별 발행 건수와 조회수, 그리고 매체별 AEO·GEO·SEO 평균입니다.</p>
+    <p class="hint">매체별 발행 건수와 조회수, 그리고 매체별 AEO·GEO·SEO 평균입니다. 쓰레드는 <strong>평가 제외 · 조회수 전용</strong>으로 적합도 평균에서 뺍니다.</p>
     <div class="charts2">
       <div>
         <h3>매체별 발행 건수</h3>
@@ -503,6 +503,12 @@
   const pct = n => (n===null||n===undefined||isNaN(n)) ? '–' : Number(n).toFixed(1).replace(/\.0$/,'');
   const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const avg = (rows, k) => { const v = rows.map(r=>r[k]).filter(x=>typeof x==='number'); return v.length ? v.reduce((a,b)=>a+b,0)/v.length : null; };
+  /* 쓰레드는 AEO·GEO·SEO 평가 제외(2026-12-02) — 조회수·기본 반응·발행 건수만 측정 */
+  const SCORE_EXCLUDED = new Set(['threads']);
+  const isScoreExcluded = r => !!(r && (r.score_excluded || SCORE_EXCLUDED.has(r.platform)));
+  const scoreCellEx = (r, v) => isScoreExcluded(r)
+    ? '<span class="muted" title="AEO·GEO·SEO 평가 제외 · 조회수 전용">제외</span>'
+    : scoreCell(v);
   const gradeOf = s => s===null||s===undefined ? '' : (s>=70?'g':s>=45?'y':'r');
   const gradeEmoji = s => s===null||s===undefined ? '' : (s>=70?'🟢':s>=45?'🟡':'🔴');
   const scoreCell = (v) => {
@@ -518,9 +524,10 @@
       o[k] = v.reduce((a,b)=>a+b,0); o[k+'_known'] = v.length;
     });
     o.reactions = o.likes + o.comments + o.shares;
-    o.seo = avg(rows,'seo_score'); o.aeo = avg(rows,'aeo_score'); o.geo = avg(rows,'geo_score'); o.overall = avg(rows,'overall_score');
-    o.scored = rows.filter(r=>typeof r.overall_score==='number').length;
-    o.grades = {g:rows.filter(r=>r.overall_score>=70).length, y:rows.filter(r=>r.overall_score>=45&&r.overall_score<70).length, r:rows.filter(r=>typeof r.overall_score==='number'&&r.overall_score<45).length};
+    const srows = rows.filter(r=>!isScoreExcluded(r));
+    o.seo = avg(srows,'seo_score'); o.aeo = avg(srows,'aeo_score'); o.geo = avg(srows,'geo_score'); o.overall = avg(srows,'overall_score');
+    o.scored = srows.filter(r=>typeof r.overall_score==='number').length;
+    o.grades = {g:srows.filter(r=>r.overall_score>=70).length, y:srows.filter(r=>r.overall_score>=45&&r.overall_score<70).length, r:srows.filter(r=>typeof r.overall_score==='number'&&r.overall_score<45).length};
     return o;
   }
 
@@ -662,8 +669,9 @@
       <thead><tr><th>매체</th><th class="n">발행</th><th class="n">조회수</th><th class="n">좋아요</th><th class="n">댓글</th><th class="n">AEO</th><th class="n">GEO</th><th class="n">SEO</th><th class="n">종합</th></tr></thead>
       <tbody>${rowsByP.filter(x=>x.rows.length).map(({p,rows:r})=>{
         const a = agg(r);
+        const ex = SCORE_EXCLUDED.has(p);
         return `<tr><td>${platBadge(p)}</td><td class="n">${a.count}</td><td class="n">${fmt(a.views)}</td><td class="n">${fmt(a.likes)}</td><td class="n">${fmt(a.comments)}</td>
-          <td class="n">${scoreCell(a.aeo)}</td><td class="n">${scoreCell(a.geo)}</td><td class="n">${scoreCell(a.seo)}</td><td class="n"><span class="grade ${gradeOf(a.overall)}">${gradeEmoji(a.overall)} ${a.overall===null?'–':Math.round(a.overall)}</span></td></tr>`;
+          <td class="n">${ex?'<span class="muted" title="AEO·GEO·SEO 평가 제외 · 조회수 전용">제외</span>':scoreCell(a.aeo)}</td><td class="n">${ex?'<span class="muted">제외</span>':scoreCell(a.geo)}</td><td class="n">${ex?'<span class="muted">제외</span>':scoreCell(a.seo)}</td><td class="n">${ex?'<span class="muted">–</span>':`<span class="grade ${gradeOf(a.overall)}">${gradeEmoji(a.overall)} ${a.overall===null?'–':Math.round(a.overall)}</span>`}</td></tr>`;
       }).join('') || '<tr><td colspan="9" class="empty">이 달 콘텐츠가 없습니다.</td></tr>'}
       </tbody></table>`;
   }
@@ -960,10 +968,10 @@
         <td class="n">${fmt(r.views)}</td>
         <td class="n">${fmt(r.likes)}</td>
         <td class="n">${fmt(r.comments)}</td>
-        <td class="n">${scoreCell(r.aeo_score)}</td>
-        <td class="n">${scoreCell(r.geo_score)}</td>
-        <td class="n">${scoreCell(r.seo_score)}</td>
-        <td class="n"><span class="grade ${gradeOf(r.overall_score)}">${gradeEmoji(r.overall_score)} ${r.overall_score==null?'–':Math.round(r.overall_score)}</span></td>
+        <td class="n">${scoreCellEx(r, r.aeo_score)}</td>
+        <td class="n">${scoreCellEx(r, r.geo_score)}</td>
+        <td class="n">${scoreCellEx(r, r.seo_score)}</td>
+        <td class="n">${isScoreExcluded(r)?'<span class="muted" title="AEO·GEO·SEO 평가 제외">제외</span>':`<span class="grade ${gradeOf(r.overall_score)}">${gradeEmoji(r.overall_score)} ${r.overall_score==null?'–':Math.round(r.overall_score)}</span>`}</td>
         <td><button class="improve" data-i="${i}">개선안</button></td>
       </tr>
       <tr class="detail" id="detail-${i}" style="display:none"><td colspan="13">
@@ -1170,7 +1178,7 @@
     ];
     notes.push('홈페이지 유입분석은 아임웹 자체 분석 기준이라 네이버·SNS 콘텐츠 지표와는 별개 집계이고, 2026-10부터 제공합니다. 11월 수치는 월말 이전 누적치입니다(올인원 11/26 · CFS 11/30까지).');
     notes.push('유입분석에서 ‘–’는 0이 아니라 미집계입니다(예: 올인원 2026-10 페이지뷰).');
-    notes.push('쓰레드는 시트(쓰레드 탭) 값 기준입니다. 좋아요 수는 시트에 없어 ‘–’(모름)이고, 조회·댓글·공유량은 시트에서 직접 기록한 값입니다.');
+    notes.push('쓰레드는 AEO·GEO·SEO 평가 제외(2026-12-02부터) — 조회수·기본 반응·발행 건수만 측정합니다. 시트(쓰레드 탭) 값 기준이고, 좋아요 수는 시트에 없어 ‘–’(모름)입니다.');
     notes.push('홈페이지 게시물은 구글 시트 ‘홈페이지’ 탭에 등록된 전체 건입니다. 조회수는 아임웹 관리자 집계 값이고, 좋아요는 시트에 없어 ‘–’(모름)입니다. 시공사례·CFS 포스팅은 개별 글 링크 대신 홈페이지 목록 URL로 등록되어 있습니다.');
     document.getElementById('notes').innerHTML = notes.map(n=>`<li>${esc(n)}</li>`).join('');
     setupUrls();
