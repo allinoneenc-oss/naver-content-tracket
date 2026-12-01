@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T09:10:09+09:00",
+  "updated_at": "2026-12-01T09:20:02+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -22,14 +22,14 @@
  "summary": {
   "total": {
    "scored": 1103,
-   "seo": 68.4,
-   "aeo": 57.3,
-   "geo": 43.3,
-   "overall": 56.4,
+   "seo": 71.2,
+   "aeo": 57.7,
+   "geo": 43.5,
+   "overall": 57.6,
    "grades": {
-    "🟢": 100,
-    "🟡": 836,
-    "🔴": 167
+    "🟢": 109,
+    "🟡": 850,
+    "🔴": 144
    }
   },
   "by_account": {
@@ -47,14 +47,14 @@
    },
    "CFS KOREA": {
     "scored": 275,
-    "seo": 67.5,
-    "aeo": 55.3,
-    "geo": 38.6,
-    "overall": 54.0,
+    "seo": 78.8,
+    "aeo": 57.2,
+    "geo": 39.5,
+    "overall": 58.8,
     "grades": {
-     "🟢": 16,
-     "🟡": 221,
-     "🔴": 38
+     "🟢": 25,
+     "🟡": 235,
+     "🔴": 15
     }
    }
   },
@@ -75,14 +75,14 @@
    "CFS장비": {
     "count": 276,
     "scored": 276,
-    "seo": 67.5,
-    "aeo": 55.3,
-    "geo": 38.6,
-    "overall": 54.0,
+    "seo": 78.8,
+    "aeo": 57.2,
+    "geo": 39.5,
+    "overall": 58.8,
     "grades": {
-     "🟢": 16,
-     "🟡": 222,
-     "🔴": 38
+     "🟢": 25,
+     "🟡": 236,
+     "🔴": 15
     }
    },
    "시공": {
@@ -102,22 +102,22 @@
   "by_platform": {
    "blog": {
     "scored": 1037,
-    "seo": 69.4,
-    "aeo": 57.8,
-    "geo": 43.1,
-    "overall": 56.9,
+    "seo": 72.3,
+    "aeo": 58.3,
+    "geo": 43.3,
+    "overall": 58.1,
     "grades": {
-     "🟢": 93,
-     "🟡": 808,
-     "🔴": 136
+     "🟢": 102,
+     "🟡": 822,
+     "🔴": 113
     }
    },
    "clip": {
     "scored": 66,
-    "seo": 52.8,
-    "aeo": 48.6,
+    "seo": 53.5,
+    "aeo": 48.7,
     "geo": 46.7,
-    "overall": 49.5,
+    "overall": 49.8,
     "grades": {
      "🟢": 7,
      "🟡": 28,
@@ -367,10 +367,10 @@
    "count": 10,
    "total": {
     "scored": 10,
-    "seo": 82.8,
+    "seo": 84.1,
     "aeo": 49.9,
     "geo": 54.6,
-    "overall": 62.9,
+    "overall": 63.3,
     "grades": {
      "🟢": 3,
      "🟡": 7,
@@ -380,10 +380,10 @@
    "by_account": {
     "올인원 이엔씨": {
      "scored": 10,
-     "seo": 82.8,
+     "seo": 84.1,
      "aeo": 49.9,
      "geo": 54.6,
-     "overall": 62.9,
+     "overall": 63.3,
      "grades": {
       "🟢": 3,
       "🟡": 7,
@@ -402,10 +402,10 @@
    "by_platform": {
     "blog": {
      "scored": 10,
-     "seo": 82.8,
+     "seo": 84.1,
      "aeo": 49.9,
      "geo": 54.6,
-     "overall": 62.9,
+     "overall": 63.3,
      "grades": {
       "🟢": 3,
       "🟡": 7,
@@ -2196,14 +2196,14 @@
    "count": 40,
    "total": {
     "scored": 40,
-    "seo": 71.5,
-    "aeo": 51.9,
-    "geo": 36.0,
-    "overall": 53.3,
+    "seo": 80.6,
+    "aeo": 53.1,
+    "geo": 36.5,
+    "overall": 57.0,
     "grades": {
      "🟢": 1,
-     "🟡": 34,
-     "🔴": 5
+     "🟡": 37,
+     "🔴": 2
     }
    },
    "by_account": {
@@ -2221,28 +2221,28 @@
     },
     "CFS KOREA": {
      "scored": 27,
-     "seo": 70.2,
-     "aeo": 49.1,
-     "geo": 29.3,
-     "overall": 49.9,
+     "seo": 83.8,
+     "aeo": 50.9,
+     "geo": 30.0,
+     "overall": 55.4,
      "grades": {
       "🟢": 0,
-      "🟡": 22,
-      "🔴": 5
+      "🟡": 25,
+      "🔴": 2
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 40,
-     "seo": 71.5,
-     "aeo": 51.9,
-     "geo": 36.0,
-     "overall": 53.3,
+     "seo": 80.6,
+     "aeo": 53.1,
+     "geo": 36.5,
+     "overall": 57.0,
      "grades": {
       "🟢": 1,
-      "🟡": 34,
-      "🔴": 5
+      "🟡": 37,
+      "🔴": 2
      }
     },
     "clip": {
@@ -2259,14 +2259,14 @@
    "count": 30,
    "total": {
     "scored": 30,
-    "seo": 69.2,
-    "aeo": 52.1,
-    "geo": 38.2,
-    "overall": 53.5,
+    "seo": 79.8,
+    "aeo": 54.1,
+    "geo": 39.0,
+    "overall": 58.0,
     "grades": {
      "🟢": 2,
-     "🟡": 22,
-     "🔴": 6
+     "🟡": 25,
+     "🔴": 3
     }
    },
    "by_account": {
@@ -2284,28 +2284,28 @@
     },
     "CFS KOREA": {
      "scored": 20,
-     "seo": 66.0,
-     "aeo": 48.5,
-     "geo": 32.2,
-     "overall": 49.3,
+     "seo": 81.8,
+     "aeo": 51.5,
+     "geo": 33.4,
+     "overall": 56.0,
      "grades": {
       "🟢": 0,
-      "🟡": 14,
-      "🔴": 6
+      "🟡": 17,
+      "🔴": 3
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 30,
-     "seo": 69.2,
-     "aeo": 52.1,
-     "geo": 38.2,
-     "overall": 53.5,
+     "seo": 79.8,
+     "aeo": 54.1,
+     "geo": 39.0,
+     "overall": 58.0,
      "grades": {
       "🟢": 2,
-      "🟡": 22,
-      "🔴": 6
+      "🟡": 25,
+      "🔴": 3
      }
     },
     "clip": {
@@ -2322,14 +2322,14 @@
    "count": 27,
    "total": {
     "scored": 27,
-    "seo": 67.7,
-    "aeo": 54.9,
-    "geo": 37.7,
-    "overall": 53.6,
+    "seo": 79.4,
+    "aeo": 57.0,
+    "geo": 38.4,
+    "overall": 58.5,
     "grades": {
      "🟢": 0,
-     "🟡": 24,
-     "🔴": 3
+     "🟡": 26,
+     "🔴": 1
     }
    },
    "by_account": {
@@ -2347,28 +2347,28 @@
     },
     "CFS KOREA": {
      "scored": 18,
-     "seo": 64.3,
-     "aeo": 52.6,
-     "geo": 32.8,
-     "overall": 50.1,
+     "seo": 81.8,
+     "aeo": 55.8,
+     "geo": 33.8,
+     "overall": 57.4,
      "grades": {
       "🟢": 0,
-      "🟡": 15,
-      "🔴": 3
+      "🟡": 17,
+      "🔴": 1
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 27,
-     "seo": 67.7,
-     "aeo": 54.9,
-     "geo": 37.7,
-     "overall": 53.6,
+     "seo": 79.4,
+     "aeo": 57.0,
+     "geo": 38.4,
+     "overall": 58.5,
      "grades": {
       "🟢": 0,
-      "🟡": 24,
-      "🔴": 3
+      "🟡": 26,
+      "🔴": 1
      }
     },
     "clip": {
@@ -2385,13 +2385,13 @@
    "count": 28,
    "total": {
     "scored": 28,
-    "seo": 71.4,
-    "aeo": 56.4,
-    "geo": 43.0,
-    "overall": 57.1,
+    "seo": 79.6,
+    "aeo": 57.8,
+    "geo": 43.6,
+    "overall": 60.6,
     "grades": {
-     "🟢": 1,
-     "🟡": 26,
+     "🟢": 4,
+     "🟡": 23,
      "🔴": 1
     }
    },
@@ -2410,13 +2410,13 @@
     },
     "CFS KOREA": {
      "scored": 19,
-     "seo": 68.5,
-     "aeo": 55.7,
-     "geo": 42.3,
-     "overall": 55.5,
+     "seo": 80.6,
+     "aeo": 57.7,
+     "geo": 43.2,
+     "overall": 60.7,
      "grades": {
-      "🟢": 0,
-      "🟡": 19,
+      "🟢": 3,
+      "🟡": 16,
       "🔴": 0
      }
     }
@@ -2424,13 +2424,13 @@
    "by_platform": {
     "blog": {
      "scored": 28,
-     "seo": 71.4,
-     "aeo": 56.4,
-     "geo": 43.0,
-     "overall": 57.1,
+     "seo": 79.6,
+     "aeo": 57.8,
+     "geo": 43.6,
+     "overall": 60.6,
      "grades": {
-      "🟢": 1,
-      "🟡": 26,
+      "🟢": 4,
+      "🟡": 23,
       "🔴": 1
      }
     },
@@ -2448,14 +2448,14 @@
    "count": 30,
    "total": {
     "scored": 30,
-    "seo": 70.0,
-    "aeo": 54.5,
-    "geo": 46.0,
-    "overall": 57.0,
+    "seo": 77.0,
+    "aeo": 56.1,
+    "geo": 46.2,
+    "overall": 60.0,
     "grades": {
-     "🟢": 0,
+     "🟢": 1,
      "🟡": 28,
-     "🔴": 2
+     "🔴": 1
     }
    },
    "by_account": {
@@ -2473,28 +2473,28 @@
     },
     "CFS KOREA": {
      "scored": 20,
-     "seo": 66.3,
-     "aeo": 52.5,
-     "geo": 44.7,
-     "overall": 54.6,
+     "seo": 76.9,
+     "aeo": 54.9,
+     "geo": 45.0,
+     "overall": 59.1,
      "grades": {
-      "🟢": 0,
+      "🟢": 1,
       "🟡": 19,
-      "🔴": 1
+      "🔴": 0
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 30,
-     "seo": 70.0,
-     "aeo": 54.5,
-     "geo": 46.0,
-     "overall": 57.0,
+     "seo": 77.0,
+     "aeo": 56.1,
+     "geo": 46.2,
+     "overall": 60.0,
      "grades": {
-      "🟢": 0,
+      "🟢": 1,
       "🟡": 28,
-      "🔴": 2
+      "🔴": 1
      }
     },
     "clip": {
@@ -2511,14 +2511,14 @@
    "count": 27,
    "total": {
     "scored": 27,
-    "seo": 68.5,
-    "aeo": 55.0,
-    "geo": 41.4,
-    "overall": 55.0,
+    "seo": 77.4,
+    "aeo": 56.6,
+    "geo": 41.7,
+    "overall": 58.7,
     "grades": {
-     "🟢": 1,
+     "🟢": 2,
      "🟡": 23,
-     "🔴": 3
+     "🔴": 2
     }
    },
    "by_account": {
@@ -2536,28 +2536,28 @@
     },
     "CFS KOREA": {
      "scored": 18,
-     "seo": 67.1,
-     "aeo": 56.1,
-     "geo": 41.6,
-     "overall": 54.9,
+     "seo": 80.4,
+     "aeo": 58.6,
+     "geo": 41.9,
+     "overall": 60.5,
      "grades": {
-      "🟢": 1,
+      "🟢": 2,
       "🟡": 16,
-      "🔴": 1
+      "🔴": 0
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 27,
-     "seo": 68.5,
-     "aeo": 55.0,
-     "geo": 41.4,
-     "overall": 55.0,
+     "seo": 77.4,
+     "aeo": 56.6,
+     "geo": 41.7,
+     "overall": 58.7,
      "grades": {
-      "🟢": 1,
+      "🟢": 2,
       "🟡": 23,
-      "🔴": 3
+      "🔴": 2
      }
     },
     "clip": {
@@ -2574,10 +2574,10 @@
    "count": 27,
    "total": {
     "scored": 27,
-    "seo": 69.3,
-    "aeo": 52.9,
+    "seo": 75.2,
+    "aeo": 54.1,
     "geo": 44.4,
-    "overall": 55.6,
+    "overall": 58.0,
     "grades": {
      "🟢": 3,
      "🟡": 23,
@@ -2599,10 +2599,10 @@
     },
     "CFS KOREA": {
      "scored": 18,
-     "seo": 67.2,
-     "aeo": 52.5,
+     "seo": 76.1,
+     "aeo": 54.3,
      "geo": 42.6,
-     "overall": 54.2,
+     "overall": 57.7,
      "grades": {
       "🟢": 2,
       "🟡": 16,
@@ -2613,10 +2613,10 @@
    "by_platform": {
     "blog": {
      "scored": 27,
-     "seo": 69.3,
-     "aeo": 52.9,
+     "seo": 75.2,
+     "aeo": 54.1,
      "geo": 44.4,
-     "overall": 55.6,
+     "overall": 58.0,
      "grades": {
       "🟢": 3,
       "🟡": 23,
@@ -2637,14 +2637,14 @@
    "count": 29,
    "total": {
     "scored": 29,
-    "seo": 68.8,
-    "aeo": 52.0,
-    "geo": 39.5,
-    "overall": 53.6,
+    "seo": 78.7,
+    "aeo": 53.3,
+    "geo": 40.5,
+    "overall": 57.7,
     "grades": {
-     "🟢": 0,
-     "🟡": 23,
-     "🔴": 6
+     "🟢": 1,
+     "🟡": 26,
+     "🔴": 2
     }
    },
    "by_account": {
@@ -2662,28 +2662,28 @@
     },
     "CFS KOREA": {
      "scored": 19,
-     "seo": 66.1,
-     "aeo": 49.6,
-     "geo": 35.2,
-     "overall": 50.6,
+     "seo": 81.3,
+     "aeo": 51.6,
+     "geo": 36.7,
+     "overall": 56.9,
      "grades": {
-      "🟢": 0,
-      "🟡": 13,
-      "🔴": 6
+      "🟢": 1,
+      "🟡": 16,
+      "🔴": 2
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 29,
-     "seo": 68.8,
-     "aeo": 52.0,
-     "geo": 39.5,
-     "overall": 53.6,
+     "seo": 78.7,
+     "aeo": 53.3,
+     "geo": 40.5,
+     "overall": 57.7,
      "grades": {
-      "🟢": 0,
-      "🟡": 23,
-      "🔴": 6
+      "🟢": 1,
+      "🟡": 26,
+      "🔴": 2
      }
     },
     "clip": {
@@ -2700,13 +2700,13 @@
    "count": 29,
    "total": {
     "scored": 29,
-    "seo": 63.9,
-    "aeo": 66.5,
-    "geo": 32.2,
-    "overall": 54.2,
+    "seo": 71.8,
+    "aeo": 68.1,
+    "geo": 33.5,
+    "overall": 57.9,
     "grades": {
-     "🟢": 0,
-     "🟡": 26,
+     "🟢": 1,
+     "🟡": 25,
      "🔴": 3
     }
    },
@@ -2725,13 +2725,13 @@
     },
     "CFS KOREA": {
      "scored": 15,
-     "seo": 64.3,
-     "aeo": 72.3,
-     "geo": 30.7,
-     "overall": 55.9,
+     "seo": 79.7,
+     "aeo": 75.5,
+     "geo": 33.1,
+     "overall": 62.9,
      "grades": {
-      "🟢": 0,
-      "🟡": 15,
+      "🟢": 1,
+      "🟡": 14,
       "🔴": 0
      }
     }
@@ -2739,13 +2739,13 @@
    "by_platform": {
     "blog": {
      "scored": 29,
-     "seo": 63.9,
-     "aeo": 66.5,
-     "geo": 32.2,
-     "overall": 54.2,
+     "seo": 71.8,
+     "aeo": 68.1,
+     "geo": 33.5,
+     "overall": 57.9,
      "grades": {
-      "🟢": 0,
-      "🟡": 26,
+      "🟢": 1,
+      "🟡": 25,
       "🔴": 3
      }
     },
@@ -2763,14 +2763,14 @@
    "count": 25,
    "total": {
     "scored": 25,
-    "seo": 63.1,
-    "aeo": 56.0,
-    "geo": 31.6,
-    "overall": 50.2,
+    "seo": 72.2,
+    "aeo": 57.6,
+    "geo": 33.0,
+    "overall": 54.4,
     "grades": {
      "🟢": 1,
-     "🟡": 16,
-     "🔴": 8
+     "🟡": 19,
+     "🔴": 5
     }
    },
    "by_account": {
@@ -2788,28 +2788,28 @@
     },
     "CFS KOREA": {
      "scored": 12,
-     "seo": 60.9,
-     "aeo": 59.4,
-     "geo": 26.8,
-     "overall": 49.1,
+     "seo": 79.8,
+     "aeo": 62.8,
+     "geo": 29.8,
+     "overall": 57.8,
      "grades": {
       "🟢": 0,
-      "🟡": 9,
-      "🔴": 3
+      "🟡": 12,
+      "🔴": 0
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 25,
-     "seo": 63.1,
-     "aeo": 56.0,
-     "geo": 31.6,
-     "overall": 50.2,
+     "seo": 72.2,
+     "aeo": 57.6,
+     "geo": 33.0,
+     "overall": 54.4,
      "grades": {
       "🟢": 1,
-      "🟡": 16,
-      "🔴": 8
+      "🟡": 19,
+      "🔴": 5
      }
     },
     "clip": {
@@ -2826,14 +2826,14 @@
    "count": 19,
    "total": {
     "scored": 19,
-    "seo": 68.0,
-    "aeo": 57.7,
-    "geo": 34.0,
-    "overall": 53.4,
+    "seo": 74.7,
+    "aeo": 59.1,
+    "geo": 35.3,
+    "overall": 56.5,
     "grades": {
      "🟢": 1,
-     "🟡": 14,
-     "🔴": 4
+     "🟡": 15,
+     "🔴": 3
     }
    },
    "by_account": {
@@ -2851,28 +2851,28 @@
     },
     "CFS KOREA": {
      "scored": 9,
-     "seo": 63.4,
-     "aeo": 58.7,
-     "geo": 27.6,
-     "overall": 50.0,
+     "seo": 77.6,
+     "aeo": 61.7,
+     "geo": 30.2,
+     "overall": 56.7,
      "grades": {
       "🟢": 0,
-      "🟡": 7,
-      "🔴": 2
+      "🟡": 8,
+      "🔴": 1
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 19,
-     "seo": 68.0,
-     "aeo": 57.7,
-     "geo": 34.0,
-     "overall": 53.4,
+     "seo": 74.7,
+     "aeo": 59.1,
+     "geo": 35.3,
+     "overall": 56.5,
      "grades": {
       "🟢": 1,
-      "🟡": 14,
-      "🔴": 4
+      "🟡": 15,
+      "🔴": 3
      }
     },
     "clip": {
@@ -2889,14 +2889,14 @@
    "count": 15,
    "total": {
     "scored": 15,
-    "seo": 73.6,
-    "aeo": 58.2,
-    "geo": 40.4,
-    "overall": 57.7,
+    "seo": 77.5,
+    "aeo": 59.1,
+    "geo": 40.9,
+    "overall": 59.5,
     "grades": {
      "🟢": 0,
-     "🟡": 13,
-     "🔴": 2
+     "🟡": 14,
+     "🔴": 1
     }
    },
    "by_account": {
@@ -2914,28 +2914,28 @@
     },
     "CFS KOREA": {
      "scored": 7,
-     "seo": 65.7,
-     "aeo": 58.3,
-     "geo": 27.9,
-     "overall": 51.0,
+     "seo": 74.0,
+     "aeo": 60.3,
+     "geo": 28.9,
+     "overall": 54.7,
      "grades": {
       "🟢": 0,
-      "🟡": 5,
-      "🔴": 2
+      "🟡": 6,
+      "🔴": 1
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 15,
-     "seo": 73.6,
-     "aeo": 58.2,
-     "geo": 40.4,
-     "overall": 57.7,
+     "seo": 77.5,
+     "aeo": 59.1,
+     "geo": 40.9,
+     "overall": 59.5,
      "grades": {
       "🟢": 0,
-      "🟡": 13,
-      "🔴": 2
+      "🟡": 14,
+      "🔴": 1
      }
     },
     "clip": {
@@ -3192,14 +3192,14 @@
    "count": 10,
    "total": {
     "scored": 10,
-    "seo": 71.8,
-    "aeo": 55.1,
-    "geo": 34.2,
-    "overall": 53.9,
+    "seo": 75.3,
+    "aeo": 55.8,
+    "geo": 34.8,
+    "overall": 55.5,
     "grades": {
      "🟢": 0,
-     "🟡": 8,
-     "🔴": 2
+     "🟡": 9,
+     "🔴": 1
     }
    },
    "by_account": {
@@ -3217,28 +3217,28 @@
     },
     "CFS KOREA": {
      "scored": 1,
-     "seo": 58.0,
-     "aeo": 43.0,
-     "geo": 23.0,
-     "overall": 42.0,
+     "seo": 93.0,
+     "aeo": 50.0,
+     "geo": 29.0,
+     "overall": 58.0,
      "grades": {
       "🟢": 0,
-      "🟡": 0,
-      "🔴": 1
+      "🟡": 1,
+      "🔴": 0
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 10,
-     "seo": 71.8,
-     "aeo": 55.1,
-     "geo": 34.2,
-     "overall": 53.9,
+     "seo": 75.3,
+     "aeo": 55.8,
+     "geo": 34.8,
+     "overall": 55.5,
      "grades": {
       "🟢": 0,
-      "🟡": 8,
-      "🔴": 2
+      "🟡": 9,
+      "🔴": 1
      }
     },
     "clip": {
@@ -3318,14 +3318,14 @@
    "count": 16,
    "total": {
     "scored": 16,
-    "seo": 57.6,
-    "aeo": 52.4,
-    "geo": 21.8,
-    "overall": 44.1,
+    "seo": 60.6,
+    "aeo": 52.9,
+    "geo": 22.1,
+    "overall": 45.4,
     "grades": {
      "🟢": 0,
-     "🟡": 7,
-     "🔴": 9
+     "🟡": 8,
+     "🔴": 8
     }
    },
    "by_account": {
@@ -3343,28 +3343,28 @@
     },
     "CFS KOREA": {
      "scored": 5,
-     "seo": 64.0,
-     "aeo": 60.0,
-     "geo": 27.0,
-     "overall": 50.4,
+     "seo": 73.6,
+     "aeo": 61.4,
+     "geo": 28.2,
+     "overall": 54.6,
      "grades": {
       "🟢": 0,
-      "🟡": 4,
-      "🔴": 1
+      "🟡": 5,
+      "🔴": 0
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 16,
-     "seo": 57.6,
-     "aeo": 52.4,
-     "geo": 21.8,
-     "overall": 44.1,
+     "seo": 60.6,
+     "aeo": 52.9,
+     "geo": 22.1,
+     "overall": 45.4,
      "grades": {
       "🟢": 0,
-      "🟡": 7,
-      "🔴": 9
+      "🟡": 8,
+      "🔴": 8
      }
     },
     "clip": {
@@ -3381,14 +3381,14 @@
    "count": 13,
    "total": {
     "scored": 13,
-    "seo": 57.2,
-    "aeo": 48.0,
-    "geo": 21.0,
-    "overall": 42.1,
+    "seo": 64.6,
+    "aeo": 48.9,
+    "geo": 22.0,
+    "overall": 45.3,
     "grades": {
      "🟢": 0,
-     "🟡": 4,
-     "🔴": 9
+     "🟡": 6,
+     "🔴": 7
     }
    },
    "by_account": {
@@ -3406,28 +3406,28 @@
     },
     "CFS KOREA": {
      "scored": 4,
-     "seo": 65.5,
-     "aeo": 52.2,
-     "geo": 21.5,
-     "overall": 46.5,
+     "seo": 89.5,
+     "aeo": 55.2,
+     "geo": 24.8,
+     "overall": 57.0,
      "grades": {
       "🟢": 0,
-      "🟡": 2,
-      "🔴": 2
+      "🟡": 4,
+      "🔴": 0
      }
     }
    },
    "by_platform": {
     "blog": {
      "scored": 13,
-     "seo": 57.2,
-     "aeo": 48.0,
-     "geo": 21.0,
-     "overall": 42.1,
+     "seo": 64.6,
+     "aeo": 48.9,
+     "geo": 22.0,
+     "overall": 45.3,
      "grades": {
       "🟢": 0,
-      "🟡": 4,
-      "🔴": 9
+      "🟡": 6,
+      "🔴": 7
      }
     },
     "clip": {
@@ -3574,10 +3574,10 @@
    "count": 16,
    "total": {
     "scored": 16,
-    "seo": 65.6,
+    "seo": 67.1,
     "aeo": 63.7,
     "geo": 40.4,
-    "overall": 56.6,
+    "overall": 57.1,
     "grades": {
      "🟢": 2,
      "🟡": 10,
@@ -3599,10 +3599,10 @@
     },
     "CFS KOREA": {
      "scored": 7,
-     "seo": 76.7,
+     "seo": 80.1,
      "aeo": 71.6,
      "geo": 51.6,
-     "overall": 66.7,
+     "overall": 67.9,
      "grades": {
       "🟢": 2,
       "🟡": 5,
@@ -3613,10 +3613,10 @@
    "by_platform": {
     "blog": {
      "scored": 12,
-     "seo": 67.5,
+     "seo": 69.5,
      "aeo": 66.3,
      "geo": 42.0,
-     "overall": 58.7,
+     "overall": 59.3,
      "grades": {
       "🟢": 1,
       "🟡": 9,
@@ -3641,7 +3641,7 @@
    "count": 16,
    "total": {
     "scored": 16,
-    "seo": 67.9,
+    "seo": 68.2,
     "aeo": 56.6,
     "geo": 48.6,
     "overall": 57.8,
@@ -3666,10 +3666,10 @@
     },
     "CFS KOREA": {
      "scored": 3,
-     "seo": 73.0,
+     "seo": 74.7,
      "aeo": 59.0,
      "geo": 39.3,
-     "overall": 57.3,
+     "overall": 57.7,
      "grades": {
       "🟢": 0,
       "🟡": 3,
@@ -3680,7 +3680,7 @@
    "by_platform": {
     "blog": {
      "scored": 12,
-     "seo": 70.4,
+     "seo": 70.8,
      "aeo": 59.9,
      "geo": 51.6,
      "overall": 60.8,
@@ -3708,10 +3708,10 @@
    "count": 17,
    "total": {
     "scored": 17,
-    "seo": 60.1,
+    "seo": 61.6,
     "aeo": 58.8,
     "geo": 35.2,
-    "overall": 51.4,
+    "overall": 52.0,
     "grades": {
      "🟢": 0,
      "🟡": 12,
@@ -3733,10 +3733,10 @@
     },
     "CFS KOREA": {
      "scored": 6,
-     "seo": 71.8,
+     "seo": 76.2,
      "aeo": 55.5,
      "geo": 37.8,
-     "overall": 55.2,
+     "overall": 56.8,
      "grades": {
       "🟢": 0,
       "🟡": 5,
@@ -3747,10 +3747,10 @@
    "by_platform": {
     "blog": {
      "scored": 13,
-     "seo": 62.0,
+     "seo": 64.0,
      "aeo": 59.5,
      "geo": 32.2,
-     "overall": 51.4,
+     "overall": 52.2,
      "grades": {
       "🟢": 0,
       "🟡": 10,
@@ -3775,13 +3775,13 @@
    "count": 14,
    "total": {
     "scored": 14,
-    "seo": 67.9,
-    "aeo": 51.3,
+    "seo": 71.8,
+    "aeo": 51.7,
     "geo": 46.3,
-    "overall": 55.3,
+    "overall": 56.8,
     "grades": {
-     "🟢": 1,
-     "🟡": 9,
+     "🟢": 2,
+     "🟡": 8,
      "🔴": 4
     }
    },
@@ -3800,13 +3800,13 @@
     },
     "CFS KOREA": {
      "scored": 6,
-     "seo": 76.2,
-     "aeo": 48.8,
+     "seo": 85.2,
+     "aeo": 49.8,
      "geo": 49.8,
-     "overall": 58.3,
+     "overall": 61.8,
      "grades": {
-      "🟢": 0,
-      "🟡": 6,
+      "🟢": 1,
+      "🟡": 5,
       "🔴": 0
      }
     }
@@ -3814,22 +3814,22 @@
    "by_platform": {
     "blog": {
      "scored": 8,
-     "seo": 76.0,
+     "seo": 79.2,
      "aeo": 60.8,
      "geo": 49.0,
-     "overall": 62.1,
+     "overall": 63.2,
      "grades": {
-      "🟢": 1,
-      "🟡": 6,
+      "🟢": 2,
+      "🟡": 5,
       "🔴": 1
      }
     },
     "clip": {
      "scored": 6,
-     "seo": 57.2,
-     "aeo": 38.7,
+     "seo": 61.8,
+     "aeo": 39.7,
      "geo": 42.7,
-     "overall": 46.2,
+     "overall": 48.2,
      "grades": {
       "🟢": 0,
       "🟡": 3,
@@ -3842,13 +3842,13 @@
    "count": 16,
    "total": {
     "scored": 16,
-    "seo": 68.6,
+    "seo": 69.4,
     "aeo": 57.0,
     "geo": 47.6,
-    "overall": 57.9,
+    "overall": 58.2,
     "grades": {
-     "🟢": 3,
-     "🟡": 11,
+     "🟢": 4,
+     "🟡": 10,
      "🔴": 2
     }
    },
@@ -3867,13 +3867,13 @@
     },
     "CFS KOREA": {
      "scored": 8,
-     "seo": 81.4,
+     "seo": 83.0,
      "aeo": 58.2,
      "geo": 54.1,
-     "overall": 64.9,
+     "overall": 65.4,
      "grades": {
-      "🟢": 3,
-      "🟡": 5,
+      "🟢": 4,
+      "🟡": 4,
       "🔴": 0
      }
     }
@@ -3881,13 +3881,13 @@
    "by_platform": {
     "blog": {
      "scored": 8,
-     "seo": 80.1,
+     "seo": 81.8,
      "aeo": 63.5,
      "geo": 51.2,
-     "overall": 65.2,
+     "overall": 65.8,
      "grades": {
-      "🟢": 2,
-      "🟡": 6,
+      "🟢": 3,
+      "🟡": 5,
       "🔴": 0
      }
     },
@@ -4043,10 +4043,10 @@
    "count": 14,
    "total": {
     "scored": 14,
-    "seo": 51.9,
-    "aeo": 57.4,
+    "seo": 53.6,
+    "aeo": 57.8,
     "geo": 49.2,
-    "overall": 52.9,
+    "overall": 53.6,
     "grades": {
      "🟢": 2,
      "🟡": 7,
@@ -4068,10 +4068,10 @@
     },
     "CFS KOREA": {
      "scored": 6,
-     "seo": 66.8,
-     "aeo": 60.8,
+     "seo": 70.8,
+     "aeo": 61.7,
      "geo": 65.8,
-     "overall": 64.7,
+     "overall": 66.2,
      "grades": {
       "🟢": 2,
       "🟡": 4,
@@ -4082,10 +4082,10 @@
    "by_platform": {
     "blog": {
      "scored": 6,
-     "seo": 47.7,
-     "aeo": 60.0,
+     "seo": 49.5,
+     "aeo": 60.8,
      "geo": 35.2,
-     "overall": 47.7,
+     "overall": 48.5,
      "grades": {
       "🟢": 0,
       "🟡": 4,
@@ -4094,10 +4094,10 @@
     },
     "clip": {
      "scored": 8,
-     "seo": 55.0,
+     "seo": 56.6,
      "aeo": 55.5,
      "geo": 59.8,
-     "overall": 56.9,
+     "overall": 57.4,
      "grades": {
       "🟢": 2,
       "🟡": 3,
@@ -4177,10 +4177,10 @@
    "count": 15,
    "total": {
     "scored": 15,
-    "seo": 47.0,
+    "seo": 47.9,
     "aeo": 45.8,
     "geo": 51.1,
-    "overall": 48.1,
+    "overall": 48.5,
     "grades": {
      "🟢": 1,
      "🟡": 8,
@@ -4202,10 +4202,10 @@
     },
     "CFS KOREA": {
      "scored": 6,
-     "seo": 48.8,
+     "seo": 51.0,
      "aeo": 47.7,
      "geo": 55.0,
-     "overall": 50.5,
+     "overall": 51.3,
      "grades": {
       "🟢": 1,
       "🟡": 3,
@@ -4216,10 +4216,10 @@
    "by_platform": {
     "blog": {
      "scored": 9,
-     "seo": 58.3,
+     "seo": 59.8,
      "aeo": 57.4,
      "geo": 47.9,
-     "overall": 54.4,
+     "overall": 55.0,
      "grades": {
       "🟢": 1,
       "🟡": 8,
@@ -4243,10 +4243,10 @@
  },
  "items": {
   "https://blog.naver.com/kyk123159/224498171429": {
-   "seo_score": 63,
+   "seo_score": 76,
    "aeo_score": 46,
    "geo_score": 50,
-   "overall_score": 53,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "브랜드명 없음",
@@ -4542,10 +4542,10 @@
    "business_line": "시공"
   },
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=A8C07B31BF825100F2E3994D9E29BBA102C3&seedMediaType=SHORT_FORM": {
-   "seo_score": 95,
+   "seo_score": 100,
    "aeo_score": 58,
    "geo_score": 85,
-   "overall_score": 79,
+   "overall_score": 81,
    "grade": "🟢",
    "issues": [
     "질문형 제목 없음",
@@ -4623,7 +4623,7 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -4643,10 +4643,10 @@
    "business_line": "시공"
   },
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=6B6AE820036AD84EB04C1F1AB14E1CDA55D5&seedMediaType=SHORT_FORM": {
-   "seo_score": 80,
+   "seo_score": 88,
    "aeo_score": 83,
    "geo_score": 76,
-   "overall_score": 80,
+   "overall_score": 82,
    "grade": "🟢",
    "issues": [],
    "improvement": "장비 스펙·모델명·서비스 범위를 계속 갱신하세요.",
@@ -4670,17 +4670,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224411199759": {
-   "seo_score": 45,
-   "aeo_score": 61,
+   "seo_score": 56,
+   "aeo_score": 66,
    "geo_score": 43,
-   "overall_score": 50,
+   "overall_score": 55,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "브랜드명 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -4899,7 +4898,7 @@
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 캡션에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 캡션에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -4933,11 +4932,11 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224328178726": {
-   "seo_score": 77,
+   "seo_score": 90,
    "aeo_score": 79,
    "geo_score": 44,
-   "overall_score": 67,
-   "grade": "🟡",
+   "overall_score": 71,
+   "grade": "🟢",
    "issues": [
     "장비 서비스 범위 없음"
    ],
@@ -5169,10 +5168,10 @@
    "business_line": "시공"
   },
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=22250A6BF9C448B5869BB1B943DB31A9A2C7&seedMediaType=SHORT_FORM": {
-   "seo_score": 92,
+   "seo_score": 97,
    "aeo_score": 39,
    "geo_score": 61,
-   "overall_score": 64,
+   "overall_score": 66,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -5230,10 +5229,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224293429399": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 44,
-   "overall_score": 56,
+   "overall_score": 60,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -5258,18 +5257,17 @@
    "business_line": "시공"
   },
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4B478A9DADD725E4E817021DC9E8493B2099&seedMediaType=SHORT_FORM": {
-   "seo_score": 63,
-   "aeo_score": 41,
+   "seo_score": 86,
+   "aeo_score": 47,
    "geo_score": 50,
-   "overall_score": 51,
+   "overall_score": 61,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -5345,11 +5343,11 @@
    "business_line": "패널"
   },
   "https://blog.naver.com/kyk123159/224277749794": {
-   "seo_score": 77,
+   "seo_score": 90,
    "aeo_score": 70,
    "geo_score": 57,
-   "overall_score": 68,
-   "grade": "🟡",
+   "overall_score": 73,
+   "grade": "🟢",
    "issues": [],
    "improvement": "장비 스펙·모델명·서비스 범위를 계속 갱신하세요.",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
@@ -5428,7 +5426,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -5490,10 +5488,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224252165977": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 70,
    "geo_score": 36,
-   "overall_score": 62,
+   "overall_score": 67,
    "grade": "🟡",
    "issues": [
     "장비 서비스 범위 없음"
@@ -5544,10 +5542,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224245494021": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 70,
    "geo_score": 36,
-   "overall_score": 62,
+   "overall_score": 67,
    "grade": "🟡",
    "issues": [
     "장비 서비스 범위 없음"
@@ -5583,7 +5581,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -5721,7 +5719,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -5797,10 +5795,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224204947620": {
-   "seo_score": 78,
+   "seo_score": 83,
    "aeo_score": 50,
    "geo_score": 44,
-   "overall_score": 58,
+   "overall_score": 59,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -5851,10 +5849,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224195591255": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 70,
    "geo_score": 36,
-   "overall_score": 62,
+   "overall_score": 67,
    "grade": "🟡",
    "issues": [
     "장비 서비스 범위 없음"
@@ -5890,16 +5888,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224182813032": {
-   "seo_score": 73,
+   "seo_score": 84,
    "aeo_score": 78,
    "geo_score": 61,
-   "overall_score": 71,
+   "overall_score": 74,
    "grade": "🟢",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -5955,7 +5952,7 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -6402,10 +6399,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224074782776": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 59,
    "geo_score": 29,
-   "overall_score": 56,
+   "overall_score": 61,
    "grade": "🟡",
    "issues": [
     "장비 서비스 범위 없음"
@@ -6461,18 +6458,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224072251099": {
-   "seo_score": 44,
-   "aeo_score": 54,
-   "geo_score": 10,
-   "overall_score": 36,
-   "grade": "🔴",
+   "seo_score": 79,
+   "aeo_score": 59,
+   "geo_score": 17,
+   "overall_score": 52,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "브랜드명 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요",
+   "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -6524,17 +6520,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224065596708": {
-   "seo_score": 58,
-   "aeo_score": 46,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 53,
+   "geo_score": 29,
+   "overall_score": 59,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -6587,10 +6582,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224063024578": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 52,
+   "overall_score": 56,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -6617,10 +6612,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224059066952": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 29,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -6678,17 +6673,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224056499754": {
-   "seo_score": 58,
-   "aeo_score": 46,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 53,
+   "geo_score": 29,
+   "overall_score": 59,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -6717,7 +6711,7 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -6761,7 +6755,7 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -7020,18 +7014,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223984152521": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -7753,10 +7746,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223809028726": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 29,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -7790,7 +7783,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -7819,7 +7812,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -7839,18 +7832,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223794346192": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 17,
-   "overall_score": 40,
-   "grade": "🔴",
+   "seo_score": 80,
+   "aeo_score": 50,
+   "geo_score": 24,
+   "overall_score": 52,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -7869,10 +7861,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223791797870": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 29,
-   "overall_score": 53,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -7913,16 +7905,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223785497316": {
-   "seo_score": 63,
-   "aeo_score": 76,
+   "seo_score": 73,
+   "aeo_score": 83,
    "geo_score": 37,
-   "overall_score": 59,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -7950,7 +7941,7 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -7966,16 +7957,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223776087592": {
-   "seo_score": 58,
-   "aeo_score": 76,
-   "geo_score": 23,
-   "overall_score": 52,
+   "seo_score": 80,
+   "aeo_score": 83,
+   "geo_score": 29,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -7995,16 +7985,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223771383096": {
-   "seo_score": 58,
-   "aeo_score": 63,
-   "geo_score": 23,
-   "overall_score": 48,
+   "seo_score": 93,
+   "aeo_score": 70,
+   "geo_score": 29,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8035,7 +8024,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8053,10 +8042,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223764447146": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 44,
-   "overall_score": 58,
+   "overall_score": 63,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -8093,7 +8082,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8112,18 +8101,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223757605515": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 80,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 53,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8144,17 +8132,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223754935252": {
-   "seo_score": 58,
-   "aeo_score": 57,
-   "geo_score": 23,
-   "overall_score": 46,
+   "seo_score": 80,
+   "aeo_score": 63,
+   "geo_score": 29,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8174,10 +8161,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223749501926": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 29,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -8210,7 +8197,7 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8230,18 +8217,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223742943375": {
-   "seo_score": 47,
-   "aeo_score": 43,
+   "seo_score": 57,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 42,
-   "grade": "🔴",
+   "overall_score": 48,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8259,16 +8245,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223735482105": {
-   "seo_score": 58,
+   "seo_score": 93,
    "aeo_score": 70,
-   "geo_score": 23,
-   "overall_score": 50,
+   "geo_score": 29,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8305,17 +8290,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223728499546": {
-   "seo_score": 70,
+   "seo_score": 80,
    "aeo_score": 63,
    "geo_score": 33,
-   "overall_score": 55,
+   "overall_score": 59,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8334,18 +8318,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223726375917": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8364,17 +8347,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223724193398": {
-   "seo_score": 70,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 44,
-   "overall_score": 59,
+   "overall_score": 67,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8395,18 +8377,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223721298332": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8437,7 +8418,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8456,17 +8437,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223718553727": {
-   "seo_score": 58,
-   "aeo_score": 57,
-   "geo_score": 23,
-   "overall_score": 46,
+   "seo_score": 80,
+   "aeo_score": 63,
+   "geo_score": 29,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8486,10 +8466,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223717204897": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 83,
    "geo_score": 29,
-   "overall_score": 64,
+   "overall_score": 69,
    "grade": "🟡",
    "issues": [
     "장비 서비스 범위 없음"
@@ -8513,16 +8493,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223716127485": {
-   "seo_score": 58,
-   "aeo_score": 63,
-   "geo_score": 17,
-   "overall_score": 46,
+   "seo_score": 80,
+   "aeo_score": 70,
+   "geo_score": 24,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8553,7 +8532,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8573,16 +8552,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223712458100": {
-   "seo_score": 58,
-   "aeo_score": 71,
-   "geo_score": 23,
-   "overall_score": 51,
+   "seo_score": 80,
+   "aeo_score": 78,
+   "geo_score": 29,
+   "overall_score": 63,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8611,7 +8589,7 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8642,7 +8620,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8661,16 +8639,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223706957969": {
-   "seo_score": 58,
-   "aeo_score": 84,
-   "geo_score": 17,
-   "overall_score": 53,
+   "seo_score": 80,
+   "aeo_score": 91,
+   "geo_score": 24,
+   "overall_score": 65,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8743,22 +8720,21 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223700087980": {
-   "seo_score": 58,
-   "aeo_score": 56,
-   "geo_score": 26,
-   "overall_score": 47,
+   "seo_score": 93,
+   "aeo_score": 62,
+   "geo_score": 31,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8779,16 +8755,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223698874946": {
-   "seo_score": 58,
-   "aeo_score": 63,
-   "geo_score": 23,
-   "overall_score": 48,
+   "seo_score": 93,
+   "aeo_score": 70,
+   "geo_score": 29,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8817,7 +8792,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8845,7 +8820,7 @@
     "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8864,16 +8839,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223692087548": {
-   "seo_score": 63,
+   "seo_score": 86,
    "aeo_score": 79,
    "geo_score": 37,
-   "overall_score": 60,
+   "overall_score": 68,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8894,11 +8868,11 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223689477916": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 86,
    "geo_score": 31,
-   "overall_score": 66,
-   "grade": "🟡",
+   "overall_score": 70,
+   "grade": "🟢",
    "issues": [
     "장비 서비스 범위 없음"
    ],
@@ -8920,16 +8894,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223687248116": {
-   "seo_score": 58,
-   "aeo_score": 76,
-   "geo_score": 23,
-   "overall_score": 52,
+   "seo_score": 93,
+   "aeo_score": 83,
+   "geo_score": 29,
+   "overall_score": 69,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8947,16 +8920,15 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223684323276": {
-   "seo_score": 58,
-   "aeo_score": 76,
-   "geo_score": 23,
-   "overall_score": 52,
+   "seo_score": 80,
+   "aeo_score": 83,
+   "geo_score": 29,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -8976,30 +8948,28 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223681993436": {
-   "seo_score": 58,
-   "aeo_score": 76,
-   "geo_score": 23,
-   "overall_score": 52,
+   "seo_score": 93,
+   "aeo_score": 83,
+   "geo_score": 29,
+   "overall_score": 69,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223680907303": {
-   "seo_score": 63,
-   "aeo_score": 76,
+   "seo_score": 73,
+   "aeo_score": 83,
    "geo_score": 37,
-   "overall_score": 59,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9019,10 +8989,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223676664533": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 29,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -9049,10 +9019,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223674297382": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 50,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -9075,7 +9045,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9096,10 +9066,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223671892388": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 59,
-   "overall_score": 61,
+   "overall_score": 65,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -9111,18 +9081,17 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223669273415": {
-   "seo_score": 69,
+   "seo_score": 93,
    "aeo_score": 50,
-   "geo_score": 44,
-   "overall_score": 54,
+   "geo_score": 50,
+   "overall_score": 65,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9143,18 +9112,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223668100284": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9170,7 +9138,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9201,23 +9169,23 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223664715993": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9237,10 +9205,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223659908904": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 50,
-   "overall_score": 60,
+   "overall_score": 65,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -9252,18 +9220,18 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223658616942": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9283,11 +9251,11 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223656962368": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 71,
-   "overall_score": 67,
-   "grade": "🟡",
+   "overall_score": 72,
+   "grade": "🟢",
    "issues": [
     "질문형 제목 없음",
     "Q&A 구조 없음",
@@ -9309,7 +9277,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9341,7 +9309,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9356,7 +9324,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9376,34 +9344,34 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223648982306": {
-   "seo_score": 58,
-   "aeo_score": 44,
-   "geo_score": 26,
-   "overall_score": 43,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 31,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223647586362": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9424,10 +9392,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223645935892": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 29,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -9439,18 +9407,18 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223642411818": {
-   "seo_score": 63,
-   "aeo_score": 44,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 38,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9481,15 +9449,15 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223639489545": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 50,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -9516,34 +9484,32 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223637869335": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223636511079": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9574,23 +9540,23 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223631628155": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9622,15 +9588,15 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223628669097": {
-   "seo_score": 88,
+   "seo_score": 93,
    "aeo_score": 62,
    "geo_score": 61,
-   "overall_score": 71,
+   "overall_score": 72,
    "grade": "🟢",
    "issues": [
     "Q&A 구조 없음",
@@ -9668,7 +9634,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9683,7 +9649,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9704,10 +9670,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223622236138": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 69,
-   "overall_score": 64,
+   "overall_score": 69,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -9719,18 +9685,18 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223621015341": {
-   "seo_score": 63,
-   "aeo_score": 44,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 38,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9760,7 +9726,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9776,7 +9742,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9796,26 +9762,26 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223611121052": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223609890468": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 66,
-   "overall_score": 70,
+   "overall_score": 74,
    "grade": "🟢",
    "issues": [
     "Q&A 구조 없음",
@@ -9853,7 +9819,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9869,7 +9835,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9888,33 +9854,31 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223601547367": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223598318277": {
-   "seo_score": 63,
-   "aeo_score": 63,
+   "seo_score": 86,
+   "aeo_score": 70,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 65,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -9945,15 +9909,15 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223595842925": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 29,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -9979,18 +9943,18 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223594314655": {
-   "seo_score": 63,
-   "aeo_score": 44,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 38,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10025,33 +9989,31 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223589671618": {
-   "seo_score": 63,
-   "aeo_score": 63,
+   "seo_score": 86,
+   "aeo_score": 70,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 65,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223588443001": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10086,11 +10048,11 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223581460870": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 63,
    "geo_score": 69,
-   "overall_score": 68,
-   "grade": "🟡",
+   "overall_score": 73,
+   "grade": "🟢",
    "issues": [
     "Q&A 구조 없음",
     "오래된 콘텐츠"
@@ -10127,15 +10089,15 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223578910083": {
-   "seo_score": 81,
+   "seo_score": 86,
    "aeo_score": 67,
    "geo_score": 67,
-   "overall_score": 72,
+   "overall_score": 73,
    "grade": "🟢",
    "issues": [
     "오래된 콘텐츠"
@@ -10161,34 +10123,33 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223577576146": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223574486069": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 44,
-   "grade": "🔴",
+   "overall_score": 54,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10209,17 +10170,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223572959469": {
-   "seo_score": 69,
+   "seo_score": 93,
    "aeo_score": 63,
-   "geo_score": 44,
-   "overall_score": 59,
+   "geo_score": 50,
+   "overall_score": 69,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10235,7 +10195,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10266,23 +10226,22 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223569185518": {
-   "seo_score": 70,
+   "seo_score": 93,
    "aeo_score": 63,
    "geo_score": 44,
-   "overall_score": 59,
+   "overall_score": 67,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10303,34 +10262,33 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223564774671": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 44,
-   "grade": "🔴",
-   "issues": [
-    "장비 모델·스펙 없음",
-    "질문형 제목 없음",
-    "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
-   ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-   "business_line": "CFS장비"
-  },
-  "https://blog.naver.com/kyk123159/223563611899": {
-   "seo_score": 63,
-   "aeo_score": 56,
-   "geo_score": 38,
-   "overall_score": 52,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
+    "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "business_line": "CFS장비"
+  },
+  "https://blog.naver.com/kyk123159/223563611899": {
+   "seo_score": 86,
+   "aeo_score": 62,
+   "geo_score": 38,
+   "overall_score": 62,
+   "grade": "🟡",
+   "issues": [
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
+   ],
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10350,10 +10308,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223562196950": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -10394,17 +10352,16 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223557800026": {
-   "seo_score": 69,
+   "seo_score": 93,
    "aeo_score": 63,
-   "geo_score": 54,
-   "overall_score": 62,
-   "grade": "🟡",
+   "geo_score": 60,
+   "overall_score": 72,
+   "grade": "🟢",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10420,7 +10377,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10484,10 +10441,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223552722242": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 69,
-   "overall_score": 64,
+   "overall_score": 69,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -10499,18 +10456,18 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223549702270": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10541,23 +10498,23 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223546328991": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10587,7 +10544,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10622,33 +10579,32 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223540541228": {
-   "seo_score": 63,
-   "aeo_score": 63,
+   "seo_score": 86,
+   "aeo_score": 70,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 65,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223539437416": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10668,18 +10624,18 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223538069344": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10695,7 +10651,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10762,26 +10718,26 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223531426218": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223530348566": {
-   "seo_score": 73,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 51,
-   "overall_score": 60,
+   "overall_score": 67,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -10817,7 +10773,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -10852,11 +10808,11 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223517982409": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 63,
    "geo_score": 59,
-   "overall_score": 65,
-   "grade": "🟡",
+   "overall_score": 70,
+   "grade": "🟢",
    "issues": [
     "Q&A 구조 없음",
     "오래된 콘텐츠"
@@ -10896,25 +10852,24 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223515551114": {
-   "seo_score": 69,
+   "seo_score": 93,
    "aeo_score": 63,
-   "geo_score": 54,
-   "overall_score": 62,
-   "grade": "🟡",
+   "geo_score": 60,
+   "overall_score": 72,
+   "grade": "🟢",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223514448684": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 67,
    "geo_score": 38,
-   "overall_score": 59,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
     "장비 서비스 범위 없음",
@@ -10941,10 +10896,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223513062345": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 62,
    "geo_score": 31,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -10986,18 +10941,17 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223508858351": {
-   "seo_score": 58,
-   "aeo_score": 56,
-   "geo_score": 26,
-   "overall_score": 47,
+   "seo_score": 93,
+   "aeo_score": 62,
+   "geo_score": 31,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11013,7 +10967,7 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11034,34 +10988,32 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223506389692": {
-   "seo_score": 63,
-   "aeo_score": 56,
+   "seo_score": 86,
+   "aeo_score": 62,
    "geo_score": 27,
-   "overall_score": 49,
+   "overall_score": 59,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223505253460": {
-   "seo_score": 70,
+   "seo_score": 93,
    "aeo_score": 62,
    "geo_score": 45,
-   "overall_score": 59,
+   "overall_score": 67,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11082,26 +11034,25 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223502034641": {
-   "seo_score": 69,
-   "aeo_score": 44,
-   "geo_score": 36,
-   "overall_score": 50,
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 42,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223500956005": {
-   "seo_score": 73,
-   "aeo_score": 56,
+   "seo_score": 86,
+   "aeo_score": 62,
    "geo_score": 42,
-   "overall_score": 57,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -11138,16 +11089,16 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223498498979": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 62,
    "geo_score": 67,
-   "overall_score": 67,
-   "grade": "🟡",
+   "overall_score": 72,
+   "grade": "🟢",
    "issues": [
     "Q&A 구조 없음",
     "오래된 콘텐츠"
@@ -11183,15 +11134,15 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223494148085": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -11230,23 +11181,23 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223490551782": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11265,34 +11216,34 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223489189079": {
-   "seo_score": 70,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 44,
-   "overall_score": 55,
+   "overall_score": 63,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223486564120": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 44,
-   "grade": "🔴",
+   "overall_score": 54,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11312,33 +11263,31 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223485313797": {
-   "seo_score": 63,
+   "seo_score": 73,
    "aeo_score": 70,
    "geo_score": 37,
-   "overall_score": 57,
+   "overall_score": 60,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223484265087": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11369,23 +11318,22 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223481856394": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11405,10 +11353,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223479033089": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 52,
+   "overall_score": 56,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -11421,10 +11369,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223477984256": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 58,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -11463,23 +11411,22 @@
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223475661025": {
-   "seo_score": 58,
-   "aeo_score": 57,
-   "geo_score": 23,
-   "overall_score": 46,
+   "seo_score": 93,
+   "aeo_score": 63,
+   "geo_score": 29,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11511,23 +11458,23 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223471705982": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11547,34 +11494,33 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223469618822": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
-   ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-   "business_line": "CFS장비"
-  },
-  "https://blog.naver.com/kyk123159/223468610371": {
-   "seo_score": 58,
-   "aeo_score": 57,
-   "geo_score": 23,
-   "overall_score": 46,
-   "grade": "🟡",
-   "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "business_line": "CFS장비"
+  },
+  "https://blog.naver.com/kyk123159/223468610371": {
+   "seo_score": 93,
+   "aeo_score": 63,
+   "geo_score": 29,
+   "overall_score": 62,
+   "grade": "🟡",
+   "issues": [
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
+   ],
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11593,34 +11539,32 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223467238522": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223464412072": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 86,
+   "aeo_score": 63,
    "geo_score": 37,
-   "overall_score": 52,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11650,22 +11594,21 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223462109709": {
-   "seo_score": 70,
+   "seo_score": 93,
    "aeo_score": 70,
    "geo_score": 33,
-   "overall_score": 58,
+   "overall_score": 66,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11686,10 +11629,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223460852494": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -11702,10 +11645,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223459701347": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -11748,18 +11691,17 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223455721500": {
-   "seo_score": 58,
-   "aeo_score": 57,
-   "geo_score": 23,
-   "overall_score": 46,
+   "seo_score": 93,
+   "aeo_score": 63,
+   "geo_score": 29,
+   "overall_score": 62,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11779,34 +11721,33 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223454482255": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
-   "issues": [
-    "장비 모델·스펙 없음",
-    "질문형 제목 없음",
-    "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
-   ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-   "business_line": "CFS장비"
-  },
-  "https://blog.naver.com/kyk123159/223453433512": {
-   "seo_score": 63,
-   "aeo_score": 57,
-   "geo_score": 37,
-   "overall_score": 52,
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
+    "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "business_line": "CFS장비"
+  },
+  "https://blog.naver.com/kyk123159/223453433512": {
+   "seo_score": 86,
+   "aeo_score": 63,
+   "geo_score": 37,
+   "overall_score": 62,
+   "grade": "🟡",
+   "issues": [
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
+   ],
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11836,23 +11777,23 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223449462452": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11871,18 +11812,18 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223448159509": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11898,7 +11839,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11919,10 +11860,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223444927698": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -11946,7 +11887,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -11967,10 +11908,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223441052884": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 29,
-   "overall_score": 53,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12013,34 +11954,34 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223438613962": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223435038694": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 73,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -12060,34 +12001,34 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223433750454": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223431671991": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 23,
-   "overall_score": 42,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 29,
+   "overall_score": 58,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -12107,34 +12048,33 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223430357940": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 17,
-   "overall_score": 40,
-   "grade": "🔴",
-   "issues": [
-    "장비 모델·스펙 없음",
-    "질문형 제목 없음",
-    "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
-   ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-   "business_line": "CFS장비"
-  },
-  "https://blog.naver.com/kyk123159/223427788653": {
-   "seo_score": 63,
-   "aeo_score": 57,
+   "seo_score": 93,
+   "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 48,
+   "overall_score": 56,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
+    "질문형 제목 없음",
     "Q&A 구조 없음",
     "장비 서비스 범위 없음",
     "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "business_line": "CFS장비"
+  },
+  "https://blog.naver.com/kyk123159/223427788653": {
+   "seo_score": 86,
+   "aeo_score": 63,
+   "geo_score": 24,
+   "overall_score": 58,
+   "grade": "🟡",
+   "issues": [
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
+   ],
+   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -12155,18 +12095,18 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223426547920": {
-   "seo_score": 58,
-   "aeo_score": 43,
-   "geo_score": 17,
-   "overall_score": 40,
-   "grade": "🔴",
+   "seo_score": 93,
+   "aeo_score": 50,
+   "geo_score": 24,
+   "overall_score": 56,
+   "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -12182,7 +12122,7 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -12201,10 +12141,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223424235534": {
-   "seo_score": 77,
+   "seo_score": 90,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 51,
+   "overall_score": 55,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12217,10 +12157,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223423160653": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12248,10 +12188,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223420249013": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 49,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12264,18 +12204,18 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223419290504": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -12295,10 +12235,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223418003520": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 49,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12311,10 +12251,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223417218604": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 63,
    "geo_score": 24,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "Q&A 구조 없음",
@@ -12356,18 +12296,18 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223413208754": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 73,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
@@ -12435,10 +12375,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223409231285": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12451,10 +12391,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223409209349": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 49,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12467,10 +12407,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223409190067": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 49,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12483,10 +12423,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223409079089": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 49,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12513,10 +12453,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223406844688": {
-   "seo_score": 80,
+   "seo_score": 93,
    "aeo_score": 50,
    "geo_score": 44,
-   "overall_score": 58,
+   "overall_score": 63,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12529,10 +12469,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223406837583": {
-   "seo_score": 87,
+   "seo_score": 100,
    "aeo_score": 50,
    "geo_score": 45,
-   "overall_score": 61,
+   "overall_score": 65,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12545,10 +12485,10 @@
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223406800077": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12572,31 +12512,31 @@
     "Q&A 구조 없음",
     "장비 서비스 범위 없음"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223406716471": {
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 86,
+   "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 48,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
-    "장비 모델·스펙 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음",
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/223406454641": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 24,
-   "overall_score": 49,
+   "overall_score": 54,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -12625,10 +12565,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/223404201866": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 37,
-   "overall_score": 54,
+   "overall_score": 58,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",
@@ -19963,10 +19903,10 @@
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123146/222412858880": {
-   "seo_score": 73,
+   "seo_score": 86,
    "aeo_score": 50,
    "geo_score": 29,
-   "overall_score": 51,
+   "overall_score": 55,
    "grade": "🟡",
    "issues": [
     "질문형 제목 없음",

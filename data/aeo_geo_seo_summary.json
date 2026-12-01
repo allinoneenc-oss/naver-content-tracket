@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T09:10:09+09:00",
+  "updated_at": "2026-12-01T09:20:02+09:00",
   "total_items": 1365,
   "seed_items": 76,
   "auto_items": 1289,
@@ -32,14 +32,14 @@
  },
  "total": {
   "scored": 1365,
-  "seo": 65.6,
-  "aeo": 55.5,
-  "geo": 44.6,
-  "overall": 55.4,
+  "seo": 68.2,
+  "aeo": 55.9,
+  "geo": 44.8,
+  "overall": 56.4,
   "grades": {
-   "🟢": 140,
-   "🟡": 969,
-   "🔴": 256
+   "🟢": 149,
+   "🟡": 986,
+   "🔴": 230
   }
  },
  "by_account": {
@@ -57,36 +57,36 @@
   },
   "CFS KOREA": {
    "scored": 368,
-   "seo": 68.0,
-   "aeo": 56.0,
-   "geo": 43.9,
-   "overall": 56.1,
+   "seo": 77.3,
+   "aeo": 57.5,
+   "geo": 44.7,
+   "overall": 60.0,
    "grades": {
-    "🟢": 50,
-    "🟡": 270,
-    "🔴": 48
+    "🟢": 59,
+    "🟡": 287,
+    "🔴": 22
    }
   }
  },
  "by_platform": {
   "blog": {
    "scored": 1037,
-   "seo": 69.4,
-   "aeo": 57.8,
-   "geo": 43.1,
-   "overall": 56.9,
+   "seo": 72.3,
+   "aeo": 58.3,
+   "geo": 43.3,
+   "overall": 58.1,
    "grades": {
-    "🟢": 93,
-    "🟡": 808,
-    "🔴": 136
+    "🟢": 102,
+    "🟡": 822,
+    "🔴": 113
    }
   },
   "clip": {
    "scored": 66,
-   "seo": 52.8,
-   "aeo": 48.6,
+   "seo": 53.5,
+   "aeo": 48.7,
    "geo": 46.7,
-   "overall": 49.5,
+   "overall": 49.8,
    "grades": {
     "🟢": 7,
     "🟡": 28,
@@ -95,10 +95,10 @@
   },
   "instagram_reel": {
    "scored": 75,
-   "seo": 57.4,
+   "seo": 58.2,
    "aeo": 50.1,
    "geo": 53.0,
-   "overall": 53.6,
+   "overall": 53.9,
    "grades": {
     "🟢": 7,
     "🟡": 55,
@@ -107,10 +107,10 @@
   },
   "instagram_post": {
    "scored": 13,
-   "seo": 59.8,
+   "seo": 60.8,
    "aeo": 55.6,
    "geo": 58.5,
-   "overall": 58.2,
+   "overall": 58.6,
    "grades": {
     "🟢": 5,
     "🟡": 5,
@@ -119,10 +119,10 @@
   },
   "youtube_long": {
    "scored": 27,
-   "seo": 66.2,
+   "seo": 66.9,
    "aeo": 58.3,
    "geo": 49.2,
-   "overall": 57.9,
+   "overall": 58.1,
    "grades": {
     "🟢": 5,
     "🟡": 19,
@@ -131,34 +131,34 @@
   },
   "youtube_short": {
    "scored": 87,
-   "seo": 57.2,
-   "aeo": 51.3,
-   "geo": 49.0,
-   "overall": 52.6,
+   "seo": 58.4,
+   "aeo": 51.4,
+   "geo": 49.1,
+   "overall": 53.1,
    "grades": {
     "🟢": 19,
-    "🟡": 42,
-    "🔴": 26
+    "🟡": 43,
+    "🔴": 25
    }
   },
   "threads": {
    "scored": 46,
-   "seo": 31.4,
-   "aeo": 26.5,
-   "geo": 46.7,
-   "overall": 35.4,
+   "seo": 33.5,
+   "aeo": 26.9,
+   "geo": 47.0,
+   "overall": 36.3,
    "grades": {
     "🟢": 0,
-    "🟡": 6,
-    "🔴": 40
+    "🟡": 8,
+    "🔴": 38
    }
   },
   "tistory": {
    "scored": 14,
-   "seo": 63.6,
+   "seo": 65.9,
    "aeo": 63.6,
    "geo": 43.6,
-   "overall": 56.9,
+   "overall": 57.6,
    "grades": {
     "🟢": 4,
     "🟡": 6,
@@ -181,14 +181,14 @@
   },
   "CFS장비": {
    "scored": 276,
-   "seo": 67.5,
-   "aeo": 55.3,
-   "geo": 38.6,
-   "overall": 54.0,
+   "seo": 78.8,
+   "aeo": 57.2,
+   "geo": 39.5,
+   "overall": 58.8,
    "grades": {
-    "🟢": 16,
-    "🟡": 222,
-    "🔴": 38
+    "🟢": 25,
+    "🟡": 236,
+    "🔴": 15
    }
   },
   "시공": {
@@ -255,10 +255,10 @@
   },
   "2021-06": {
    "scored": 10,
-   "seo": 82.8,
+   "seo": 84.1,
    "aeo": 49.9,
    "geo": 54.6,
-   "overall": 62.9,
+   "overall": 63.3,
    "grades": {
     "🟢": 3,
     "🟡": 7,
@@ -627,82 +627,82 @@
   },
   "2024-04": {
    "scored": 40,
-   "seo": 71.5,
-   "aeo": 51.9,
-   "geo": 36.0,
-   "overall": 53.3,
+   "seo": 80.6,
+   "aeo": 53.1,
+   "geo": 36.5,
+   "overall": 57.0,
    "grades": {
     "🟢": 1,
-    "🟡": 34,
-    "🔴": 5
+    "🟡": 37,
+    "🔴": 2
    }
   },
   "2024-05": {
    "scored": 30,
-   "seo": 69.2,
-   "aeo": 52.1,
-   "geo": 38.2,
-   "overall": 53.5,
+   "seo": 79.8,
+   "aeo": 54.1,
+   "geo": 39.0,
+   "overall": 58.0,
    "grades": {
     "🟢": 2,
-    "🟡": 22,
-    "🔴": 6
+    "🟡": 25,
+    "🔴": 3
    }
   },
   "2024-06": {
    "scored": 27,
-   "seo": 67.7,
-   "aeo": 54.9,
-   "geo": 37.7,
-   "overall": 53.6,
+   "seo": 79.4,
+   "aeo": 57.0,
+   "geo": 38.4,
+   "overall": 58.5,
    "grades": {
     "🟢": 0,
-    "🟡": 24,
-    "🔴": 3
+    "🟡": 26,
+    "🔴": 1
    }
   },
   "2024-07": {
    "scored": 28,
-   "seo": 71.4,
-   "aeo": 56.4,
-   "geo": 43.0,
-   "overall": 57.1,
+   "seo": 79.6,
+   "aeo": 57.8,
+   "geo": 43.6,
+   "overall": 60.6,
    "grades": {
-    "🟢": 1,
-    "🟡": 26,
+    "🟢": 4,
+    "🟡": 23,
     "🔴": 1
    }
   },
   "2024-08": {
    "scored": 30,
-   "seo": 70.0,
-   "aeo": 54.5,
-   "geo": 46.0,
-   "overall": 57.0,
+   "seo": 77.0,
+   "aeo": 56.1,
+   "geo": 46.2,
+   "overall": 60.0,
    "grades": {
-    "🟢": 0,
+    "🟢": 1,
     "🟡": 28,
-    "🔴": 2
+    "🔴": 1
    }
   },
   "2024-09": {
    "scored": 27,
-   "seo": 68.5,
-   "aeo": 55.0,
-   "geo": 41.4,
-   "overall": 55.0,
+   "seo": 77.4,
+   "aeo": 56.6,
+   "geo": 41.7,
+   "overall": 58.7,
    "grades": {
-    "🟢": 1,
+    "🟢": 2,
     "🟡": 23,
-    "🔴": 3
+    "🔴": 2
    }
   },
   "2024-10": {
    "scored": 28,
-   "seo": 69.1,
-   "aeo": 53.0,
+   "seo": 74.8,
+   "aeo": 54.2,
    "geo": 44.6,
-   "overall": 55.6,
+   "overall": 57.9,
    "grades": {
     "🟢": 3,
     "🟡": 24,
@@ -711,62 +711,62 @@
   },
   "2024-11": {
    "scored": 33,
-   "seo": 67.2,
-   "aeo": 51.7,
-   "geo": 39.9,
-   "overall": 53.1,
+   "seo": 76.0,
+   "aeo": 52.8,
+   "geo": 40.8,
+   "overall": 56.7,
    "grades": {
-    "🟢": 0,
-    "🟡": 26,
-    "🔴": 7
+    "🟢": 1,
+    "🟡": 29,
+    "🔴": 3
    }
   },
   "2024-12": {
    "scored": 29,
-   "seo": 63.9,
-   "aeo": 66.5,
-   "geo": 32.2,
-   "overall": 54.2,
+   "seo": 71.8,
+   "aeo": 68.1,
+   "geo": 33.5,
+   "overall": 57.9,
    "grades": {
-    "🟢": 0,
-    "🟡": 26,
+    "🟢": 1,
+    "🟡": 25,
     "🔴": 3
    }
   },
   "2025-01": {
    "scored": 25,
-   "seo": 63.1,
-   "aeo": 56.0,
-   "geo": 31.6,
-   "overall": 50.2,
+   "seo": 72.2,
+   "aeo": 57.6,
+   "geo": 33.0,
+   "overall": 54.4,
    "grades": {
     "🟢": 1,
-    "🟡": 16,
-    "🔴": 8
+    "🟡": 19,
+    "🔴": 5
    }
   },
   "2025-02": {
    "scored": 19,
-   "seo": 68.0,
-   "aeo": 57.7,
-   "geo": 34.0,
-   "overall": 53.4,
+   "seo": 74.7,
+   "aeo": 59.1,
+   "geo": 35.3,
+   "overall": 56.5,
    "grades": {
     "🟢": 1,
-    "🟡": 14,
-    "🔴": 4
+    "🟡": 15,
+    "🔴": 3
    }
   },
   "2025-03": {
    "scored": 15,
-   "seo": 73.6,
-   "aeo": 58.2,
-   "geo": 40.4,
-   "overall": 57.7,
+   "seo": 77.5,
+   "aeo": 59.1,
+   "geo": 40.9,
+   "overall": 59.5,
    "grades": {
     "🟢": 0,
-    "🟡": 13,
-    "🔴": 2
+    "🟡": 14,
+    "🔴": 1
    }
   },
   "2025-04": {
@@ -819,14 +819,14 @@
   },
   "2025-08": {
    "scored": 10,
-   "seo": 71.8,
-   "aeo": 55.1,
-   "geo": 34.2,
-   "overall": 53.9,
+   "seo": 75.3,
+   "aeo": 55.8,
+   "geo": 34.8,
+   "overall": 55.5,
    "grades": {
     "🟢": 0,
-    "🟡": 8,
-    "🔴": 2
+    "🟡": 9,
+    "🔴": 1
    }
   },
   "2025-09": {
@@ -843,26 +843,26 @@
   },
   "2025-10": {
    "scored": 18,
-   "seo": 58.2,
-   "aeo": 54.8,
-   "geo": 27.4,
-   "overall": 46.9,
+   "seo": 61.2,
+   "aeo": 55.2,
+   "geo": 27.7,
+   "overall": 48.2,
    "grades": {
     "🟢": 1,
-    "🟡": 8,
-    "🔴": 9
+    "🟡": 9,
+    "🔴": 8
    }
   },
   "2025-11": {
    "scored": 15,
-   "seo": 60.4,
-   "aeo": 50.3,
-   "geo": 27.1,
-   "overall": 45.9,
+   "seo": 66.8,
+   "aeo": 51.1,
+   "geo": 28.0,
+   "overall": 48.7,
    "grades": {
     "🟢": 2,
-    "🟡": 4,
-    "🔴": 9
+    "🟡": 6,
+    "🔴": 7
    }
   },
   "2025-12": {
@@ -891,10 +891,10 @@
   },
   "2026-02": {
    "scored": 28,
-   "seo": 66.6,
+   "seo": 67.5,
    "aeo": 62.7,
    "geo": 45.1,
-   "overall": 58.2,
+   "overall": 58.5,
    "grades": {
     "🟢": 6,
     "🟡": 18,
@@ -903,7 +903,7 @@
   },
   "2026-03": {
    "scored": 29,
-   "seo": 62.6,
+   "seo": 62.7,
    "aeo": 57.2,
    "geo": 45.2,
    "overall": 55.0,
@@ -915,10 +915,10 @@
   },
   "2026-04": {
    "scored": 28,
-   "seo": 57.8,
+   "seo": 58.8,
    "aeo": 57.3,
    "geo": 36.4,
-   "overall": 50.5,
+   "overall": 50.9,
    "grades": {
     "🟢": 0,
     "🟡": 19,
@@ -927,25 +927,25 @@
   },
   "2026-05": {
    "scored": 27,
-   "seo": 63.3,
-   "aeo": 54.9,
+   "seo": 67.2,
+   "aeo": 55.4,
    "geo": 45.3,
-   "overall": 54.6,
+   "overall": 56.1,
    "grades": {
-    "🟢": 2,
-    "🟡": 21,
+    "🟢": 3,
+    "🟡": 20,
     "🔴": 4
    }
   },
   "2026-06": {
    "scored": 37,
-   "seo": 64.3,
+   "seo": 65.7,
    "aeo": 57.0,
    "geo": 48.8,
-   "overall": 56.8,
+   "overall": 57.2,
    "grades": {
-    "🟢": 5,
-    "🟡": 25,
+    "🟢": 6,
+    "🟡": 24,
     "🔴": 7
    }
   },
@@ -963,10 +963,10 @@
   },
   "2026-08": {
    "scored": 14,
-   "seo": 57.7,
+   "seo": 58.1,
    "aeo": 53.9,
    "geo": 56.6,
-   "overall": 56.0,
+   "overall": 56.1,
    "grades": {
     "🟢": 2,
     "🟡": 10,
@@ -975,10 +975,10 @@
   },
   "2026-09": {
    "scored": 32,
-   "seo": 55.6,
-   "aeo": 53.6,
+   "seo": 56.7,
+   "aeo": 53.8,
    "geo": 53.2,
-   "overall": 54.2,
+   "overall": 54.6,
    "grades": {
     "🟢": 6,
     "🟡": 16,
@@ -987,10 +987,10 @@
   },
   "2026-10": {
    "scored": 30,
-   "seo": 45.8,
+   "seo": 46.6,
    "aeo": 39.1,
    "geo": 55.2,
-   "overall": 47.2,
+   "overall": 47.5,
    "grades": {
     "🟢": 7,
     "🟡": 6,
@@ -999,23 +999,30 @@
   },
   "2026-11": {
    "scored": 89,
-   "seo": 43.0,
-   "aeo": 37.3,
-   "geo": 50.9,
-   "overall": 44.1,
+   "seo": 45.3,
+   "aeo": 37.6,
+   "geo": 51.2,
+   "overall": 45.0,
    "grades": {
     "🟢": 13,
-    "🟡": 20,
-    "🔴": 56
+    "🟡": 23,
+    "🔴": 53
    }
   }
  },
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 862,
+   "count": 863,
    "share": 63.2,
    "examples": [
+    {
+     "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
+     "url": "https://www.threads.com/@cfs_korea_/post/DgRq3HkAuJ-",
+     "platform": "threads",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-28"
+    },
     {
      "title": "시공일정 1일 줄이고 인건비도 2인 줄이는 방법",
      "url": "https://www.threads.com/@cfs_korea_/post/DgJn0WHEe_A",
@@ -1029,20 +1036,13 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-17"
-    },
-    {
-     "title": "연마기 렌탈 안내",
-     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
-     "platform": "instagram_reel",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-16"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
-   "count": 672,
-   "share": 49.2,
+   "count": 705,
+   "share": 51.6,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1097,8 +1097,8 @@
   },
   {
    "issue": "질문형 제목 없음",
-   "count": 532,
-   "share": 39.0,
+   "count": 534,
+   "share": 39.1,
    "examples": [
     {
      "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
@@ -1153,8 +1153,8 @@
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 268,
-   "share": 19.6,
+   "count": 270,
+   "share": 19.8,
    "examples": [
     {
      "title": "패드는 멀쩡한데 바닥에 자국이 남는다면, 패드보다 본드부터 확인해 보세요!",
@@ -1164,34 +1164,6 @@
      "published_at": "2026-11-30"
     },
     {
-     "title": "연마·철거 사장님 드림카, 자동화연마 탑승형 연마기 CFS-1000",
-     "url": "https://www.youtube.com/shorts/2NrU1e078pU",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-23"
-    },
-    {
-     "title": "CFS-1000 탑승형 연마기 소개",
-     "url": "https://www.instagram.com/reel/Df9ON-tRRGW/",
-     "platform": "instagram_reel",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-20"
-    }
-   ]
-  },
-  {
-   "issue": "장비 모델·스펙 없음",
-   "count": 169,
-   "share": 12.4,
-   "examples": [
-    {
-     "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgRq3HkAuJ-",
-     "platform": "threads",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-28"
-    },
-    {
      "title": "시공일정 1일 줄이고 인건비도 2인 줄이는 방법",
      "url": "https://www.threads.com/@cfs_korea_/post/DgJn0WHEe_A",
      "platform": "threads",
@@ -1199,9 +1171,9 @@
      "published_at": "2026-11-25"
     },
     {
-     "title": "힘들이며 연마하는 시대 끝났다...! 부드럽게 한번에 쫙-연마되는거 보이지?!",
-     "url": "https://www.threads.com/@cfs_korea_/post/DgEXWEcAksZ",
-     "platform": "threads",
+     "title": "연마·철거 사장님 드림카, 자동화연마 탑승형 연마기 CFS-1000",
+     "url": "https://www.youtube.com/shorts/2NrU1e078pU",
+     "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-23"
     }
@@ -1209,8 +1181,8 @@
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 134,
-   "share": 9.8,
+   "count": 136,
+   "share": 10.0,
    "examples": [
     {
      "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
@@ -1260,6 +1232,34 @@
      "platform": "threads",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "issue": "장비 모델·스펙 없음",
+   "count": 68,
+   "share": 5.0,
+   "examples": [
+    {
+     "title": "힘들이며 연마하는 시대 끝났다...! 부드럽게 한번에 쫙-연마되는거 보이지?!",
+     "url": "https://www.threads.com/@cfs_korea_/post/DgEXWEcAksZ",
+     "platform": "threads",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-23"
+    },
+    {
+     "title": "'사장님 리모콘으로 연마하니까 진짜 개편해요'",
+     "url": "https://www.threads.com/@cfs_korea_/post/DgEoHmBD5SK",
+     "platform": "threads",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-23"
+    },
+    {
+     "title": "얘들아~! 우리 제품 해외에도 진출했어!",
+     "url": "https://www.threads.com/@cfs_korea_/post/DgCirOzAl08",
+     "platform": "threads",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-22"
     }
    ]
   },
@@ -1707,10 +1707,23 @@
    "published_at": "2026-11-24",
    "title": "연마기 선택 시 확인할 질문 3가지",
    "url": "https://www.instagram.com/p/DgKDMnsGr5H/",
-   "seo_score": 91,
+   "seo_score": 95,
    "aeo_score": 77,
    "geo_score": 82,
-   "overall_score": 83,
+   "overall_score": 85,
+   "grade": "🟢",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)"
+  },
+  {
+   "platform": "youtube_short",
+   "account_name": "CFS KOREA",
+   "published_at": "2026-11-10",
+   "title": "500평 연마, 일반 연마기로 17일? 장비별 일수 계산해 봤습니다 #연마기 #콘크리트폴리싱 #연마기계 #바닥샌딩 #바닥철거",
+   "url": "https://www.youtube.com/shorts/6fIFU6v_UTw",
+   "seo_score": 97,
+   "aeo_score": 72,
+   "geo_score": 83,
+   "overall_score": 84,
    "grade": "🟢",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
@@ -1755,17 +1768,21 @@
    "published_at": "2023-04-07"
   },
   {
-   "platform": "youtube_short",
-   "account_name": "CFS KOREA",
-   "published_at": "2026-11-10",
-   "title": "500평 연마, 일반 연마기로 17일? 장비별 일수 계산해 봤습니다 #연마기 #콘크리트폴리싱 #연마기계 #바닥샌딩 #바닥철거",
-   "url": "https://www.youtube.com/shorts/6fIFU6v_UTw",
-   "seo_score": 92,
-   "aeo_score": 72,
-   "geo_score": 83,
+   "seo_score": 88,
+   "aeo_score": 83,
+   "geo_score": 76,
    "overall_score": 82,
    "grade": "🟢",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)"
+   "issues": [],
+   "improvement": "장비 스펙·모델명·서비스 범위를 계속 갱신하세요.",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "business_line": "CFS장비",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=6B6AE820036AD84EB04C1F1AB14E1CDA55D5&seedMediaType=SHORT_FORM",
+   "platform": "clip",
+   "account_name": "CFS KOREA",
+   "title": "바닥 시공, 아직도 사람 손에만 맡기세요?",
+   "category": "클립",
+   "published_at": "2026-09-14"
   },
   {
    "seo_score": 90,
@@ -1842,26 +1859,6 @@
    "title": "창원 콘크리트폴리싱이 인기 있는 바닥재인 이유?",
    "category": "콘크리트 폴리싱",
    "published_at": "2023-10-05"
-  },
-  {
-   "seo_score": 90,
-   "aeo_score": 76,
-   "geo_score": 76,
-   "overall_score": 81,
-   "grade": "🟢",
-   "issues": [
-    "Q&A 구조 없음",
-    "오래된 콘텐츠"
-   ],
-   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
-   "source": "자동 평가(규칙 기반 v1)",
-   "business_line": "시공",
-   "url": "https://blog.naver.com/kyk123146/223229575463",
-   "platform": "blog",
-   "account_name": "올인원 이엔씨",
-   "title": "부산 에폭시제거 업체가 안내해 드리는 바닥 보수 방법",
-   "category": "에폭시/우레탄 면갈이",
-   "published_at": "2023-10-06"
   }
  ]
 }

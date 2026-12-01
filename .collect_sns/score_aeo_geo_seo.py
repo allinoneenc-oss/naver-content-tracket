@@ -111,16 +111,19 @@ GRIT_RE = re.compile(r'#\s?\d{2,4}(?!\s?[평㎡])(?!\d)')
 CHEM_TERMS = ['본드', '리튬하드너', '표면강화제', '하드너', '실러', '세라믹', '에폭시', '우레탄',
               '레진패드', '다이아패드', '다이아몬드패드', '메탈패드', '연마석', '브러시', '경화제',
               '염색제', '보수제', '약품', '소모품', '집진']
+# 장비 그 자체를 가리키는 키워드 — 이 말이 제목·본문에 있으면 장비 콘텐츠로 인정해 가점
+MACHINE_TERMS = ['연마기', '연마 장비', '연마장비', '연삭기', '광택기', '집진기', '연마패드',
+                 '그라인더', '탈구기', '폴리싱머신', '폴리싱 머신']
 COVERAGE_RE = re.compile(r'전국|전\s?지역|수도권')
 SERVICE_HINT_RE = re.compile(r'렌탈|데모|A/?S|에이에스|출장|방문|배송|설치|유지보수|무상점검', re.I)
 
 
 def equip_spec_level(text):
-    """장비 모델명·스펙(단위)·소모품 규격(입도)·약품명 신호를 가중 합산."""
+    """장비 모델명·스펙(단위)·소모품 규격(입도)·약품명·장비 키워드(연마기·연삭기 등) 신호를 가중 합산."""
     return (2 * len(EQUIP_MODEL_RE.findall(text))
             + len(UNIT_RE.findall(text))
             + len(GRIT_RE.findall(text))
-            + len([c for c in CHEM_TERMS if c in text]))
+            + len([c for c in CHEM_TERMS + MACHINE_TERMS if c in text]))
 
 
 def service_hints(text):
@@ -277,7 +280,7 @@ def score_item(item, now=NOW):
         add(seo_checks, 'title_service', 22, 0, True, '서비스 키워드 없음',
             '제목에 핵심 서비스어(예: 콘크리트 폴리싱·테라조)를 넣으세요')
     if equip:
-        if title_equip_specs >= 2:
+        if title_equip_specs >= 1:
             add(seo_checks, 'spec', 20, 20)
         elif equip_signals >= 4:
             add(seo_checks, 'spec', 20, 16)
@@ -285,7 +288,7 @@ def score_item(item, now=NOW):
             add(seo_checks, 'spec', 20, 9)
         else:
             add(seo_checks, 'spec', 20, 0, True, '장비 모델·스펙 없음',
-                '장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요',
+                '제목·본문에 장비명(연마기·연삭기·광택기·집진기)이나 모델명(CFS-K520·KN86·KP-70)·입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 단서를 넣으세요',
                 concept='spec')
     elif title_regions:
         add(seo_checks, 'region', 20, 20)
