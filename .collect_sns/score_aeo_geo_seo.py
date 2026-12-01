@@ -41,6 +41,26 @@ NOW_ISO = NOW.isoformat(timespec='seconds')
 
 SHEET_URL = '/workspace/downloads/tracker_sheet.xlsx'
 
+# ── 척도 보정 (2026-12-01 대표 피드백) ──────────────────
+# 우리 키워드는 시공·장비·패널 같은 뾰족한 B2B 니치라, 일반 대형 키워드 기준의
+# 100점 척도로 재면 구조적으로 낮게 나온다. 그래서 '기존 70점 달성 = 100점 만점'으로
+# 환산해 표기한다(원점수 ÷ 0.7, 100점에서 멈춤). 원점수도 함께 남겨 둔다.
+CALIBRATION_BASE = 70.0
+CALIBRATION_NOTE = '니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)'
+
+
+def calibrate(score):
+    """원점수(0~100) → 보정 점수(기존 70점 = 100점 만점, 상한 100)."""
+    if score is None:
+        return None
+    return min(100, int(round(score * 100.0 / CALIBRATION_BASE)))
+
+
+def grade_of(score):
+    if score is None:
+        return ''
+    return '🟢' if score >= 70 else ('🟡' if score >= 45 else '🔴')
+
 PLATFORM_LABEL = {
     'blog': '네이버 블로그', 'clip': '네이버 클립',
     'instagram_reel': '인스타 릴스', 'instagram_post': '인스타 캐러셀',
@@ -501,9 +521,11 @@ def score_item(item, now=NOW):
         pts = sum(c['pts'] for c in checks if c['measured'])
         return round(100 * pts / mx) if mx else 0
 
-    seo, aeo, geo = total(seo_checks), total(aeo_checks), total(geo_checks)
+    seo_raw, aeo_raw, geo_raw = total(seo_checks), total(aeo_checks), total(geo_checks)
+    # 기존 70점 = 100점 만점으로 환산한 뒤, 같은 가중치로 종합·등급을 다시 낸다.
+    seo, aeo, geo = calibrate(seo_raw), calibrate(aeo_raw), calibrate(geo_raw)
     overall = round(0.34 * seo + 0.33 * aeo + 0.33 * geo)
-    grade = '🟢' if overall >= 70 else ('🟡' if overall >= 45 else '🔴')
+    grade = grade_of(overall)
 
     def uniq(seq):
         out = []
@@ -529,6 +551,7 @@ def score_item(item, now=NOW):
         'seo_score': seo, 'aeo_score': aeo, 'geo_score': geo, 'overall_score': overall,
         'grade': grade, 'issues': issues[:4], 'improvement': improvement,
         'source': method,
+        'raw': {'seo': seo_raw, 'aeo': aeo_raw, 'geo': geo_raw},
         'hits': {
             'regions': regions, 'title_regions': title_regions, 'services': services[:4],
             'title_services': title_services[:3], 'specs': len(specs), 'hashtags': len(tags),
@@ -618,20 +641,29 @@ def _homepage_seed_index(seed_rows):
 
 
 def seed_eval(rows):
-    """같은 URL에 시트 행이 여럿이면 첫 행을 쓴다."""
+    """같은 URL에 시트 행이 여럿이면 첫 행을 쓴다.
+
+    시트 점수(원점수 100점 척도)도 자동 평가분과 같은 '70점=100점' 기준으로 환산해
+    대시보드에서 모든 매체가 같은 자로 비교되게 한다. 원점수는 raw로 남긴다.
+    """
     r = rows[0]
     issues = r.get('issues')
     if isinstance(issues, str):
         issues = [issues]
+    raw = {k: (None if r.get(k) is None else int(round(r[k]))) for k in ('seo', 'aeo', 'geo')}
+    raw['overall'] = None if r.get('overall') is None else int(round(r['overall']))
+    seo, aeo, geo = calibrate(raw['seo']), calibrate(raw['aeo']), calibrate(raw['geo'])
+    if None not in (seo, aeo, geo):
+        overall = round(0.34 * seo + 0.33 * aeo + 0.33 * geo)
+    else:
+        overall = calibrate(raw['overall'])
     return {
-        'seo_score': None if r.get('seo') is None else int(round(r['seo'])),
-        'aeo_score': None if r.get('aeo') is None else int(round(r['aeo'])),
-        'geo_score': None if r.get('geo') is None else int(round(r['geo'])),
-        'overall_score': None if r.get('overall') is None else int(round(r['overall'])),
-        'grade': r.get('grade') or '🟡',
+        'seo_score': seo, 'aeo_score': aeo, 'geo_score': geo, 'overall_score': overall,
+        'grade': grade_of(overall) or (r.get('grade') or '🟡'),
         'issues': [str(x) for x in (issues or []) if x],
         'improvement': r.get('improvement') or '',
-        'source': '시트 평가(보존)',
+        'source': '시트 평가(보존 · 70=100 보정)',
+        'raw': raw,
     }
 
 
@@ -742,13 +774,14 @@ def main():
         else:
             auto = score_item(it)
             ev = {k: auto[k] for k in ('seo_score', 'aeo_score', 'geo_score', 'overall_score',
-                                       'grade', 'issues', 'improvement', 'source')}
+                                       'grade', 'issues', 'improvement', 'source', 'raw')}
             stats['auto_sns'] += 1
         it['seo_score'] = ev['seo_score']
         it['aeo_score'] = ev['aeo_score']
         it['geo_score'] = ev['geo_score']
         it['overall_score'] = ev['overall_score']
         it['aeo_geo_seo_grade'] = ev['grade']
+        it['aeo_geo_seo_raw'] = ev.get('raw')
         it['aeo_geo_seo_issues'] = ev['issues']
         it['aeo_geo_seo_improvement'] = ev['improvement']
         it['aeo_geo_seo_source'] = ev['source']
@@ -780,6 +813,8 @@ def main():
         'method': '시트 197행 평가는 URL 매칭으로 보존하고, 나머지는 .collect_sns/score_aeo_geo_seo.py 규칙으로 평가 — 시공·패널은 지역·수치·Q&A·링크·CTA, CFS장비는 모델명·스펙·서비스 범위(전국/렌탈/데모/AS)',
         'weights': {'overall': 'SEO 34% + AEO 33% + GEO 33%'},
         'grades': {'🟢': '70점 이상', '🟡': '45~69점', '🔴': '45점 미만'},
+        'calibration': {'note': CALIBRATION_NOTE, 'formula': 'min(100, round(원점수 ÷ 0.7))',
+                        'raw_field': 'aeo_geo_seo_raw', 'applies_to': 'seo · aeo · geo · overall'},
     }
 
     # ── 네이버 ───────────────────────────────────────────
@@ -795,13 +830,13 @@ def main():
         else:
             auto = score_item(it)
             ev = {k: auto[k] for k in ('seo_score', 'aeo_score', 'geo_score', 'overall_score',
-                                       'grade', 'issues', 'improvement', 'source')}
+                                       'grade', 'issues', 'improvement', 'source', 'raw')}
             stats['auto_naver'] += 1
         row = {
             'seo_score': ev['seo_score'], 'aeo_score': ev['aeo_score'],
             'geo_score': ev['geo_score'], 'overall_score': ev['overall_score'],
             'grade': ev['grade'], 'issues': ev['issues'], 'improvement': ev['improvement'],
-            'source': ev['source'],
+            'source': ev['source'], 'raw': ev.get('raw'),
             'business_line': classify_business_line(it.get('title'), it.get('category'),
                                                    it.get('keywords'), it.get('content') or '',
                                                    it.get('account_name')),
@@ -825,13 +860,22 @@ def main():
         if k in naver_keys or k in sns_keys:
             continue
         for r in rows:
+            s_seo, s_aeo, s_geo = r.get('seo'), r.get('aeo'), r.get('geo')
+            c_seo = calibrate(None if s_seo is None else int(round(s_seo)))
+            c_aeo = calibrate(None if s_aeo is None else int(round(s_aeo)))
+            c_geo = calibrate(None if s_geo is None else int(round(s_geo)))
+            if None not in (c_seo, c_aeo, c_geo):
+                c_all = round(0.34 * c_seo + 0.33 * c_aeo + 0.33 * c_geo)
+            else:
+                c_all = calibrate(None if r.get('overall') is None else int(round(r['overall'])))
             sheet_only.append({
                 'channel': r.get('channel'), 'brand': r.get('brand'), 'published_at': r.get('published_at'),
                 'topic': r.get('topic'), 'url': r.get('url'),
-                'seo_score': r.get('seo'), 'aeo_score': r.get('aeo'), 'geo_score': r.get('geo'),
-                'overall_score': r.get('overall'), 'grade': r.get('grade'),
+                'seo_score': c_seo, 'aeo_score': c_aeo, 'geo_score': c_geo,
+                'overall_score': c_all, 'grade': grade_of(c_all) or r.get('grade'),
                 'issues': [r['issues']] if r.get('issues') else [],
-                'improvement': r.get('improvement'), 'source': '시트 평가(보존)',
+                'improvement': r.get('improvement'), 'source': '시트 평가(보존 · 70=100 보정)',
+                'raw': {'seo': s_seo, 'aeo': s_aeo, 'geo': s_geo, 'overall': r.get('overall')},
             })
 
     def nv_block(rows):
@@ -857,6 +901,8 @@ def main():
             'method': 'URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.',
             'weights': {'overall': 'SEO 34% + AEO 33% + GEO 33%'},
             'grades': {'🟢': '70점 이상', '🟡': '45~69점', '🔴': '45점 미만'},
+            'calibration': {'note': CALIBRATION_NOTE, 'formula': 'min(100, round(원점수 ÷ 0.7))',
+                            'raw_field': 'raw', 'applies_to': 'seo · aeo · geo · overall'},
             'counts': {
                 'naver_items': len(nv_scored), 'seed_matched': stats['seed_naver'],
                 'auto_scored': stats['auto_naver'], 'sheet_only_rows': len(sheet_only),
@@ -914,6 +960,8 @@ def main():
             'method': '시트 평가 보존 + 규칙 기반 자동 평가',
             'weights': {'seo': 34, 'aeo': 33, 'geo': 33},
             'grade_cut': {'green': 70, 'yellow': 45},
+            'calibration': {'note': CALIBRATION_NOTE, 'formula': 'min(100, round(원점수 ÷ 0.7))',
+                            'applies_to': 'seo · aeo · geo · overall (시트 시드 포함 전 매체)'},
         },
         'total': total_block,
         'by_account': by_account,

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T09:44:13+09:00",
+  "updated_at": "2026-12-01T17:38:12+09:00",
   "total_items": 1486,
   "seed_items": 76,
   "auto_items": 1289,
@@ -29,369 +29,374 @@
   "grade_cut": {
    "green": 70,
    "yellow": 45
+  },
+  "calibration": {
+   "note": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
+   "formula": "min(100, round(원점수 ÷ 0.7))",
+   "applies_to": "seo · aeo · geo · overall (시트 시드 포함 전 매체)"
   }
  },
  "total": {
   "scored": 1486,
-  "seo": 67.4,
-  "aeo": 55.2,
-  "geo": 45.5,
-  "overall": 56.2,
+  "seo": 88.4,
+  "aeo": 77.1,
+  "geo": 64.5,
+  "overall": 76.8,
   "grades": {
-   "🟢": 149,
-   "🟡": 1099,
-   "🔴": 238
+   "🟢": 1074,
+   "🟡": 383,
+   "🔴": 29
   }
  },
  "by_account": {
   "올인원 이엔씨": {
    "scored": 1091,
-   "seo": 64.0,
-   "aeo": 54.6,
-   "geo": 45.7,
-   "overall": 54.9,
+   "seo": 86.0,
+   "aeo": 76.1,
+   "geo": 64.9,
+   "overall": 75.7,
    "grades": {
-    "🟢": 90,
-    "🟡": 785,
-    "🔴": 216
+    "🟢": 749,
+    "🟡": 315,
+    "🔴": 27
    }
   },
   "CFS KOREA": {
    "scored": 395,
-   "seo": 76.6,
-   "aeo": 57.0,
-   "geo": 45.0,
-   "overall": 59.8,
+   "seo": 95.0,
+   "aeo": 79.7,
+   "geo": 63.5,
+   "overall": 79.6,
    "grades": {
-    "🟢": 59,
-    "🟡": 314,
-    "🔴": 22
+    "🟢": 325,
+    "🟡": 68,
+    "🔴": 2
    }
   }
  },
  "by_platform": {
   "blog": {
    "scored": 1037,
-   "seo": 72.3,
-   "aeo": 58.3,
-   "geo": 43.3,
-   "overall": 58.1,
+   "seo": 93.6,
+   "aeo": 81.3,
+   "geo": 61.5,
+   "overall": 78.9,
    "grades": {
-    "🟢": 102,
-    "🟡": 822,
-    "🔴": 113
+    "🟢": 812,
+    "🟡": 216,
+    "🔴": 9
    }
   },
   "clip": {
    "scored": 66,
-   "seo": 53.5,
-   "aeo": 48.7,
-   "geo": 46.7,
-   "overall": 49.8,
+   "seo": 71.9,
+   "aeo": 67.0,
+   "geo": 66.1,
+   "overall": 68.3,
    "grades": {
-    "🟢": 7,
-    "🟡": 28,
-    "🔴": 31
+    "🟢": 28,
+    "🟡": 36,
+    "🔴": 2
    }
   },
   "instagram_reel": {
    "scored": 75,
-   "seo": 58.2,
-   "aeo": 50.1,
-   "geo": 53.0,
-   "overall": 53.9,
+   "seo": 80.7,
+   "aeo": 71.2,
+   "geo": 75.0,
+   "overall": 75.6,
    "grades": {
-    "🟢": 7,
-    "🟡": 55,
-    "🔴": 13
+    "🟢": 52,
+    "🟡": 20,
+    "🔴": 3
    }
   },
   "instagram_post": {
    "scored": 13,
-   "seo": 60.8,
-   "aeo": 55.6,
-   "geo": 58.5,
-   "overall": 58.6,
+   "seo": 78.8,
+   "aeo": 77.7,
+   "geo": 80.5,
+   "overall": 79.0,
    "grades": {
-    "🟢": 5,
-    "🟡": 5,
-    "🔴": 3
+    "🟢": 9,
+    "🟡": 3,
+    "🔴": 1
    }
   },
   "youtube_long": {
    "scored": 27,
-   "seo": 66.9,
-   "aeo": 58.3,
-   "geo": 49.2,
-   "overall": 58.1,
+   "seo": 87.3,
+   "aeo": 79.5,
+   "geo": 70.2,
+   "overall": 79.0,
    "grades": {
-    "🟢": 5,
-    "🟡": 19,
-    "🔴": 3
+    "🟢": 19,
+    "🟡": 8,
+    "🔴": 0
    }
   },
   "youtube_short": {
    "scored": 87,
-   "seo": 58.4,
-   "aeo": 51.4,
-   "geo": 49.1,
-   "overall": 53.1,
+   "seo": 77.3,
+   "aeo": 71.5,
+   "geo": 68.7,
+   "overall": 72.5,
    "grades": {
-    "🟢": 19,
-    "🟡": 43,
-    "🔴": 25
+    "🟢": 46,
+    "🟡": 36,
+    "🔴": 5
    }
   },
   "threads": {
    "scored": 46,
-   "seo": 33.5,
-   "aeo": 26.9,
-   "geo": 47.0,
-   "overall": 36.3,
+   "seo": 47.9,
+   "aeo": 38.6,
+   "geo": 67.1,
+   "overall": 51.1,
    "grades": {
-    "🟢": 0,
-    "🟡": 8,
-    "🔴": 38
+    "🟢": 7,
+    "🟡": 31,
+    "🔴": 8
    }
   },
   "tistory": {
    "scored": 14,
-   "seo": 65.9,
-   "aeo": 63.6,
-   "geo": 43.6,
-   "overall": 57.6,
+   "seo": 85.4,
+   "aeo": 84.7,
+   "geo": 61.0,
+   "overall": 77.1,
    "grades": {
-    "🟢": 4,
-    "🟡": 6,
-    "🔴": 4
+    "🟢": 10,
+    "🟡": 4,
+    "🔴": 0
    }
   },
   "homepage": {
    "scored": 121,
-   "seo": 58.4,
-   "aeo": 47.4,
-   "geo": 53.7,
-   "overall": 53.5,
+   "seo": 82.4,
+   "aeo": 67.6,
+   "geo": 76.6,
+   "overall": 75.6,
    "grades": {
-    "🟢": 0,
-    "🟡": 113,
-    "🔴": 8
+    "🟢": 91,
+    "🟡": 29,
+    "🔴": 1
    }
   }
  },
  "by_business_line": {
   "패널": {
    "scored": 9,
-   "seo": 60.1,
-   "aeo": 56.2,
-   "geo": 46.4,
-   "overall": 54.2,
+   "seo": 84.0,
+   "aeo": 80.3,
+   "geo": 66.3,
+   "overall": 77.0,
    "grades": {
-    "🟢": 1,
-    "🟡": 6,
-    "🔴": 2
+    "🟢": 6,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "CFS장비": {
    "scored": 276,
-   "seo": 78.8,
-   "aeo": 57.2,
-   "geo": 39.5,
-   "overall": 58.8,
+   "seo": 95.8,
+   "aeo": 79.9,
+   "geo": 56.1,
+   "overall": 77.5,
    "grades": {
-    "🟢": 25,
-    "🟡": 236,
-    "🔴": 15
+    "🟢": 217,
+    "🟡": 59,
+    "🔴": 0
    }
   },
   "시공": {
    "scored": 818,
-   "seo": 68.8,
-   "aeo": 57.9,
-   "geo": 44.8,
-   "overall": 57.3,
+   "seo": 91.2,
+   "aeo": 80.6,
+   "geo": 63.6,
+   "overall": 78.6,
    "grades": {
-    "🟢": 83,
-    "🟡": 608,
-    "🔴": 127
+    "🟢": 617,
+    "🟡": 190,
+    "🔴": 11
    }
   }
  },
  "by_month": {
   "2021-02": {
    "scored": 16,
-   "seo": 78.6,
-   "aeo": 66.7,
-   "geo": 52.1,
-   "overall": 65.8,
+   "seo": 100.0,
+   "aeo": 92.2,
+   "geo": 74.1,
+   "overall": 88.8,
    "grades": {
-    "🟢": 5,
-    "🟡": 11,
+    "🟢": 16,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2021-03": {
    "scored": 9,
-   "seo": 70.1,
-   "aeo": 58.6,
-   "geo": 44.0,
-   "overall": 57.7,
+   "seo": 93.0,
+   "aeo": 81.6,
+   "geo": 62.8,
+   "overall": 79.1,
    "grades": {
-    "🟢": 1,
-    "🟡": 7,
-    "🔴": 1
+    "🟢": 6,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2021-04": {
    "scored": 4,
-   "seo": 76.8,
-   "aeo": 65.2,
-   "geo": 56.8,
-   "overall": 66.2,
+   "seo": 99.8,
+   "aeo": 88.8,
+   "geo": 81.0,
+   "overall": 90.0,
    "grades": {
-    "🟢": 1,
-    "🟡": 3,
+    "🟢": 4,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2021-05": {
    "scored": 10,
-   "seo": 72.6,
-   "aeo": 52.3,
-   "geo": 55.5,
-   "overall": 60.2,
+   "seo": 95.0,
+   "aeo": 74.6,
+   "geo": 77.4,
+   "overall": 82.4,
    "grades": {
-    "🟢": 1,
-    "🟡": 7,
-    "🔴": 2
+    "🟢": 8,
+    "🟡": 2,
+    "🔴": 0
    }
   },
   "2021-06": {
    "scored": 10,
-   "seo": 84.1,
-   "aeo": 49.9,
-   "geo": 54.6,
-   "overall": 63.3,
+   "seo": 100.0,
+   "aeo": 71.3,
+   "geo": 75.7,
+   "overall": 82.6,
    "grades": {
-    "🟢": 3,
-    "🟡": 7,
+    "🟢": 10,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2021-07": {
    "scored": 6,
-   "seo": 74.0,
-   "aeo": 55.2,
-   "geo": 54.5,
-   "overall": 61.5,
+   "seo": 98.8,
+   "aeo": 77.3,
+   "geo": 77.7,
+   "overall": 84.8,
    "grades": {
-    "🟢": 1,
-    "🟡": 5,
+    "🟢": 6,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2021-08": {
    "scored": 12,
-   "seo": 69.6,
-   "aeo": 49.2,
-   "geo": 44.8,
-   "overall": 54.6,
+   "seo": 92.1,
+   "aeo": 70.2,
+   "geo": 64.0,
+   "overall": 75.5,
    "grades": {
-    "🟢": 0,
-    "🟡": 9,
-    "🔴": 3
+    "🟢": 9,
+    "🟡": 1,
+    "🔴": 2
    }
   },
   "2021-09": {
    "scored": 17,
-   "seo": 74.9,
-   "aeo": 57.1,
-   "geo": 54.8,
-   "overall": 62.4,
+   "seo": 97.8,
+   "aeo": 80.2,
+   "geo": 77.2,
+   "overall": 85.2,
    "grades": {
-    "🟢": 3,
-    "🟡": 14,
+    "🟢": 16,
+    "🟡": 1,
     "🔴": 0
    }
   },
   "2021-10": {
    "scored": 19,
-   "seo": 79.2,
-   "aeo": 54.9,
-   "geo": 54.1,
-   "overall": 62.9,
+   "seo": 100.0,
+   "aeo": 78.0,
+   "geo": 76.3,
+   "overall": 84.8,
    "grades": {
-    "🟢": 2,
-    "🟡": 17,
+    "🟢": 19,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2021-11": {
    "scored": 22,
-   "seo": 78.1,
-   "aeo": 52.9,
-   "geo": 53.5,
-   "overall": 61.7,
+   "seo": 100.0,
+   "aeo": 74.9,
+   "geo": 75.9,
+   "overall": 83.8,
    "grades": {
-    "🟢": 1,
-    "🟡": 21,
+    "🟢": 22,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2022-01": {
    "scored": 1,
-   "seo": 90.0,
-   "aeo": 41.0,
-   "geo": 64.0,
-   "overall": 65.0,
+   "seo": 100.0,
+   "aeo": 59.0,
+   "geo": 91.0,
+   "overall": 84.0,
    "grades": {
-    "🟢": 0,
-    "🟡": 1,
+    "🟢": 1,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2022-02": {
    "scored": 1,
-   "seo": 69.0,
-   "aeo": 41.0,
-   "geo": 43.0,
-   "overall": 51.0,
+   "seo": 99.0,
+   "aeo": 59.0,
+   "geo": 61.0,
+   "overall": 73.0,
+   "grades": {
+    "🟢": 1,
+    "🟡": 0,
+    "🔴": 0
+   }
+  },
+  "2022-03": {
+   "scored": 1,
+   "seo": 79.0,
+   "aeo": 49.0,
+   "geo": 33.0,
+   "overall": 54.0,
    "grades": {
     "🟢": 0,
     "🟡": 1,
     "🔴": 0
    }
   },
-  "2022-03": {
-   "scored": 1,
-   "seo": 55.0,
-   "aeo": 34.0,
-   "geo": 23.0,
-   "overall": 38.0,
-   "grades": {
-    "🟢": 0,
-    "🟡": 0,
-    "🔴": 1
-   }
-  },
   "2022-05": {
    "scored": 1,
-   "seo": 59.0,
-   "aeo": 34.0,
-   "geo": 37.0,
-   "overall": 43.0,
+   "seo": 84.0,
+   "aeo": 49.0,
+   "geo": 53.0,
+   "overall": 62.0,
    "grades": {
     "🟢": 0,
-    "🟡": 0,
-    "🔴": 1
+    "🟡": 1,
+    "🔴": 0
    }
   },
   "2022-06": {
    "scored": 1,
-   "seo": 44.0,
-   "aeo": 34.0,
-   "geo": 10.0,
-   "overall": 29.0,
+   "seo": 63.0,
+   "aeo": 49.0,
+   "geo": 14.0,
+   "overall": 42.0,
    "grades": {
     "🟢": 0,
     "🟡": 0,
@@ -400,626 +405,626 @@
   },
   "2022-07": {
    "scored": 12,
-   "seo": 55.7,
-   "aeo": 43.9,
-   "geo": 34.6,
-   "overall": 44.8,
+   "seo": 79.0,
+   "aeo": 62.7,
+   "geo": 49.3,
+   "overall": 63.8,
    "grades": {
-    "🟢": 0,
+    "🟢": 5,
     "🟡": 6,
-    "🔴": 6
+    "🔴": 1
    }
   },
   "2022-08": {
    "scored": 22,
-   "seo": 66.1,
-   "aeo": 52.7,
-   "geo": 44.7,
-   "overall": 54.6,
+   "seo": 89.5,
+   "aeo": 74.8,
+   "geo": 62.6,
+   "overall": 75.7,
    "grades": {
-    "🟢": 1,
-    "🟡": 18,
-    "🔴": 3
+    "🟢": 17,
+    "🟡": 4,
+    "🔴": 1
    }
   },
   "2022-09": {
    "scored": 26,
-   "seo": 61.0,
-   "aeo": 52.3,
-   "geo": 35.3,
-   "overall": 49.6,
+   "seo": 84.5,
+   "aeo": 72.7,
+   "geo": 50.1,
+   "overall": 69.1,
    "grades": {
-    "🟢": 3,
-    "🟡": 15,
-    "🔴": 8
+    "🟢": 14,
+    "🟡": 10,
+    "🔴": 2
    }
   },
   "2022-10": {
    "scored": 35,
-   "seo": 65.9,
-   "aeo": 61.5,
-   "geo": 38.3,
-   "overall": 55.2,
+   "seo": 89.4,
+   "aeo": 84.7,
+   "geo": 54.6,
+   "overall": 76.4,
    "grades": {
-    "🟢": 3,
-    "🟡": 26,
-    "🔴": 6
+    "🟢": 24,
+    "🟡": 11,
+    "🔴": 0
    }
   },
   "2022-11": {
    "scored": 23,
-   "seo": 66.5,
-   "aeo": 60.7,
-   "geo": 36.3,
-   "overall": 54.6,
+   "seo": 89.2,
+   "aeo": 84.1,
+   "geo": 51.5,
+   "overall": 75.0,
    "grades": {
-    "🟢": 2,
-    "🟡": 17,
-    "🔴": 4
+    "🟢": 13,
+    "🟡": 10,
+    "🔴": 0
    }
   },
   "2023-01": {
    "scored": 3,
-   "seo": 78.0,
-   "aeo": 73.0,
-   "geo": 50.3,
-   "overall": 67.3,
+   "seo": 98.0,
+   "aeo": 90.3,
+   "geo": 71.7,
+   "overall": 86.7,
    "grades": {
-    "🟢": 1,
-    "🟡": 2,
+    "🟢": 3,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2023-02": {
    "scored": 13,
-   "seo": 70.7,
-   "aeo": 63.7,
-   "geo": 44.8,
-   "overall": 59.8,
+   "seo": 94.8,
+   "aeo": 89.5,
+   "geo": 63.9,
+   "overall": 82.8,
    "grades": {
-    "🟢": 1,
-    "🟡": 12,
+    "🟢": 10,
+    "🟡": 3,
     "🔴": 0
    }
   },
   "2023-03": {
    "scored": 15,
-   "seo": 73.3,
-   "aeo": 57.2,
-   "geo": 52.8,
-   "overall": 61.0,
+   "seo": 95.2,
+   "aeo": 81.5,
+   "geo": 71.7,
+   "overall": 82.9,
    "grades": {
-    "🟢": 3,
-    "🟡": 9,
-    "🔴": 3
+    "🟢": 12,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2023-04": {
    "scored": 15,
-   "seo": 72.1,
-   "aeo": 54.8,
-   "geo": 49.3,
-   "overall": 58.8,
+   "seo": 93.5,
+   "aeo": 77.4,
+   "geo": 67.3,
+   "overall": 79.5,
    "grades": {
-    "🟢": 2,
-    "🟡": 12,
-    "🔴": 1
+    "🟢": 12,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2023-05": {
    "scored": 20,
-   "seo": 72.7,
-   "aeo": 57.5,
-   "geo": 43.0,
-   "overall": 57.9,
+   "seo": 95.7,
+   "aeo": 80.5,
+   "geo": 61.1,
+   "overall": 79.3,
    "grades": {
-    "🟢": 2,
-    "🟡": 15,
-    "🔴": 3
+    "🟢": 17,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2023-06": {
    "scored": 21,
-   "seo": 70.9,
-   "aeo": 58.2,
-   "geo": 45.5,
-   "overall": 58.2,
+   "seo": 94.7,
+   "aeo": 80.5,
+   "geo": 64.6,
+   "overall": 80.1,
    "grades": {
-    "🟢": 2,
-    "🟡": 17,
-    "🔴": 2
+    "🟢": 18,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2023-07": {
    "scored": 16,
-   "seo": 73.4,
-   "aeo": 61.1,
-   "geo": 48.0,
-   "overall": 60.9,
+   "seo": 96.8,
+   "aeo": 84.2,
+   "geo": 68.4,
+   "overall": 83.3,
    "grades": {
-    "🟢": 1,
-    "🟡": 15,
+    "🟢": 14,
+    "🟡": 2,
     "🔴": 0
    }
   },
   "2023-08": {
    "scored": 15,
-   "seo": 75.6,
-   "aeo": 56.5,
-   "geo": 50.8,
-   "overall": 61.1,
+   "seo": 98.5,
+   "aeo": 78.0,
+   "geo": 72.5,
+   "overall": 83.1,
    "grades": {
-    "🟢": 2,
-    "🟡": 12,
-    "🔴": 1
+    "🟢": 14,
+    "🟡": 1,
+    "🔴": 0
    }
   },
   "2023-09": {
    "scored": 17,
-   "seo": 73.8,
-   "aeo": 68.5,
-   "geo": 53.2,
-   "overall": 65.1,
+   "seo": 95.5,
+   "aeo": 86.5,
+   "geo": 76.1,
+   "overall": 86.2,
    "grades": {
-    "🟢": 7,
-    "🟡": 8,
-    "🔴": 2
+    "🟢": 14,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2023-10": {
    "scored": 20,
-   "seo": 73.2,
-   "aeo": 74.8,
-   "geo": 54.8,
-   "overall": 67.6,
+   "seo": 95.0,
+   "aeo": 94.6,
+   "geo": 77.9,
+   "overall": 89.3,
    "grades": {
-    "🟢": 10,
-    "🟡": 10,
+    "🟢": 19,
+    "🟡": 1,
     "🔴": 0
    }
   },
   "2023-11": {
    "scored": 44,
-   "seo": 67.9,
-   "aeo": 65.5,
-   "geo": 50.9,
-   "overall": 61.5,
+   "seo": 90.8,
+   "aeo": 87.0,
+   "geo": 72.7,
+   "overall": 83.5,
    "grades": {
-    "🟢": 7,
-    "🟡": 33,
-    "🔴": 4
+    "🟢": 36,
+    "🟡": 7,
+    "🔴": 1
    }
   },
   "2023-12": {
    "scored": 32,
-   "seo": 63.4,
-   "aeo": 59.7,
-   "geo": 48.1,
-   "overall": 57.1,
+   "seo": 85.1,
+   "aeo": 83.1,
+   "geo": 68.6,
+   "overall": 78.9,
    "grades": {
-    "🟢": 2,
-    "🟡": 28,
-    "🔴": 2
+    "🟢": 27,
+    "🟡": 5,
+    "🔴": 0
    }
   },
   "2024-01": {
    "scored": 31,
-   "seo": 67.6,
-   "aeo": 53.3,
-   "geo": 48.1,
-   "overall": 56.4,
+   "seo": 89.9,
+   "aeo": 75.6,
+   "geo": 68.2,
+   "overall": 77.9,
    "grades": {
-    "🟢": 2,
-    "🟡": 25,
-    "🔴": 4
+    "🟢": 24,
+    "🟡": 6,
+    "🔴": 1
    }
   },
   "2024-02": {
    "scored": 19,
-   "seo": 74.0,
-   "aeo": 59.9,
-   "geo": 54.3,
-   "overall": 62.8,
+   "seo": 99.5,
+   "aeo": 85.5,
+   "geo": 77.4,
+   "overall": 87.5,
    "grades": {
-    "🟢": 3,
-    "🟡": 16,
+    "🟢": 19,
+    "🟡": 0,
     "🔴": 0
    }
   },
   "2024-03": {
    "scored": 20,
-   "seo": 73.2,
-   "aeo": 60.1,
-   "geo": 47.5,
-   "overall": 60.4,
+   "seo": 96.7,
+   "aeo": 85.8,
+   "geo": 67.8,
+   "overall": 83.5,
    "grades": {
-    "🟢": 0,
-    "🟡": 19,
-    "🔴": 1
+    "🟢": 17,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2024-04": {
    "scored": 40,
-   "seo": 80.6,
-   "aeo": 53.1,
-   "geo": 36.5,
-   "overall": 57.0,
+   "seo": 98.2,
+   "aeo": 75.5,
+   "geo": 51.9,
+   "overall": 75.5,
    "grades": {
-    "🟢": 1,
-    "🟡": 37,
-    "🔴": 2
+    "🟢": 28,
+    "🟡": 12,
+    "🔴": 0
    }
   },
   "2024-05": {
    "scored": 30,
-   "seo": 79.8,
-   "aeo": 54.1,
-   "geo": 39.0,
-   "overall": 58.0,
+   "seo": 97.2,
+   "aeo": 77.0,
+   "geo": 55.6,
+   "overall": 76.8,
    "grades": {
-    "🟢": 2,
-    "🟡": 25,
-    "🔴": 3
+    "🟢": 25,
+    "🟡": 5,
+    "🔴": 0
    }
   },
   "2024-06": {
    "scored": 27,
-   "seo": 79.4,
-   "aeo": 57.0,
-   "geo": 38.4,
-   "overall": 58.5,
+   "seo": 97.4,
+   "aeo": 81.2,
+   "geo": 54.8,
+   "overall": 77.9,
    "grades": {
-    "🟢": 0,
-    "🟡": 26,
-    "🔴": 1
+    "🟢": 22,
+    "🟡": 5,
+    "🔴": 0
    }
   },
   "2024-07": {
    "scored": 28,
-   "seo": 79.6,
-   "aeo": 57.8,
-   "geo": 43.6,
-   "overall": 60.6,
+   "seo": 97.9,
+   "aeo": 82.5,
+   "geo": 62.2,
+   "overall": 81.1,
    "grades": {
-    "🟢": 4,
-    "🟡": 23,
-    "🔴": 1
+    "🟢": 26,
+    "🟡": 2,
+    "🔴": 0
    }
   },
   "2024-08": {
    "scored": 30,
-   "seo": 77.0,
-   "aeo": 56.1,
-   "geo": 46.2,
-   "overall": 60.0,
+   "seo": 97.2,
+   "aeo": 79.9,
+   "geo": 65.9,
+   "overall": 81.1,
    "grades": {
-    "🟢": 1,
-    "🟡": 28,
-    "🔴": 1
+    "🟢": 24,
+    "🟡": 6,
+    "🔴": 0
    }
   },
   "2024-09": {
    "scored": 27,
-   "seo": 77.4,
-   "aeo": 56.6,
-   "geo": 41.7,
-   "overall": 58.7,
+   "seo": 96.3,
+   "aeo": 80.7,
+   "geo": 59.5,
+   "overall": 78.9,
    "grades": {
-    "🟢": 2,
-    "🟡": 23,
-    "🔴": 2
+    "🟢": 19,
+    "🟡": 8,
+    "🔴": 0
    }
   },
   "2024-10": {
    "scored": 28,
-   "seo": 74.8,
-   "aeo": 54.2,
-   "geo": 44.6,
-   "overall": 57.9,
+   "seo": 95.1,
+   "aeo": 77.1,
+   "geo": 63.4,
+   "overall": 78.6,
    "grades": {
-    "🟢": 3,
-    "🟡": 24,
-    "🔴": 1
+    "🟢": 22,
+    "🟡": 6,
+    "🔴": 0
    }
   },
   "2024-11": {
    "scored": 33,
-   "seo": 76.0,
-   "aeo": 52.8,
-   "geo": 40.8,
-   "overall": 56.7,
+   "seo": 95.0,
+   "aeo": 75.2,
+   "geo": 58.0,
+   "overall": 76.2,
    "grades": {
-    "🟢": 1,
-    "🟡": 29,
-    "🔴": 3
+    "🟢": 25,
+    "🟡": 8,
+    "🔴": 0
    }
   },
   "2024-12": {
    "scored": 29,
-   "seo": 71.8,
-   "aeo": 68.1,
-   "geo": 33.5,
-   "overall": 57.9,
+   "seo": 93.7,
+   "aeo": 89.2,
+   "geo": 47.7,
+   "overall": 77.1,
    "grades": {
-    "🟢": 1,
-    "🟡": 25,
-    "🔴": 3
+    "🟢": 24,
+    "🟡": 5,
+    "🔴": 0
    }
   },
   "2025-01": {
    "scored": 25,
-   "seo": 72.2,
-   "aeo": 57.6,
-   "geo": 33.0,
-   "overall": 54.4,
+   "seo": 92.3,
+   "aeo": 80.6,
+   "geo": 46.7,
+   "overall": 73.4,
    "grades": {
-    "🟢": 1,
-    "🟡": 19,
-    "🔴": 5
+    "🟢": 16,
+    "🟡": 9,
+    "🔴": 0
    }
   },
   "2025-02": {
    "scored": 19,
-   "seo": 74.7,
-   "aeo": 59.1,
-   "geo": 35.3,
-   "overall": 56.5,
+   "seo": 94.4,
+   "aeo": 82.8,
+   "geo": 50.2,
+   "overall": 76.0,
    "grades": {
-    "🟢": 1,
-    "🟡": 15,
-    "🔴": 3
+    "🟢": 15,
+    "🟡": 4,
+    "🔴": 0
    }
   },
   "2025-03": {
    "scored": 15,
-   "seo": 77.5,
-   "aeo": 59.1,
-   "geo": 40.9,
-   "overall": 59.5,
+   "seo": 97.1,
+   "aeo": 82.5,
+   "geo": 58.1,
+   "overall": 79.3,
    "grades": {
-    "🟢": 0,
-    "🟡": 14,
-    "🔴": 1
+    "🟢": 12,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2025-04": {
    "scored": 15,
-   "seo": 66.2,
-   "aeo": 59.9,
-   "geo": 35.9,
-   "overall": 54.2,
+   "seo": 88.3,
+   "aeo": 82.4,
+   "geo": 51.3,
+   "overall": 74.1,
    "grades": {
-    "🟢": 0,
-    "🟡": 12,
-    "🔴": 3
+    "🟢": 11,
+    "🟡": 4,
+    "🔴": 0
    }
   },
   "2025-05": {
    "scored": 12,
-   "seo": 67.3,
-   "aeo": 57.8,
-   "geo": 36.4,
-   "overall": 54.0,
+   "seo": 90.1,
+   "aeo": 80.0,
+   "geo": 52.1,
+   "overall": 74.2,
    "grades": {
-    "🟢": 0,
-    "🟡": 9,
-    "🔴": 3
+    "🟢": 7,
+    "🟡": 5,
+    "🔴": 0
    }
   },
   "2025-06": {
    "scored": 34,
-   "seo": 44.7,
-   "aeo": 43.3,
-   "geo": 59.6,
-   "overall": 49.3,
+   "seo": 62.1,
+   "aeo": 61.7,
+   "geo": 85.2,
+   "overall": 69.5,
    "grades": {
-    "🟢": 0,
-    "🟡": 33,
-    "🔴": 1
+    "🟢": 14,
+    "🟡": 20,
+    "🔴": 0
    }
   },
   "2025-07": {
    "scored": 16,
-   "seo": 67.7,
-   "aeo": 56.4,
-   "geo": 46.9,
-   "overall": 57.4,
+   "seo": 90.5,
+   "aeo": 78.6,
+   "geo": 67.0,
+   "overall": 78.8,
    "grades": {
-    "🟢": 0,
-    "🟡": 16,
+    "🟢": 15,
+    "🟡": 1,
     "🔴": 0
    }
   },
   "2025-08": {
    "scored": 12,
-   "seo": 73.2,
-   "aeo": 54.0,
-   "geo": 39.8,
-   "overall": 55.9,
+   "seo": 94.0,
+   "aeo": 76.2,
+   "geo": 56.8,
+   "overall": 75.9,
    "grades": {
-    "🟢": 0,
-    "🟡": 11,
-    "🔴": 1
+    "🟢": 9,
+    "🟡": 3,
+    "🔴": 0
    }
   },
   "2025-09": {
    "scored": 11,
-   "seo": 59.8,
-   "aeo": 59.2,
-   "geo": 24.8,
-   "overall": 48.2,
+   "seo": 84.0,
+   "aeo": 81.5,
+   "geo": 35.5,
+   "overall": 67.3,
    "grades": {
-    "🟢": 0,
-    "🟡": 9,
-    "🔴": 2
+    "🟢": 3,
+    "🟡": 8,
+    "🔴": 0
    }
   },
   "2025-10": {
    "scored": 18,
-   "seo": 61.2,
-   "aeo": 55.2,
-   "geo": 27.7,
-   "overall": 48.2,
+   "seo": 82.9,
+   "aeo": 78.1,
+   "geo": 38.6,
+   "overall": 66.7,
    "grades": {
-    "🟢": 1,
+    "🟢": 8,
     "🟡": 9,
-    "🔴": 8
+    "🔴": 1
    }
   },
   "2025-11": {
    "scored": 15,
-   "seo": 66.8,
-   "aeo": 51.1,
-   "geo": 28.0,
-   "overall": 48.7,
+   "seo": 85.9,
+   "aeo": 72.9,
+   "geo": 39.4,
+   "overall": 66.3,
    "grades": {
-    "🟢": 2,
-    "🟡": 6,
-    "🔴": 7
+    "🟢": 5,
+    "🟡": 10,
+    "🔴": 0
    }
   },
   "2025-12": {
    "scored": 37,
-   "seo": 60.0,
-   "aeo": 50.0,
-   "geo": 44.2,
-   "overall": 51.5,
+   "seo": 82.0,
+   "aeo": 71.2,
+   "geo": 63.1,
+   "overall": 72.1,
    "grades": {
-    "🟢": 3,
-    "🟡": 27,
-    "🔴": 7
+    "🟢": 21,
+    "🟡": 16,
+    "🔴": 0
    }
   },
   "2026-01": {
    "scored": 36,
-   "seo": 68.6,
-   "aeo": 59.5,
-   "geo": 47.2,
-   "overall": 58.5,
+   "seo": 90.4,
+   "aeo": 82.7,
+   "geo": 67.3,
+   "overall": 80.2,
    "grades": {
-    "🟢": 5,
-    "🟡": 28,
-    "🔴": 3
+    "🟢": 30,
+    "🟡": 6,
+    "🔴": 0
    }
   },
   "2026-02": {
    "scored": 39,
-   "seo": 63.8,
-   "aeo": 57.7,
-   "geo": 43.0,
-   "overall": 54.9,
+   "seo": 85.4,
+   "aeo": 79.7,
+   "geo": 61.4,
+   "overall": 75.7,
    "grades": {
-    "🟢": 6,
-    "🟡": 25,
-    "🔴": 8
+    "🟢": 24,
+    "🟡": 14,
+    "🔴": 1
    }
   },
   "2026-03": {
    "scored": 43,
-   "seo": 63.0,
-   "aeo": 54.9,
-   "geo": 45.8,
-   "overall": 54.7,
+   "seo": 87.4,
+   "aeo": 76.4,
+   "geo": 65.3,
+   "overall": 76.5,
    "grades": {
-    "🟢": 2,
-    "🟡": 35,
-    "🔴": 6
+    "🟢": 33,
+    "🟡": 8,
+    "🔴": 2
    }
   },
   "2026-04": {
    "scored": 45,
-   "seo": 62.7,
-   "aeo": 55.0,
-   "geo": 44.0,
-   "overall": 54.1,
+   "seo": 86.2,
+   "aeo": 77.6,
+   "geo": 62.7,
+   "overall": 75.6,
    "grades": {
-    "🟢": 0,
-    "🟡": 36,
-    "🔴": 9
+    "🟢": 32,
+    "🟡": 12,
+    "🔴": 1
    }
   },
   "2026-05": {
    "scored": 34,
-   "seo": 68.5,
-   "aeo": 53.9,
-   "geo": 48.1,
-   "overall": 57.1,
+   "seo": 88.5,
+   "aeo": 75.9,
+   "geo": 68.5,
+   "overall": 77.8,
    "grades": {
-    "🟢": 3,
-    "🟡": 27,
-    "🔴": 4
+    "🟢": 25,
+    "🟡": 9,
+    "🔴": 0
    }
   },
   "2026-06": {
    "scored": 49,
-   "seo": 66.3,
-   "aeo": 55.2,
-   "geo": 50.2,
-   "overall": 57.4,
+   "seo": 87.2,
+   "aeo": 77.0,
+   "geo": 71.3,
+   "overall": 78.6,
    "grades": {
-    "🟢": 6,
-    "🟡": 35,
-    "🔴": 8
+    "🟢": 38,
+    "🟡": 10,
+    "🔴": 1
    }
   },
   "2026-07": {
    "scored": 10,
-   "seo": 67.1,
-   "aeo": 71.1,
-   "geo": 56.1,
-   "overall": 64.8,
+   "seo": 91.3,
+   "aeo": 95.3,
+   "geo": 79.8,
+   "overall": 88.9,
    "grades": {
-    "🟢": 4,
-    "🟡": 5,
-    "🔴": 1
+    "🟢": 9,
+    "🟡": 1,
+    "🔴": 0
    }
   },
   "2026-08": {
    "scored": 15,
-   "seo": 58.9,
-   "aeo": 53.3,
-   "geo": 56.1,
-   "overall": 56.1,
+   "seo": 81.1,
+   "aeo": 74.5,
+   "geo": 79.1,
+   "overall": 78.4,
    "grades": {
-    "🟢": 2,
-    "🟡": 11,
-    "🔴": 2
+    "🟢": 10,
+    "🟡": 5,
+    "🔴": 0
    }
   },
   "2026-09": {
    "scored": 36,
-   "seo": 56.5,
-   "aeo": 54.2,
-   "geo": 52.1,
-   "overall": 54.3,
+   "seo": 76.3,
+   "aeo": 76.1,
+   "geo": 71.5,
+   "overall": 74.7,
    "grades": {
-    "🟢": 6,
-    "🟡": 20,
-    "🔴": 10
+    "🟢": 22,
+    "🟡": 13,
+    "🔴": 1
    }
   },
   "2026-10": {
    "scored": 34,
-   "seo": 49.0,
-   "aeo": 41.1,
-   "geo": 54.6,
-   "overall": 48.7,
+   "seo": 66.8,
+   "aeo": 57.7,
+   "geo": 77.1,
+   "overall": 67.1,
    "grades": {
-    "🟢": 7,
-    "🟡": 10,
-    "🔴": 17
+    "🟢": 15,
+    "🟡": 17,
+    "🔴": 2
    }
   },
   "2026-11": {
    "scored": 95,
-   "seo": 46.2,
-   "aeo": 38.5,
-   "geo": 50.7,
-   "overall": 45.4,
+   "seo": 62.2,
+   "aeo": 54.3,
+   "geo": 71.5,
+   "overall": 62.6,
    "grades": {
-    "🟢": 13,
-    "🟡": 29,
-    "🔴": 53
+    "🟢": 38,
+    "🟡": 46,
+    "🔴": 11
    }
   }
  },
@@ -1592,12 +1597,12 @@
    "published_at": "2026-11-04",
    "title": "6,000평 쿠팬바닥 퀴즈형(공기 맞추면 선물)",
    "url": "https://www.threads.com/@all_in_one_enc/post/DfT9EZvCcjR",
-   "seo_score": 5,
-   "aeo_score": 5,
-   "geo_score": 15,
-   "overall_score": 8,
+   "seo_score": 7,
+   "aeo_score": 7,
+   "geo_score": 21,
+   "overall_score": 12,
    "grade": "🔴",
-   "source": "시트 평가(보존)"
+   "source": "시트 평가(보존 · 70=100 보정)"
   },
   {
    "platform": "youtube_short",
@@ -1605,12 +1610,12 @@
    "published_at": "2026-11-03",
    "title": "에르메스 매장 바닥의 비밀",
    "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
-   "seo_score": 10,
-   "aeo_score": 5,
-   "geo_score": 25,
-   "overall_score": 14,
+   "seo_score": 14,
+   "aeo_score": 7,
+   "geo_score": 36,
+   "overall_score": 19,
    "grade": "🔴",
-   "source": "시트 평가(보존)"
+   "source": "시트 평가(보존 · 70=100 보정)"
   },
   {
    "platform": "threads",
@@ -1618,12 +1623,12 @@
    "published_at": "2026-11-06",
    "title": "올리브영 계단 시공",
    "url": "https://www.threads.com/@all_in_one_enc/post/DfYfBtRk_ZR",
-   "seo_score": 10,
-   "aeo_score": 5,
-   "geo_score": 25,
-   "overall_score": 14,
+   "seo_score": 14,
+   "aeo_score": 7,
+   "geo_score": 36,
+   "overall_score": 19,
    "grade": "🔴",
-   "source": "시트 평가(보존)"
+   "source": "시트 평가(보존 · 70=100 보정)"
   },
   {
    "platform": "threads",
@@ -1631,25 +1636,12 @@
    "published_at": "2026-11-09",
    "title": "쿠팬물류창고 바닥 퀴즈형",
    "url": "https://www.threads.com/@all_in_one_enc/post/DfgNWmME6xf",
-   "seo_score": 10,
-   "aeo_score": 5,
-   "geo_score": 25,
-   "overall_score": 14,
+   "seo_score": 14,
+   "aeo_score": 7,
+   "geo_score": 36,
+   "overall_score": 19,
    "grade": "🔴",
-   "source": "시트 평가(보존)"
-  },
-  {
-   "platform": "threads",
-   "account_name": "CFS KOREA",
-   "published_at": "2026-11-22",
-   "title": "얘들아~! 우리 제품 해외에도 진출했어!",
-   "url": "https://www.threads.com/@cfs_korea_/post/DgCirOzAl08",
-   "seo_score": 9,
-   "aeo_score": 13,
-   "geo_score": 21,
-   "overall_score": 14,
-   "grade": "🔴",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)"
+   "source": "시트 평가(보존 · 70=100 보정)"
   },
   {
    "platform": "instagram_reel",
@@ -1657,12 +1649,12 @@
    "published_at": "2026-10-23",
    "title": "6,000평 쿠팡 물류센터 폴리싱(대규모+완성도 유지)",
    "url": "https://www.instagram.com/reel/De1JB4ZvQvk/",
-   "seo_score": 10,
-   "aeo_score": 5,
-   "geo_score": 30,
-   "overall_score": 16,
+   "seo_score": 14,
+   "aeo_score": 7,
+   "geo_score": 43,
+   "overall_score": 21,
    "grade": "🔴",
-   "source": "시트 평가(보존)"
+   "source": "시트 평가(보존 · 70=100 보정)"
   },
   {
    "platform": "instagram_post",
@@ -1670,18 +1662,31 @@
    "published_at": "2026-11-03",
    "title": "6,000평 쿠팡 물류창고 콘크리트 폴리싱 시공",
    "url": "https://www.instagram.com/p/DfT8gj9D8IS/",
-   "seo_score": 10,
-   "aeo_score": 5,
-   "geo_score": 30,
-   "overall_score": 16,
+   "seo_score": 14,
+   "aeo_score": 7,
+   "geo_score": 43,
+   "overall_score": 21,
    "grade": "🔴",
-   "source": "시트 평가(보존)"
+   "source": "시트 평가(보존 · 70=100 보정)"
   },
   {
-   "seo_score": 22,
-   "aeo_score": 28,
+   "platform": "threads",
+   "account_name": "CFS KOREA",
+   "published_at": "2026-11-22",
+   "title": "얘들아~! 우리 제품 해외에도 진출했어!",
+   "url": "https://www.threads.com/@cfs_korea_/post/DgCirOzAl08",
+   "seo_score": 13,
+   "aeo_score": 19,
+   "geo_score": 30,
+   "overall_score": 21,
+   "grade": "🔴",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)"
+  },
+  {
+   "seo_score": 31,
+   "aeo_score": 40,
    "geo_score": 0,
-   "overall_score": 17,
+   "overall_score": 24,
    "grade": "🔴",
    "issues": [
     "지역명 없음",
@@ -1691,6 +1696,11 @@
    ],
    "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 22,
+    "aeo": 28,
+    "geo": 0
+   },
    "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/222808839239",
    "platform": "blog",
@@ -1705,72 +1715,33 @@
    "published_at": "2026-11-30",
    "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
    "url": "https://www.threads.com/@all_in_one_enc/post/DgWY6JIjdu3",
-   "seo_score": 17,
-   "aeo_score": 17,
-   "geo_score": 27,
-   "overall_score": 20,
+   "seo_score": 24,
+   "aeo_score": 24,
+   "geo_score": 39,
+   "overall_score": 29,
    "grade": "🔴",
    "source": "자동 평가(규칙 기반 v1)"
   },
   {
-   "platform": "homepage",
+   "platform": "youtube_short",
    "account_name": "올인원 이엔씨",
-   "published_at": "2026-02-04",
-   "title": "겨울철 바닥 동해 및 분진 해결을 위한 콘크리트 폴리싱! 올인원이엔씨가 완벽하게 복원합니다.",
-   "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=169855589&t=board",
-   "seo_score": 30,
-   "aeo_score": 31,
-   "geo_score": 10,
-   "overall_score": 23,
+   "published_at": "2022-08-02",
+   "title": "속시원~~~한 외벽청소",
+   "url": "https://www.youtube.com/shorts/VXLBJ2OYPtg",
+   "seo_score": 29,
+   "aeo_score": 24,
+   "geo_score": 50,
+   "overall_score": 34,
    "grade": "🔴",
-   "source": "시트 평가(보존)"
+   "source": "자동 평가(규칙 기반 v1)"
   }
  ],
  "best": [
   {
-   "platform": "tistory",
-   "account_name": "올인원 이엔씨",
-   "published_at": "2026-06-19",
-   "title": "테라조란 무엇일까? 경기도 동탄신도시 테라조바닥 시공사례",
-   "url": "https://allinoneenc.tistory.com/3",
-   "seo_score": 87,
-   "aeo_score": 91,
-   "geo_score": 83,
-   "overall_score": 87,
-   "grade": "🟢",
-   "source": "자동 평가(규칙 기반 v1)"
-  },
-  {
-   "platform": "instagram_post",
-   "account_name": "CFS KOREA",
-   "published_at": "2026-11-24",
-   "title": "연마기 선택 시 확인할 질문 3가지",
-   "url": "https://www.instagram.com/p/DgKDMnsGr5H/",
-   "seo_score": 95,
-   "aeo_score": 77,
-   "geo_score": 82,
-   "overall_score": 85,
-   "grade": "🟢",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)"
-  },
-  {
-   "platform": "youtube_short",
-   "account_name": "CFS KOREA",
-   "published_at": "2026-11-10",
-   "title": "500평 연마, 일반 연마기로 17일? 장비별 일수 계산해 봤습니다 #연마기 #콘크리트폴리싱 #연마기계 #바닥샌딩 #바닥철거",
-   "url": "https://www.youtube.com/shorts/6fIFU6v_UTw",
-   "seo_score": 97,
-   "aeo_score": 72,
-   "geo_score": 83,
-   "overall_score": 84,
-   "grade": "🟢",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)"
-  },
-  {
-   "seo_score": 97,
-   "aeo_score": 63,
-   "geo_score": 86,
-   "overall_score": 82,
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 100,
+   "overall_score": 100,
    "grade": "🟢",
    "issues": [
     "Q&A 구조 없음",
@@ -1778,62 +1749,35 @@
    ],
    "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 90,
+    "aeo": 72,
+    "geo": 76
+   },
    "business_line": "시공",
-   "url": "https://blog.naver.com/kyk123146/223054153809",
+   "url": "https://blog.naver.com/kyk123146/222499209119",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
-   "title": "울산 콘크리트폴리싱 시공을 거치면 인테리어의 완성도를 높일 수 있습니다!",
+   "title": "부산 김해 콘크리트 폴리싱, 콘크리트 면갈이 및 유지보수 방법",
    "category": "콘크리트 폴리싱",
-   "published_at": "2023-03-24"
+   "published_at": "2021-09-12"
   },
   {
-   "seo_score": 97,
-   "aeo_score": 63,
-   "geo_score": 86,
-   "overall_score": 82,
-   "grade": "🟢",
-   "issues": [
-    "Q&A 구조 없음",
-    "오래된 콘텐츠"
-   ],
-   "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
-   "source": "자동 평가(규칙 기반 v1)",
-   "business_line": "시공",
-   "url": "https://blog.naver.com/kyk123146/223067729141",
-   "platform": "blog",
-   "account_name": "올인원 이엔씨",
-   "title": "울산 콘크리트폴리싱으로 공간을 새롭게 만들어 보세요~",
-   "category": "콘크리트 폴리싱",
-   "published_at": "2023-04-07"
-  },
-  {
-   "seo_score": 88,
-   "aeo_score": 83,
-   "geo_score": 76,
-   "overall_score": 82,
-   "grade": "🟢",
-   "issues": [],
-   "improvement": "장비 스펙·모델명·서비스 범위를 계속 갱신하세요.",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-   "business_line": "CFS장비",
-   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=6B6AE820036AD84EB04C1F1AB14E1CDA55D5&seedMediaType=SHORT_FORM",
-   "platform": "clip",
-   "account_name": "CFS KOREA",
-   "title": "바닥 시공, 아직도 사람 손에만 맡기세요?",
-   "category": "클립",
-   "published_at": "2026-09-14"
-  },
-  {
-   "seo_score": 90,
-   "aeo_score": 78,
-   "geo_score": 76,
-   "overall_score": 81,
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 100,
+   "overall_score": 100,
    "grade": "🟢",
    "issues": [
     "오래된 콘텐츠"
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 90,
+    "aeo": 78,
+    "geo": 76
+   },
    "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/222561763765",
    "platform": "blog",
@@ -1843,16 +1787,141 @@
    "published_at": "2021-11-08"
   },
   {
-   "seo_score": 83,
-   "aeo_score": 91,
-   "geo_score": 69,
-   "overall_score": 81,
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 100,
+   "overall_score": 100,
    "grade": "🟢",
    "issues": [
     "오래된 콘텐츠"
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 97,
+    "aeo": 70,
+    "geo": 74
+   },
+   "business_line": "시공",
+   "url": "https://blog.naver.com/kyk123146/222861808609",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "포항 에폭시(본드)제거 및 콘크리트폴리싱(도끼다시폴리싱) 새바닥시공법",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2022-08-30"
+  },
+  {
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 100,
+   "overall_score": 100,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 97,
+    "aeo": 70,
+    "geo": 74
+   },
+   "business_line": "시공",
+   "url": "https://blog.naver.com/kyk123146/222893357580",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "마산 전원주택 주차장콘크리트폴리싱으로 시공했습니다!",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2022-10-07"
+  },
+  {
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 99,
+   "overall_score": 100,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 83,
+    "aeo": 70,
+    "geo": 69
+   },
+   "business_line": "시공",
+   "url": "https://blog.naver.com/kyk123146/222897543737",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "전주, 세종 콘크리트 면갈이(면처리) 본드제거",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2022-10-11"
+  },
+  {
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 100,
+   "overall_score": 100,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 97,
+    "aeo": 70,
+    "geo": 74
+   },
+   "business_line": "시공",
+   "url": "https://blog.naver.com/kyk123146/222915545012",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "군산 콘크리트폴리싱으로 콘크리트바닥을 완성해봐요.",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2022-11-03"
+  },
+  {
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 99,
+   "overall_score": 100,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 83,
+    "aeo": 70,
+    "geo": 69
+   },
+   "business_line": "시공",
+   "url": "https://blog.naver.com/kyk123146/223026318599",
+   "platform": "blog",
+   "account_name": "올인원 이엔씨",
+   "title": "부산 콘크리트 연마는 부울경 콘크리트폴리싱 전문 올인원폴리싱으로 문의주세요~",
+   "category": "콘크리트 폴리싱",
+   "published_at": "2023-02-24"
+  },
+  {
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 99,
+   "overall_score": 100,
+   "grade": "🟢",
+   "issues": [
+    "오래된 콘텐츠"
+   ],
+   "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 83,
+    "aeo": 91,
+    "geo": 69
+   },
    "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/223211318511",
    "platform": "blog",
@@ -1862,16 +1931,21 @@
    "published_at": "2023-09-14"
   },
   {
-   "seo_score": 83,
-   "aeo_score": 91,
-   "geo_score": 69,
-   "overall_score": 81,
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 99,
+   "overall_score": 100,
    "grade": "🟢",
    "issues": [
     "오래된 콘텐츠"
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 83,
+    "aeo": 91,
+    "geo": 69
+   },
    "business_line": "시공",
    "url": "https://blog.naver.com/kyk123146/223218654944",
    "platform": "blog",
@@ -1881,23 +1955,28 @@
    "published_at": "2023-09-22"
   },
   {
-   "seo_score": 83,
-   "aeo_score": 91,
-   "geo_score": 69,
-   "overall_score": 81,
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 99,
+   "overall_score": 100,
    "grade": "🟢",
    "issues": [
     "오래된 콘텐츠"
    ],
    "improvement": "2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 73,
+    "aeo": 91,
+    "geo": 69
+   },
    "business_line": "시공",
-   "url": "https://blog.naver.com/kyk123146/223228620428",
+   "url": "https://blog.naver.com/kyk123146/223227844968",
    "platform": "blog",
    "account_name": "올인원 이엔씨",
-   "title": "창원 콘크리트폴리싱이 인기 있는 바닥재인 이유?",
+   "title": "진해 콘크리트면갈이 시공이 필요한 이유?",
    "category": "콘크리트 폴리싱",
-   "published_at": "2023-10-05"
+   "published_at": "2023-10-04"
   }
  ]
 }

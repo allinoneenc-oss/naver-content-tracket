@@ -10,8 +10,10 @@
 출력
   data/action_items.json
 
-우선순위 = 최근성(2026-09 이후 +40, 2026-10 이후 +10) + 저득점(70-종합)*0.9
-          + 🔴 가점 10 + 조회수(log) 최대 20.  매체당 상위 LIMIT 건만 담는다.
+우선순위 = 최근성(2026-09 이후 +40, 2026-10 이후 +10) + 저득점(90-종합)*0.8
+          + 🟡 가점 12 + 🔴 가점 10 + 조회수(log) 최대 20.  매체당 상위 LIMIT 건만 담는다.
+       (점수는 2026-12-01부터 기존 70점 = 100점 만점으로 환산된 척도다. 보정 90점 이상,
+        즉 원점수 63점 이상으로 이미 충분한 콘텐츠는 수정 목록에서 빼고 담지 않는다.)
 사용: python3 .collect_sns/build_action_items.py
 """
 import json
@@ -22,6 +24,8 @@ from datetime import datetime, timezone, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KST = timezone(timedelta(hours=9))
 LIMIT = 60  # 매체당 담는 최대 건수
+# 니치 B2B 보정(70점=100점) 척도에서 이 점수 이상은 '손볼 곳이 거의 없는' 콘텐츠로 본다.
+GOOD_ENOUGH = 90
 
 MEDIA = [
     ("blog", "네이버 블로그", "📝"),
@@ -125,6 +129,7 @@ def checklist_from(issues, improvement):
 
 
 def priority(it):
+    """보정 척도(70점=100점) 기준 우선순위. 점수가 낮을수록, 최근 글일수록 위로."""
     score = 0.0
     pub = it.get("published_at") or ""
     if pub >= "2026-10-01":
@@ -135,13 +140,15 @@ def priority(it):
         score += 25
     ov = it.get("overall")
     if ov is not None:
-        score += max(0.0, 70 - ov) * 0.75
+        score += max(0.0, GOOD_ENOUGH - ov) * 0.8
+        if ov < 70:
+            score += 12  # 🟡 — 개선 여지가 큼
         if ov < 45:
-            score += 8
+            score += 10  # 🔴
     views = it.get("views")
     if views:
         score += min(18.0, math.log10(views + 1) * 6)
-    if it.get("source", "").startswith("시트"):
+    if (it.get("score_source") or it.get("source") or "").startswith("시트"):
         score += 3  # 손으로 평가된 건은 우선 확인
     return round(score, 2)
 
@@ -171,6 +178,7 @@ def main():
             }
 
     items = []
+    skipped = {"good": 0}
 
     def add(**kw):
         s = scores.get(norm_url(kw.get("url")), {})
@@ -198,6 +206,10 @@ def main():
             "score_source": kw.get("score_source") or s.get("source") or "미평가",
         }
         it["priority"] = priority(it)
+        # 보정 90점 이상(원점수 63점↑)은 "이미 충분"으로 보고 수정 목록에서 뺀다.
+        if it.get("overall") is not None and it["overall"] >= GOOD_ENOUGH:
+            skipped["good"] += 1
+            return
         items.append(it)
 
     # 네이버 블로그·클립
@@ -283,7 +295,9 @@ def main():
         "meta": {
             "generated_at": datetime.now(KST).isoformat(timespec="seconds"),
             "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
-            "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(70-종합) + 🔴 가점 + 조회수(log) · 매체당 상위 %d건" % LIMIT,
+            "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 %d건 · 보정 %d점 이상은 제외" % (LIMIT, GOOD_ENOUGH),
+            "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
+            "excluded_good": skipped["good"],
             "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
             "limit_per_media": LIMIT,
             "total_items": sum(m["count"] for m in media_out),
