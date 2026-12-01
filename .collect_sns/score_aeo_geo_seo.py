@@ -157,6 +157,11 @@ def load_json(path):
         return json.load(f)
 
 
+# 시트에서 뽑은 점수가 이미 '70=100 보정' 값이면 다시 환산하지 않는다(이중 보정 방지).
+# export_seed_from_xlsx가 시트 M1 안내문을 보고 판단해 seed meta.calibrated에 남긴다.
+SEED_CALIBRATED = False
+
+
 def norm_key(url):
     """시트·데이터의 URL을 같은 콘텐츠로 묶는 정규화 키."""
     u = (url or '').strip()
@@ -570,6 +575,13 @@ def export_seed_from_xlsx(path):
     import openpyxl
     wb = openpyxl.load_workbook(path, data_only=True)
     ws = wb['AEO_GEO_SEO평가']
+    # 시트 M1에 보정 안내문이 있으면 그 시트 점수는 이미 70=100 보정값이다.
+    note = ''
+    for r in ws.iter_rows(min_row=1, max_row=4, min_col=13, max_col=13, values_only=True):
+        if r and r[0]:
+            note = str(r[0])
+            break
+    calibrated = '보정' in note
     rows = []
     for r in ws.iter_rows(min_row=2, values_only=True):
         if not r or not r[0]:
@@ -593,6 +605,8 @@ def export_seed_from_xlsx(path):
             'columns': ['채널', '브랜드', '게시일', '콘텐츠 주제', '콘텐츠 링크',
                         'SEO점수', 'AEO점수', 'GEO점수', '종합점수', '등급', '주요 이슈', '수정 제안'],
             'note': '시트 평가는 URL 정규화 매칭으로 그대로 보존한다(재평가하지 않음).',
+            'calibrated': calibrated,
+            'calibration_note': note,
         },
         'rows': rows,
     }
@@ -652,11 +666,17 @@ def seed_eval(rows):
         issues = [issues]
     raw = {k: (None if r.get(k) is None else int(round(r[k]))) for k in ('seo', 'aeo', 'geo')}
     raw['overall'] = None if r.get('overall') is None else int(round(r['overall']))
-    seo, aeo, geo = calibrate(raw['seo']), calibrate(raw['aeo']), calibrate(raw['geo'])
-    if None not in (seo, aeo, geo):
-        overall = round(0.34 * seo + 0.33 * aeo + 0.33 * geo)
+    if SEED_CALIBRATED:
+        # 시트가 이미 보정 척도(70=100)라면 값을 그대로 쓴다.
+        seo, aeo, geo = raw['seo'], raw['aeo'], raw['geo']
+        overall = raw['overall'] if raw['overall'] is not None else (
+            round(0.34 * seo + 0.33 * aeo + 0.33 * geo) if None not in (seo, aeo, geo) else None)
     else:
-        overall = calibrate(raw['overall'])
+        seo, aeo, geo = calibrate(raw['seo']), calibrate(raw['aeo']), calibrate(raw['geo'])
+        if None not in (seo, aeo, geo):
+            overall = round(0.34 * seo + 0.33 * aeo + 0.33 * geo)
+        else:
+            overall = calibrate(raw['overall'])
     return {
         'seo_score': seo, 'aeo_score': aeo, 'geo_score': geo, 'overall_score': overall,
         'grade': grade_of(overall) or (r.get('grade') or '🟡'),
@@ -744,6 +764,8 @@ def main():
         export_seed_from_xlsx(args.import_xlsx)
 
     seed = load_seed()
+    global SEED_CALIBRATED
+    SEED_CALIBRATED = bool((seed.get('meta') or {}).get('calibrated'))
     skey = seed_by_key(seed)
     hw_idx = _homepage_seed_index(seed['rows'])
 
