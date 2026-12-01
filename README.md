@@ -20,14 +20,14 @@
 ```
 naver-content-tracker/
 ├── index.html          # 대시보드 (contents.json + sns_contents.json + traffic.json fetch · 월별 리포트 + 홈페이지 유입분석)
-├── sns.html            # 전 매체 트래커 (네이버·인스타·쓰레드·유튜브·티스토리 8종, contents.json + sns_contents.json + aeo_geo_seo_naver.json)
+├── sns.html            # 전 매체 트래커 (네이버·인스타·쓰레드·유튜브·티스토리·홈페이지 9종, contents.json + sns_contents.json + aeo_geo_seo_naver.json)
 ├── strategy.html       # 브랜드 전략·경쟁사·업계 인텔리전스 (data/intelligence.json + contents.json)
 ├── data/
 │   ├── contents.json   # 전체 데이터 (메타 + 요약 + items, 두 계정 통합)
 │   ├── blog.json       # 블로그만 (두 계정)
 │   ├── clips.json      # 클립만 (두 계정)
 │   ├── contents.csv    # 엑셀/구글시트용 CSV (UTF-8 BOM)
-│   ├── sns_contents.json # SNS(인스타·쓰레드·유튜브·티스토리) 통합 데이터 (schema 3.1)
+│   ├── sns_contents.json # 전 매체(인스타·쓰레드·유튜브·티스토리·홈페이지) 통합 데이터 (schema 3.2)
 │   ├── sns_contents.csv  # SNS CSV (UTF-8 BOM, 12컬럼 + 평가 7컬럼)
 │   ├── traffic.json    # 홈페이지(아임웹) 유입분석 — 브랜드별 월 방문·페이지뷰·채널그룹·Top10·입력폼 문의
 │   ├── intelligence.json # 전략 페이지 데이터 (액션·키워드·경쟁사·트렌드·사이트 진단)
@@ -64,7 +64,17 @@ GitHub Pages 기준:
 - 생성: `python3 .collect_sns/import_traffic.py [xlsx 경로]` (기본 `../downloads/tracker_sheet.xlsx`)
 - 구조: `brands[브랜드].months[YYYY-MM]` = 방문자·페이지뷰·채널그룹(클릭)·Top10·입력폼 문의. 빈칸은 0이 아니라 `null`.
 - 월 키는 `YYYY-MM`으로 정규화하고, `(~26일)`·`(~30일)` 같은 기준일 표기는 `period_note`에 보존합니다.
-- 월별 리포트(`index.html`)의 **🌐 홈페이지 유입분석** 섹션은 선택한 달의 값을 두 브랜드로 비교합니다(전월 대비 증감·기준일 안내 포함). 데이터가 없는 달은 안내 문구를 보여줍니다.
+- 월별 리포트(`index.html`)의 **📊 홈페이지 유입분석**은 페이지 **맨 아래에 접힌 토글**로 있습니다(기본 닫힘). 필요할 때만 펼쳐 선택한 달의 값을 두 브랜드로 비교합니다(전월 대비 증감·기준일 안내 포함). 데이터가 없는 달은 안내 문구를 보여줍니다.
+
+## 홈페이지 게시물 (`platform: "homepage"`)
+
+구글 시트 **홈페이지** 탭(`홈페이지!A1:Z200`)에 등록된 아임웹 게시물 전체를 `data/sns_contents.json`에 `platform: "homepage"`로 함께 담습니다.
+
+- 수집: `python3 .collect_sns/homepage/collect_homepage.py` → `.collect_sns/homepage/homepage_posts.json` (시트를 못 읽으면 이전 수집분 유지)
+- 구성: 올인원 이엔씨 시공사례 60건 + 블로그 포스트 34건, CFS KOREA 포스팅 27건 = 121건(2026-12-01 기준). 라벨은 `홈페이지`.
+- 시트 컬럼: 브랜드·게시일·상태·콘텐츠 표지·콘텐츠 주제·콘텐츠 링크·핵심 키워드·타깃·조회수·공유·저장·댓글·인사이트. 빈 칸은 0이 아니라 `null`(모름)입니다.
+- 시공사례·CFS 포스팅은 개별 글이 아니라 목록 URL(`/portfolio`, `/post`)로만 등록되어 있어 `url`이 같습니다. 그래서 `id`는 개별 글 번호(`idx=`)가 있으면 그것을, 없으면 `hw-portfolio-<해시>`처럼 만듭니다.
+- AEO·GEO·SEO는 시트 `AEO_GEO_SEO평가` 탭의 홈페이지 121행을 **URL이 아니라 (브랜드·게시일·제목)으로 매칭**해 그대로 보존합니다(`score_aeo_geo_seo.py`의 `_homepage_seed_index`).
 
 ## 시트 연동 버튼
 
@@ -89,7 +99,7 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 
 탭을 매체별로 나누고, 콘텐츠 한 건마다 ‘무엇이 부족한지 → 무엇을 넣을지’를 펼쳐 보는 화면입니다.
 
-- 구성: `전체` + `네이버 블로그`·`네이버 클립`·`인스타 릴스`·`인스타 캐러셀`·`쓰레드`·`유튜브 영상`·`유튜브 쇼츠`·`티스토리`·`홈페이지(사이트 진단)` 9개 매체.
+- 구성: `전체` + `네이버 블로그`·`네이버 클립`·`인스타 릴스`·`인스타 캐러셀`·`쓰레드`·`유튜브 영상`·`유튜브 쇼츠`·`티스토리`·`홈페이지`·`홈페이지 구조 진단` 10개 매체.
 - 목록 순서 = 최근 글(2026-10~11 우대) + 점수 낮은 글 + 조회수 높은 글. 매체당 상위 60건을 담고, 화면은 12건씩 보여주며 `더 보기`로 펼칩니다.
 - 생성: `python3 .collect_sns/build_action_items.py` → `data/action_items.json`(약 470KB). 입력은 `contents.json` + `aeo_geo_seo_naver.json` + `sns_contents.json` + `intelligence.json`이라 평가·수집이 갱신되면 같이 다시 만들면 됩니다.
 - `intelligence.json`의 전략 액션 29개(E01~E09 · A01~A07 · B01~B07 · C01~C06)는 화면 위 `🧭 전략 요약` 접이식과 매체별 상단 `이 매체에서 먼저 할 일` 칩으로 남겨 두었습니다.
@@ -248,7 +258,7 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 
 - **보고 월 선택**: 상단 드롭다운/‹ › 로 월 전환(기본값 = 데이터가 있는 최신 월, 예: 2026-11). 주소에 `?month=2026-11`로 공유 가능.
 - **선택한 달 KPI 7개**: 발행 콘텐츠 · 총 조회수 · 반응 합계 · **AEO · GEO · SEO · 종합 적합도(%)** — 전월 대비 증감 표시
-- **이 달 브랜드 성과**: 올인원 이엔씨 vs CFS KOREA 카드(조회·좋아요·댓글·반응 + 적합도 바), 성과 비교 표(발행·네이버/인스타/유튜브/티스토리·조회·좋아요·댓글·공유·반응), 적합도 비교 표(AEO/GEO/SEO/종합/등급 분포)
+- **이 달 브랜드 성과**: 올인원 이엔씨 vs CFS KOREA 카드(조회·좋아요·댓글·반응 + 적합도 바), 성과 비교 표(발행·네이버/인스타/유튜브/쓰레드/티스토리/홈페이지·조회·좋아요·댓글·공유·반응), 적합도 비교 표(AEO/GEO/SEO/종합/등급 분포)
 - **이 달 매체별 성과**: 매체별 발행·조회 막대 + 매체별 AEO/GEO/SEO 표
 - **최근 12개월 추이**: 발행 막대(브랜드 적층) + AEO/GEO/SEO 평균 선 그래프(SVG) + 월별 표
 - **이 달 개선 과제**: 가장 많이 빠진 항목 Top 5(누르면 목록 필터), **이 달 콘텐츠**: AEO/GEO/SEO/종합 배지 + 등급 + ‘개선안’ 펼침(이슈·수정 제안)
@@ -280,9 +290,9 @@ python3 -m http.server 8000
 
 ## SNS 트래커 (`sns.html` + `data/sns_contents.json`) — 2026-11-30 추가
 
-인스타그램·쓰레드·유튜브·티스토리를 같은 스키마(schema 3.1)로 모은 두 번째 데이터셋입니다. 네이버 파일(`index.html`, `strategy.html`, `data/contents.*`, `data/blog.json`, `data/clips.json`, `data/intelligence.json`)은 건드리지 않았습니다.
+인스타그램·쓰레드·유튜브·티스토리·홈페이지를 같은 스키마(schema 3.2)로 모은 두 번째 데이터셋입니다. 네이버 파일(`index.html`, `strategy.html`, `data/contents.*`, `data/blog.json`, `data/clips.json`, `data/intelligence.json`)은 건드리지 않았습니다.
 
-- 대시보드: `sns.html` (**전 매체 8종**: 네이버 블로그·클립 + 인스타 릴스·캐러셀 + 쓰레드 + 유튜브 영상·쇼츠 + 티스토리) — `sns_contents.json`에 더해 `data/contents.json`·`data/aeo_geo_seo_naver.json`도 읽어 네이버를 함께 보여줍니다. 파일 자체는 SNS 전용 스키마 그대로입니다.
+- 대시보드: `sns.html` (**전 매체 9종**: 네이버 블로그·클립 + 인스타 릴스·캐러셀 + 쓰레드 + 유튜브 영상·쇼츠 + 티스토리 + 홈페이지) — `sns_contents.json`에 더해 `data/contents.json`·`data/aeo_geo_seo_naver.json`도 읽어 네이버를 함께 보여줍니다. 파일 자체는 SNS 전용 스키마 그대로입니다.
 - `index.html` 상단에는 네이버 + SNS를 합친 **전 매체 통합 브랜드 비교**(브랜드 카드·매체별 차트·월별 추이)와 **전 매체 콘텐츠 목록**(매체/브랜드/연도 필터)이 있습니다.
 - 수집 시점: **2026-11-30** · 총 **261건**
 
@@ -302,12 +312,13 @@ python3 -m http.server 8000
 | 인스타그램 | 시트 시드 84건(인사이트 조회수·공유·저장·댓글) + 공개 페이지 보강(좋아요·댓글·실제 게시일·캡션) + 비로그인 피드 추가 수집 | **비로그인은 프로필 피드가 일부만 노출되고(계정별 24~36건), 릴스 조회수·저장·공유가 보이지 않습니다.** 그래서 조회수·저장·공유는 시트 값, 나머지는 공개 페이지 값 |
 | 쓰레드 | 프로필 페이지를 Googlebot UA로 받아 서버가 렌더한 JSON에서 게시물 추출 + 게시물 페이지로 댓글 확인(`.collect_sns/threads/collect_threads.py`) · 시트 `쓰레드` 탭 시드와 병합 | **비로그인은 최신 15건까지만 노출되고 그 아래는 로그인 벽입니다.** 좋아요·댓글·리포스트는 공개 화면 최신값, **조회수는 비로그인 화면에 없어 시트 값이 없으면 null(모름)**. 목록에 없는 계정 글은 시트 시드 27건이 그대로 남습니다 |
 | 티스토리 | sitemap + 글 페이지(JSON-LD) | 제목·게시일·요약 수집. **조회수·댓글은 티스토리가 비로그인에 노출하지 않아 시트 값**(일부만 값 있음 → 나머지 null) |
+| 홈페이지(아임웹) | 구글 시트 `홈페이지` 탭 전체를 `gog sheets get`으로 읽어 정규화(`.collect_sns/homepage/collect_homepage.py`) | 게시물·게시일·조회수는 시트(아임웹 관리자 집계) 값. **좋아요는 시트에 없어 null(모름)**. 시공사례·CFS 포스팅은 목록 URL만 있어 글별 링크가 따로 없다 |
 
 - 값이 없으면 0이 아니라 `null`(화면에서는 `–`)입니다. 합계 옆 `확인 N건`이 실제 값이 있는 건수입니다.
 - 인스타 시트의 게시일과 실제 게시일이 다른 건이 있어 `published_at`은 공개 페이지 기준, 시트 게시일은 `seed_date`(JSON)에 보존했습니다.
 - `sns_contents.csv`는 12컬럼(`account_name,platform,published_at,title,category,business_line,url,views,likes,comments,shares,summary`) 뒤에 평가 7컬럼(`seo_score,aeo_score,geo_score,overall_score,aeo_geo_seo_grade,aeo_geo_seo_issues,aeo_geo_seo_improvement`)이 붙은 19컬럼입니다. `saves`·`keywords`·`source`·`note` 등은 JSON에만 있습니다.
 - **사업 부문 `business_line`**: 모든 콘텐츠를 `패널` / `CFS장비` / `시공` 셋으로 나눕니다. 패널 키워드(테라조 패널·올플로·써모플렉스·건식 패널)가 제목·카테고리에 있으면 `패널`, CFS KOREA 계정 글이면 `CFS장비`, 나머지(올인원 시공·현장·일반)는 `시공`입니다. 분류 함수는 `.collect_sns/business_line.py` 하나이고 `build_sns.py`·`score_aeo_geo_seo.py`가 매 실행마다 다시 채웁니다(JSON·CSV·`aeo_geo_seo_naver.json` 저장). 화면(`index.html`·`sns.html`)에도 같은 규칙의 fallback 분류가 있어, 값이 없으면 제목·카테고리·계정으로 그 자리에서 분류합니다.
-- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `threads/collect_threads.py`(쓰레드 공개 게시물), `tistory/collect_tistory.py`, `build_sns.py`(병합·집계·CSV), `score_aeo_geo_seo.py`(AEO/GEO/SEO 평가), `import_traffic.py`(아임웹 유입분석 → traffic.json)
+- 수집 스크립트: `.collect_sns/` — `youtube/collect_channel.py`(채널 전체), `instagram/enrich_seed.py`(시드 보강), `instagram/fetch_posts.py`(공개 피드), `threads/collect_threads.py`(쓰레드 공개 게시물), `tistory/collect_tistory.py`, `homepage/collect_homepage.py`(홈페이지 시트), `build_sns.py`(병합·집계·CSV), `score_aeo_geo_seo.py`(AEO/GEO/SEO 평가), `import_traffic.py`(아임웹 유입분석 → traffic.json)
 
 ## AEO · GEO · SEO 평가 — 2026-11-30 추가
 
@@ -324,7 +335,7 @@ python3 -m http.server 8000
 
 ### 평가 방법
 
-- **시트 평가 보존**: 시트 197행 중 수집 데이터와 URL이 맞는 76건(릴스9·캐러셀3·유튜브9·쓰레드27·블로그13·클립11·티스토리4)은 점수·등급·이슈·수정 제안을 **재평가하지 않고 그대로** 씁니다. 나머지 121행(홈페이지)은 `sheet_only`로 보존.
+- **시트 평가 보존**: 시트 197행 중 수집 데이터와 맞는 197건(릴스9·캐러셀3·유튜브9·쓰레드27·블로그13·클립11·티스토리4·홈페이지121)은 점수·등급·이슈·수정 제안을 **재평가하지 않고 그대로** 씁니다. 홈페이지 121행은 목록 URL을 공유해서 URL이 아니라 (브랜드·게시일·제목)으로 매칭합니다. `sheet_only`는 빈 배열입니다.
 - **자동 평가(규칙 기반 v2)**: 나머지 항목은 제목·요약·카테고리·해시태그·수치·Q&A 구조·링크·CTA를 규칙으로 채점하며, **사업 부문에 따라 기준을 나눕니다.**
   - **시공·패널**: SEO = 서비스 키워드·**지역명**·시공 수치·본문량, AEO = 질문형 제목·Q&A·첫 문단 결론, GEO = **지역 정보**·사실 수치·시공 경험 등
   - **CFS장비(장비·패드·약품·렌탈 지식형)**: 지역·평수 대신 장비 근거로 채점 — SEO = 장비명(`연마기·연삭기·광택기·집진기·연마패드`)·모델명(`CFS-K520·KN86·KP-70`)·스펙(`입도 #·RPM·kW·mm·kg`)·소모품·약품명, GEO = **서비스 범위(`전국·수도권` + `렌탈·데모·AS·출장·배송·설치`)**. 장비 글에는 '지역명 없음' 감점이 붙지 않습니다.

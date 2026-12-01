@@ -2,7 +2,7 @@
 """SNS 통합 데이터셋 빌드.
 소스: youtube/aio_yt.json, youtube/cfs_yt.json, instagram/seed_ig_enriched.json,
       instagram/posts_raw.json(비로그인 공개 추가 수집), tistory/tistory_posts.json,
-      seeds.json(원본 시트 시드)
+      homepage/homepage_posts.json(홈페이지·아임웹 게시물), seeds.json(원본 시트 시드)
 출력: data/sns_contents.json, data/sns_contents.csv
 규칙: 수치를 모르면 0이 아니라 null. 매체가 실제로 준 값 우선(시트 시드 → 크롤 최신값)."""
 import json, re, csv, io, datetime, os, sys, subprocess
@@ -19,6 +19,10 @@ seeds=L('seeds.json')
 aio_yt=L('youtube/aio_yt.json'); cfs_yt=L('youtube/cfs_yt.json')
 ig_seed=L('instagram/seed_ig_enriched.json'); ig_pub=L('instagram/posts_raw.json')
 tt=L('tistory/tistory_posts.json')
+def _opt(rel):
+    p=os.path.join(BASE,rel)
+    return json.load(open(p,encoding='utf-8')) if os.path.exists(p) else None
+home=_opt('homepage/homepage_posts.json')
 
 ACC={'올인원E&C':'올인원 이엔씨','올인원 이엔씨':'올인원 이엔씨','CFS KOREA':'CFS KOREA'}
 def acc(v):
@@ -69,10 +73,10 @@ def sent_summary(s, limit=400):
     return s[:limit]
 
 items=[]; seen=set()
-def add(it):
-    key=it['url'].rstrip('/')
-    if key in seen: return False
-    seen.add(key); items.append(it); return True
+def add(it, key=None):
+    k=(key or it['url']).rstrip('/')
+    if k in seen: return False
+    seen.add(k); items.append(it); return True
 
 # ---------- YouTube ----------
 yt_seed={}
@@ -242,6 +246,26 @@ for fn in ('threads/aio_threads.json', 'threads/cfs_threads.json'):
              'collected_at': NOW, 'threads_check_at': d['meta']['collected_at'],
              'note': r.get('note') or '비로그인 공개 화면에 조회수가 없어 null'})
 
+# ---------- 홈페이지(아임웹) 게시물 (구글 시트 '홈페이지' 탭) ----------
+# 시공사례는 개별 글 URL이 아니라 목록(portfolio) URL로만 등록되어 있어 글별 링크는 그대로 둔다.
+HW_PAGE={'portfolio':'시공사례','post':'블로그 포스트','cfs_post':'CFS 포스팅','page':'페이지'}
+for r in (home or {}).get('items', []):
+    title=r.get('title') or ''
+    page=HW_PAGE.get(r.get('page'),'게시물')
+    insight=(r.get('insight') or '').strip()
+    summary=insight or (f"{page} · 핵심 키워드: {r.get('keywords')}" if r.get('keywords') else page)
+    note={'portfolio':'시공사례는 홈페이지 목록(portfolio) URL로 등록되어 글별 링크가 따로 없습니다.',
+          'cfs_post':'CFS 포스팅은 홈페이지 게시판(post) URL로 등록되어 글별 링크가 따로 없습니다.'}.get(r.get('page'))
+    add({'id':r['id'],'account_name':r['account_name'],'platform':'homepage',
+         'published_at':r.get('published_at'),'title':title,
+         'category':categorize(title, r.get('keywords'), insight),
+         'url':r.get('url'),'views':num(r.get('views')),'likes':None,
+         'comments':num(r.get('comments')),'shares':num(r.get('shares')),'saves':num(r.get('saves')),
+         'summary':summary,'keywords':r.get('keywords'),'track':r.get('track'),
+         'status':r.get('status'),'homepage_page':r.get('page'),'site':r.get('site'),
+         'source':'구글 시트 · 홈페이지 탭(아임웹 게시물)','collected_at':NOW, 'note':note},
+          key='homepage:'+r['id'])
+
 # ---------- 정렬 & 집계 ----------
 for it in items:
     annotate_business_line(it)
@@ -254,7 +278,7 @@ def agg(rows):
             'comments':sum(vals('comments')) if vals('comments') else 0,'comments_known':len(vals('comments')),
             'shares':sum(vals('shares')) if vals('shares') else 0,'shares_known':len(vals('shares')),
             'saves':sum(vals('saves')) if vals('saves') else 0,'saves_known':len(vals('saves'))}
-PLATS=['instagram_reel','instagram_post','youtube_long','youtube_short','threads','tistory']
+PLATS=['homepage','instagram_reel','instagram_post','youtube_long','youtube_short','threads','tistory']
 by_plat={p:agg([i for i in items if i['platform']==p]) for p in PLATS}
 by_acc={}
 for a in ['올인원 이엔씨','CFS KOREA']:
@@ -273,17 +297,17 @@ summary={**agg(items),
 dates=[i['published_at'] for i in items if i['published_at']]
 accounts=[
  {'account_name':'올인원 이엔씨','brand':'올인원 E&C',
-  'channels':{'instagram':{'handle':'@all_in_one_enc','url':'https://www.instagram.com/all_in_one_enc/','followers':1070,'post_count':507,'note':'비로그인 공개 화면에서 최근 글만 노출'},
+  'channels':{'homepage':{'url':'https://allinonepolishing.imweb.me/','note':'아임웹 홈페이지 · 시공사례(portfolio)·블로그 포스트'},'instagram':{'handle':'@all_in_one_enc','url':'https://www.instagram.com/all_in_one_enc/','followers':1070,'post_count':507,'note':'비로그인 공개 화면에서 최근 글만 노출'},
               'youtube':{'handle':'@all_in_one_enc','name':aio_yt['meta']['channel_name'],'url':'https://www.youtube.com/@all_in_one_enc','subscribers_text':aio_yt['meta']['subscribers_text'],'total_views_text':aio_yt['meta']['total_views_text'],'video_count':aio_yt['meta']['video_count']},
               'tistory':{'url':'https://allinoneenc.tistory.com','note':'CFS KOREA와 공용 블로그'}}},
  {'account_name':'CFS KOREA','brand':'CFS KOREA / 씨에프에스코리아',
-  'channels':{'instagram':{'handle':'@cfs_korea_','url':'https://www.instagram.com/cfs_korea_/','followers':129,'post_count':None,'note':'비로그인 공개 화면에서 최근 글만 노출'},
+  'channels':{'homepage':{'url':'https://cfskorea.imweb.me/','note':'아임웹 홈페이지 · 장비·약품 포스팅(post)'},'instagram':{'handle':'@cfs_korea_','url':'https://www.instagram.com/cfs_korea_/','followers':129,'post_count':None,'note':'비로그인 공개 화면에서 최근 글만 노출'},
               'youtube':{'handle':'@CFSKOREA','name':cfs_yt['meta']['channel_name'],'url':'https://www.youtube.com/@CFSKOREA','subscribers_text':cfs_yt['meta']['subscribers_text'],'total_views_text':cfs_yt['meta']['total_views_text'],'video_count':cfs_yt['meta']['video_count']},
               'tistory':{'url':'https://allinoneenc.tistory.com','note':'CFS KOREA와 공용 블로그'}}},
 ]
 meta={'updated_at':NOW,
       'period':{'start':min(dates),'end':max(dates),'label':f"SNS 전체 기간 ({min(dates)} ~ {max(dates)})"},
-      'accounts':accounts,'summary':summary,'schema_version':'3.1',
+      'accounts':accounts,'summary':summary,'schema_version':'3.2',
       'platforms':PLATS,
       'notes':[
         '조회수·좋아요·댓글·공유·저장이 null이면 0이 아니라 "모름"입니다. 합계는 *_known(값이 있는 건수)과 함께 보세요.',
@@ -292,6 +316,7 @@ meta={'updated_at':NOW,
         'Instagram 캐러셀/릴스 구분은 게시물 URL(/p/ = instagram_post, /reel/ = instagram_reel) 기준입니다.',
         'Tistory: 글 목록·제목·게시일은 공개 페이지, 조회수·댓글은 시트 값입니다(티스토리는 비로그인 조회수를 노출하지 않음).',
         'Threads: @all_in_one_enc·@cfs_korea_ 프로필을 비로그인으로 열어 확인되는 최신 게시물을 수집했습니다(로그인 벽 위까지만). 좋아요·댓글·리포스트는 공개 화면 최신값, 조회수는 비로그인 화면에 없어 시트 값이 있으면 시트 값, 없으면 null(모름)입니다.',
+        '홈페이지(아임웹): 구글 시트 홈페이지 탭에 등록된 게시물 전체입니다. 조회수는 시트(아임웹 관리자 집계) 값이고, 좋아요는 시트에 없어 null(모름)입니다. 시공사례·CFS 포스팅은 개별 글 URL 대신 목록 URL로 등록되어 있습니다.',
         'Instagram 시드의 게시일과 실제 게시일이 다른 건이 있어 published_at은 공개 페이지 기준, 시트 게시일은 seed_date로 보존합니다.',
       ]}
 out={'meta':meta,'summary':summary,'items':items}

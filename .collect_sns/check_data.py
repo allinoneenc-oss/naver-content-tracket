@@ -10,8 +10,9 @@ data/sns_contents.json에는 없어 대시보드·월별 리포트에 안 보였
  2. 쓰레드 수집 원본(aio/cfs_threads.json)의 모든 URL이 sns 목록에 있는가
  3. 유튜브 수집 원본(aio_yt.json, cfs_yt.json)의 모든 영상이 sns 목록에 있는가
  4. 티스토리 수집 원본(tistory_posts.json)의 모든 글이 sns 목록에 있는가
- 5. 각 원본의 최신 게시일이 sns 목록의 최신 게시일과 같은가(빌드가 뒤처지지 않았는가)
- 6. 네이버(blog.json·clips.json) 원본의 모든 글이 contents.json에 있고, 최신 게시일이 같은가
+ 5. 홈페이지 수집 원본(homepage/homepage_posts.json)의 모든 게시물이 sns 목록에 있는가
+ 6. 각 원본의 최신 게시일이 sns 목록의 최신 게시일과 같은가(빌드가 뒤처지지 않았는가)
+ 7. 네이버(blog.json·clips.json) 원본의 모든 글이 contents.json에 있고, 최신 게시일이 같은가
 
 하나라도 어긋나면 무엇이 빠졌는지 출력하고 종료코드 1로 끝난다.
 사용: python3 .collect_sns/check_data.py [--quiet]
@@ -101,12 +102,25 @@ for p in items_of(tt):
     if p.get('published_at'):
         tt_dates.append(p['published_at'])
 
-# 5) 최신 게시일 대조
-src_latest = max([d for d in ig_dates + th_dates + yt_dates + tt_dates if d], default='')
+# 5) 홈페이지
+hw = load('.collect_sns/homepage/homepage_posts.json', {}) or {}
+hw_items = items_of(hw)
+hw_dates = []
+for p in hw_items:
+    pid = str(p.get('id', ''))
+    u = str(p.get('url', '')).rstrip('/')
+    # 시공사례·CFS 포스팅은 목록 URL을 공유하므로 id로 확인한다.
+    if pid and pid not in sns_ids:
+        problems.append(f'홈페이지 수집분이 sns 목록에 없음: {pid} {str(p.get("title", ""))[:40]}')
+    if p.get('published_at'):
+        hw_dates.append(p['published_at'])
+
+# 6) 최신 게시일 대조
+src_latest = max([d for d in ig_dates + th_dates + yt_dates + tt_dates + hw_dates if d], default='')
 if src_latest and sns_latest and src_latest > sns_latest:
     problems.append(f'빌드가 뒤처짐: 수집 원본 최신 {src_latest} > sns 목록 최신 {sns_latest}')
 
-# 6) 네이버
+# 7) 네이버
 naver = items_of(load('data/contents.json', {}))
 naver_ids = {str(x.get('id')) for x in naver}
 naver_urls = {str(x.get('url', '')).rstrip('/') for x in naver}
@@ -123,7 +137,7 @@ if naver_src_latest and naver_latest and naver_src_latest > naver_latest:
     problems.append(f'네이버 빌드가 뒤처짐: 원본 최신 {naver_src_latest} > contents.json 최신 {naver_latest}')
 
 if not QUIET:
-    print(f'sns {len(sns)}건 (최신 {sns_latest}) · contents {len(naver)}건 (최신 {naver_latest})')
+    print(f'sns {len(sns)}건 (최신 {sns_latest}) · contents {len(naver)}건 (최신 {naver_latest}) · 홈페이지 원본 {len(hw_items)}건')
 
 if problems:
     print('\n[데이터 불일치]')

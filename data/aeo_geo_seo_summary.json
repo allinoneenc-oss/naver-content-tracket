@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T09:20:02+09:00",
-  "total_items": 1365,
+  "updated_at": "2026-12-01T09:44:13+09:00",
+  "total_items": 1486,
   "seed_items": 76,
   "auto_items": 1289,
   "platforms": {
@@ -12,7 +12,8 @@
    "youtube_long": "유튜브 영상",
    "youtube_short": "유튜브 쇼츠",
    "threads": "쓰레드",
-   "tistory": "티스토리"
+   "tistory": "티스토리",
+   "homepage": "홈페이지"
   },
   "business_lines": {
    "패널": 9,
@@ -31,39 +32,39 @@
   }
  },
  "total": {
-  "scored": 1365,
-  "seo": 68.2,
-  "aeo": 55.9,
-  "geo": 44.8,
-  "overall": 56.4,
+  "scored": 1486,
+  "seo": 67.4,
+  "aeo": 55.2,
+  "geo": 45.5,
+  "overall": 56.2,
   "grades": {
    "🟢": 149,
-   "🟡": 986,
-   "🔴": 230
+   "🟡": 1099,
+   "🔴": 238
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 997,
-   "seo": 64.8,
-   "aeo": 55.3,
-   "geo": 44.8,
-   "overall": 55.1,
+   "scored": 1091,
+   "seo": 64.0,
+   "aeo": 54.6,
+   "geo": 45.7,
+   "overall": 54.9,
    "grades": {
     "🟢": 90,
-    "🟡": 699,
-    "🔴": 208
+    "🟡": 785,
+    "🔴": 216
    }
   },
   "CFS KOREA": {
-   "scored": 368,
-   "seo": 77.3,
-   "aeo": 57.5,
-   "geo": 44.7,
-   "overall": 60.0,
+   "scored": 395,
+   "seo": 76.6,
+   "aeo": 57.0,
+   "geo": 45.0,
+   "overall": 59.8,
    "grades": {
     "🟢": 59,
-    "🟡": 287,
+    "🟡": 314,
     "🔴": 22
    }
   }
@@ -163,6 +164,18 @@
     "🟢": 4,
     "🟡": 6,
     "🔴": 4
+   }
+  },
+  "homepage": {
+   "scored": 121,
+   "seo": 58.4,
+   "aeo": 47.4,
+   "geo": 53.7,
+   "overall": 53.5,
+   "grades": {
+    "🟢": 0,
+    "🟡": 113,
+    "🔴": 8
    }
   }
  },
@@ -794,38 +807,38 @@
    }
   },
   "2025-06": {
-   "scored": 6,
-   "seo": 73.3,
-   "aeo": 55.5,
-   "geo": 34.3,
-   "overall": 54.5,
+   "scored": 34,
+   "seo": 44.7,
+   "aeo": 43.3,
+   "geo": 59.6,
+   "overall": 49.3,
    "grades": {
     "🟢": 0,
-    "🟡": 5,
+    "🟡": 33,
     "🔴": 1
    }
   },
   "2025-07": {
-   "scored": 10,
-   "seo": 71.8,
-   "aeo": 64.2,
-   "geo": 36.1,
-   "overall": 57.6,
+   "scored": 16,
+   "seo": 67.7,
+   "aeo": 56.4,
+   "geo": 46.9,
+   "overall": 57.4,
    "grades": {
     "🟢": 0,
-    "🟡": 10,
+    "🟡": 16,
     "🔴": 0
    }
   },
   "2025-08": {
-   "scored": 10,
-   "seo": 75.3,
-   "aeo": 55.8,
-   "geo": 34.8,
-   "overall": 55.5,
+   "scored": 12,
+   "seo": 73.2,
+   "aeo": 54.0,
+   "geo": 39.8,
+   "overall": 55.9,
    "grades": {
     "🟢": 0,
-    "🟡": 9,
+    "🟡": 11,
     "🔴": 1
    }
   },
@@ -866,87 +879,87 @@
    }
   },
   "2025-12": {
-   "scored": 31,
-   "seo": 59.3,
-   "aeo": 50.1,
-   "geo": 45.0,
+   "scored": 37,
+   "seo": 60.0,
+   "aeo": 50.0,
+   "geo": 44.2,
    "overall": 51.5,
    "grades": {
     "🟢": 3,
-    "🟡": 21,
+    "🟡": 27,
     "🔴": 7
    }
   },
   "2026-01": {
-   "scored": 33,
-   "seo": 68.9,
-   "aeo": 60.5,
-   "geo": 47.4,
-   "overall": 59.0,
+   "scored": 36,
+   "seo": 68.6,
+   "aeo": 59.5,
+   "geo": 47.2,
+   "overall": 58.5,
    "grades": {
     "🟢": 5,
-    "🟡": 25,
+    "🟡": 28,
     "🔴": 3
    }
   },
   "2026-02": {
-   "scored": 28,
-   "seo": 67.5,
-   "aeo": 62.7,
-   "geo": 45.1,
-   "overall": 58.5,
+   "scored": 39,
+   "seo": 63.8,
+   "aeo": 57.7,
+   "geo": 43.0,
+   "overall": 54.9,
    "grades": {
     "🟢": 6,
-    "🟡": 18,
-    "🔴": 4
+    "🟡": 25,
+    "🔴": 8
    }
   },
   "2026-03": {
-   "scored": 29,
-   "seo": 62.7,
-   "aeo": 57.2,
-   "geo": 45.2,
-   "overall": 55.0,
+   "scored": 43,
+   "seo": 63.0,
+   "aeo": 54.9,
+   "geo": 45.8,
+   "overall": 54.7,
    "grades": {
     "🟢": 2,
-    "🟡": 24,
-    "🔴": 3
+    "🟡": 35,
+    "🔴": 6
    }
   },
   "2026-04": {
-   "scored": 28,
-   "seo": 58.8,
-   "aeo": 57.3,
-   "geo": 36.4,
-   "overall": 50.9,
+   "scored": 45,
+   "seo": 62.7,
+   "aeo": 55.0,
+   "geo": 44.0,
+   "overall": 54.1,
    "grades": {
     "🟢": 0,
-    "🟡": 19,
+    "🟡": 36,
     "🔴": 9
    }
   },
   "2026-05": {
-   "scored": 27,
-   "seo": 67.2,
-   "aeo": 55.4,
-   "geo": 45.3,
-   "overall": 56.1,
+   "scored": 34,
+   "seo": 68.5,
+   "aeo": 53.9,
+   "geo": 48.1,
+   "overall": 57.1,
    "grades": {
     "🟢": 3,
-    "🟡": 20,
+    "🟡": 27,
     "🔴": 4
    }
   },
   "2026-06": {
-   "scored": 37,
-   "seo": 65.7,
-   "aeo": 57.0,
-   "geo": 48.8,
-   "overall": 57.2,
+   "scored": 49,
+   "seo": 66.3,
+   "aeo": 55.2,
+   "geo": 50.2,
+   "overall": 57.4,
    "grades": {
     "🟢": 6,
-    "🟡": 24,
-    "🔴": 7
+    "🟡": 35,
+    "🔴": 8
    }
   },
   "2026-07": {
@@ -962,50 +975,50 @@
    }
   },
   "2026-08": {
-   "scored": 14,
-   "seo": 58.1,
-   "aeo": 53.9,
-   "geo": 56.6,
+   "scored": 15,
+   "seo": 58.9,
+   "aeo": 53.3,
+   "geo": 56.1,
    "overall": 56.1,
    "grades": {
     "🟢": 2,
-    "🟡": 10,
+    "🟡": 11,
     "🔴": 2
    }
   },
   "2026-09": {
-   "scored": 32,
-   "seo": 56.7,
-   "aeo": 53.8,
-   "geo": 53.2,
-   "overall": 54.6,
+   "scored": 36,
+   "seo": 56.5,
+   "aeo": 54.2,
+   "geo": 52.1,
+   "overall": 54.3,
    "grades": {
     "🟢": 6,
-    "🟡": 16,
+    "🟡": 20,
     "🔴": 10
    }
   },
   "2026-10": {
-   "scored": 30,
-   "seo": 46.6,
-   "aeo": 39.1,
-   "geo": 55.2,
-   "overall": 47.5,
+   "scored": 34,
+   "seo": 49.0,
+   "aeo": 41.1,
+   "geo": 54.6,
+   "overall": 48.7,
    "grades": {
     "🟢": 7,
-    "🟡": 6,
+    "🟡": 10,
     "🔴": 17
    }
   },
   "2026-11": {
-   "scored": 89,
-   "seo": 45.3,
-   "aeo": 37.6,
-   "geo": 51.2,
-   "overall": 45.0,
+   "scored": 95,
+   "seo": 46.2,
+   "aeo": 38.5,
+   "geo": 50.7,
+   "overall": 45.4,
    "grades": {
     "🟢": 13,
-    "🟡": 23,
+    "🟡": 29,
     "🔴": 53
    }
   }
@@ -1014,7 +1027,7 @@
   {
    "issue": "Q&A 구조 없음",
    "count": 863,
-   "share": 63.2,
+   "share": 58.1,
    "examples": [
     {
      "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
@@ -1042,7 +1055,7 @@
   {
    "issue": "오래된 콘텐츠",
    "count": 705,
-   "share": 51.6,
+   "share": 47.4,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1070,7 +1083,7 @@
   {
    "issue": "시공 수치·스펙 없음",
    "count": 616,
-   "share": 45.1,
+   "share": 41.5,
    "examples": [
     {
      "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
@@ -1098,7 +1111,7 @@
   {
    "issue": "질문형 제목 없음",
    "count": 534,
-   "share": 39.1,
+   "share": 35.9,
    "examples": [
     {
      "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
@@ -1126,7 +1139,7 @@
   {
    "issue": "지역명 없음",
    "count": 345,
-   "share": 25.3,
+   "share": 23.2,
    "examples": [
     {
      "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
@@ -1154,7 +1167,7 @@
   {
    "issue": "장비 서비스 범위 없음",
    "count": 270,
-   "share": 19.8,
+   "share": 18.2,
    "examples": [
     {
      "title": "패드는 멀쩡한데 바닥에 자국이 남는다면, 패드보다 본드부터 확인해 보세요!",
@@ -1182,7 +1195,7 @@
   {
    "issue": "원문·시공사례 링크 없음",
    "count": 136,
-   "share": 10.0,
+   "share": 9.2,
    "examples": [
     {
      "title": "정부지원사업비로 연마기와 광택기를 동시에 렌탈해가신 고객님께서 보내주신 시공현장 속 CFS장비들 구매가 부담스러우시면 렌탈로 필요한 현장마다 어울리는 조합으로 맞춤 렌탈하세요!",
@@ -1210,7 +1223,7 @@
   {
    "issue": "브랜드명 없음",
    "count": 131,
-   "share": 9.6,
+   "share": 8.8,
    "examples": [
     {
      "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
@@ -1238,7 +1251,7 @@
   {
    "issue": "장비 모델·스펙 없음",
    "count": 68,
-   "share": 5.0,
+   "share": 4.6,
    "examples": [
     {
      "title": "힘들이며 연마하는 시대 끝났다...! 부드럽게 한번에 쫙-연마되는거 보이지?!",
@@ -1266,7 +1279,7 @@
   {
    "issue": "문의 CTA 없음",
    "count": 34,
-   "share": 2.5,
+   "share": 2.3,
    "examples": [
     {
      "title": "바닥시공 후 빠른 인테리어 공기 단축이 되려면 보양 작업과 꼼꼼한 마감과 청소가 기본인데요, 그 중 저희 팀의 완벽한 보양 현장 보고 가세요",
@@ -1292,9 +1305,37 @@
    ]
   },
   {
+   "issue": "사이트 메타타이틀 '올인원이엔씨'(D-61)",
+   "count": 26,
+   "share": 1.7,
+   "examples": [
+    {
+     "title": "바닥에 생긴 먼지와 패임, 겨울철 동해의 신호일 수 있습니다.",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=176021298&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-27"
+    },
+    {
+     "title": "겨울철 콘크리트 바닥, 그냥 두면 나중에 바닥을 전부 뜯어낼 수도 있습니다",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=175955611&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-25"
+    },
+    {
+     "title": "현장 변수 줄이는 새로운 선택, 테라조 건식 패널 런칭 소식",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=175751633&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-19"
+    }
+   ]
+  },
+  {
    "issue": "서비스 키워드 없음",
    "count": 23,
-   "share": 1.7,
+   "share": 1.5,
    "examples": [
     {
      "title": "얘들아~! 우리 제품 해외에도 진출했어!",
@@ -1322,7 +1363,7 @@
   {
    "issue": "해시태그·키워드 부족",
    "count": 16,
-   "share": 1.2,
+   "share": 1.1,
    "examples": [
     {
      "title": "힘들이며 연마하는 시대 끝났다...! 부드럽게 한번에 쫙-연마되는거 보이지?!",
@@ -1350,7 +1391,7 @@
   {
    "issue": "본문 텍스트 부족",
    "count": 9,
-   "share": 0.7,
+   "share": 0.6,
    "examples": [
     {
      "title": "우리보다 미장 잘하는 사람 있으면 나와보라 해봐",
@@ -1406,7 +1447,7 @@
   {
    "issue": "실명/타사 상표 노출(가드레일4항)",
    "count": 5,
-   "share": 0.4,
+   "share": 0.3,
    "examples": [
     {
      "title": "쿠팬물류창고 바닥 퀴즈형",
@@ -1428,6 +1469,34 @@
      "platform": "youtube_short",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "issue": "제목에 '올인원이엔씨'(A-4-1/D-54); 사이트 메타타이틀 '올인원이엔씨'(D-61)",
+   "count": 4,
+   "share": 0.3,
+   "examples": [
+    {
+     "title": "초평탄바닥의 개념! 올인원이엔씨가 알려드립니다.",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=172013410&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-06-25"
+    },
+    {
+     "title": "철근의 녹제거, 선박 따개비제거는 올인원이엔씨! 워터젯블라스트 공법",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=170508586&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-03-23"
+    },
+    {
+     "title": "빈티지인테리어 노출콘크리트 바닥재 올인원이엔씨에 맡겨주세요.",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=170327884&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-03-13"
     }
    ]
   },
@@ -1488,51 +1557,30 @@
    ]
   },
   {
-   "issue": "AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)",
-   "count": 2,
-   "share": 0.1,
+   "issue": "절대표현 '완벽'(가드레일2항); 사이트 메타타이틀 '올인원이엔씨'(D-61)",
+   "count": 3,
+   "share": 0.2,
    "examples": [
     {
-     "title": "공장바닥 폴리싱 완료(AI 콘텐츠 표시)",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DgJTSPvCD9q",
-     "platform": "threads",
+     "title": "테라조란? 테라조가 주목받는이유! 레진 테라조 vs 몰탈 테라조 완벽 비교",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=170554938&t=board",
+     "platform": "homepage",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-25"
+     "published_at": "2026-03-26"
     },
     {
-     "title": "폐자원 업사이클링 ESG 커스텀 테라조(안경테·와인병 등)",
-     "url": "https://www.instagram.com/reel/DeJeHadPHRq/",
-     "platform": "instagram_reel",
+     "title": "약해진 상가바닥, 콘크리트폴리싱과 실러코팅으로 완벽하게 변신!",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=170003323&t=board",
+     "platform": "homepage",
      "account": "올인원 이엔씨",
-     "published_at": "2026-10-06"
-    }
-   ]
-  },
-  {
-   "issue": "절대표현 '완벽'(가드레일2항); 제목에 '올인원이엔씨'(A-4-1/D-54)",
-   "count": 1,
-   "share": 0.1,
-   "examples": [
+     "published_at": "2026-02-26"
+    },
     {
-     "title": "[11월 3주차 소식지] '올인원이엔씨'에서 테라조 패널 시공까지 같이 해결하세요.",
-     "url": "https://allinoneenc.tistory.com/14",
-     "platform": "tistory",
+     "title": "무거운 덤벨 충격에도 완벽한 내구성, 헬스장 콘크리트폴리싱 솔루션",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=170088625&t=board",
+     "platform": "homepage",
      "account": "올인원 이엔씨",
-     "published_at": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "issue": "실명/타사 상표 노출(가드레일4항); 미확인 수치 사용(D-49)",
-   "count": 1,
-   "share": 0.1,
-   "examples": [
-    {
-     "title": "6,000평 쿠팬바닥 퀴즈형(공기 맞추면 선물)",
-     "url": "https://www.threads.com/@all_in_one_enc/post/DfT9EZvCcjR",
-     "platform": "threads",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-04"
+     "published_at": "2026-02-20"
     }
    ]
   }
@@ -1665,26 +1713,17 @@
    "source": "자동 평가(규칙 기반 v1)"
   },
   {
-   "seo_score": 44,
-   "aeo_score": 18,
-   "geo_score": 10,
-   "overall_score": 24,
-   "grade": "🔴",
-   "issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
-    "브랜드명 없음",
-    "질문형 제목 없음"
-   ],
-   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "source": "자동 평가(규칙 기반 v1)",
-   "business_line": "시공",
-   "url": "https://blog.naver.com/kyk123146/222456753405",
-   "platform": "blog",
+   "platform": "homepage",
    "account_name": "올인원 이엔씨",
-   "title": "콘크리트 폴리싱 업체 : 주차장 콘크리트 바닥 면처리, 면갈이",
-   "category": "콘크리트 폴리싱",
-   "published_at": "2021-08-05"
+   "published_at": "2026-02-04",
+   "title": "겨울철 바닥 동해 및 분진 해결을 위한 콘크리트 폴리싱! 올인원이엔씨가 완벽하게 복원합니다.",
+   "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=169855589&t=board",
+   "seo_score": 30,
+   "aeo_score": 31,
+   "geo_score": 10,
+   "overall_score": 23,
+   "grade": "🔴",
+   "source": "시트 평가(보존)"
   }
  ],
  "best": [

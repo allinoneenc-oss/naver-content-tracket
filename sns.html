@@ -46,6 +46,7 @@
   .tag.nb{background:#e6f8ee;color:#0a8f45}
   .tag.cl{background:#e6f8ee;color:#0b7a45}
   .tag.th{background:#eceef1;color:#111827}
+  .tag.hp{background:#e2f4f0;color:#0f766e}
   .tag.acct{background:#eef1f6;color:#374151}
   .tag.acct.aio{background:var(--aio-soft);color:var(--aio-ink)}
   .tag.acct.cfs{background:var(--cfs-soft);color:var(--cfs-ink)}
@@ -279,7 +280,7 @@
 
   <section class="panel" id="fit">
     <h2>AEO · GEO · SEO 적합도 <span class="tag acct">0~100점</span></h2>
-    <p class="hint">매체 8종과 브랜드 평균을 표 하나로 모았습니다. 숫자 색은 SEO(보라) · AEO(청록) · GEO(초록)입니다. <strong>종합 = SEO 34% + AEO 33% + GEO 33%</strong> · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
+    <p class="hint">매체 9종과 브랜드 평균을 표 하나로 모았습니다. 숫자 색은 SEO(보라) · AEO(청록) · GEO(초록)입니다. <strong>종합 = SEO 34% + AEO 33% + GEO 33%</strong> · <span class="grade g">🟢 70↑</span> <span class="grade y">🟡 45~69</span> <span class="grade r">🔴 45↓</span></p>
     <div class="scroll"><table class="acct-table fittable" id="fitTable"></table></div>
 
     <div class="trendwrap">
@@ -314,6 +315,7 @@
         <option value="youtube_long">유튜브 영상</option>
         <option value="youtube_short">유튜브 쇼츠</option>
         <option value="tistory">티스토리</option>
+        <option value="homepage">홈페이지</option>
       </select>
       <select id="fYear"><option value="all">연도 전체</option></select>
       <select id="fCategory"><option value="all">주제 전체</option></select>
@@ -370,10 +372,10 @@
 const PLATFORM_LABEL = {
   blog:'네이버 블로그', clip:'네이버 클립',
   instagram_reel:'인스타 릴스', instagram_post:'인스타 캐러셀',
-  threads:'쓰레드', youtube_long:'유튜브 영상', youtube_short:'유튜브 쇼츠', tistory:'티스토리'
+  threads:'쓰레드', youtube_long:'유튜브 영상', youtube_short:'유튜브 쇼츠', tistory:'티스토리', homepage:'홈페이지'
 };
-const PLATFORM_CLASS = {blog:'nb',clip:'cl',instagram_reel:'ig',instagram_post:'ig',threads:'th',youtube_long:'yt',youtube_short:'yt',tistory:'tt'};
-const PLATFORMS = ['blog','clip','instagram_reel','instagram_post','threads','youtube_long','youtube_short','tistory'];
+const PLATFORM_CLASS = {blog:'nb',clip:'cl',instagram_reel:'ig',instagram_post:'ig',threads:'th',youtube_long:'yt',youtube_short:'yt',tistory:'tt',homepage:'hp'};
+const PLATFORMS = ['blog','clip','instagram_reel','instagram_post','threads','youtube_long','youtube_short','tistory','homepage'];
 const COLORS = {seo:'#7c3aed', aeo:'#0891b2', geo:'#16a34a'};
 const BIZ_LABELS = ['패널','CFS장비','시공'];
 const BIZ_EMOJI = {'패널':'📦','CFS장비':'⚙️','시공':'🏗️'};
@@ -440,7 +442,7 @@ function filtered(){
 function renderKpis(rows){
   const a = agg(rows);
   const cards = [
-    {label:'콘텐츠 수', value:a.count.toLocaleString('ko-KR'), foot:`네이버 ${rows.filter(r=>r.platform==='blog'||r.platform==='clip').length} · 인스타 ${rows.filter(r=>r.platform.startsWith('instagram')).length} · 쓰레드 ${rows.filter(r=>r.platform==='threads').length} · 유튜브 ${rows.filter(r=>r.platform.startsWith('youtube')).length} · 티스토리 ${rows.filter(r=>r.platform==='tistory').length}`},
+    {label:'콘텐츠 수', value:a.count.toLocaleString('ko-KR'), foot:`네이버 ${rows.filter(r=>r.platform==='blog'||r.platform==='clip').length} · 인스타 ${rows.filter(r=>r.platform.startsWith('instagram')).length} · 쓰레드 ${rows.filter(r=>r.platform==='threads').length} · 유튜브 ${rows.filter(r=>r.platform.startsWith('youtube')).length} · 티스토리 ${rows.filter(r=>r.platform==='tistory').length} · 홈페이지 ${rows.filter(r=>r.platform==='homepage').length}`},
     {label:'총 조회수', value:fmtNum(a.views), foot:`확인 ${a.views_known}건 / ${a.count}건`},
     {label:'좋아요', value:fmtNum(a.likes), foot:`확인 ${a.likes_known}건`},
     {label:'댓글', value:fmtNum(a.comments), foot:`확인 ${a.comments_known}건`},
@@ -482,9 +484,10 @@ function renderBrandCards(){
     const th = rows.filter(r=>r.platform==='threads').length;
     const yt = rows.filter(r=>r.platform.startsWith('youtube')).length;
     const tt = rows.filter(r=>r.platform==='tistory').length;
+    const hp = rows.filter(r=>r.platform==='homepage').length;
     return `<div class="brandcard ${b.c}">
       <div class="bn">${accountTag(b.n)} <span class="sm">콘텐츠 ${a.count.toLocaleString('ko-KR')}건</span></div>
-      <div class="bd">${esc(b.sub)}<br>네이버 ${nv} · 인스타 ${ig} · 쓰레드 ${th} · 유튜브 ${yt} · 티스토리 ${tt}</div>
+      <div class="bd">${esc(b.sub)}<br>네이버 ${nv} · 인스타 ${ig} · 쓰레드 ${th} · 유튜브 ${yt} · 티스토리 ${tt} · 홈페이지 ${hp}</div>
       <div class="row">
         <div class="cell"><div class="k">조회수</div><div class="v">${fmt(a.views)}</div><div class="s">확인 ${a.views_known}건</div></div>
         <div class="cell"><div class="k">좋아요</div><div class="v">${fmt(a.likes)}</div><div class="s">확인 ${a.likes_known}건</div></div>
@@ -555,7 +558,7 @@ function renderCharts(){
   }).join('');
 
   // 매체별 반응 비교 — 매체·지표마다 올인원/CFS 두 줄
-  const SHORT = {blog:'블로그', clip:'클립', instagram_reel:'릴스', instagram_post:'캐러셀', threads:'쓰레드', youtube_long:'유튜브', youtube_short:'쇼츠', tistory:'티스토리'};
+  const SHORT = {blog:'블로그', clip:'클립', instagram_reel:'릴스', instagram_post:'캐러셀', threads:'쓰레드', youtube_long:'유튜브', youtube_short:'쇼츠', tistory:'티스토리', homepage:'홈페이지'};
   const avgVal = (rows,k) => { const v = rows.map(r=>r[k]).filter(x=>typeof x==='number'); return v.length ? Math.round(v.reduce((x,y)=>x+y,0)/v.length) : 0; };
   document.getElementById('barsReactByMedia').innerHTML = metrics.map(([k,label])=>{
     const mx = Math.max(1, ...pairRows.flatMap(x=>[avgVal(x.aio,k), avgVal(x.cfs,k)]));
@@ -680,7 +683,7 @@ function renderHeader(){
   const nb = items.filter(r=>r.platform==='blog'||r.platform==='clip').length;
   document.getElementById('headSub').innerHTML =
     `<strong>${esc(m.period.label)}</strong><span class="dot">·</span>수집 ${esc((m.updated_at||'').replace('T',' ').slice(0,16))} KST` +
-    `<span class="dot">·</span>전 매체 <strong>${items.length.toLocaleString('ko-KR')}건</strong> (네이버 ${nb} + SNS ${items.length-nb})` +
+    `<span class="dot">·</span>전 매체 <strong>${items.length.toLocaleString('ko-KR')}건</strong> (네이버 ${nb} + SNS·홈페이지 ${items.length-nb})` +
     `<span class="dot">·</span>평균 종합 적합도 <strong>${t.overall==null?'—':Math.round(t.overall)+'%'}</strong>`;
   document.getElementById('foot').innerHTML =
     `전 매체 트래커 · 네이버 ${nb}건은 data/contents.json + data/aeo_geo_seo_naver.json에서 함께 읽어옵니다 · SNS는 data/sns_contents.json` +
@@ -809,6 +812,7 @@ function initControls(){
     {label:'유튜브 쇼츠', f:()=>{state.platform='youtube_short';}},
     {label:'유튜브 영상', f:()=>{state.platform='youtube_long';}},
     {label:'티스토리', f:()=>{state.platform='tistory';}},
+    {label:'홈페이지', f:()=>{state.platform='homepage';}},
     {label:'CFS KOREA', f:()=>{state.account='CFS KOREA';}},
     {label:'📦 패널', f:()=>{state.business='패널';}},
     {label:'⚙️ CFS장비', f:()=>{state.business='CFS장비';}},

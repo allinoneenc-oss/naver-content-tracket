@@ -4,7 +4,7 @@
 입력
   data/contents.json            네이버 블로그·클립 (제목·URL·게시일·조회수·좋아요)
   data/aeo_geo_seo_naver.json   네이버 글별 AEO·GEO·SEO 점수/이슈/개선안(+시트만 있는 행)
-  data/sns_contents.json        인스타·쓰레드·유튜브·티스토리 (점수·이슈·개선안)
+  data/sns_contents.json        인스타·쓰레드·유튜브·티스토리·홈페이지 (점수·이슈·개선안)
   data/intelligence.json        전략 액션(E01~ 등) + 홈페이지 진단(site_audit)
 
 출력
@@ -32,8 +32,9 @@ MEDIA = [
     ("youtube_long", "유튜브 영상", "▶️"),
     ("youtube_short", "유튜브 쇼츠", "⚡"),
     ("tistory", "티스토리", "✍️"),
+    ("homepage", "홈페이지", "🏠"),
 ]
-SITE = ("site_audit", "홈페이지(사이트 진단)", "🌐")
+SITE = ("site_audit", "홈페이지 구조 진단", "🌐")
 
 GUIDE = {
     "blog": "블로그는 검색 유입의 본진입니다. ① 제목에 [지역]+[공법] ② 첫 문단 첫 문장에 지역 ③ 글 끝 FAQ 3문항 — 이 셋만 넣어도 절반이 해결됩니다.",
@@ -44,6 +45,7 @@ GUIDE = {
     "youtube_long": "롱폼은 설명란과 자막이 검색 자산입니다. 제목·설명 첫 2줄에 지역+공법+수치, 고정댓글에 시공사례 링크를 넣으세요.",
     "youtube_short": "쇼츠는 제목과 고정댓글이 전부입니다. 제목에 지역·공법, 설명에 면적·공기, 고정댓글에 문의 링크를 넣으세요.",
     "tistory": "티스토리는 구글·AI 답변용 자산입니다. 소제목을 질문으로 바꾸고, 본문에 표(면적·공기·장비)와 출처 링크를 넣으세요.",
+    "homepage": "홈페이지 포스트는 '검색해서 들어온 사람이 바로 믿는' 페이지입니다. 시공사례 카드에 공정·면적·공기를 텍스트로 적고, 글 끝에 문의 동선과 내부 링크(다른 사례·장비 페이지)를 넣으세요.",
     "site_audit": "홈페이지는 콘텐츠가 아니라 '구조'를 고칩니다. 오타·복제 블록을 먼저 지우고, 시공사례 카드에 텍스트를, 문의 전에 가격 밴드를 공개하세요.",
 }
 
@@ -57,6 +59,7 @@ STRATEGY_IDS = {
     "youtube_long": ["E02", "E05", "E06"],
     "youtube_short": ["E02", "E06", "E08"],
     "tistory": ["E01", "E02", "E03", "E06", "E09"],
+    "homepage": ["E01", "E02", "E03", "E06", "E09"],
     "site_audit": ["A01", "A02", "A03", "A05", "A07"],
 }
 
@@ -174,7 +177,7 @@ def main():
         issues = kw.get("issues") or s.get("issues") or []
         improvement = kw.get("improvement") or s.get("improvement") or ""
         it = {
-            "id": norm_url(kw.get("url")),
+            "id": kw.get("item_key") or norm_url(kw.get("url")),
             "media": kw["media"],
             "title": (kw.get("title") or "(제목 없음)").strip(),
             "url": kw.get("url") or "",
@@ -192,7 +195,7 @@ def main():
             "issues": issues,
             "improvement": improvement,
             "checklist": checklist_from(issues, improvement),
-            "score_source": s.get("source") or "미평가",
+            "score_source": kw.get("score_source") or s.get("source") or "미평가",
         }
         it["priority"] = priority(it)
         items.append(it)
@@ -219,7 +222,10 @@ def main():
             category=c.get("category"), views=c.get("views"), likes=c.get("likes"),
             seo=c.get("seo_score"), aeo=c.get("aeo_score"), geo=c.get("geo_score"),
             overall=c.get("overall_score"), grade=c.get("aeo_geo_seo_grade"),
-            issues=c.get("aeo_geo_seo_issues"), improvement=c.get("aeo_geo_seo_improvement"))
+            issues=c.get("aeo_geo_seo_issues"), improvement=c.get("aeo_geo_seo_improvement"),
+            score_source=c.get("aeo_geo_seo_source"),
+            # 홈페이지 시공사례·CFS 포스팅은 목록 URL을 공유해 URL을 id로 쓸 수 없다.
+            item_key=(c.get("id") if p == "homepage" else None))
 
     # 홈페이지 진단 → 사이트 진단 항목
     site_items = []

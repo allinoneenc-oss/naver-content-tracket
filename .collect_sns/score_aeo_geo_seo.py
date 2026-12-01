@@ -47,11 +47,13 @@ PLATFORM_LABEL = {
     'youtube_long': '유튜브 영상', 'youtube_short': '유튜브 쇼츠',
     'threads': '쓰레드',
     'tistory': '티스토리',
+    'homepage': '홈페이지',
 }
 VIDEO_PLATFORMS = {'instagram_reel', 'instagram_post', 'youtube_long', 'youtube_short', 'clip'}
 SOCIAL_PLATFORMS = {'instagram_reel', 'instagram_post', 'youtube_long', 'youtube_short', 'threads'}
 TEXT_NAME = {'blog': '본문', 'clip': '캡션', 'instagram_reel': '캡션', 'instagram_post': '캡션',
-             'youtube_long': '영상 설명', 'youtube_short': '영상 설명', 'threads': '본문', 'tistory': '본문'}
+             'youtube_long': '영상 설명', 'youtube_short': '영상 설명', 'threads': '본문', 'tistory': '본문',
+             'homepage': '본문'}
 
 # ── 지역명 ──────────────────────────────────────────────
 REGIONS = [
@@ -595,6 +597,26 @@ def seed_by_key(seed):
     return out
 
 
+def _nk(s):
+    return re.sub(r'\s+', '', s or '').lower()
+
+
+def hw_brand(v):
+    return 'CFS KOREA' if 'CFS' in (v or '').upper() else '올인원 이엔씨'
+
+
+def _homepage_seed_index(seed_rows):
+    """홈페이지 시트 행은 시공사례·CFS 포스팅이 같은 목록 URL을 공유해 URL만으로는 구분되지 않는다.
+    그래서 (브랜드, 게시일, 제목)으로 묶고, 같은 키가 여럿이면 순서대로 하나씩 꺼내 쓴다."""
+    out = collections.defaultdict(list)
+    for r in seed_rows:
+        if not (r.get('channel') or '').startswith('홈페이지'):
+            continue
+        out[(hw_brand(r.get('brand')), (r.get('published_at') or '')[:10], _nk(r.get('topic')))] \
+            .append(r)
+    return out
+
+
 def seed_eval(rows):
     """같은 URL에 시트 행이 여럿이면 첫 행을 쓴다."""
     r = rows[0]
@@ -691,6 +713,7 @@ def main():
 
     seed = load_seed()
     skey = seed_by_key(seed)
+    hw_idx = _homepage_seed_index(seed['rows'])
 
     sns = load_json(os.path.join(REPO, 'data/sns_contents.json'))
     naver = load_json(os.path.join(REPO, 'data/contents.json'))
@@ -704,7 +727,16 @@ def main():
     for it in sns_items:
         key = norm_key(it.get('url')) or ('id:' + str(it.get('id')))
         ev = None
-        if key in skey:
+        # 홈페이지(아임웹)는 목록 URL을 공유해 URL 매칭이 안 되므로 (브랜드·게시일·제목)으로 먼저 찾는다.
+        if it.get('platform') == 'homepage':
+            hk = (it.get('account_name'), (it.get('published_at') or '')[:10], _nk(it.get('title')))
+            bucket = hw_idx.get(hk)
+            if bucket:
+                ev = seed_eval([bucket.pop(0)])
+                stats['seed_homepage'] += 1
+        if ev is not None:
+            pass
+        elif key in skey:
             ev = seed_eval(skey[key])
             stats['seed_sns'] += 1
         else:
