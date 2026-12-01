@@ -208,6 +208,43 @@
   .learn-box{margin-top:10px;background:var(--brand-soft);border-radius:10px;padding:9px 11px;font-size:12.3px;color:#0b5f59}
   .learn-box b{display:block;font-size:11px;letter-spacing:.04em;color:#0f766e;margin-bottom:2px}
 
+  /* 브랜드 상단 노출 전략 (경쟁사 탭 최상단) */
+  .bte{background:linear-gradient(155deg,#0f3d3a 0%,#115e59 58%,#0f766e 100%);color:#fff;border-radius:18px;padding:22px 22px 18px;margin:0 0 16px;box-shadow:0 10px 30px rgba(15,61,58,.18)}
+  .bte .bte-eye{font-size:11.2px;letter-spacing:.12em;font-weight:700;opacity:.82;text-transform:uppercase}
+  .bte h2{margin:7px 0 4px;font-size:20px;line-height:1.35;letter-spacing:-.02em;color:#fff}
+  .bte .bte-tag{font-size:13px;opacity:.9;margin:0 0 12px}
+  .bte-sum{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:12px 14px;font-size:12.8px;line-height:1.65}
+  .bte-basis{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .bte-basis span{font-size:11.2px;background:rgba(255,255,255,.12);border-radius:999px;padding:3px 9px;opacity:.92}
+  .bte-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .bte-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .bte-card-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+  .bte-no{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:7px;background:var(--brand-deep);color:#fff;font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;padding:0 5px}
+  .bte-card h3{margin:0;font-size:14.8px}
+  .bte-vs{font-size:11.3px;font-weight:700;background:#f1f5f9;color:#475569;border-radius:999px;padding:2px 8px}
+  .bte-target{font-size:12px;font-weight:700;color:var(--brand);margin:7px 0 9px}
+  .bte-formula{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.1px;background:var(--brand-deep);color:#d1fae5;border-radius:8px;padding:8px 10px;margin:0 0 9px;word-break:break-all}
+  .bte-card p{font-size:12.7px;color:var(--ink-2);margin:0 0 9px}
+  .bte-lab{font-size:10.8px;font-weight:700;color:var(--ink-3);letter-spacing:.05em;margin:11px 0 4px}
+  .bte-ex{margin:0 0 8px;padding:0;list-style:none}
+  .bte-ex li{font-size:12.1px;color:#0b5f59;background:var(--brand-soft);border-radius:6px;padding:4px 8px;margin:3px 0}
+  .bte-do{margin:0;padding-left:16px;font-size:12.4px;color:var(--ink-2)}
+  .bte-do li{margin:3px 0}
+  .bte-kpi{margin-top:10px;font-size:11.8px;color:#0b5f59;background:#f0fdfa;border:1px dashed #b8ded7;border-radius:8px;padding:6px 9px}
+  .bte-kpi b{color:#0f766e}
+  .bte-gaps{display:grid;gap:8px;margin:0 0 8px}
+  .bte-gap{border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:0 10px 10px 0;padding:9px 11px;background:#fbfcfd}
+  .bte-gap .gh{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12.7px;font-weight:700}
+  .bte-gap .gh em{font-style:normal;font-size:10.4px;background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:1px 7px;font-weight:700}
+  .bte-gap .gr{font-size:10.6px;color:var(--warn);font-weight:700}
+  .bte-gap p{font-size:12px;margin:4px 0 5px}
+  .bte-gap ul{margin:0;padding-left:15px;font-size:11.8px;color:var(--ink-2)}
+  .bte-table{min-width:880px}
+  .bte-table td.rv{font-weight:700;white-space:nowrap}
+  .bte-cl{display:grid;grid-template-columns:1fr 1fr;gap:8px;list-style:none;margin:0;padding:0}
+  .bte-cl li{font-size:12.3px;color:var(--ink-2);background:#fbfcfd;border:1px solid var(--line);border-radius:9px;padding:9px 11px}
+  .bte-cl li b{color:var(--brand)}
+
   /* 트렌드 */
   .trend{border-left:3px solid var(--brand);border-radius:0 12px 12px 0;background:#fbfcfd;padding:14px 18px;margin:0 0 14px;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
   .trend .t-date{font-size:11.5px;font-weight:700;color:var(--brand);letter-spacing:.02em}
@@ -410,7 +447,7 @@
   }
 
   @media (max-width:980px){
-    .actions,.comps,.audit,.glo,.trend .t-two{grid-template-columns:1fr}
+    .actions,.comps,.audit,.glo,.trend .t-two,.bte-grid,.bte-cl{grid-template-columns:1fr}
     .kpis{grid-template-columns:repeat(2,1fr)}
   }
   @media (max-width:560px){
@@ -967,13 +1004,61 @@
   }
 
   /* ── ③ 경쟁사 ── */
+  function renderBte(){
+    const B = state.data.competitors.brand_top_exposure;
+    if(!B) return '';
+    const cards = (B.points||[]).map(pt=>{
+      const gaps = (pt.gaps||[]).map(g=>`<div class="bte-gap">
+          <div class="gh"><span>${esc(g.no)}</span><span>${esc(g.name)}</span><em>${esc(g.badge)}</em><span class="gr">${esc(g.rival)}</span></div>
+          <p>${esc(g.why)}</p>
+          <ul>${(g.angle||[]).map(a=>`<li>${esc(a)}</li>`).join('')}</ul>
+        </div>`).join('');
+      return `<article class="bte-card">
+        <div class="bte-card-h"><span class="bte-no">${esc(String(pt.no))}</span><h3>${esc(pt.icon)} ${esc(pt.title)}</h3><span class="bte-vs">vs ${esc(pt.vs)}</span></div>
+        <div class="bte-target">🎯 목표: ${esc(pt.target)}</div>
+        ${pt.formula?`<div class="bte-formula">${esc(pt.formula)}</div>`:''}
+        <p>${esc(pt.why)}</p>
+        ${(pt.examples||[]).length?`<div class="bte-lab">제목 예시</div><ul class="bte-ex">${pt.examples.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`:''}
+        ${gaps?`<div class="bte-lab">빈틈 키워드 3종</div><div class="bte-gaps">${gaps}</div>`:''}
+        <div class="bte-lab">실행</div>
+        <ul class="bte-do">${(pt.actions||[]).map(a=>`<li>${esc(a)}</li>`).join('')}</ul>
+        <div class="bte-kpi"><b>기준</b> ${esc(pt.kpi)}</div>
+      </article>`;
+    }).join('');
+    const rows = (B.compare||[]).map(c=>`<tr>
+        <td class="rv">${esc(c.rival)}</td><td>${esc(c.type)}</td><td>${esc(c.strength)}</td>
+        <td>${esc(c.gap)}</td><td>${esc(c.counter)}</td><td>${esc(c.where)}</td>
+      </tr>`).join('');
+    const cl = (B.checklist||[]).map(s=>{
+      const i = s.indexOf(' — ');
+      return `<li>${i>0?`<b>${esc(s.slice(0,i))}</b> ${esc(s.slice(i+3))}`:esc(s)}</li>`;
+    }).join('');
+    return `<section class="panel">
+      <div class="bte">
+        <div class="bte-eye">Brand Top Exposure · 경쟁사 비교 공략 · ${esc(B.measured_at||'')}</div>
+        <h2>${esc(B.title)}</h2>
+        <p class="bte-tag">${esc(B.tagline)}</p>
+        <div class="bte-sum">${esc(B.summary)}</div>
+        <div class="bte-basis">${(B.basis||[]).map(b=>`<span>${esc(b)}</span>`).join('')}</div>
+      </div>
+      <div class="bte-grid">${cards}</div>
+      <h3 style="margin:22px 0 2px;font-size:15.5px">경쟁사별 빈틈 · 우리 대응 한눈에</h3>
+      <p class="hint" style="margin:0 0 8px">경쟁사가 강한 축과 우리가 비어 있는 자리, 그 자리를 채우는 문장입니다. 아래 경쟁사 카드와 같은 조사(2026-11-27)를 기준으로 정리했습니다.</p>
+      <div class="tablewrap"><table class="bte-table">
+        <thead><tr><th>경쟁사</th><th>분야</th><th>강한 축</th><th>빈틈</th><th>우리 대응</th><th>주 전장</th></tr></thead>
+        <tbody>${rows}</tbody></table></div>
+      <h3 style="margin:22px 0 8px;font-size:15.5px">실행 체크리스트</h3>
+      <ul class="bte-cl">${cl}</ul>
+    </section>`;
+  }
+
   function renderCompetitors(){
     const all = state.data.competitors.items;
     const types = Array.from(new Set(all.map(c=>c.type)));
     const rows = all.filter(c=> state.compType==='all' || c.type===state.compType);
     const THREAT = {'높음':['tag now','위협 높음'],'중간':['tag hm','위협 중간'],'중간~높음(물류센터)':['tag hm','위협 중간~높음']};
 
-    let html = `<section class="panel">
+    let html = renderBte() + `<section class="panel">
       <div class="section-head">
         <div>
           <h2>③ 경쟁사 분석 &amp; 포트폴리오 벤치마킹</h2>
