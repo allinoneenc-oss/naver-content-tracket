@@ -245,7 +245,7 @@ for fn in ('threads/aio_threads.json', 'threads/cfs_threads.json'):
 # ---------- 정렬 & 집계 ----------
 for it in items:
     annotate_business_line(it)
-items.sort(key=lambda x:(x['published_at'] or ''), reverse=True)
+items.sort(key=lambda x:(x['published_at'] or '', x.get('taken_at') or 0), reverse=True)
 def agg(rows):
     vals=lambda k:[r[k] for r in rows if isinstance(r.get(k),(int,float))]
     return {'count':len(rows),

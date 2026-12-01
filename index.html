@@ -529,14 +529,16 @@
     const idx = state.months.indexOf(state.month);
     const prevRows = idx>=0 && idx<state.months.length-1 ? monthRows(state.months[idx+1]) : [];
     const a = agg(rows), p = agg(prevRows);
+    const empty = rows.length===0;   // 이번 달처럼 아직 발행분이 없는 달은 전월 대비 화살표를 달지 않는다
+    const dl = fn => empty ? '' : fn;
     const cards = [
-      {label:'발행 콘텐츠', value:fmt(a.count), unit:'건', foot:`네이버 ${rows.filter(r=>r.platform==='blog'||r.platform==='clip').length} · SNS ${rows.filter(r=>r.platform!=='blog'&&r.platform!=='clip').length}`, delta:delta(a.count,p.count,'count')},
-      {label:'총 조회수', value:fmt(a.views), foot:`확인 ${a.views_known}/${a.count}건`, delta:delta(a.views,p.views,'views')},
-      {label:'반응 합계', value:fmt(a.reactions), foot:`좋아요 ${fmt(a.likes)} · 댓글 ${fmt(a.comments)}`, delta:delta(a.reactions,p.reactions,'reactions')},
-      {label:'AEO 적합도', value:a.aeo==null?'–':Math.round(a.aeo)+`<small>%</small>`, grade:gradeEmoji(a.aeo), foot:`평가 ${a.scored}건`, delta:delta(a.aeo,p.aeo,'aeo'), cls:'score', score:a.aeo, color:COLORS.aeo},
-      {label:'GEO 적합도', value:a.geo==null?'–':Math.round(a.geo)+`<small>%</small>`, grade:gradeEmoji(a.geo), foot:`지역·사실 기반 인용`, delta:delta(a.geo,p.geo,'geo'), cls:'score', score:a.geo, color:COLORS.geo},
-      {label:'SEO 적합도', value:a.seo==null?'–':Math.round(a.seo)+`<small>%</small>`, grade:gradeEmoji(a.seo), foot:`검색 노출 기본기`, delta:delta(a.seo,p.seo,'seo'), cls:'score', score:a.seo, color:COLORS.seo},
-      {label:'종합 적합도', value:a.overall==null?'–':Math.round(a.overall)+`<small>%</small>`, grade:gradeEmoji(a.overall), foot:`🟢${a.grades.g} 🟡${a.grades.y} 🔴${a.grades.r}`, delta:delta(a.overall,p.overall,'overall'), cls:'score', score:a.overall, color:'#334155'}
+      {label:'발행 콘텐츠', value:fmt(a.count), unit:'건', foot:`네이버 ${rows.filter(r=>r.platform==='blog'||r.platform==='clip').length} · SNS ${rows.filter(r=>r.platform!=='blog'&&r.platform!=='clip').length}`, delta:empty?'<span class="delta flat">이 달 발행 없음</span>':delta(a.count,p.count,'count')},
+      {label:'총 조회수', value:fmt(a.views), foot:`확인 ${a.views_known}/${a.count}건`, delta:dl(delta(a.views,p.views,'views'))},
+      {label:'반응 합계', value:fmt(a.reactions), foot:`좋아요 ${fmt(a.likes)} · 댓글 ${fmt(a.comments)}`, delta:dl(delta(a.reactions,p.reactions,'reactions'))},
+      {label:'AEO 적합도', value:a.aeo==null?'–':Math.round(a.aeo)+`<small>%</small>`, grade:gradeEmoji(a.aeo), foot:`평가 ${a.scored}건`, delta:dl(delta(a.aeo,p.aeo,'aeo')), cls:'score', score:a.aeo, color:COLORS.aeo},
+      {label:'GEO 적합도', value:a.geo==null?'–':Math.round(a.geo)+`<small>%</small>`, grade:gradeEmoji(a.geo), foot:`지역·사실 기반 인용`, delta:dl(delta(a.geo,p.geo,'geo')), cls:'score', score:a.geo, color:COLORS.geo},
+      {label:'SEO 적합도', value:a.seo==null?'–':Math.round(a.seo)+`<small>%</small>`, grade:gradeEmoji(a.seo), foot:`검색 노출 기본기`, delta:dl(delta(a.seo,p.seo,'seo')), cls:'score', score:a.seo, color:COLORS.seo},
+      {label:'종합 적합도', value:a.overall==null?'–':Math.round(a.overall)+`<small>%</small>`, grade:gradeEmoji(a.overall), foot:`🟢${a.grades.g} 🟡${a.grades.y} 🔴${a.grades.r}`, delta:dl(delta(a.overall,p.overall,'overall')), cls:'score', score:a.overall, color:'#334155'}
     ];
     document.getElementById('kpis').innerHTML = cards.map(c=>`
       <div class="kpi ${c.cls||''}">
@@ -923,7 +925,7 @@
     }).sort((a,b)=>{
       if(state.sort==='overall'){ const av=a.overall_score==null?999:a.overall_score, bv=b.overall_score==null?999:b.overall_score; return av-bv; }
       if(state.sort==='views') return (b.views||0)-(a.views||0);
-      return String(b.date||'').localeCompare(String(a.date||''));
+      return String(b.date||'').localeCompare(String(a.date||'')) || ((b.taken_at||0)-(a.taken_at||0));
     });
   }
 
@@ -974,7 +976,7 @@
 
   function buildMonthSelect(){
     const sel = document.getElementById('month');
-    sel.innerHTML = state.months.map(m=>`<option value="${m}">${monthLabel(m)}</option>`).join('');
+    sel.innerHTML = state.months.map(m=>`<option value="${m}">${monthLabel(m)} (${monthRows(m).length}건)</option>`).join('');
     sel.addEventListener('change',()=>{ state.month = sel.value; state.issue=null; renderAll(); });
     document.getElementById('prev').addEventListener('click',()=>{ const i=state.months.indexOf(state.month); if(i<state.months.length-1){ state.month=state.months[i+1]; state.issue=null; renderAll(); }});
     document.getElementById('next').addEventListener('click',()=>{ const i=state.months.indexOf(state.month); if(i>0){ state.month=state.months[i-1]; state.issue=null; renderAll(); }});
@@ -1114,7 +1116,7 @@
     ((sns&&sns.items)||[]).forEach(it=>{
       items.push({
         brand: it.account_name, platform: it.platform, title: it.title, summary: it.summary||'', category: it.category,
-        date: it.published_at||'', month: (it.published_at||'').slice(0,7), url: it.url,
+        date: it.published_at||'', month: (it.published_at||'').slice(0,7), url: it.url, taken_at: it.taken_at||null,
         views: typeof it.views==='number'?it.views:null, likes: typeof it.likes==='number'?it.likes:null,
         comments: typeof it.comments==='number'?it.comments:null, shares: typeof it.shares==='number'?it.shares:null,
         seo_score: it.seo_score, aeo_score: it.aeo_score, geo_score: it.geo_score, overall_score: it.overall_score,
@@ -1127,9 +1129,13 @@
     state.items = items;
     const monthSet = new Set(items.map(r=>r.month).filter(Boolean));
     if(traffic && traffic.meta && Array.isArray(traffic.meta.months)) traffic.meta.months.forEach(m=>monthSet.add(m));
+    // 이번 달은 아직 콘텐츠가 없어도 고를 수 있게 둔다(오늘 새 글이 올라오면 바로 이 달 아래에 잡힌다).
+    const kstMonth = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit'}).format(new Date());
+    monthSet.add(kstMonth);
     state.months = [...monthSet].sort().reverse();
     const qm = new URLSearchParams(location.search).get('month');
-    state.month = (qm && state.months.includes(qm)) ? qm : state.months[0];
+    const monthWithItems = state.months.find(m=>items.some(r=>r.month===m));
+    state.month = (qm && state.months.includes(qm)) ? qm : (monthWithItems || state.months[0]);
 
     buildMonthSelect();
     const platSel = document.getElementById('f-platform');
@@ -1144,7 +1150,7 @@
       'AEO·GEO·SEO 점수는 0~100점이며, 종합 = SEO 34% + AEO 33% + GEO 33%입니다. 등급은 70점 이상 🟢, 45~69점 🟡, 45점 미만 🔴입니다.',
       '시트(AEO_GEO_SEO평가 197행)에 있던 평가는 URL 기준으로 그대로 보존했고, 시트에 없는 콘텐츠는 같은 기준의 규칙 평가로 채웠습니다. 항목별 ‘평가 방식’은 개선안을 펼치면 보입니다.',
       '네이버 블로그·클립은 수집기가 본문을 260자까지만 담기 때문에, 글 끝의 해시태그·CTA·링크는 점수에서 제외(측정 불가)했습니다. 없는 것으로 단정하지 않습니다.',
-      '월은 게시일 기준이며, 이 달에 발행된 콘텐츠만 집계합니다.'
+      '월은 게시일 기준이며, 이 달에 발행된 콘텐츠만 집계합니다. 이번 달처럼 아직 발행분이 없으면 0건으로 표시됩니다.'
     ];
     notes.push('홈페이지 유입분석은 아임웹 자체 분석 기준이라 네이버·SNS 콘텐츠 지표와는 별개 집계이고, 2026-10부터 제공합니다. 11월 수치는 월말 이전 누적치입니다(올인원 11/26 · CFS 11/30까지).');
     notes.push('유입분석에서 ‘–’는 0이 아니라 미집계입니다(예: 올인원 2026-10 페이지뷰).');
