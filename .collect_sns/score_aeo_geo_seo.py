@@ -361,7 +361,8 @@ def score_item(item, now=NOW):
             add(seo_checks, 'link', 14, 14 if has_link else 8)
         else:
             add(seo_checks, 'link', 14, 0, True, '원문·시공사례 링크 없음',
-                '본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요')
+                '본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요' if brand == 'CFS KOREA'
+                else '본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요')
 
     # ── AEO ──────────────────────────────────────────────
     aeo_checks = []

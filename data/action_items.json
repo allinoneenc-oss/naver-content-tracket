@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T09:08:42+09:00",
+  "generated_at": "2026-12-01T09:10:10+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(70-종합) + 🔴 가점 + 조회수(log) · 매체당 상위 60건",
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
@@ -4807,7 +4807,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -4846,7 +4846,7 @@
       "원문·시공사례 링크 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
      "checklist": [
       {
        "label": "CTA",
@@ -4883,7 +4883,7 @@
      "issues": [
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "링크",
@@ -4941,7 +4941,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -4979,7 +4979,7 @@
       "원문·시공사례 링크 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
      "checklist": [
       {
        "label": "링크",
@@ -5056,7 +5056,7 @@
      "issues": [
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "링크",
@@ -5086,7 +5086,7 @@
       "원문·시공사례 링크 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -5121,7 +5121,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -5189,7 +5189,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -5228,7 +5228,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -5268,7 +5268,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+     "improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
      "checklist": [
       {
        "label": "CTA",
@@ -5603,7 +5603,7 @@
       "원문·시공사례 링크 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
      "checklist": [
       {
        "label": "링크",
@@ -5636,7 +5636,7 @@
      "issues": [
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "링크",
@@ -5668,7 +5668,7 @@
       "Q&A 구조 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -5741,7 +5741,7 @@
       "Q&A 구조 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -5813,7 +5813,7 @@
       "Q&A 구조 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
      "checklist": [
       {
        "label": "링크",
@@ -5850,7 +5850,7 @@
      "issues": [
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "링크",
@@ -6009,7 +6009,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+     "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
      "checklist": [
       {
        "label": "브랜드",
@@ -6175,7 +6175,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+     "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
      "checklist": [
       {
        "label": "스펙",
@@ -6991,7 +6991,7 @@
       "원문·시공사례 링크 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
      "checklist": [
       {
        "label": "CTA",
@@ -7030,7 +7030,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -7067,7 +7067,7 @@
      "issues": [
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "링크",
@@ -7097,7 +7097,7 @@
       "문의 CTA 없음",
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "CTA",
@@ -8448,7 +8448,7 @@
       "원문·시공사례 링크 없음",
       "질문형 제목 없음"
      ],
-     "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "브랜드",
@@ -8492,7 +8492,7 @@
       "원문·시공사례 링크 없음",
       "질문형 제목 없음"
      ],
-     "improvement": "본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "스펙",
@@ -8624,7 +8624,7 @@
       "원문·시공사례 링크 없음",
       "질문형 제목 없음"
      ],
-     "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "브랜드",
@@ -8712,7 +8712,7 @@
       "원문·시공사례 링크 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "브랜드",
@@ -8756,7 +8756,7 @@
       "원문·시공사례 링크 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "스펙",
@@ -10326,7 +10326,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -10451,7 +10451,7 @@
       "원문·시공사례 링크 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -10484,7 +10484,7 @@
      "issues": [
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "링크",
@@ -10559,7 +10559,7 @@
       "질문형 제목 없음",
       "Q&A 구조 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -10926,7 +10926,7 @@
       "Q&A 구조 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -10968,7 +10968,7 @@
       "원문·시공사례 링크 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
      "checklist": [
       {
        "label": "링크",
@@ -11302,7 +11302,7 @@
       "Q&A 구조 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
      "checklist": [
       {
        "label": "링크",
@@ -11460,7 +11460,7 @@
      "issues": [
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "링크",
@@ -11533,7 +11533,7 @@
      "issues": [
       "원문·시공사례 링크 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요",
      "checklist": [
       {
        "label": "링크",
@@ -11597,7 +11597,7 @@
       "원문·시공사례 링크 없음",
       "장비 서비스 범위 없음"
      ],
-     "improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
      "checklist": [
       {
        "label": "링크",
