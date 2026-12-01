@@ -469,7 +469,7 @@
   .bm-col.dont b{color:#fecaca}
   .bm-col ul{margin:0;padding-left:16px;font-size:12.6px;line-height:1.62;opacity:.95}
   .bm-why{background:rgba(0,0,0,.18);border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.65;margin-top:12px}
-  .bm-why b{color:#a7f3d0;font-size:11.4px;letter-spacing:.04em;margin-right:5px}
+  .bm-why b{color:#a7f3d0;font-size:11.4px;letter-spacing:.04em;margin-right:4px}
   .bm-rules{margin-top:12px;border-top:1px solid rgba(255,255,255,.18);padding-top:11px}
   .bm-rules .r{display:flex;gap:8px;font-size:12.3px;line-height:1.6;margin:4px 0}
   .bm-rules .r i{font-style:normal;flex:0 0 auto;font-weight:700;color:#a7f3d0}
@@ -1424,7 +1424,7 @@
           <div class="bm-col do"><b>✅ 우리가 하는 일</b><ul>${bm.do.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
           <div class="bm-col dont"><b>🚫 하지 않는 일</b><ul>${bm.dont.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
         </div>
-        <div class="bm-why"><b>왜 이렇게 하나</b>${esc(bm.why)}</div>
+        <div class="bm-why"><b>왜 이렇게 하나 ·</b> ${esc(bm.why)}</div>
         <div class="bm-rules">
           <div class="bm-rules-t" style="font-size:11.4px;letter-spacing:.04em;font-weight:700;color:#a7f3d0;margin-bottom:4px">콘텐츠 카피 규칙</div>
           ${bm.copy_rules.map(r=>{const bad=/^(쓰지 않는 말|"직접)/.test(r);return `<div class="r${/^쓰지 않는 말/.test(r)?' bad':''}"><i>${/^쓰지 않는 말/.test(r)?'✕':'✓'}</i><span>${esc(r)}</span></div>`;}).join('')}
