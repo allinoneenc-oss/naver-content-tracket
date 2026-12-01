@@ -90,7 +90,10 @@ Claude 등에 붙여넣을 때는 `data/contents.json` 주소 하나면 됩니�
 
 같은 저장소의 별도 페이지로, 상단 내비게이션(`📊 콘텐츠 트래커` ↔ `🧭 브랜드 전략·시장 분석`)으로 오갑니다.
 
-- 데이터는 전부 `data/intelligence.json`에서 옵니다: `actions`(실행 항목 20개), `keywords`(10개, `match` 배열로 contents.json과 대조), `competitors.items`(13곳), `trends`(10건), `site_audit`, `channel_plan`, `glossary`.
+- 데이터는 전부 `data/intelligence.json`에서 옵니다: `actions`(실행 항목 20개), `keywords`(10개, `match` 배열로 contents.json과 대조), `competitors.items`(13곳), `trends`(10건), `site_audit`, `channel_plan`, `glossary`, `panel_market`.
+- **`panel_market.business_model`**: 테라조 패널 사업 모델(제조·유통 전담, 직접 시공 없음)과 콘텐츠 카피 규칙·키워드별 처리 방식. 패널 탭 맨 위와 두 번째 섹션에서 표로 렌더링합니다.
+- **`panel_market.panel_competitors`**: 국내 테라조 패널 제조·유통 경쟁사 11곳(업체명·구분·확인된 제품/규격·콘텐츠 채널 URL·콘텐츠 방식·강점·빈틈·우리가 가져올 것). 패널 탭 4번 섹션에 카드로, 경쟁사 탭 상단에 표로 렌더링합니다. `keyword_substitutes`(검색어를 잠식하는 대체재)와 `content_plan`(이 조사로 할 콘텐츠 5개)도 함께 들어 있습니다. 새 조사 때 이 블록만 바꾸면 화면이 그대로 갱신됩니다.
+- 경쟁사 조사 원칙: 확인한 URL·규격·인증만 넣고, 확인되지 않은 값은 비워 둡니다(추정 금지).
 - 키워드별 '전체 콘텐츠' 건수와 KPI는 `data/contents.json`을 실시간으로 읽어 계산합니다(키워드 추가 시 `match` 동의어만 채우면 됨). 이제 2021년 글까지 대조합니다.
 - '왜 이 10개인가'의 '이미 이기는 축 / 비어 있는 축'도 데이터에서 자동 계산합니다.
 - 내용을 고칠 때는 `intelligence.json`만 수정하면 페이지 코드는 건드릴 필요가 없습니다. `meta.updated_at`도 함께 갱신하세요.
