@@ -85,14 +85,14 @@
      "saves_known": 74,
      "aeo_geo_seo": {
       "scored": 75,
-      "seo": 50.1,
-      "aeo": 47.8,
-      "geo": 49.6,
-      "overall": 49.3,
+      "seo": 57.4,
+      "aeo": 50.1,
+      "geo": 53.0,
+      "overall": 53.6,
       "grades": {
-       "🟢": 0,
-       "🟡": 60,
-       "🔴": 15
+       "🟢": 7,
+       "🟡": 55,
+       "🔴": 13
       }
      }
     },
@@ -110,13 +110,13 @@
      "saves_known": 9,
      "aeo_geo_seo": {
       "scored": 13,
-      "seo": 51.5,
-      "aeo": 54.4,
-      "geo": 54.7,
-      "overall": 53.7,
+      "seo": 59.8,
+      "aeo": 55.6,
+      "geo": 58.5,
+      "overall": 58.2,
       "grades": {
-       "🟢": 2,
-       "🟡": 8,
+       "🟢": 5,
+       "🟡": 5,
        "🔴": 3
       }
      }
@@ -135,14 +135,14 @@
      "saves_known": 0,
      "aeo_geo_seo": {
       "scored": 27,
-      "seo": 56.4,
-      "aeo": 55.5,
-      "geo": 46.6,
-      "overall": 52.8,
+      "seo": 66.2,
+      "aeo": 58.3,
+      "geo": 49.2,
+      "overall": 57.9,
       "grades": {
-       "🟢": 2,
-       "🟡": 21,
-       "🔴": 4
+       "🟢": 5,
+       "🟡": 19,
+       "🔴": 3
       }
      }
     },
@@ -160,14 +160,14 @@
      "saves_known": 0,
      "aeo_geo_seo": {
       "scored": 87,
-      "seo": 50.2,
-      "aeo": 49.6,
-      "geo": 46.4,
-      "overall": 48.8,
+      "seo": 57.2,
+      "aeo": 51.3,
+      "geo": 49.0,
+      "overall": 52.6,
       "grades": {
-       "🟢": 2,
-       "🟡": 58,
-       "🔴": 27
+       "🟢": 19,
+       "🟡": 42,
+       "🔴": 26
       }
      }
     },
@@ -185,14 +185,14 @@
      "saves_known": 0,
      "aeo_geo_seo": {
       "scored": 46,
-      "seo": 29.5,
-      "aeo": 25.7,
-      "geo": 45.0,
-      "overall": 33.9,
+      "seo": 31.4,
+      "aeo": 26.5,
+      "geo": 46.7,
+      "overall": 35.4,
       "grades": {
        "🟢": 0,
-       "🟡": 5,
-       "🔴": 41
+       "🟡": 6,
+       "🔴": 40
       }
      }
     },
@@ -210,14 +210,14 @@
      "saves_known": 0,
      "aeo_geo_seo": {
       "scored": 14,
-      "seo": 56.0,
-      "aeo": 60.9,
-      "geo": 41.4,
-      "overall": 52.6,
+      "seo": 63.6,
+      "aeo": 63.6,
+      "geo": 43.6,
+      "overall": 56.9,
       "grades": {
-       "🟢": 3,
+       "🟢": 4,
        "🟡": 6,
-       "🔴": 5
+       "🔴": 4
       }
      }
     }
@@ -427,14 +427,14 @@
        "saves_known": 29,
        "aeo_geo_seo": {
         "scored": 29,
-        "seo": 50.6,
-        "aeo": 53.0,
-        "geo": 54.8,
-        "overall": 52.8,
+        "seo": 69.3,
+        "aeo": 58.8,
+        "geo": 63.6,
+        "overall": 63.9,
         "grades": {
-         "🟢": 0,
-         "🟡": 27,
-         "🔴": 2
+         "🟢": 7,
+         "🟡": 22,
+         "🔴": 0
         }
        }
       },
@@ -452,13 +452,13 @@
        "saves_known": 6,
        "aeo_geo_seo": {
         "scored": 7,
-        "seo": 61.9,
-        "aeo": 68.3,
-        "geo": 62.3,
-        "overall": 64.0,
+        "seo": 77.4,
+        "aeo": 70.6,
+        "geo": 69.4,
+        "overall": 72.4,
         "grades": {
-         "🟢": 2,
-         "🟡": 5,
+         "🟢": 5,
+         "🟡": 2,
          "🔴": 0
         }
        }
@@ -477,14 +477,14 @@
        "saves_known": 0,
        "aeo_geo_seo": {
         "scored": 9,
-        "seo": 53.6,
-        "aeo": 52.2,
-        "geo": 48.0,
-        "overall": 51.3,
+        "seo": 82.9,
+        "aeo": 60.4,
+        "geo": 55.7,
+        "overall": 66.6,
         "grades": {
-         "🟢": 0,
-         "🟡": 8,
-         "🔴": 1
+         "🟢": 3,
+         "🟡": 6,
+         "🔴": 0
         }
        }
       },
@@ -502,14 +502,14 @@
        "saves_known": 0,
        "aeo_geo_seo": {
         "scored": 29,
-        "seo": 57.1,
-        "aeo": 57.2,
-        "geo": 55.6,
-        "overall": 56.8,
+        "seo": 78.1,
+        "aeo": 62.2,
+        "geo": 63.6,
+        "overall": 68.0,
         "grades": {
-         "🟢": 1,
-         "🟡": 26,
-         "🔴": 2
+         "🟢": 18,
+         "🟡": 10,
+         "🔴": 1
         }
        }
       },
@@ -527,14 +527,14 @@
        "saves_known": 0,
        "aeo_geo_seo": {
         "scored": 15,
-        "seo": 33.1,
-        "aeo": 36.8,
-        "geo": 39.9,
-        "overall": 36.6,
+        "seo": 39.0,
+        "aeo": 39.3,
+        "geo": 45.1,
+        "overall": 41.1,
         "grades": {
          "🟢": 0,
-         "🟡": 5,
-         "🔴": 10
+         "🟡": 6,
+         "🔴": 9
         }
        }
       },
@@ -552,28 +552,28 @@
        "saves_known": 0,
        "aeo_geo_seo": {
         "scored": 4,
-        "seo": 52.8,
-        "aeo": 57.2,
-        "geo": 39.5,
-        "overall": 49.8,
+        "seo": 79.5,
+        "aeo": 66.5,
+        "geo": 47.0,
+        "overall": 64.5,
         "grades": {
-         "🟢": 0,
+         "🟢": 1,
          "🟡": 3,
-         "🔴": 1
+         "🔴": 0
         }
        }
       }
      },
      "aeo_geo_seo": {
       "scored": 93,
-      "seo": 51.0,
-      "aeo": 53.0,
-      "geo": 51.9,
-      "overall": 52.0,
+      "seo": 69.5,
+      "aeo": 58.1,
+      "geo": 59.6,
+      "overall": 62.4,
       "grades": {
-       "🟢": 3,
-       "🟡": 74,
-       "🔴": 16
+       "🟢": 34,
+       "🟡": 49,
+       "🔴": 10
       }
      }
     }
@@ -885,10 +885,10 @@
      "saves_known": 2,
      "aeo_geo_seo": {
       "scored": 2,
-      "seo": 52.0,
-      "aeo": 71.5,
-      "geo": 65.5,
-      "overall": 63.0,
+      "seo": 63.0,
+      "aeo": 74.0,
+      "geo": 72.5,
+      "overall": 70.0,
       "grades": {
        "🟢": 1,
        "🟡": 1,
@@ -910,13 +910,13 @@
      "saves_known": 2,
      "aeo_geo_seo": {
       "scored": 2,
-      "seo": 65.5,
+      "seo": 81.0,
       "aeo": 65.5,
-      "geo": 61.5,
-      "overall": 64.0,
+      "geo": 67.0,
+      "overall": 71.0,
       "grades": {
-       "🟢": 0,
-       "🟡": 2,
+       "🟢": 2,
+       "🟡": 0,
        "🔴": 0
       }
      }
@@ -935,13 +935,13 @@
      "saves_known": 9,
      "aeo_geo_seo": {
       "scored": 22,
-      "seo": 52.6,
-      "aeo": 48.4,
-      "geo": 45.3,
-      "overall": 48.8,
+      "seo": 61.1,
+      "aeo": 50.5,
+      "geo": 47.0,
+      "overall": 53.0,
       "grades": {
-       "🟢": 0,
-       "🟡": 20,
+       "🟢": 2,
+       "🟡": 18,
        "🔴": 2
       }
      }
@@ -960,14 +960,14 @@
      "saves_known": 7,
      "aeo_geo_seo": {
       "scored": 17,
-      "seo": 52.6,
-      "aeo": 53.9,
-      "geo": 44.7,
-      "overall": 50.5,
+      "seo": 67.9,
+      "aeo": 58.5,
+      "geo": 48.9,
+      "overall": 58.5,
       "grades": {
-       "🟢": 0,
+       "🟢": 2,
        "🟡": 15,
-       "🔴": 2
+       "🔴": 0
       }
      }
     },
@@ -985,13 +985,13 @@
      "saves_known": 4,
      "aeo_geo_seo": {
       "scored": 12,
-      "seo": 60.2,
-      "aeo": 59.8,
-      "geo": 50.0,
-      "overall": 56.8,
+      "seo": 68.0,
+      "aeo": 61.3,
+      "geo": 51.2,
+      "overall": 60.2,
       "grades": {
-       "🟢": 2,
-       "🟡": 10,
+       "🟢": 4,
+       "🟡": 8,
        "🔴": 0
       }
      }
@@ -1010,10 +1010,10 @@
      "saves_known": 5,
      "aeo_geo_seo": {
       "scored": 13,
-      "seo": 54.6,
-      "aeo": 57.5,
-      "geo": 40.2,
-      "overall": 50.7,
+      "seo": 55.9,
+      "aeo": 57.9,
+      "geo": 41.1,
+      "overall": 51.6,
       "grades": {
        "🟢": 1,
        "🟡": 10,
@@ -1035,10 +1035,10 @@
      "saves_known": 4,
      "aeo_geo_seo": {
       "scored": 11,
-      "seo": 49.1,
-      "aeo": 52.2,
-      "geo": 34.4,
-      "overall": 45.2,
+      "seo": 54.4,
+      "aeo": 55.0,
+      "geo": 38.3,
+      "overall": 49.2,
       "grades": {
        "🟢": 0,
        "🟡": 7,
@@ -1060,14 +1060,14 @@
      "saves_known": 6,
      "aeo_geo_seo": {
       "scored": 13,
-      "seo": 51.2,
-      "aeo": 56.4,
-      "geo": 43.5,
-      "overall": 50.3,
+      "seo": 58.4,
+      "aeo": 58.7,
+      "geo": 44.3,
+      "overall": 53.8,
       "grades": {
-       "🟢": 0,
+       "🟢": 1,
        "🟡": 12,
-       "🔴": 1
+       "🔴": 0
       }
      }
     },
@@ -1085,10 +1085,10 @@
      "saves_known": 8,
      "aeo_geo_seo": {
       "scored": 21,
-      "seo": 53.4,
-      "aeo": 54.6,
-      "geo": 49.5,
-      "overall": 52.6,
+      "seo": 61.0,
+      "aeo": 57.0,
+      "geo": 49.7,
+      "overall": 56.0,
       "grades": {
        "🟢": 2,
        "🟡": 14,
@@ -1110,13 +1110,13 @@
      "saves_known": 3,
      "aeo_geo_seo": {
       "scored": 6,
-      "seo": 58.7,
-      "aeo": 70.8,
-      "geo": 56.5,
-      "overall": 61.8,
+      "seo": 73.3,
+      "aeo": 74.2,
+      "geo": 61.3,
+      "overall": 69.7,
       "grades": {
-       "🟢": 0,
-       "🟡": 6,
+       "🟢": 3,
+       "🟡": 3,
        "🔴": 0
       }
      }
@@ -1135,13 +1135,13 @@
      "saves_known": 3,
      "aeo_geo_seo": {
       "scored": 6,
-      "seo": 48.8,
-      "aeo": 56.2,
-      "geo": 49.7,
-      "overall": 51.3,
+      "seo": 53.2,
+      "aeo": 58.0,
+      "geo": 55.7,
+      "overall": 55.5,
       "grades": {
-       "🟢": 0,
-       "🟡": 5,
+       "🟢": 1,
+       "🟡": 4,
        "🔴": 1
       }
      }
@@ -1160,14 +1160,14 @@
      "saves_known": 8,
      "aeo_geo_seo": {
       "scored": 18,
-      "seo": 51.7,
-      "aeo": 49.8,
-      "geo": 49.9,
-      "overall": 50.6,
+      "seo": 58.6,
+      "aeo": 50.6,
+      "geo": 56.4,
+      "overall": 55.3,
       "grades": {
-       "🟢": 0,
-       "🟡": 12,
-       "🔴": 6
+       "🟢": 4,
+       "🟡": 9,
+       "🔴": 5
       }
      }
     },
@@ -1185,13 +1185,13 @@
      "saves_known": 5,
      "aeo_geo_seo": {
       "scored": 19,
-      "seo": 39.6,
-      "aeo": 35.3,
-      "geo": 52.3,
-      "overall": 42.9,
+      "seo": 44.2,
+      "aeo": 36.4,
+      "geo": 55.6,
+      "overall": 45.9,
       "grades": {
-       "🟢": 1,
-       "🟡": 6,
+       "🟢": 5,
+       "🟡": 2,
        "🔴": 12
       }
      }
@@ -1210,28 +1210,28 @@
      "saves_known": 15,
      "aeo_geo_seo": {
       "scored": 74,
-      "seo": 35.8,
-      "aeo": 33.7,
-      "geo": 47.5,
-      "overall": 39.4,
+      "seo": 42.1,
+      "aeo": 35.6,
+      "geo": 50.9,
+      "overall": 43.2,
       "grades": {
-       "🟢": 2,
-       "🟡": 20,
-       "🔴": 52
+       "🟢": 12,
+       "🟡": 12,
+       "🔴": 50
       }
      }
     }
    },
    "aeo_geo_seo": {
     "scored": 262,
-    "seo": 47.6,
-    "aeo": 46.4,
-    "geo": 47.2,
-    "overall": 47.2,
+    "seo": 54.1,
+    "aeo": 48.2,
+    "geo": 50.0,
+    "overall": 50.9,
     "grades": {
-     "🟢": 9,
-     "🟡": 158,
-     "🔴": 95
+     "🟢": 40,
+     "🟡": 133,
+     "🔴": 89
     }
    }
   },
@@ -1254,7 +1254,7 @@
    "Instagram 시드의 게시일과 실제 게시일이 다른 건이 있어 published_at은 공개 페이지 기준, 시트 게시일은 seed_date로 보존합니다."
   ],
   "aeo_geo_seo": {
-   "updated_at": "2026-12-01T08:54:37+09:00",
+   "updated_at": "2026-12-01T09:08:42+09:00",
    "fields": [
     "seo_score",
     "aeo_score",
@@ -1266,7 +1266,7 @@
    ],
    "seed_items": 52,
    "auto_items": 210,
-   "method": "시트 197행 평가는 URL 매칭으로 보존하고, 나머지는 .collect_sns/score_aeo_geo_seo.py 규칙(제목·요약·지역·수치·Q&A·링크·CTA)으로 평가",
+   "method": "시트 197행 평가는 URL 매칭으로 보존하고, 나머지는 .collect_sns/score_aeo_geo_seo.py 규칙으로 평가 — 시공·패널은 지역·수치·Q&A·링크·CTA, CFS장비는 모델명·스펙·서비스 범위(전국/렌탈/데모/AS)",
    "weights": {
     "overall": "SEO 34% + AEO 33% + GEO 33%"
    },
@@ -1304,14 +1304,14 @@
     "saves_known": 74,
     "aeo_geo_seo": {
      "scored": 75,
-     "seo": 50.1,
-     "aeo": 47.8,
-     "geo": 49.6,
-     "overall": 49.3,
+     "seo": 57.4,
+     "aeo": 50.1,
+     "geo": 53.0,
+     "overall": 53.6,
      "grades": {
-      "🟢": 0,
-      "🟡": 60,
-      "🔴": 15
+      "🟢": 7,
+      "🟡": 55,
+      "🔴": 13
      }
     }
    },
@@ -1329,13 +1329,13 @@
     "saves_known": 9,
     "aeo_geo_seo": {
      "scored": 13,
-     "seo": 51.5,
-     "aeo": 54.4,
-     "geo": 54.7,
-     "overall": 53.7,
+     "seo": 59.8,
+     "aeo": 55.6,
+     "geo": 58.5,
+     "overall": 58.2,
      "grades": {
-      "🟢": 2,
-      "🟡": 8,
+      "🟢": 5,
+      "🟡": 5,
       "🔴": 3
      }
     }
@@ -1354,14 +1354,14 @@
     "saves_known": 0,
     "aeo_geo_seo": {
      "scored": 27,
-     "seo": 56.4,
-     "aeo": 55.5,
-     "geo": 46.6,
-     "overall": 52.8,
+     "seo": 66.2,
+     "aeo": 58.3,
+     "geo": 49.2,
+     "overall": 57.9,
      "grades": {
-      "🟢": 2,
-      "🟡": 21,
-      "🔴": 4
+      "🟢": 5,
+      "🟡": 19,
+      "🔴": 3
      }
     }
    },
@@ -1379,14 +1379,14 @@
     "saves_known": 0,
     "aeo_geo_seo": {
      "scored": 87,
-     "seo": 50.2,
-     "aeo": 49.6,
-     "geo": 46.4,
-     "overall": 48.8,
+     "seo": 57.2,
+     "aeo": 51.3,
+     "geo": 49.0,
+     "overall": 52.6,
      "grades": {
-      "🟢": 2,
-      "🟡": 58,
-      "🔴": 27
+      "🟢": 19,
+      "🟡": 42,
+      "🔴": 26
      }
     }
    },
@@ -1404,14 +1404,14 @@
     "saves_known": 0,
     "aeo_geo_seo": {
      "scored": 46,
-     "seo": 29.5,
-     "aeo": 25.7,
-     "geo": 45.0,
-     "overall": 33.9,
+     "seo": 31.4,
+     "aeo": 26.5,
+     "geo": 46.7,
+     "overall": 35.4,
      "grades": {
       "🟢": 0,
-      "🟡": 5,
-      "🔴": 41
+      "🟡": 6,
+      "🔴": 40
      }
     }
    },
@@ -1429,14 +1429,14 @@
     "saves_known": 0,
     "aeo_geo_seo": {
      "scored": 14,
-     "seo": 56.0,
-     "aeo": 60.9,
-     "geo": 41.4,
-     "overall": 52.6,
+     "seo": 63.6,
+     "aeo": 63.6,
+     "geo": 43.6,
+     "overall": 56.9,
      "grades": {
-      "🟢": 3,
+      "🟢": 4,
       "🟡": 6,
-      "🔴": 5
+      "🔴": 4
      }
     }
    }
@@ -1646,14 +1646,14 @@
       "saves_known": 29,
       "aeo_geo_seo": {
        "scored": 29,
-       "seo": 50.6,
-       "aeo": 53.0,
-       "geo": 54.8,
-       "overall": 52.8,
+       "seo": 69.3,
+       "aeo": 58.8,
+       "geo": 63.6,
+       "overall": 63.9,
        "grades": {
-        "🟢": 0,
-        "🟡": 27,
-        "🔴": 2
+        "🟢": 7,
+        "🟡": 22,
+        "🔴": 0
        }
       }
      },
@@ -1671,13 +1671,13 @@
       "saves_known": 6,
       "aeo_geo_seo": {
        "scored": 7,
-       "seo": 61.9,
-       "aeo": 68.3,
-       "geo": 62.3,
-       "overall": 64.0,
+       "seo": 77.4,
+       "aeo": 70.6,
+       "geo": 69.4,
+       "overall": 72.4,
        "grades": {
-        "🟢": 2,
-        "🟡": 5,
+        "🟢": 5,
+        "🟡": 2,
         "🔴": 0
        }
       }
@@ -1696,14 +1696,14 @@
       "saves_known": 0,
       "aeo_geo_seo": {
        "scored": 9,
-       "seo": 53.6,
-       "aeo": 52.2,
-       "geo": 48.0,
-       "overall": 51.3,
+       "seo": 82.9,
+       "aeo": 60.4,
+       "geo": 55.7,
+       "overall": 66.6,
        "grades": {
-        "🟢": 0,
-        "🟡": 8,
-        "🔴": 1
+        "🟢": 3,
+        "🟡": 6,
+        "🔴": 0
        }
       }
      },
@@ -1721,14 +1721,14 @@
       "saves_known": 0,
       "aeo_geo_seo": {
        "scored": 29,
-       "seo": 57.1,
-       "aeo": 57.2,
-       "geo": 55.6,
-       "overall": 56.8,
+       "seo": 78.1,
+       "aeo": 62.2,
+       "geo": 63.6,
+       "overall": 68.0,
        "grades": {
-        "🟢": 1,
-        "🟡": 26,
-        "🔴": 2
+        "🟢": 18,
+        "🟡": 10,
+        "🔴": 1
        }
       }
      },
@@ -1746,14 +1746,14 @@
       "saves_known": 0,
       "aeo_geo_seo": {
        "scored": 15,
-       "seo": 33.1,
-       "aeo": 36.8,
-       "geo": 39.9,
-       "overall": 36.6,
+       "seo": 39.0,
+       "aeo": 39.3,
+       "geo": 45.1,
+       "overall": 41.1,
        "grades": {
         "🟢": 0,
-        "🟡": 5,
-        "🔴": 10
+        "🟡": 6,
+        "🔴": 9
        }
       }
      },
@@ -1771,28 +1771,28 @@
       "saves_known": 0,
       "aeo_geo_seo": {
        "scored": 4,
-       "seo": 52.8,
-       "aeo": 57.2,
-       "geo": 39.5,
-       "overall": 49.8,
+       "seo": 79.5,
+       "aeo": 66.5,
+       "geo": 47.0,
+       "overall": 64.5,
        "grades": {
-        "🟢": 0,
+        "🟢": 1,
         "🟡": 3,
-        "🔴": 1
+        "🔴": 0
        }
       }
      }
     },
     "aeo_geo_seo": {
      "scored": 93,
-     "seo": 51.0,
-     "aeo": 53.0,
-     "geo": 51.9,
-     "overall": 52.0,
+     "seo": 69.5,
+     "aeo": 58.1,
+     "geo": 59.6,
+     "overall": 62.4,
      "grades": {
-      "🟢": 3,
-      "🟡": 74,
-      "🔴": 16
+      "🟢": 34,
+      "🟡": 49,
+      "🔴": 10
      }
     }
    }
@@ -2104,10 +2104,10 @@
     "saves_known": 2,
     "aeo_geo_seo": {
      "scored": 2,
-     "seo": 52.0,
-     "aeo": 71.5,
-     "geo": 65.5,
-     "overall": 63.0,
+     "seo": 63.0,
+     "aeo": 74.0,
+     "geo": 72.5,
+     "overall": 70.0,
      "grades": {
       "🟢": 1,
       "🟡": 1,
@@ -2129,13 +2129,13 @@
     "saves_known": 2,
     "aeo_geo_seo": {
      "scored": 2,
-     "seo": 65.5,
+     "seo": 81.0,
      "aeo": 65.5,
-     "geo": 61.5,
-     "overall": 64.0,
+     "geo": 67.0,
+     "overall": 71.0,
      "grades": {
-      "🟢": 0,
-      "🟡": 2,
+      "🟢": 2,
+      "🟡": 0,
       "🔴": 0
      }
     }
@@ -2154,13 +2154,13 @@
     "saves_known": 9,
     "aeo_geo_seo": {
      "scored": 22,
-     "seo": 52.6,
-     "aeo": 48.4,
-     "geo": 45.3,
-     "overall": 48.8,
+     "seo": 61.1,
+     "aeo": 50.5,
+     "geo": 47.0,
+     "overall": 53.0,
      "grades": {
-      "🟢": 0,
-      "🟡": 20,
+      "🟢": 2,
+      "🟡": 18,
       "🔴": 2
      }
     }
@@ -2179,14 +2179,14 @@
     "saves_known": 7,
     "aeo_geo_seo": {
      "scored": 17,
-     "seo": 52.6,
-     "aeo": 53.9,
-     "geo": 44.7,
-     "overall": 50.5,
+     "seo": 67.9,
+     "aeo": 58.5,
+     "geo": 48.9,
+     "overall": 58.5,
      "grades": {
-      "🟢": 0,
+      "🟢": 2,
       "🟡": 15,
-      "🔴": 2
+      "🔴": 0
      }
     }
    },
@@ -2204,13 +2204,13 @@
     "saves_known": 4,
     "aeo_geo_seo": {
      "scored": 12,
-     "seo": 60.2,
-     "aeo": 59.8,
-     "geo": 50.0,
-     "overall": 56.8,
+     "seo": 68.0,
+     "aeo": 61.3,
+     "geo": 51.2,
+     "overall": 60.2,
      "grades": {
-      "🟢": 2,
-      "🟡": 10,
+      "🟢": 4,
+      "🟡": 8,
       "🔴": 0
      }
     }
@@ -2229,10 +2229,10 @@
     "saves_known": 5,
     "aeo_geo_seo": {
      "scored": 13,
-     "seo": 54.6,
-     "aeo": 57.5,
-     "geo": 40.2,
-     "overall": 50.7,
+     "seo": 55.9,
+     "aeo": 57.9,
+     "geo": 41.1,
+     "overall": 51.6,
      "grades": {
       "🟢": 1,
       "🟡": 10,
@@ -2254,10 +2254,10 @@
     "saves_known": 4,
     "aeo_geo_seo": {
      "scored": 11,
-     "seo": 49.1,
-     "aeo": 52.2,
-     "geo": 34.4,
-     "overall": 45.2,
+     "seo": 54.4,
+     "aeo": 55.0,
+     "geo": 38.3,
+     "overall": 49.2,
      "grades": {
       "🟢": 0,
       "🟡": 7,
@@ -2279,14 +2279,14 @@
     "saves_known": 6,
     "aeo_geo_seo": {
      "scored": 13,
-     "seo": 51.2,
-     "aeo": 56.4,
-     "geo": 43.5,
-     "overall": 50.3,
+     "seo": 58.4,
+     "aeo": 58.7,
+     "geo": 44.3,
+     "overall": 53.8,
      "grades": {
-      "🟢": 0,
+      "🟢": 1,
       "🟡": 12,
-      "🔴": 1
+      "🔴": 0
      }
     }
    },
@@ -2304,10 +2304,10 @@
     "saves_known": 8,
     "aeo_geo_seo": {
      "scored": 21,
-     "seo": 53.4,
-     "aeo": 54.6,
-     "geo": 49.5,
-     "overall": 52.6,
+     "seo": 61.0,
+     "aeo": 57.0,
+     "geo": 49.7,
+     "overall": 56.0,
      "grades": {
       "🟢": 2,
       "🟡": 14,
@@ -2329,13 +2329,13 @@
     "saves_known": 3,
     "aeo_geo_seo": {
      "scored": 6,
-     "seo": 58.7,
-     "aeo": 70.8,
-     "geo": 56.5,
-     "overall": 61.8,
+     "seo": 73.3,
+     "aeo": 74.2,
+     "geo": 61.3,
+     "overall": 69.7,
      "grades": {
-      "🟢": 0,
-      "🟡": 6,
+      "🟢": 3,
+      "🟡": 3,
       "🔴": 0
      }
     }
@@ -2354,13 +2354,13 @@
     "saves_known": 3,
     "aeo_geo_seo": {
      "scored": 6,
-     "seo": 48.8,
-     "aeo": 56.2,
-     "geo": 49.7,
-     "overall": 51.3,
+     "seo": 53.2,
+     "aeo": 58.0,
+     "geo": 55.7,
+     "overall": 55.5,
      "grades": {
-      "🟢": 0,
-      "🟡": 5,
+      "🟢": 1,
+      "🟡": 4,
       "🔴": 1
      }
     }
@@ -2379,14 +2379,14 @@
     "saves_known": 8,
     "aeo_geo_seo": {
      "scored": 18,
-     "seo": 51.7,
-     "aeo": 49.8,
-     "geo": 49.9,
-     "overall": 50.6,
+     "seo": 58.6,
+     "aeo": 50.6,
+     "geo": 56.4,
+     "overall": 55.3,
      "grades": {
-      "🟢": 0,
-      "🟡": 12,
-      "🔴": 6
+      "🟢": 4,
+      "🟡": 9,
+      "🔴": 5
      }
     }
    },
@@ -2404,13 +2404,13 @@
     "saves_known": 5,
     "aeo_geo_seo": {
      "scored": 19,
-     "seo": 39.6,
-     "aeo": 35.3,
-     "geo": 52.3,
-     "overall": 42.9,
+     "seo": 44.2,
+     "aeo": 36.4,
+     "geo": 55.6,
+     "overall": 45.9,
      "grades": {
-      "🟢": 1,
-      "🟡": 6,
+      "🟢": 5,
+      "🟡": 2,
       "🔴": 12
      }
     }
@@ -2429,28 +2429,28 @@
     "saves_known": 15,
     "aeo_geo_seo": {
      "scored": 74,
-     "seo": 35.8,
-     "aeo": 33.7,
-     "geo": 47.5,
-     "overall": 39.4,
+     "seo": 42.1,
+     "aeo": 35.6,
+     "geo": 50.9,
+     "overall": 43.2,
      "grades": {
-      "🟢": 2,
-      "🟡": 20,
-      "🔴": 52
+      "🟢": 12,
+      "🟡": 12,
+      "🔴": 50
      }
     }
    }
   },
   "aeo_geo_seo": {
    "scored": 262,
-   "seo": 47.6,
-   "aeo": 46.4,
-   "geo": 47.2,
-   "overall": 47.2,
+   "seo": 54.1,
+   "aeo": 48.2,
+   "geo": 50.0,
+   "overall": 50.9,
    "grades": {
-    "🟢": 9,
-    "🟡": 158,
-    "🔴": 95
+    "🟢": 40,
+    "🟡": 133,
+    "🔴": 89
    }
   },
   "by_business_line": {
@@ -2470,14 +2470,14 @@
    "CFS장비": {
     "count": 93,
     "scored": 93,
-    "seo": 51.0,
-    "aeo": 53.0,
-    "geo": 51.9,
-    "overall": 52.0,
+    "seo": 69.5,
+    "aeo": 58.1,
+    "geo": 59.6,
+    "overall": 62.4,
     "grades": {
-     "🟢": 3,
-     "🟡": 74,
-     "🔴": 16
+     "🟢": 34,
+     "🟡": 49,
+     "🔴": 10
     }
    },
    "시공": {
@@ -2519,17 +2519,16 @@
    "media_count": 9,
    "taken_at": 1796027322,
    "business_line": "CFS장비",
-   "seo_score": 61,
-   "aeo_score": 67,
-   "geo_score": 61,
-   "overall_score": 63,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 86,
+   "aeo_score": 72,
+   "geo_score": 65,
+   "overall_score": 74,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgWY6JIjdu3",
@@ -2669,19 +2668,19 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 28,
-   "aeo_score": 24,
-   "geo_score": 27,
-   "overall_score": 26,
+   "seo_score": 44,
+   "aeo_score": 29,
+   "geo_score": 51,
+   "overall_score": 41,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
-    "브랜드명 없음",
-    "문의 CTA 없음"
+    "장비 모델·스펙 없음",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgOqhm6ihxS",
@@ -2745,10 +2744,10 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 62,
+   "seo_score": 53,
    "aeo_score": 43,
-   "geo_score": 87,
-   "overall_score": 64,
+   "geo_score": 63,
+   "overall_score": 53,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
     "브랜드명 없음",
@@ -2756,8 +2755,8 @@
     "원문·시공사례 링크 없음",
     "질문형 제목 없음"
    ],
-   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgL3_SUDoCy",
@@ -2816,19 +2815,19 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 34,
-   "aeo_score": 28,
+   "seo_score": 42,
+   "aeo_score": 33,
    "geo_score": 43,
-   "overall_score": 35,
+   "overall_score": 39,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "브랜드명 없음",
     "문의 CTA 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgMTUN2jySl",
@@ -2921,19 +2920,19 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 45,
-   "aeo_score": 59,
-   "geo_score": 63,
-   "overall_score": 56,
+   "seo_score": 53,
+   "aeo_score": 66,
+   "geo_score": 69,
+   "overall_score": 63,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
+    "장비 모델·스펙 없음",
     "문의 CTA 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgKDMnsGr5H",
@@ -2956,16 +2955,14 @@
    "note": null,
    "seed_date": "2026-11-26",
    "business_line": "CFS장비",
-   "seo_score": 77,
+   "seo_score": 91,
    "aeo_score": 77,
-   "geo_score": 72,
-   "overall_score": 75,
+   "geo_score": 82,
+   "overall_score": 83,
    "aeo_geo_seo_grade": "🟢",
-   "aeo_geo_seo_issues": [
-    "지역명 없음"
-   ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "장비 스펙·모델명·서비스 범위를 계속 갱신하세요.",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgGuaICE_xT",
@@ -3052,17 +3049,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 63,
-   "aeo_score": 69,
-   "geo_score": 68,
-   "overall_score": 67,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 92,
+   "aeo_score": 74,
+   "geo_score": 72,
+   "overall_score": 79,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgEXWEcAksZ",
@@ -3094,13 +3090,13 @@
    "overall_score": 39,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
+    "장비 모델·스펙 없음",
     "브랜드명 없음",
-    "해시태그·키워드 부족"
+    "해시태그·키워드 부족",
+    "문의 CTA 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgEoHmBD5SK",
@@ -3132,13 +3128,13 @@
    "overall_score": 34,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
+    "장비 모델·스펙 없음",
     "브랜드명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgFHfFOCg5A",
@@ -3170,13 +3166,13 @@
    "overall_score": 27,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
+    "장비 모델·스펙 없음",
     "브랜드명 없음",
-    "문의 CTA 없음"
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgEmn6AMNOm",
@@ -3232,19 +3228,19 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 26,
-   "aeo_score": 28,
-   "geo_score": 27,
-   "overall_score": 27,
-   "aeo_geo_seo_grade": "🔴",
+   "seo_score": 51,
+   "aeo_score": 39,
+   "geo_score": 57,
+   "overall_score": 49,
+   "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
     "본문 텍스트 부족",
-    "브랜드명 없음"
+    "해시태그·키워드 부족",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "상황→원인→해결 순서로 3문장 이상 적으세요 · 해시태그 5~8개(모델명+소모품+공법)를 붙이세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DgCirOzAl08",
@@ -3277,12 +3273,12 @@
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
     "서비스 키워드 없음",
-    "지역명 없음",
-    "시공 수치·스펙 없음",
-    "브랜드명 없음"
+    "장비 모델·스펙 없음",
+    "브랜드명 없음",
+    "해시태그·키워드 부족"
    ],
-   "aeo_geo_seo_improvement": "제목에 핵심 서비스어(예: 콘크리트 폴리싱·테라조)를 넣으세요 · 제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "제목에 핵심 서비스어(예: 콘크리트 폴리싱·테라조)를 넣으세요 · 장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Df_NwJtilNm",
@@ -3308,19 +3304,19 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 16,
-   "aeo_score": 38,
-   "geo_score": 21,
-   "overall_score": 25,
+   "seo_score": 24,
+   "aeo_score": 43,
+   "geo_score": 34,
+   "overall_score": 34,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
-    "브랜드명 없음",
-    "해시태그·키워드 부족"
+    "장비 모델·스펙 없음",
+    "해시태그·키워드 부족",
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 해시태그 5~8개(모델명+소모품+공법)를 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Df_93Z1CQTA",
@@ -3352,13 +3348,13 @@
    "overall_score": 45,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
+    "장비 모델·스펙 없음",
     "브랜드명 없음",
     "해시태그·키워드 부족",
     "문의 CTA 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 해시태그 5~8개(지역+공법+공간 유형)를 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 해시태그 5~8개(모델명+소모품+공법)를 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "xjsCL4l2Kjg",
@@ -3467,18 +3463,17 @@
    "note": null,
    "seed_date": "2026-11-20",
    "business_line": "CFS장비",
-   "seo_score": 60,
-   "aeo_score": 60,
-   "geo_score": 64,
-   "overall_score": 61,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 84,
+   "aeo_score": 66,
+   "geo_score": 68,
+   "overall_score": 73,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Df6S8HJCbu-",
@@ -3537,19 +3532,19 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 45,
+   "seo_score": 62,
    "aeo_score": 53,
    "geo_score": 63,
-   "overall_score": 54,
+   "overall_score": 59,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "브랜드명 없음",
     "문의 CTA 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Df9ZC3nDjw6",
@@ -3575,19 +3570,19 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 42,
+   "seo_score": 50,
    "aeo_score": 33,
-   "geo_score": 63,
-   "overall_score": 46,
+   "geo_score": 80,
+   "overall_score": 54,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "브랜드명 없음",
     "해시태그·키워드 부족",
-    "문의 CTA 없음"
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 해시태그 5~8개(지역+공법+공간 유형)를 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 해시태그 5~8개(모델명+소모품+공법)를 붙이세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "14",
@@ -3649,13 +3644,13 @@
    "overall_score": 28,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
+    "장비 모델·스펙 없음",
     "본문 텍스트 부족",
-    "브랜드명 없음"
+    "브랜드명 없음",
+    "해시태그·키워드 부족"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Df60Q5NjxgR",
@@ -3681,19 +3676,19 @@
    "threads_check_at": "2026-12-01T08:47:20+09:00",
    "note": "비로그인 공개 화면에 조회수가 없어 null",
    "business_line": "CFS장비",
-   "seo_score": 29,
-   "aeo_score": 28,
-   "geo_score": 29,
-   "overall_score": 29,
+   "seo_score": 37,
+   "aeo_score": 33,
+   "geo_score": 41,
+   "overall_score": 37,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
+    "장비 모델·스펙 없음",
     "해시태그·키워드 부족",
-    "문의 CTA 없음"
+    "문의 CTA 없음",
+    "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 해시태그 5~8개(지역+공법+공간 유형)를 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 해시태그 5~8개(모델명+소모품+공법)를 붙이세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Df6QwABD85l",
@@ -3777,19 +3772,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 59,
-   "aeo_score": 43,
-   "geo_score": 68,
-   "overall_score": 57,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 88,
+   "aeo_score": 49,
+   "geo_score": 85,
+   "overall_score": 74,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Df1Itf3R47R",
@@ -3812,19 +3805,18 @@
    "note": null,
    "seed_date": "2026-11-17",
    "business_line": "CFS장비",
-   "seo_score": 45,
-   "aeo_score": 48,
-   "geo_score": 49,
-   "overall_score": 47,
+   "seo_score": 69,
+   "aeo_score": 58,
+   "geo_score": 66,
+   "overall_score": 64,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "원문·시공사례 링크 없음",
-    "질문형 제목 없음"
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfyICrYD9I4",
@@ -3944,17 +3936,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 45,
-   "aeo_score": 76,
-   "geo_score": 50,
-   "overall_score": 57,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 78,
+   "aeo_score": 86,
+   "geo_score": 56,
+   "overall_score": 73,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfrVwQpxjal",
@@ -3977,18 +3968,16 @@
    "note": null,
    "seed_date": "2026-11-13",
    "business_line": "CFS장비",
-   "seo_score": 49,
-   "aeo_score": 64,
-   "geo_score": 49,
-   "overall_score": 54,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 74,
+   "aeo_score": 74,
+   "geo_score": 66,
+   "overall_score": 71,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfqTLPWCdxy",
@@ -4133,19 +4122,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
    "business_line": "CFS장비",
-   "seo_score": 44,
-   "aeo_score": 41,
-   "geo_score": 27,
-   "overall_score": 37,
-   "aeo_geo_seo_grade": "🔴",
+   "seo_score": 77,
+   "aeo_score": 53,
+   "geo_score": 43,
+   "overall_score": 58,
+   "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
-    "브랜드명 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfoMXrGPlOn",
@@ -4226,17 +4213,14 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 59,
-   "aeo_score": 66,
-   "geo_score": 63,
-   "overall_score": 63,
-   "aeo_geo_seo_grade": "🟡",
-   "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
-   ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "seo_score": 92,
+   "aeo_score": 72,
+   "geo_score": 83,
+   "overall_score": 82,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "장비 스펙·모델명·서비스 범위를 계속 갱신하세요.",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfjcRuBPxPC",
@@ -4319,19 +4303,18 @@
    "note": null,
    "seed_date": "2026-11-10",
    "business_line": "CFS장비",
-   "seo_score": 60,
-   "aeo_score": 43,
-   "geo_score": 64,
-   "overall_score": 56,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 82,
+   "aeo_score": 49,
+   "geo_score": 80,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "원문·시공사례 링크 없음",
-    "질문형 제목 없음"
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "11",
@@ -4417,19 +4400,18 @@
    "note": null,
    "seed_date": "2026-11-09",
    "business_line": "CFS장비",
-   "seo_score": 54,
-   "aeo_score": 53,
-   "geo_score": 63,
-   "overall_score": 57,
+   "seo_score": 70,
+   "aeo_score": 59,
+   "geo_score": 69,
+   "overall_score": 66,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "문의 CTA 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfdoilFExHO",
@@ -4512,17 +4494,14 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 59,
-   "aeo_score": 52,
-   "geo_score": 62,
-   "overall_score": 58,
-   "aeo_geo_seo_grade": "🟡",
-   "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
-   ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "seo_score": 84,
+   "aeo_score": 58,
+   "geo_score": 79,
+   "overall_score": 74,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "장비 스펙·모델명·서비스 범위를 계속 갱신하세요.",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "R__-AfBcmwM",
@@ -4549,13 +4528,13 @@
    "overall_score": 40,
    "aeo_geo_seo_grade": "🔴",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
+    "장비 모델·스펙 없음",
     "본문 텍스트 부족",
-    "브랜드명 없음"
+    "브랜드명 없음",
+    "문의 CTA 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 영상 설명에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요 · 상황→원인→해결 순서로 3문장 이상 적으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfZUlOGRUqh",
@@ -4578,17 +4557,14 @@
    "note": null,
    "seed_date": "2026-11-06",
    "business_line": "CFS장비",
-   "seo_score": 61,
-   "aeo_score": 52,
-   "geo_score": 57,
-   "overall_score": 57,
-   "aeo_geo_seo_grade": "🟡",
-   "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
-   ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "seo_score": 80,
+   "aeo_score": 58,
+   "geo_score": 71,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
+   "aeo_geo_seo_issues": [],
+   "aeo_geo_seo_improvement": "장비 스펙·모델명·서비스 범위를 계속 갱신하세요.",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfYfBtRk_ZR",
@@ -4673,17 +4649,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
    "business_line": "CFS장비",
-   "seo_score": 49,
-   "aeo_score": 61,
-   "geo_score": 43,
-   "overall_score": 51,
+   "seo_score": 78,
+   "aeo_score": 72,
+   "geo_score": 51,
+   "overall_score": 67,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfTVc0jgFE6",
@@ -5108,18 +5083,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 59,
-   "aeo_score": 46,
-   "geo_score": 63,
-   "overall_score": 56,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 84,
+   "aeo_score": 53,
+   "geo_score": 83,
+   "overall_score": 73,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfEqVRsxvMT",
@@ -5142,19 +5115,17 @@
    "note": null,
    "seed_date": "2026-10-29",
    "business_line": "CFS장비",
-   "seo_score": 60,
-   "aeo_score": 46,
-   "geo_score": 63,
-   "overall_score": 56,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 78,
+   "aeo_score": 53,
+   "geo_score": 80,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "원문·시공사례 링크 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DfEfFeGD1q-",
@@ -5269,16 +5240,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
    "business_line": "CFS장비",
-   "seo_score": 63,
-   "aeo_score": 84,
+   "seo_score": 86,
+   "aeo_score": 91,
    "geo_score": 51,
-   "overall_score": 66,
-   "aeo_geo_seo_grade": "🟡",
+   "overall_score": 76,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "9",
@@ -5417,19 +5388,18 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 65,
+   "seo_score": 79,
    "aeo_score": 58,
-   "geo_score": 60,
-   "overall_score": 61,
-   "aeo_geo_seo_grade": "🟡",
+   "geo_score": 72,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DejQIMIR4Ua",
@@ -5452,17 +5422,16 @@
    "note": null,
    "seed_date": "2026-10-16",
    "business_line": "CFS장비",
-   "seo_score": 53,
+   "seo_score": 61,
    "aeo_score": 78,
-   "geo_score": 56,
-   "overall_score": 62,
+   "geo_score": 69,
+   "overall_score": 69,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Znlq5v5dQOA",
@@ -5634,18 +5603,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 77,
+   "seo_score": 95,
    "aeo_score": 49,
-   "geo_score": 72,
-   "overall_score": 66,
-   "aeo_geo_seo_grade": "🟡",
+   "geo_score": 85,
+   "overall_score": 77,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Dd0zXWKRsGm",
@@ -5668,19 +5636,18 @@
    "note": null,
    "seed_date": "2026-09-28",
    "business_line": "CFS장비",
-   "seo_score": 62,
+   "seo_score": 76,
    "aeo_score": 39,
-   "geo_score": 56,
-   "overall_score": 52,
+   "geo_score": 69,
+   "overall_score": 61,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "cT2gJR9A594",
@@ -5796,19 +5763,18 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 62,
+   "seo_score": 80,
    "aeo_score": 58,
-   "geo_score": 60,
-   "overall_score": 60,
-   "aeo_geo_seo_grade": "🟡",
+   "geo_score": 72,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DdaxzeXvHNU",
@@ -5866,19 +5832,18 @@
    "note": null,
    "seed_date": "2026-09-17",
    "business_line": "CFS장비",
-   "seo_score": 35,
-   "aeo_score": 43,
-   "geo_score": 50,
-   "overall_score": 43,
-   "aeo_geo_seo_grade": "🔴",
+   "seo_score": 54,
+   "aeo_score": 50,
+   "geo_score": 69,
+   "overall_score": 58,
+   "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "원문·시공사례 링크 없음",
-    "질문형 제목 없음"
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "HQaVOTdvB4M",
@@ -5932,17 +5897,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 62,
+   "seo_score": 76,
    "aeo_score": 66,
-   "geo_score": 60,
-   "overall_score": 63,
-   "aeo_geo_seo_grade": "🟡",
+   "geo_score": 72,
+   "overall_score": 71,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DdI-fiJv6da",
@@ -6000,19 +5964,19 @@
    "note": null,
    "seed_date": "2026-09-11",
    "business_line": "CFS장비",
-   "seo_score": 46,
-   "aeo_score": 43,
-   "geo_score": 52,
-   "overall_score": 47,
+   "seo_score": 65,
+   "aeo_score": 50,
+   "geo_score": 73,
+   "overall_score": 63,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "문의 CTA 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "6",
@@ -6063,18 +6027,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 68,
+   "seo_score": 82,
    "aeo_score": 53,
-   "geo_score": 65,
-   "overall_score": 62,
-   "aeo_geo_seo_grade": "🟡",
+   "geo_score": 78,
+   "overall_score": 71,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Dc3VOy4RIHC",
@@ -6097,19 +6060,18 @@
    "note": null,
    "seed_date": "2026-09-04",
    "business_line": "CFS장비",
-   "seo_score": 55,
+   "seo_score": 63,
    "aeo_score": 39,
-   "geo_score": 65,
-   "overall_score": 53,
+   "geo_score": 78,
+   "overall_score": 60,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "5",
@@ -6230,17 +6192,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 57,
-   "aeo_score": 78,
-   "geo_score": 55,
-   "overall_score": 63,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 75,
+   "aeo_score": 83,
+   "geo_score": 72,
+   "overall_score": 77,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DcTY_eOxuqY",
@@ -6263,17 +6224,16 @@
    "note": null,
    "seed_date": "2026-08-21",
    "business_line": "CFS장비",
-   "seo_score": 45,
-   "aeo_score": 53,
-   "geo_score": 50,
-   "overall_score": 49,
+   "seo_score": 53,
+   "aeo_score": 59,
+   "geo_score": 69,
+   "overall_score": 60,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "6Jn3r1q8y4s",
@@ -6359,18 +6319,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 57,
-   "aeo_score": 69,
-   "geo_score": 64,
-   "overall_score": 63,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 85,
+   "aeo_score": 74,
+   "geo_score": 68,
+   "overall_score": 76,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DbRqyPGytWG",
@@ -6393,17 +6352,16 @@
    "note": null,
    "seed_date": "2026-07-27",
    "business_line": "CFS장비",
-   "seo_score": 54,
-   "aeo_score": 69,
-   "geo_score": 69,
-   "overall_score": 64,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 82,
+   "aeo_score": 74,
+   "geo_score": 72,
+   "overall_score": 76,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Da0KsYEv2vP",
@@ -6458,17 +6416,16 @@
    "note": null,
    "seed_date": "2026-07-15",
    "business_line": "CFS장비",
-   "seo_score": 47,
-   "aeo_score": 67,
-   "geo_score": 55,
-   "overall_score": 56,
+   "seo_score": 65,
+   "aeo_score": 72,
+   "geo_score": 66,
+   "overall_score": 68,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "clY3UFMX40M",
@@ -6519,17 +6476,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 58,
-   "aeo_score": 67,
-   "geo_score": 55,
-   "overall_score": 60,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 72,
+   "aeo_score": 72,
+   "geo_score": 66,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "4MQqYAUvbLo",
@@ -6616,17 +6572,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 46,
-   "aeo_score": 53,
+   "seo_score": 54,
+   "aeo_score": 59,
    "geo_score": 50,
-   "overall_score": 50,
+   "overall_score": 54,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "4",
@@ -6680,17 +6636,17 @@
    "note": null,
    "seed_date": "2026-06-25",
    "business_line": "CFS장비",
-   "seo_score": 60,
-   "aeo_score": 53,
+   "seo_score": 68,
+   "aeo_score": 59,
    "geo_score": 50,
-   "overall_score": 54,
+   "overall_score": 59,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "iPD5sHlfMek",
@@ -6776,18 +6732,19 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 81,
+   "seo_score": 77,
    "aeo_score": 50,
-   "geo_score": 82,
-   "overall_score": 71,
-   "aeo_geo_seo_grade": "🟢",
+   "geo_score": 65,
+   "overall_score": 64,
+   "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
    "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "3",
@@ -6838,19 +6795,19 @@
    "note": null,
    "seed_date": "2026-06-19",
    "business_line": "CFS장비",
-   "seo_score": 56,
+   "seo_score": 74,
    "aeo_score": 58,
    "geo_score": 68,
-   "overall_score": 61,
+   "overall_score": 67,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "AML3yHq4EYs",
@@ -6939,19 +6896,18 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": "비로그인 화면에 조회·댓글이 없어 시트 값 유지",
    "business_line": "CFS장비",
-   "seo_score": 55,
-   "aeo_score": 43,
-   "geo_score": 37,
-   "overall_score": 45,
+   "seo_score": 77,
+   "aeo_score": 50,
+   "geo_score": 43,
+   "overall_score": 57,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "tE4uAjIf8w0",
@@ -6972,18 +6928,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 47,
-   "aeo_score": 57,
-   "geo_score": 63,
-   "overall_score": 56,
+   "seo_score": 76,
+   "aeo_score": 63,
+   "geo_score": 69,
+   "overall_score": 69,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DZZWOk8RSNP",
@@ -7006,19 +6961,18 @@
    "note": null,
    "seed_date": "2026-06-10",
    "business_line": "CFS장비",
-   "seo_score": 46,
-   "aeo_score": 63,
-   "geo_score": 64,
-   "overall_score": 58,
+   "seo_score": 71,
+   "aeo_score": 69,
+   "geo_score": 68,
+   "overall_score": 69,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "원문·시공사례 링크 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "ycdY9hA8RAA",
@@ -7140,19 +7094,19 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 53,
-   "aeo_score": 43,
+   "seo_score": 61,
+   "aeo_score": 50,
    "geo_score": 50,
-   "overall_score": 49,
+   "overall_score": 54,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "97TKEvWqql8",
@@ -7173,19 +7127,18 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 63,
-   "aeo_score": 52,
-   "geo_score": 60,
-   "overall_score": 58,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 92,
+   "aeo_score": 58,
+   "geo_score": 65,
+   "overall_score": 72,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DZEonP2x8xT",
@@ -7208,19 +7161,19 @@
    "note": null,
    "seed_date": "2026-06-02",
    "business_line": "CFS장비",
-   "seo_score": 60,
-   "aeo_score": 43,
+   "seo_score": 77,
+   "aeo_score": 50,
    "geo_score": 44,
-   "overall_score": 49,
+   "overall_score": 57,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "GaSyZnN2lk8",
@@ -7241,19 +7194,18 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 59,
-   "aeo_score": 43,
-   "geo_score": 60,
-   "overall_score": 54,
+   "seo_score": 88,
+   "aeo_score": 49,
+   "geo_score": 65,
+   "overall_score": 68,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DY6X2B8xRTd",
@@ -7276,18 +7228,17 @@
    "note": null,
    "seed_date": "2026-05-29",
    "business_line": "CFS장비",
-   "seo_score": 47,
-   "aeo_score": 63,
-   "geo_score": 60,
-   "overall_score": 57,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 76,
+   "aeo_score": 69,
+   "geo_score": 65,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "5PzkkeQQYsQ",
@@ -7444,10 +7395,11 @@
    "overall_score": 57,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음"
+    "장비 모델·스펙 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DYeOx51R4Re",
@@ -7476,13 +7428,13 @@
    "overall_score": 47,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
+    "장비 모델·스펙 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "pKiVrj8x4MQ",
@@ -7503,19 +7455,19 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 53,
-   "aeo_score": 43,
+   "seo_score": 61,
+   "aeo_score": 50,
    "geo_score": 44,
-   "overall_score": 47,
+   "overall_score": 52,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DYRXDUwRNYy",
@@ -7538,19 +7490,19 @@
    "note": null,
    "seed_date": "2026-05-13",
    "business_line": "CFS장비",
-   "seo_score": 46,
-   "aeo_score": 28,
+   "seo_score": 64,
+   "aeo_score": 33,
    "geo_score": 36,
-   "overall_score": 37,
-   "aeo_geo_seo_grade": "🔴",
+   "overall_score": 45,
+   "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "브랜드명 없음",
     "원문·시공사례 링크 없음",
-    "질문형 제목 없음"
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "5iKQoyeqIbo",
@@ -7636,18 +7588,18 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 63,
-   "aeo_score": 43,
+   "seo_score": 73,
+   "aeo_score": 49,
    "geo_score": 50,
-   "overall_score": 52,
+   "overall_score": 57,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "k30fOQdv3u0",
@@ -7735,18 +7687,16 @@
    "note": null,
    "seed_date": "2026-04-29",
    "business_line": "CFS장비",
-   "seo_score": 50,
-   "aeo_score": 41,
-   "geo_score": 48,
-   "overall_score": 46,
+   "seo_score": 72,
+   "aeo_score": 53,
+   "geo_score": 64,
+   "overall_score": 63,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "IABFb8f8YCM",
@@ -7767,17 +7717,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 62,
-   "aeo_score": 46,
-   "geo_score": 53,
-   "overall_score": 54,
+   "seo_score": 76,
+   "aeo_score": 53,
+   "geo_score": 64,
+   "overall_score": 64,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "4pFGw5xyO-E",
@@ -7798,18 +7747,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 52,
-   "aeo_score": 41,
-   "geo_score": 48,
-   "overall_score": 47,
+   "seo_score": 74,
+   "aeo_score": 53,
+   "geo_score": 64,
+   "overall_score": 64,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "W8Ml1zbNu28",
@@ -8094,17 +8041,16 @@
    "note": null,
    "seed_date": "2026-03-23",
    "business_line": "CFS장비",
-   "seo_score": 60,
-   "aeo_score": 60,
-   "geo_score": 49,
-   "overall_score": 56,
+   "seo_score": 77,
+   "aeo_score": 66,
+   "geo_score": 60,
+   "overall_score": 68,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "5XnR1i2xEA0",
@@ -8616,17 +8562,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 63,
-   "aeo_score": 60,
-   "geo_score": 60,
-   "overall_score": 61,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 97,
+   "aeo_score": 66,
+   "geo_score": 65,
+   "overall_score": 76,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "ZiwhNrUoEkc",
@@ -8647,17 +8592,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 63,
-   "aeo_score": 60,
-   "geo_score": 60,
-   "overall_score": 61,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 97,
+   "aeo_score": 66,
+   "geo_score": 65,
+   "overall_score": 76,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DUsGYxfjPiH",
@@ -8715,18 +8659,17 @@
    "note": null,
    "seed_date": "2026-02-12",
    "business_line": "CFS장비",
-   "seo_score": 47,
-   "aeo_score": 60,
-   "geo_score": 60,
-   "overall_score": 56,
+   "seo_score": 73,
+   "aeo_score": 66,
+   "geo_score": 65,
+   "overall_score": 68,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "mbIxtWHjKtg",
@@ -8878,19 +8821,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 44,
-   "aeo_score": 51,
-   "geo_score": 18,
-   "overall_score": 38,
-   "aeo_geo_seo_grade": "🔴",
+   "seo_score": 77,
+   "aeo_score": 63,
+   "geo_score": 36,
+   "overall_score": 59,
+   "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
-    "브랜드명 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "6rzq-J6IVoE",
@@ -8911,19 +8852,17 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 44,
-   "aeo_score": 51,
-   "geo_score": 18,
-   "overall_score": 38,
-   "aeo_geo_seo_grade": "🔴",
+   "seo_score": 77,
+   "aeo_score": 63,
+   "geo_score": 36,
+   "overall_score": 59,
+   "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "시공 수치·스펙 없음",
-    "브랜드명 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DUITFNFkbt1",
@@ -8946,18 +8885,18 @@
    "note": null,
    "seed_date": "2026-01-30",
    "business_line": "CFS장비",
-   "seo_score": 47,
-   "aeo_score": 63,
+   "seo_score": 55,
+   "aeo_score": 69,
    "geo_score": 51,
-   "overall_score": 54,
+   "overall_score": 58,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DUC6-HzDMPP",
@@ -9077,17 +9016,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 59,
-   "aeo_score": 60,
-   "geo_score": 60,
-   "overall_score": 60,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 93,
+   "aeo_score": 66,
+   "geo_score": 65,
+   "overall_score": 75,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Te-EDR4VHow",
@@ -9108,17 +9046,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 59,
-   "aeo_score": 60,
-   "geo_score": 60,
-   "overall_score": 60,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 93,
+   "aeo_score": 66,
+   "geo_score": 65,
+   "overall_score": 75,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DTe8sSyEWyr",
@@ -9141,18 +9078,17 @@
    "note": null,
    "seed_date": "2026-01-14",
    "business_line": "CFS장비",
-   "seo_score": 47,
-   "aeo_score": 60,
-   "geo_score": 60,
-   "overall_score": 56,
+   "seo_score": 73,
+   "aeo_score": 66,
+   "geo_score": 65,
+   "overall_score": 68,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "r4wpecxUQmQ",
@@ -9241,17 +9177,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 45,
-   "aeo_score": 56,
-   "geo_score": 43,
-   "overall_score": 48,
+   "seo_score": 79,
+   "aeo_score": 66,
+   "geo_score": 50,
+   "overall_score": 65,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "Q8I7N1rF0SQ",
@@ -9272,17 +9207,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 45,
-   "aeo_score": 56,
-   "geo_score": 43,
-   "overall_score": 48,
+   "seo_score": 79,
+   "aeo_score": 66,
+   "geo_score": 50,
+   "overall_score": 65,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DTHH-9LEeIO",
@@ -9305,18 +9239,17 @@
    "note": null,
    "seed_date": "2026-01-05",
    "business_line": "CFS장비",
-   "seo_score": 37,
-   "aeo_score": 56,
-   "geo_score": 45,
-   "overall_score": 46,
+   "seo_score": 62,
+   "aeo_score": 66,
+   "geo_score": 51,
+   "overall_score": 60,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "hqwbDoqc5Dw",
@@ -9403,17 +9336,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 45,
-   "aeo_score": 56,
-   "geo_score": 43,
-   "overall_score": 48,
+   "seo_score": 79,
+   "aeo_score": 66,
+   "geo_score": 50,
+   "overall_score": 65,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "VeBNyakthu8",
@@ -9434,17 +9366,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 45,
-   "aeo_score": 56,
-   "geo_score": 43,
-   "overall_score": 48,
+   "seo_score": 79,
+   "aeo_score": 66,
+   "geo_score": 50,
+   "overall_score": 65,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "8cnxdhqmHGU",
@@ -9465,17 +9396,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 52,
-   "aeo_score": 60,
-   "geo_score": 50,
-   "overall_score": 54,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 86,
+   "aeo_score": 66,
+   "geo_score": 56,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DS4SNn5EZf6",
@@ -9498,18 +9428,17 @@
    "note": null,
    "seed_date": "2025-12-30",
    "business_line": "CFS장비",
-   "seo_score": 37,
-   "aeo_score": 56,
-   "geo_score": 45,
-   "overall_score": 46,
+   "seo_score": 62,
+   "aeo_score": 66,
+   "geo_score": 51,
+   "overall_score": 60,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DS4Rlf8EX7K",
@@ -9532,18 +9461,17 @@
    "note": null,
    "seed_date": "2025-12-30",
    "business_line": "CFS장비",
-   "seo_score": 42,
-   "aeo_score": 60,
-   "geo_score": 51,
-   "overall_score": 51,
+   "seo_score": 68,
+   "aeo_score": 66,
+   "geo_score": 57,
+   "overall_score": 64,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "aC4D6TQCr9c",
@@ -9597,17 +9525,16 @@
    "collected_at": "2026-12-01T08:54:27+09:00",
    "note": null,
    "business_line": "CFS장비",
-   "seo_score": 52,
-   "aeo_score": 60,
-   "geo_score": 50,
-   "overall_score": 54,
-   "aeo_geo_seo_grade": "🟡",
+   "seo_score": 86,
+   "aeo_score": 66,
+   "geo_score": 56,
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음"
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DSodiXrDBtK",
@@ -10131,18 +10058,18 @@
    "note": null,
    "seed_date": "2025-11-10",
    "business_line": "CFS장비",
-   "seo_score": 65,
+   "seo_score": 82,
    "aeo_score": 69,
    "geo_score": 59,
-   "overall_score": 64,
-   "aeo_geo_seo_grade": "🟡",
+   "overall_score": 70,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "문의 CTA 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DQldd__knON",
@@ -10165,19 +10092,18 @@
    "note": null,
    "seed_date": "2025-11-03",
    "business_line": "CFS장비",
-   "seo_score": 66,
+   "seo_score": 80,
    "aeo_score": 62,
-   "geo_score": 64,
-   "overall_score": 64,
-   "aeo_geo_seo_grade": "🟡",
+   "geo_score": 75,
+   "overall_score": 72,
+   "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
     "원문·시공사례 링크 없음",
     "질문형 제목 없음",
     "Q&A 구조 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DQTQ19WEm9w",
@@ -10200,19 +10126,18 @@
    "note": null,
    "seed_date": "2025-10-27",
    "business_line": "CFS장비",
-   "seo_score": 38,
-   "aeo_score": 69,
-   "geo_score": 59,
-   "overall_score": 55,
+   "seo_score": 63,
+   "aeo_score": 74,
+   "geo_score": 64,
+   "overall_score": 67,
    "aeo_geo_seo_grade": "🟡",
    "aeo_geo_seo_issues": [
-    "지역명 없음",
-    "브랜드명 없음",
     "문의 CTA 없음",
-    "원문·시공사례 링크 없음"
+    "원문·시공사례 링크 없음",
+    "장비 서비스 범위 없음"
    ],
-   "aeo_geo_seo_improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DQD9khcEqi5",
@@ -10235,17 +10160,17 @@
    "note": null,
    "seed_date": "2025-10-21",
    "business_line": "CFS장비",
-   "seo_score": 66,
+   "seo_score": 63,
    "aeo_score": 74,
-   "geo_score": 72,
-   "overall_score": 71,
+   "geo_score": 81,
+   "overall_score": 73,
    "aeo_geo_seo_grade": "🟢",
    "aeo_geo_seo_issues": [
     "문의 CTA 없음",
     "원문·시공사례 링크 없음"
    ],
    "aeo_geo_seo_improvement": "마지막에 문의 CTA(전화·프로필 링크·댓글 키워드) 한 줄을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-   "aeo_geo_seo_source": "자동 평가(규칙 기반 v1)"
+   "aeo_geo_seo_source": "자동 평가(규칙 기반 v2 · 장비 분기)"
   },
   {
    "id": "DJakjQnPOGb",

@@ -5,6 +5,9 @@
    → `.collect_sns/aeo_geo_seo_seed.json` (xlsx에서 한 번 뽑아 커밋, 매일 실행은 이 JSON을 읽는다)
 2) 시트에 평가가 없는 콘텐츠는 제목·본문(요약)·카테고리·해시태그·지역·수치·Q&A 구조·
    출처/링크·CTA를 규칙으로 분석해 0~100점(SEO/AEO/GEO/종합), 등급, 이슈, 개선방안을 낸다.
+   · 시공·패널 부문: 지역·평수·현장 수치로 평가
+   · CFS장비 부문(장비·패드·약품·렌탈 지식형): 지역 대신 장비 모델명·스펙(입도 #, RPM, kW, mm, kg)·
+     소모품·약품명, 서비스 범위(전국/렌탈/데모/AS)로 평가한다. (브랜드명은 CFS KOREA·CFSKOREA·씨에프에스 모두 인정)
 3) 출력
    - data/sns_contents.json : 항목별 점수 필드 + meta.summary / by_month 평균 % (기존 스키마 유지)
    - data/sns_contents.csv  : 기존 11개 컬럼 뒤에 평가 7개 컬럼 추가
@@ -91,12 +94,37 @@ QUESTION_WORDS = ['까요', '나요', '인가요', '일까요', '무엇', '어�
 
 BRAND_CANON = {
     '올인원 이엔씨': ['올인원 이엔씨', '올인원 E&C', '올인원E&C', 'ALL IN ONE E&C', 'all in one'],
-    'CFS KOREA': ['CFS KOREA', 'CFS코리아', '씨에프에스코리아', 'CFS 코리아'],
+    # 붙여쓰기(#CFSKOREA)·한글 표기(씨에프에스)도 브랜드 표기로 인정한다.
+    'CFS KOREA': ['CFS KOREA', 'CFSKOREA', 'CFS코리아', '씨에프에스코리아', '씨에프에스', 'CFS 코리아', 'CFS-KOREA'],
 }
 BRAND_BAD = {
     '올인원 이엔씨': ['올인원이엔씨'],
-    'CFS KOREA': ['씨에프에스 코리아'],
 }
+
+# ── 장비·소모품 신호 (CFS장비 부문) ───────────────────────
+# 시공 글은 '지역·평수'로, 장비 브랜드 글은 '모델명·스펙·소모품 규격·서비스 범위'로 평가한다.
+EQUIP_MODEL_RE = re.compile(
+    r'CFS[\s-]?K[\s-]?\d{3,4}|(?:KN|KP)[\s-]?\d{2,3}|\bK[\s-]?\d{3,4}\b|\bN[\s-]?8[56]\b', re.I)
+UNIT_RE = re.compile(
+    r'\d[\d,\.]*\s*(?:rpm|kw|kgf|kg|mm|cm|inch|인치|마력|v|hz|w)\b', re.I)
+GRIT_RE = re.compile(r'#\s?\d{2,4}(?!\s?[평㎡])(?!\d)')
+CHEM_TERMS = ['본드', '리튬하드너', '표면강화제', '하드너', '실러', '세라믹', '에폭시', '우레탄',
+              '레진패드', '다이아패드', '다이아몬드패드', '메탈패드', '연마석', '브러시', '경화제',
+              '염색제', '보수제', '약품', '소모품', '집진']
+COVERAGE_RE = re.compile(r'전국|전\s?지역|수도권')
+SERVICE_HINT_RE = re.compile(r'렌탈|데모|A/?S|에이에스|출장|방문|배송|설치|유지보수|무상점검', re.I)
+
+
+def equip_spec_level(text):
+    """장비 모델명·스펙(단위)·소모품 규격(입도)·약품명 신호를 가중 합산."""
+    return (2 * len(EQUIP_MODEL_RE.findall(text))
+            + len(UNIT_RE.findall(text))
+            + len(GRIT_RE.findall(text))
+            + len([c for c in CHEM_TERMS if c in text]))
+
+
+def service_hints(text):
+    return sorted({m.group(0).upper().replace('/', '') for m in SERVICE_HINT_RE.finditer(text)})
 
 
 def load_json(path):
@@ -148,6 +176,9 @@ def brand_state(text, brand):
         return 'canon'
     if brand == '올인원 이엔씨' and re.search(r'올인원', text):
         return 'partial'
+    # 장비 모델명(CFS-K520 등)에 들어간 'CFS'도 브랜드 단서로 부분 인정
+    if brand == 'CFS KOREA' and re.search(r'CFS', text, re.I):
+        return 'partial'
     return 'none'
 
 
@@ -193,6 +224,15 @@ def score_item(item, now=NOW):
     title_regions = found_regions(title)
     services = found_services(full)
     title_services = found_services(title)
+    # CFS장비(장비·소모품 지식형)는 지역·평수 대신 모델명·스펙·서비스 범위로 평가
+    equip = classify_business_line(title, item.get('category'), item.get('keywords'),
+                                   body or '', brand) == 'CFS장비'
+    equip_specs = equip_spec_level(full)
+    title_equip_specs = equip_spec_level(title)
+    coverage_kr = bool(COVERAGE_RE.search(full))
+    coverage_hints = service_hints(full)
+    # 장비 콘텐츠의 SEO/GEO 근거 = 스펙·모델명 + 서비스 범위(전국/렌탈/데모/AS)
+    equip_signals = equip_specs + (2 if coverage_kr else 0) + len(coverage_hints)
     specs = SPEC_RE.findall(full)
     digits = NUM_RE.findall(full)
     tags = HASHTAG_RE.findall(full)
@@ -236,7 +276,18 @@ def score_item(item, now=NOW):
     else:
         add(seo_checks, 'title_service', 22, 0, True, '서비스 키워드 없음',
             '제목에 핵심 서비스어(예: 콘크리트 폴리싱·테라조)를 넣으세요')
-    if title_regions:
+    if equip:
+        if title_equip_specs >= 2:
+            add(seo_checks, 'spec', 20, 20)
+        elif equip_signals >= 4:
+            add(seo_checks, 'spec', 20, 16)
+        elif equip_signals >= 1:
+            add(seo_checks, 'spec', 20, 9)
+        else:
+            add(seo_checks, 'spec', 20, 0, True, '장비 모델·스펙 없음',
+                '장비 모델명(CFS-K520·KN86·KP-70)이나 입도(#)·RPM·kW·중량(kg) 같은 스펙, 또는 전국·렌탈·데모·AS 같은 서비스 단서를 제목·본문에 넣으세요',
+                concept='spec')
+    elif title_regions:
         add(seo_checks, 'region', 20, 20)
     elif regions:
         add(seo_checks, 'region', 20, 12)
@@ -249,9 +300,14 @@ def score_item(item, now=NOW):
         add(seo_checks, 'facts', 16, 10)
     elif digits:
         add(seo_checks, 'facts', 16, 4)
+    elif equip and equip_specs:
+        add(seo_checks, 'facts', 16, 10)
     else:
-        add(seo_checks, 'facts', 16, 0, True, '시공 수치·스펙 없음',
-            text_name + '에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요', concept='facts')
+        add(seo_checks, 'facts', 16, 0, True,
+            '장비 모델·스펙 없음' if equip else '시공 수치·스펙 없음',
+            text_name + ('에 모델명·입도(#)·RPM·중량(kg) 같은 확인된 스펙을 1개 이상 넣으세요' if equip
+                         else '에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요'),
+            concept='facts')
     if body_len >= 240:
         add(seo_checks, 'body_volume', 8, 8)
     elif body_len >= 120:
@@ -273,7 +329,8 @@ def score_item(item, now=NOW):
             '한 글 안에서 브랜드 표기를 하나로 통일하세요')
     else:
         add(seo_checks, 'brand', 12, 0, True, '브랜드명 없음',
-            '본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요')
+            '본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요' if brand == 'CFS KOREA'
+            else '본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요')
     if not trunc:
         if len(tags) >= 5:
             add(seo_checks, 'tags', 8, 8)
@@ -283,7 +340,8 @@ def score_item(item, now=NOW):
             add(seo_checks, 'tags', 8, 3)
         else:
             add(seo_checks, 'tags', 8, 0, True, '해시태그·키워드 부족',
-                '해시태그 5~8개(지역+공법+공간 유형)를 붙이세요')
+                '해시태그 5~8개(모델명+소모품+공법)를 붙이세요' if equip
+                else '해시태그 5~8개(지역+공법+공간 유형)를 붙이세요')
         if has_cta:
             add(seo_checks, 'cta', 6, 6)
         else:
@@ -296,7 +354,8 @@ def score_item(item, now=NOW):
             '제목은 45자 이내로 줄이고 핵심 키워드를 앞에 두세요')
     else:
         add(seo_checks, 'title_quality', 8, 3, True, '제목 짧음',
-            '제목에 지역·공법·대상(공장·매장)을 넣어 15자 이상으로 만드세요')
+            '제목에 모델명·소모품·공법(예: 레진패드·본드)을 넣어 15자 이상으로 만드세요' if equip
+            else '제목에 지역·공법·대상(공장·매장)을 넣어 15자 이상으로 만드세요')
     if not trunc:
         if has_link or has_source:
             add(seo_checks, 'link', 14, 14 if has_link else 8)
@@ -349,12 +408,24 @@ def score_item(item, now=NOW):
     else:
         add(aeo_checks, 'conciseness', 10, 3)
     entity = (1 if brand_s in ('canon', 'partial', 'variant', 'mixed') else 0) \
-        + (1 if services else 0) + (1 if (regions or specs) else 0)
+        + (1 if services else 0) + (1 if (regions or specs or (equip and equip_specs)) else 0)
     add(aeo_checks, 'entity', 12, {0: 0, 1: 3, 2: 7, 3: 12}[entity])
 
     # ── GEO ──────────────────────────────────────────────
     geo_checks = []
-    if len(regions) >= 2:
+    if equip:
+        # 장비 브랜드의 GEO = 지역 시공이 아니라 '어디서나 쓸 수 있는 장비' 증거(전국·렌탈·데모·AS)
+        if coverage_kr and coverage_hints:
+            add(geo_checks, 'coverage', 22, 22)
+        elif coverage_kr or len(coverage_hints) >= 2:
+            add(geo_checks, 'coverage', 22, 15)
+        elif coverage_hints:
+            add(geo_checks, 'coverage', 22, 10)
+        else:
+            add(geo_checks, 'coverage', 22, 0, True, '장비 서비스 범위 없음',
+                "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+                concept='coverage')
+    elif len(regions) >= 2:
         add(geo_checks, 'local', 22, 22)
     elif len(regions) == 1:
         add(geo_checks, 'local', 22, 14)
@@ -365,10 +436,11 @@ def score_item(item, now=NOW):
         add(geo_checks, 'facts', 16, 16)
     elif len(specs) == 1:
         add(geo_checks, 'facts', 16, 9)
-    elif digits:
+    elif digits or (equip and equip_specs):
         add(geo_checks, 'facts', 16, 4)
     else:
         add(geo_checks, 'facts', 16, 0, True, '사실 수치 없음',
+            '모델명·입도·RPM·중량 같은 장비 스펙을 넣으세요' if equip else
             '면적·공기·인원·장비 모델 등 검증 가능한 숫자를 넣으세요', concept='facts')
     if exp:
         add(geo_checks, 'experience', 12, 12)
@@ -442,18 +514,24 @@ def score_item(item, now=NOW):
             continue
         # 같은 이름이 여러 번 나오지 않게
         fix_by_name.setdefault(c['name'], c['max'])
-    improvement = ' · '.join(fixes[:3]) if fixes else '현재 구조가 양호합니다. 시공 사례·수치를 계속 갱신하세요.'
+    improvement = (' · '.join(fixes[:3]) if fixes else
+                   ('장비 스펙·모델명·서비스 범위를 계속 갱신하세요.' if equip
+                    else '현재 구조가 양호합니다. 시공 사례·수치를 계속 갱신하세요.'))
+    method = '자동 평가(규칙 기반 v2 · 장비 분기)' if equip else '자동 평가(규칙 기반 v1)'
 
     return {
         'seo_score': seo, 'aeo_score': aeo, 'geo_score': geo, 'overall_score': overall,
         'grade': grade, 'issues': issues[:4], 'improvement': improvement,
-        'source': '자동 평가(규칙 기반 v1)',
+        'source': method,
         'hits': {
             'regions': regions, 'title_regions': title_regions, 'services': services[:4],
             'title_services': title_services[:3], 'specs': len(specs), 'hashtags': len(tags),
             'qa': qa_markers, 'questions': q_marks, 'lists': list_markers,
             'headings': headings, 'brand': brand_s, 'link': has_link, 'cta': has_cta,
             'phone': has_phone, 'chars': body_len, 'age_days': age, 'truncated': trunc,
+            'business_line': 'CFS장비' if equip else None,
+            'equip_specs': equip_specs if equip else 0,
+            'coverage': coverage_hints if equip else [],
         },
     }
 
@@ -663,7 +741,7 @@ def main():
         'fields': ['seo_score', 'aeo_score', 'geo_score', 'overall_score',
                    'aeo_geo_seo_grade', 'aeo_geo_seo_issues', 'aeo_geo_seo_improvement'],
         'seed_items': stats['seed_sns'], 'auto_items': stats['auto_sns'],
-        'method': '시트 197행 평가는 URL 매칭으로 보존하고, 나머지는 .collect_sns/score_aeo_geo_seo.py 규칙(제목·요약·지역·수치·Q&A·링크·CTA)으로 평가',
+        'method': '시트 197행 평가는 URL 매칭으로 보존하고, 나머지는 .collect_sns/score_aeo_geo_seo.py 규칙으로 평가 — 시공·패널은 지역·수치·Q&A·링크·CTA, CFS장비는 모델명·스펙·서비스 범위(전국/렌탈/데모/AS)',
         'weights': {'overall': 'SEO 34% + AEO 33% + GEO 33%'},
         'grades': {'🟢': '70점 이상', '🟡': '45~69점', '🔴': '45점 미만'},
     }
