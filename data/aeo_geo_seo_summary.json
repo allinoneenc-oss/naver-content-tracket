@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-02T08:54:57+09:00",
-  "total_items": 1486,
+  "updated_at": "2026-12-02T09:02:20+09:00",
+  "total_items": 1487,
   "seed_items": 49,
-  "auto_items": 1270,
+  "auto_items": 1271,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -42,14 +42,14 @@
   }
  },
  "total": {
-  "scored": 1440,
-  "seo": 89.7,
+  "scored": 1441,
+  "seo": 89.6,
   "aeo": 78.3,
   "geo": 64.4,
   "overall": 77.6,
   "grades": {
    "🟢": 1067,
-   "🟡": 352,
+   "🟡": 353,
    "🔴": 21
   }
  },
@@ -67,14 +67,14 @@
    }
   },
   "CFS KOREA": {
-   "scored": 380,
-   "seo": 96.2,
-   "aeo": 80.6,
+   "scored": 381,
+   "seo": 96.1,
+   "aeo": 80.5,
    "geo": 63.4,
    "overall": 80.2,
    "grades": {
     "🟢": 318,
-    "🟡": 62,
+    "🟡": 63,
     "🔴": 0
    }
   }
@@ -175,14 +175,14 @@
    }
   },
   "homepage": {
-   "scored": 121,
-   "seo": 82.4,
-   "aeo": 67.6,
+   "scored": 122,
+   "seo": 82.2,
+   "aeo": 67.5,
    "geo": 76.6,
-   "overall": 75.6,
+   "overall": 75.5,
    "grades": {
     "🟢": 91,
-    "🟡": 29,
+    "🟡": 30,
     "🔴": 1
    }
   }
@@ -1019,14 +1019,14 @@
    }
   },
   "2026-11": {
-   "scored": 54,
-   "seo": 72.4,
-   "aeo": 65.1,
+   "scored": 55,
+   "seo": 72.3,
+   "aeo": 64.8,
    "geo": 75.4,
-   "overall": 70.9,
+   "overall": 70.7,
    "grades": {
     "🟢": 31,
-    "🟡": 19,
+    "🟡": 20,
     "🔴": 4
    }
   }
@@ -1063,7 +1063,7 @@
   {
    "issue": "오래된 콘텐츠",
    "count": 705,
-   "share": 49.0,
+   "share": 48.9,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1119,7 +1119,7 @@
   {
    "issue": "질문형 제목 없음",
    "count": 528,
-   "share": 36.7,
+   "share": 36.6,
    "examples": [
     {
      "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
@@ -1202,9 +1202,16 @@
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 124,
-   "share": 8.6,
+   "count": 125,
+   "share": 8.7,
    "examples": [
+    {
+     "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
+     "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
+     "platform": "homepage",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-30"
+    },
     {
      "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
      "url": "https://www.instagram.com/p/DgMTUN2jySl/",
@@ -1218,21 +1225,21 @@
      "platform": "instagram_reel",
      "account": "CFS KOREA",
      "published_at": "2026-11-20"
-    },
-    {
-     "title": "연마기 렌탈 안내",
-     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
-     "platform": "instagram_reel",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-16"
     }
    ]
   },
   {
    "issue": "브랜드명 없음",
-   "count": 117,
-   "share": 8.1,
+   "count": 118,
+   "share": 8.2,
    "examples": [
+    {
+     "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
+     "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
+     "platform": "homepage",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-30"
+    },
     {
      "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
      "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
@@ -1246,13 +1253,6 @@
      "platform": "tistory",
      "account": "올인원 이엔씨",
      "published_at": "2026-09-22"
-    },
-    {
-     "title": "재활용 테라조(올플로 브랜드 소재 재구성)",
-     "url": "https://www.instagram.com/reel/DdaxzeXvHNU/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-09-17"
     }
    ]
   },
@@ -1342,9 +1342,16 @@
   },
   {
    "issue": "문의 CTA 없음",
-   "count": 20,
-   "share": 1.4,
+   "count": 21,
+   "share": 1.5,
    "examples": [
+    {
+     "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
+     "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
+     "platform": "homepage",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-30"
+    },
     {
      "title": "에폭시 철거 인건비 절감 소구",
      "url": "https://www.instagram.com/reel/Dff-LnCSnBS/",
@@ -1358,13 +1365,6 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-06"
-    },
-    {
-     "title": "브랜드의 소재를, 공간의 시그니처로, 올인원이엔씨 테라조",
-     "url": "https://www.youtube.com/shorts/lKIoeK_JdzQ",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-09-28"
     }
    ]
   },
@@ -1397,6 +1397,34 @@
    ]
   },
   {
+   "issue": "본문 텍스트 부족",
+   "count": 6,
+   "share": 0.4,
+   "examples": [
+    {
+     "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
+     "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
+     "platform": "homepage",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-30"
+    },
+    {
+     "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
+     "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-06"
+    },
+    {
+     "title": "테라조 설계 요소(골재·반사율·로고)",
+     "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-04-15"
+    }
+   ]
+  },
+  {
    "issue": "첫 문단 결론 없음",
    "count": 6,
    "share": 0.4,
@@ -1421,34 +1449,6 @@
      "platform": "blog",
      "account": "올인원 이엔씨",
      "published_at": "2023-12-14"
-    }
-   ]
-  },
-  {
-   "issue": "본문 텍스트 부족",
-   "count": 5,
-   "share": 0.3,
-   "examples": [
-    {
-     "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
-     "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-06"
-    },
-    {
-     "title": "테라조 설계 요소(골재·반사율·로고)",
-     "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-04-15"
-    },
-    {
-     "title": "카페 콘크리트 폴리싱 마감 #카페콘크리트폴리싱 #카페콘크리트바닥 #카페바닥인테리어 #노출콘크리트인테리어 #콘크리트폴리싱 #콘크리트바닥광택 #올인원이엔씨 #shorts",
-     "url": "https://www.youtube.com/shorts/ZKgc4p_ajdQ",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2025-04-23"
     }
    ]
   },

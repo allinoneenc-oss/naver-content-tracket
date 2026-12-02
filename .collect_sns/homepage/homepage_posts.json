@@ -1,10 +1,10 @@
 {
  "meta": {
   "source": "구글 시트 · 홈페이지 탭",
-  "collected_at": "2026-12-02T08:54:53+09:00",
+  "collected_at": "2026-12-02T09:02:17+09:00",
   "sheet_id": "1Fj8SYpqvZdCo1YpSfh2FF7QW1lBOK-YO3IowhrUJGFY",
   "range": "홈페이지!A1:Z200",
-  "count": 121,
+  "count": 122,
   "columns": [
    "브랜드",
    "게시일",
@@ -1812,6 +1812,25 @@
    "insight": null,
    "page": "post",
    "site": "allinonepolishing.imweb.me"
+  },
+  {
+   "id": "hw-176109739",
+   "brand_raw": "CFS KOREA",
+   "account_name": "CFS KOREA",
+   "published_at": "2026-11-30",
+   "status": "발행",
+   "cover": null,
+   "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
+   "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
+   "keywords": "겨울철 바닥 철거 장비 렌탈",
+   "track": "데이터트랙",
+   "views": 6,
+   "shares": null,
+   "saves": null,
+   "comments": null,
+   "insight": "겨울 밀폐 현장 철거+집진 장비 세팅으로 후속 공정 지연 리스크 해소",
+   "page": "post",
+   "site": "cfskorea.imweb.me"
   },
   {
    "id": "hw-cfs_post-69adee4543",
