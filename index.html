@@ -372,7 +372,7 @@
 
   <section class="panel" id="month-issues">
     <h2>다음 달 개선 과제 <span class="tag m" id="issue-month-tag">–</span></h2>
-    <p class="hint">선택한 월의 콘텐츠를 기준으로 <strong>다음 달에 보완할 항목</strong>입니다. <strong>달성률</strong>은 그 달에 평가한 콘텐츠 중 해당 항목을 <strong>이미 충족한 비율</strong>(100% 기준)이고, 나머지가 보완할 건수입니다. 카드를 누르면 해당 콘텐츠만 아래 목록에 남습니다(다시 누르면 해제).</p>
+    <p class="hint">선택한 월의 콘텐츠를 기준으로 <strong>다음 달에 달성할 목표</strong>입니다. <strong>달성률</strong>은 그 달에 평가한 콘텐츠 중 해당 항목을 <strong>이미 충족한 비율</strong>(100% 기준)이고, 나머지가 다음 달에 보완할 건수입니다. 카드를 누르면 해당 콘텐츠만 아래 목록에 남습니다(다시 누르면 해제).</p>
     <div class="issues" id="issue-cards"></div>
   </section>
 
@@ -537,7 +537,8 @@
 
   function monthRows(m){ return state.items.filter(r=>r.month===m); }
 
-  /* ── 개선 과제 라벨: 채점 내부 코드(D-61·A-4-1/D-54·가드레일 등)를 빼고 화면용 한국어로 ── */
+  /* ── 개선 과제 라벨: 채점 내부 코드(D-61·A-4-1/D-54·가드레일 등)를 빼고 화면용 한국어로 ──
+     ISSUE_LABELS = 목록 상세 이슈 칩용(무엇이 모자랐는지 보이게) · GOAL_LABELS = 다음 달 개선 과제 카드용(목표/달성형 문구) */
   const ISSUE_LABELS = {
     '원문·시공사례 링크 없음':'원문·시공사례 링크 빠짐',
     'Q&A 구조 없음':'질문·답변(Q&A) 구조 빠짐',
@@ -561,6 +562,30 @@
     'AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)':'AI 생성 이미지·영상 구분 표기 필요',
     '서비스 키워드 없음':'서비스 키워드 빠짐'
   };
+  /* 카드 제목은 항상 목표형: '~빠짐·~없음' 대신 '~연결·~포함·~표기·~준수'로 */
+  const GOAL_LABELS = {
+    '원문·시공사례 링크 없음':'원문·시공사례 링크 연결',
+    'Q&A 구조 없음':'질문·답변(Q&A) 구조 포함',
+    '지역명 없음':'시공 지역(지역명) 표기',
+    '질문형 제목 없음':'질문형 제목 사용',
+    '장비 서비스 범위 없음':'장비 서비스·납기 안내',
+    '장비 모델·스펙 없음':'장비 모델·스펙 안내',
+    '브랜드명 없음':'본문에 브랜드명 표기',
+    "사이트 메타타이틀 '올인원이엔씨'(D-61)":'홈페이지 제목 키워드 반영',
+    '시공 수치·스펙 없음':'시공 수치·스펙 안내',
+    '문의 CTA 없음':'문의 안내(CTA) 포함',
+    '오래된 콘텐츠':'최신 콘텐츠 유지',
+    '본문 텍스트 부족':'본문 분량 확보',
+    "제목에 '올인원이엔씨'(A-4-1/D-54)":"제목에 '올인원이엔씨' 표기",
+    '실명/타사 상표 노출(가드레일4항)':'실명·타사 상표 미사용',
+    "절대표현 '완벽'(가드레일2항)":'단정적 표현 배제',
+    '미확인 수치 사용(D-49)':'수치 출처 표기',
+    'CFS 자체 표현(올인원 가드레일 비적용)':'CFS 전용 표현 적용',
+    '해시태그·키워드 부족':'해시태그·키워드 보강',
+    '첫 문단 결론 없음':'첫 문단 결론 제시',
+    'AI 생성 이미지/영상 — 실제 시공 사진과 구분 표기 필요(가드레일7·E-E-A-T #1)':'AI 생성 이미지·영상 구분 표기',
+    '서비스 키워드 없음':'서비스 키워드 포함'
+  };
   const ISSUE_CODE_RE = /\([^)]*(?:D-\d+|A-\d+-\d+|가드레일|E-E-A-T|#\d)[^)]*\)/g;
   /* 한 건에 여러 이슈가 ';'로 묶여 오므로 하나씩 나누고, 모르는 라벨은 괄호 코드만 지워 읽히게 만든다 */
   function issueParts(list){
@@ -573,6 +598,15 @@
     if(ISSUE_LABELS[k]) return ISSUE_LABELS[k];
     const s = k.replace(ISSUE_CODE_RE,'').replace(/\s+/g,' ').replace(/[\s·;,]+$/,'').trim()
                .replace(/ 없음$/,' 빠짐');
+    return s || '보완 항목';
+  }
+  /* 카드용 목표 라벨 — 모르는 항목도 부정형으로 끝나지 않게 변환한다 */
+  function goalLabel(raw){
+    const k = String(raw==null?'':raw).trim();
+    if(GOAL_LABELS[k]) return GOAL_LABELS[k];
+    const s = k.replace(ISSUE_CODE_RE,'').replace(/\s+/g,' ').replace(/[\s·;,]+$/,'').trim()
+               .replace(/\s*없음$/,' 포함').replace(/\s*빠짐$/,' 포함')
+               .replace(/\s*부족$/,' 보강').replace(/\s*사용$/,' 준수');
     return s || '보완 항목';
   }
   function nextMonthOf(m){
@@ -973,7 +1007,7 @@
     const total = base.length;
     const cnt = {};
     base.forEach(r=>issueParts(r.issues).forEach(k=>{ cnt[k]=(cnt[k]||0)+1; }));
-    const top = Object.entries(cnt).sort((a,b)=>b[1]-a[1] || issueLabel(a[0]).localeCompare(issueLabel(b[0]),'ko')).slice(0,5);
+    const top = Object.entries(cnt).sort((a,b)=>b[1]-a[1] || goalLabel(a[0]).localeCompare(goalLabel(b[0]),'ko')).slice(0,5);
     const box = document.getElementById('issue-cards');
     if(!top.length){
       box.innerHTML = `<div class="empty">${total
@@ -987,7 +1021,7 @@
       const band = rate>=80?'g':rate>=60?'y':'r';
       return `
       <button class="issue ${state.issue===k?'on':''}" data-issue="${esc(k)}">
-        <div class="il">${esc(issueLabel(k))}</div>
+        <div class="il">${esc(goalLabel(k))}</div>
         <div class="ic">달성률 <span class="ipct ${band}">${rate}%</span></div>
         <div class="is">${total}건 중 ${ok}건 충족 · ${n}건 보완 필요</div>
       </button>`;
@@ -1018,7 +1052,7 @@
 
   function renderList(){
     const rows = filtered();
-    document.getElementById('list-count').textContent = `${rows.length}건${state.issue?` · 보완 ‘${issueLabel(state.issue)}’`:''}`;
+    document.getElementById('list-count').textContent = `${rows.length}건${state.issue?` · ‘${goalLabel(state.issue)}’ 보완 대상`:''}`;
     const el = document.getElementById('rows');
     if(!rows.length){ el.innerHTML = '<tr><td colspan="13" class="empty">조건에 맞는 콘텐츠가 없습니다.</td></tr>'; return; }
     el.innerHTML = rows.map((r,i)=>`
