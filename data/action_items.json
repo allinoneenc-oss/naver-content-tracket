@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T21:05:51+09:00",
+  "generated_at": "2026-12-03T08:47:23+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -5167,6 +5167,50 @@
      "priority": 76.6
     },
     {
+     "id": "https://www.instagram.com/reel/DZMu_xlMzGF",
+     "media": "instagram_reel",
+     "title": "워터젯 치핑(외벽·조형물)",
+     "url": "https://www.instagram.com/reel/DZMu_xlMzGF/",
+     "published_at": "2026-06-05",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "아트치핑",
+     "views": 3985,
+     "likes": 16,
+     "seo": 70,
+     "aeo": 73,
+     "geo": 51,
+     "overall": 65,
+     "grade": "🟡",
+     "issues": [
+      "지역명 없음",
+      "브랜드명 없음",
+      "원문·시공사례 링크 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "브랜드",
+       "text": "브랜드명(올인원 이엔씨 또는 CFS KOREA · #CFSKOREA)을 본문·해시태그에 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 75.0
+    },
+    {
      "id": "https://www.instagram.com/reel/DdJXvKVxYSY",
      "media": "instagram_reel",
      "title": "철거부터 폴리싱까지(AI 생성 콘텐츠)",
@@ -5209,50 +5253,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
      "priority": 74.6
-    },
-    {
-     "id": "https://www.instagram.com/reel/DZMu_xlMzGF",
-     "media": "instagram_reel",
-     "title": "워터젯 치핑(외벽·조형물)",
-     "url": "https://www.instagram.com/reel/DZMu_xlMzGF/",
-     "published_at": "2026-06-05",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "아트치핑",
-     "views": 3985,
-     "likes": 16,
-     "seo": 70,
-     "aeo": 73,
-     "geo": 61,
-     "overall": 68,
-     "grade": "🟡",
-     "issues": [
-      "지역명 없음",
-      "브랜드명 없음",
-      "원문·시공사례 링크 없음",
-      "Q&A 구조 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      },
-      {
-       "label": "브랜드",
-       "text": "브랜드명(올인원 이엔씨 또는 CFS KOREA · #CFSKOREA)을 본문·해시태그에 넣으세요."
-      },
-      {
-       "label": "링크",
-       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 72.6
     },
     {
      "id": "https://www.instagram.com/reel/DbprW7PMSal",
@@ -5748,6 +5748,45 @@
      "priority": 45.5
     },
     {
+     "id": "https://www.instagram.com/reel/DRyOz6bjP2L",
+     "media": "instagram_reel",
+     "title": "테라조 첫인상 소구",
+     "url": "https://www.instagram.com/reel/DRyOz6bjP2L/",
+     "published_at": "2025-12-02",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": 338,
+     "likes": 3,
+     "seo": 79,
+     "aeo": 81,
+     "geo": 44,
+     "overall": 68,
+     "grade": "🟡",
+     "issues": [
+      "지역명 없음",
+      "원문·시공사례 링크 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 44.78
+    },
+    {
      "id": "https://www.instagram.com/reel/DcTY_eOxuqY",
      "media": "instagram_reel",
      "title": "HARD/EASY 모드 비교(AI 생성·수정됨)",
@@ -6019,45 +6058,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 30.43
-    },
-    {
-     "id": "https://www.instagram.com/reel/DRyOz6bjP2L",
-     "media": "instagram_reel",
-     "title": "테라조 첫인상 소구",
-     "url": "https://www.instagram.com/reel/DRyOz6bjP2L/",
-     "published_at": "2025-12-02",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "테라조",
-     "views": 338,
-     "likes": 3,
-     "seo": 79,
-     "aeo": 81,
-     "geo": 54,
-     "overall": 71,
-     "grade": "🟢",
-     "issues": [
-      "지역명 없음",
-      "원문·시공사례 링크 없음",
-      "Q&A 구조 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      },
-      {
-       "label": "링크",
-       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 30.38
     },
     {
      "id": "https://www.instagram.com/reel/DR_m8LjDD0A",
@@ -7081,7 +7081,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1324,
+     "views": 1326,
      "likes": 3,
      "seo": 67,
      "aeo": 81,
@@ -7125,7 +7125,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "시공·현장",
-     "views": 496,
+     "views": 499,
      "likes": 2,
      "seo": 66,
      "aeo": 66,
@@ -7153,7 +7153,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 48.18
+     "priority": 48.19
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7208,7 +7208,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 256,
+     "views": 258,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7236,7 +7236,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 45.66
+     "priority": 45.68
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7291,7 +7291,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7540,
+     "views": 7542,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7462,7 +7462,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "렌탈·교육",
-     "views": 619,
+     "views": 620,
      "likes": 4,
      "seo": 100,
      "aeo": 90,
@@ -7485,7 +7485,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 23.95
+     "priority": 23.96
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7749,7 +7749,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 206,
+     "views": 207,
      "likes": 2,
      "seo": 100,
      "aeo": 94,
@@ -7767,7 +7767,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 15.5
+     "priority": 15.51
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7911,7 +7911,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "에폭시·우레탄",
-     "views": 632,
+     "views": 633,
      "likes": 8,
      "seo": 43,
      "aeo": 29,
@@ -7965,7 +7965,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 890,
+     "views": 893,
      "likes": 4,
      "seo": 43,
      "aeo": 43,
@@ -7981,7 +7981,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 130.7
+     "priority": 130.71
     },
     {
      "id": "https://www.youtube.com/shorts/OEIAMuTqoJo",
@@ -8241,6 +8241,50 @@
      "priority": 81.6
     },
     {
+     "id": "https://www.youtube.com/shorts/ycdY9hA8RAA",
+     "media": "youtube_short",
+     "title": "물로 만든 질감으로 공간의 분위기를 바꾸다",
+     "url": "https://www.youtube.com/shorts/ycdY9hA8RAA",
+     "published_at": "2026-06-05",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "인테리어·가구",
+     "views": 1342,
+     "likes": 8,
+     "seo": 46,
+     "aeo": 73,
+     "geo": 51,
+     "overall": 57,
+     "grade": "🟡",
+     "issues": [
+      "지역명 없음",
+      "브랜드명 없음",
+      "원문·시공사례 링크 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "브랜드",
+       "text": "브랜드명(올인원 이엔씨 또는 CFS KOREA · #CFSKOREA)을 본문·해시태그에 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 81.4
+    },
+    {
      "id": "https://www.youtube.com/shorts/VXLBJ2OYPtg",
      "media": "youtube_short",
      "title": "속시원~~~한 외벽청소",
@@ -8283,50 +8327,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 80.09
-    },
-    {
-     "id": "https://www.youtube.com/shorts/ycdY9hA8RAA",
-     "media": "youtube_short",
-     "title": "물로 만든 질감으로 공간의 분위기를 바꾸다",
-     "url": "https://www.youtube.com/shorts/ycdY9hA8RAA",
-     "published_at": "2026-06-05",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "인테리어·가구",
-     "views": 1342,
-     "likes": 8,
-     "seo": 46,
-     "aeo": 73,
-     "geo": 61,
-     "overall": 60,
-     "grade": "🟡",
-     "issues": [
-      "지역명 없음",
-      "브랜드명 없음",
-      "원문·시공사례 링크 없음",
-      "Q&A 구조 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      },
-      {
-       "label": "브랜드",
-       "text": "브랜드명(올인원 이엔씨 또는 CFS KOREA · #CFSKOREA)을 본문·해시태그에 넣으세요."
-      },
-      {
-       "label": "링크",
-       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 79.0
     },
     {
      "id": "https://www.youtube.com/shorts/zpRpZdYSw1w",
@@ -8537,7 +8537,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7727,
+     "views": 7728,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -9411,7 +9411,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 1233,
+     "views": 1234,
      "likes": 5,
      "seo": 63,
      "aeo": 100,
@@ -9528,7 +9528,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 10859,
+     "views": 10860,
      "likes": 58,
      "seo": 73,
      "aeo": 71,
@@ -9650,7 +9650,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1465,
+     "views": 1466,
      "likes": 2,
      "seo": 100,
      "aeo": 71,
@@ -10357,8 +10357,8 @@
      "likes": null,
      "seo": 70,
      "aeo": 61,
-     "geo": 43,
-     "overall": 58,
+     "geo": 33,
+     "overall": 55,
      "grade": "🟡",
      "issues": [
       "지역명 없음",
@@ -10386,7 +10386,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 62.6
+     "priority": 65.0
     },
     {
      "id": "https://allinoneenc.tistory.com/6",
