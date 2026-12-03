@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T08:47:23+09:00",
+  "generated_at": "2026-12-03T21:09:56+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
-  "excluded_good": 231,
+  "excluded_good": 233,
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
   "total_items": 1226
@@ -6868,7 +6868,7 @@
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
      "views": null,
-     "likes": 6,
+     "likes": 7,
      "seo": 81,
      "aeo": 87,
      "geo": 71,
@@ -7081,7 +7081,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1326,
+     "views": 1327,
      "likes": 3,
      "seo": 67,
      "aeo": 81,
@@ -7208,7 +7208,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 258,
+     "views": 259,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7236,7 +7236,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 45.68
+     "priority": 45.69
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7291,7 +7291,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7542,
+     "views": 7545,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7462,7 +7462,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "렌탈·교육",
-     "views": 620,
+     "views": 621,
      "likes": 4,
      "seo": 100,
      "aeo": 90,
@@ -7496,7 +7496,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "에폭시·우레탄",
-     "views": 301,
+     "views": 309,
      "likes": 1,
      "seo": 100,
      "aeo": 70,
@@ -7524,7 +7524,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 22.08
+     "priority": 22.15
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7749,7 +7749,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 207,
+     "views": 208,
      "likes": 2,
      "seo": 100,
      "aeo": 94,
@@ -7767,7 +7767,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 15.51
+     "priority": 15.52
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7939,7 +7939,7 @@
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
      "views": 1154,
-     "likes": 11,
+     "likes": 10,
      "seo": 43,
      "aeo": 29,
      "geo": 86,
@@ -7965,7 +7965,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 893,
+     "views": 898,
      "likes": 4,
      "seo": 43,
      "aeo": 43,
@@ -7981,7 +7981,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 130.71
+     "priority": 130.72
     },
     {
      "id": "https://www.youtube.com/shorts/OEIAMuTqoJo",
@@ -8019,7 +8019,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 76,
+     "views": 77,
      "likes": 9,
      "seo": 43,
      "aeo": 29,
@@ -8035,7 +8035,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 128.32
+     "priority": 128.35
     },
     {
      "id": "https://www.youtube.com/shorts/Sle1jk7N9Zk",
@@ -8537,7 +8537,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7728,
+     "views": 7731,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -9528,7 +9528,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 10860,
+     "views": 10863,
      "likes": 58,
      "seo": 73,
      "aeo": 71,
@@ -10006,7 +10006,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1526,
+     "views": 1531,
      "likes": 11,
      "seo": 96,
      "aeo": 71,
