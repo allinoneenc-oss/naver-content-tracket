@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-04T08:51:02+09:00",
+  "updated_at": "2026-12-04T21:10:32+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {

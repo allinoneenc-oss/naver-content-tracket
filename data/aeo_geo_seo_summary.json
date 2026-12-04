@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated_at": "2026-12-04T08:51:02+09:00",
-  "total_items": 1489,
+  "updated_at": "2026-12-04T21:10:32+09:00",
+  "total_items": 1491,
   "seed_items": 49,
   "auto_items": 1273,
   "platforms": {
@@ -33,7 +33,7 @@
   "score_excluded_platforms": [
    "threads"
   ],
-  "score_excluded_items": 46,
+  "score_excluded_items": 48,
   "score_excluded_note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)",
   "calibration": {
    "note": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -1050,7 +1050,7 @@
    "share": 59.7,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1134,7 +1134,7 @@
    "share": 36.7,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1190,7 +1190,7 @@
    "share": 18.7,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
