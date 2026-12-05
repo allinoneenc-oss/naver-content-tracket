@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T21:06:49+09:00",
+  "generated_at": "2026-12-06T08:49:52+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -2864,7 +2864,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 20,
+     "views": 22,
      "likes": 4,
      "seo": 90,
      "aeo": 86,
@@ -2882,7 +2882,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 90.73
+     "priority": 90.97
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -2922,7 +2922,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 16,
+     "views": 17,
      "likes": 1,
      "seo": 90,
      "aeo": 86,
@@ -2940,7 +2940,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 90.18
+     "priority": 90.33
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3154,7 +3154,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 97,
+     "views": 99,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3172,7 +3172,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 79.75
+     "priority": 79.8
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3676,7 +3676,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 14,
+     "views": 18,
      "likes": 10,
      "seo": 90,
      "aeo": 86,
@@ -3694,7 +3694,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 44.86
+     "priority": 45.47
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3763,7 +3763,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 343,
+     "views": 346,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3781,7 +3781,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 28.02
+     "priority": 28.04
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -7208,7 +7208,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 264,
+     "views": 265,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7236,7 +7236,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 45.74
+     "priority": 45.75
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7608,7 +7608,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 895,
+     "views": 897,
      "likes": 7,
      "seo": 100,
      "aeo": 70,
@@ -7636,7 +7636,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 19.31
+     "priority": 19.32
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7714,6 +7714,40 @@
     {
      "id": "https://www.youtube.com/watch",
      "media": "youtube_long",
+     "title": "비포 애프터로 보는 테라조의 매력! 제주 올리브영 시공 사례✨",
+     "url": "https://www.youtube.com/watch?v=G6rOVUE6hzg",
+     "published_at": "2025-12-05",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": 104,
+     "likes": 3,
+     "seo": 100,
+     "aeo": 71,
+     "geo": 81,
+     "overall": 84,
+     "grade": "🟢",
+     "issues": [
+      "질문형 제목 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "checklist": [
+      {
+       "label": "제목",
+       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 16.93
+    },
+    {
+     "id": "https://www.youtube.com/watch",
+     "media": "youtube_long",
      "title": "콘크리트 폴리싱, 장비만 바꿔도 작업 속도 UP! - 현장별 필승 조합",
      "url": "https://www.youtube.com/watch?v=4pFGw5xyO-E",
      "published_at": "2026-04-24",
@@ -7768,40 +7802,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
      "priority": 15.53
-    },
-    {
-     "id": "https://www.youtube.com/watch",
-     "media": "youtube_long",
-     "title": "비포 애프터로 보는 테라조의 매력! 제주 올리브영 시공 사례✨",
-     "url": "https://www.youtube.com/watch?v=G6rOVUE6hzg",
-     "published_at": "2025-12-05",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "테라조",
-     "views": 104,
-     "likes": 3,
-     "seo": 100,
-     "aeo": 71,
-     "geo": 91,
-     "overall": 87,
-     "grade": "🟢",
-     "issues": [
-      "질문형 제목 없음",
-      "Q&A 구조 없음"
-     ],
-     "improvement": "'○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-     "checklist": [
-      {
-       "label": "제목",
-       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 14.53
     }
    ]
   },
@@ -7884,7 +7884,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1252,
+     "views": 1253,
      "likes": 11,
      "seo": 43,
      "aeo": 29,
@@ -7965,7 +7965,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 901,
+     "views": 902,
      "likes": 4,
      "seo": 43,
      "aeo": 43,
@@ -8537,7 +8537,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7736,
+     "views": 7737,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -8801,7 +8801,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 2187,
+     "views": 2189,
      "likes": 6,
      "seo": 70,
      "aeo": 94,
@@ -9528,7 +9528,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 10875,
+     "views": 10876,
      "likes": 58,
      "seo": 73,
      "aeo": 71,
@@ -9650,7 +9650,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1467,
+     "views": 1468,
      "likes": 2,
      "seo": 100,
      "aeo": 71,

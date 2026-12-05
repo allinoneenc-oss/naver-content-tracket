@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-05T21:06:48+09:00",
+  "updated_at": "2026-12-06T08:49:52+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -43,7 +43,7 @@
     "scored": 828,
     "seo": 91.1,
     "aeo": 80.6,
-    "geo": 63.6,
+    "geo": 63.5,
     "overall": 78.5,
     "grades": {
      "🟢": 624,
@@ -96,7 +96,7 @@
     "scored": 818,
     "seo": 91.2,
     "aeo": 80.6,
-    "geo": 63.6,
+    "geo": 63.5,
     "overall": 78.5,
     "grades": {
      "🟢": 617,
@@ -110,7 +110,7 @@
     "scored": 1037,
     "seo": 93.6,
     "aeo": 81.3,
-    "geo": 61.5,
+    "geo": 61.4,
     "overall": 78.9,
     "grades": {
      "🟢": 812,
@@ -3850,8 +3850,8 @@
     "scored": 16,
     "seo": 86.6,
     "aeo": 78.0,
-    "geo": 66.6,
-    "overall": 77.1,
+    "geo": 65.9,
+    "overall": 76.9,
     "grades": {
      "🟢": 12,
      "🟡": 3,
@@ -3863,8 +3863,8 @@
      "scored": 8,
      "seo": 76.6,
      "aeo": 77.9,
-     "geo": 57.1,
-     "overall": 70.5,
+     "geo": 55.9,
+     "overall": 70.1,
      "grades": {
       "🟢": 5,
       "🟡": 2,
@@ -3889,8 +3889,8 @@
      "scored": 8,
      "seo": 98.2,
      "aeo": 85.5,
-     "geo": 71.8,
-     "overall": 85.4,
+     "geo": 70.5,
+     "overall": 85.0,
      "grades": {
       "🟢": 8,
       "🟡": 0,
@@ -5427,8 +5427,8 @@
   "https://blog.naver.com/kyk123146/224309683779": {
    "seo_score": 86,
    "aeo_score": 100,
-   "geo_score": 73,
-   "overall_score": 86,
+   "geo_score": 63,
+   "overall_score": 83,
    "grade": "🟢",
    "issues": [
     "지역명 없음"
@@ -5438,7 +5438,7 @@
    "raw": {
     "seo": 60,
     "aeo": 70,
-    "geo": 51
+    "geo": 44
    },
    "business_line": "시공"
   },
@@ -10626,7 +10626,8 @@
    "issues": [
     "시공 수치·스펙 없음",
     "질문형 제목 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
    ],
    "improvement": "본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
    "source": "자동 평가(규칙 기반 v1)",
