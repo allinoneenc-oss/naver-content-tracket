@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T21:15:34+09:00",
+  "generated_at": "2026-12-07T08:54:53+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -512,7 +512,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 32,
+     "views": 34,
      "likes": 22,
      "seo": 74,
      "aeo": 81,
@@ -540,7 +540,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 111.91
+     "priority": 112.06
     },
     {
      "id": "https://blog.naver.com/kyk123146/224405992511",
@@ -746,7 +746,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 92,
+     "views": 93,
      "likes": 21,
      "seo": 100,
      "aeo": 79,
@@ -762,7 +762,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 88.01
+     "priority": 88.04
     },
     {
      "id": "https://blog.naver.com/kyk123146/224470409569",
@@ -800,7 +800,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 29,
+     "views": 31,
      "likes": 30,
      "seo": 100,
      "aeo": 79,
@@ -816,7 +816,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 85.06
+     "priority": 85.23
     },
     {
      "id": "https://blog.naver.com/kyk123159/224449214896",
@@ -3792,7 +3792,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 137,
+     "views": 138,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3810,7 +3810,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 25.64
+     "priority": 25.66
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -4517,7 +4517,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 35,
+     "views": 36,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -4535,7 +4535,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 22.14
+     "priority": 22.21
     }
    ]
   },
@@ -7115,7 +7115,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1335,
+     "views": 1336,
      "likes": 3,
      "seo": 67,
      "aeo": 81,
@@ -7198,7 +7198,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 270,
+     "views": 273,
      "likes": 1,
      "seo": 71,
      "aeo": 61,
@@ -7231,7 +7231,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 46.6
+     "priority": 46.63
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7242,7 +7242,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 265,
+     "views": 267,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7270,7 +7270,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 45.75
+     "priority": 45.77
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7325,7 +7325,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7559,
+     "views": 7560,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7642,7 +7642,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 897,
+     "views": 898,
      "likes": 7,
      "seo": 100,
      "aeo": 70,
@@ -7788,7 +7788,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 359,
+     "views": 361,
      "likes": 6,
      "seo": 100,
      "aeo": 76,
@@ -7806,7 +7806,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 16.14
+     "priority": 16.15
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7918,7 +7918,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1255,
+     "views": 1256,
      "likes": 11,
      "seo": 43,
      "aeo": 29,
@@ -7945,7 +7945,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "에폭시·우레탄",
-     "views": 639,
+     "views": 642,
      "likes": 8,
      "seo": 43,
      "aeo": 29,
@@ -7961,7 +7961,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 133.84
+     "priority": 133.85
     },
     {
      "id": "https://www.youtube.com/shorts/dn4SDPNF7lI",
@@ -7999,7 +7999,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 905,
+     "views": 910,
      "likes": 4,
      "seo": 43,
      "aeo": 43,
@@ -8015,7 +8015,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 130.74
+     "priority": 130.76
     },
     {
      "id": "https://www.youtube.com/shorts/OEIAMuTqoJo",
@@ -8571,7 +8571,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7740,
+     "views": 7741,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -8869,7 +8869,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 764,
+     "views": 765,
      "likes": 3,
      "seo": 66,
      "aeo": 73,
@@ -8902,7 +8902,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 54.9
+     "priority": 54.91
     },
     {
      "id": "https://www.youtube.com/shorts/X6KAGe_AjIU",
@@ -8913,7 +8913,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 642,
+     "views": 643,
      "likes": 2,
      "seo": 83,
      "aeo": 47,
@@ -9074,7 +9074,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1156,
+     "views": 1157,
      "likes": 10,
      "seo": 76,
      "aeo": 100,
@@ -9562,7 +9562,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 10883,
+     "views": 10887,
      "likes": 58,
      "seo": 73,
      "aeo": 71,
@@ -9684,7 +9684,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1469,
+     "views": 1471,
      "likes": 2,
      "seo": 100,
      "aeo": 71,
