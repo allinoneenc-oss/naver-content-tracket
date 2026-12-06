@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T08:49:52+09:00",
+  "generated_at": "2026-12-06T21:10:29+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
   "excluded_good": 233,
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
-  "total_items": 1226
+  "total_items": 1227
  },
  "strategy": [
   {
@@ -513,7 +513,7 @@
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
      "views": 13,
-     "likes": 21,
+     "likes": 22,
      "seo": 74,
      "aeo": 81,
      "geo": 37,
@@ -3183,7 +3183,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 52,
+     "views": 55,
      "likes": 6,
      "seo": 90,
      "aeo": 86,
@@ -3201,7 +3201,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 78.15
+     "priority": 78.29
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -4366,9 +4366,9 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "타일 바닥은 줄눈 사이 곰팡이와 파손으로 인한 누수 위험이 큽니다. 반면 HACCP 인증 [크리트] 바닥은 다음과 같은 확실한 이점을 제공합니다.",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=956CAC99E3CE9EB3D90DD762BF1EB0A6CC10&seedMediaType=SHORT_FORM",
-     "published_at": "2026-04-29",
+     "title": "외부 환경에도 강하고",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=67AF19A32BA58442E122F85F5DA177373136&seedMediaType=SHORT_FORM",
+     "published_at": "2025-12-24",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
@@ -4395,13 +4395,13 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "외부 환경에도 강하고",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=67AF19A32BA58442E122F85F5DA177373136&seedMediaType=SHORT_FORM",
-     "published_at": "2025-12-24",
+     "title": "타일 바닥은 줄눈 사이 곰팡이와 파손으로 인한 누수 위험이 큽니다. 반면 HACCP 인증 [크리트] 바닥은 다음과 같은 확실한 이점을 제공합니다.",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=956CAC99E3CE9EB3D90DD762BF1EB0A6CC10&seedMediaType=SHORT_FORM",
+     "published_at": "2026-04-29",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 45,
+     "views": 46,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -4419,7 +4419,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 22.78
+     "priority": 22.83
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -6734,7 +6734,7 @@
     "E05",
     "E06"
    ],
-   "count": 6,
+   "count": 7,
    "items": [
     {
      "id": "https://www.instagram.com/p/DfT8gj9D8IS",
@@ -6891,6 +6891,40 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 78.0
+    },
+    {
+     "id": "https://www.instagram.com/p/DgZbgASj5Sy",
+     "media": "instagram_post",
+     "title": "🧱 올플로 테라조 패널, 양생 없이 조립만 하면 끝🏭",
+     "url": "https://www.instagram.com/p/DgZbgASj5Sy/",
+     "published_at": "2026-11-30",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": null,
+     "likes": 5,
+     "seo": 86,
+     "aeo": 87,
+     "geo": 71,
+     "overall": 81,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음",
+      "원문·시공사례 링크 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 77.2
     },
     {
      "id": "https://www.instagram.com/p/DU-S8a4D4A0",
@@ -7291,7 +7325,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7557,
+     "views": 7559,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7462,7 +7496,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "렌탈·교육",
-     "views": 631,
+     "views": 634,
      "likes": 4,
      "seo": 100,
      "aeo": 90,
@@ -7485,7 +7519,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 24.0
+     "priority": 24.02
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7496,7 +7530,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "에폭시·우레탄",
-     "views": 311,
+     "views": 309,
      "likes": 1,
      "seo": 100,
      "aeo": 70,
@@ -7524,7 +7558,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 22.16
+     "priority": 22.15
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7754,7 +7788,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 357,
+     "views": 359,
      "likes": 6,
      "seo": 100,
      "aeo": 76,
@@ -7772,7 +7806,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 16.12
+     "priority": 16.14
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7855,7 +7889,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 516,
+     "views": 517,
      "likes": 12,
      "seo": 29,
      "aeo": 17,
@@ -7873,7 +7907,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 153.68
+     "priority": 153.69
     },
     {
      "id": "https://www.youtube.com/shorts/YavTHDx_Q9Q",
@@ -7884,7 +7918,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1253,
+     "views": 1255,
      "likes": 11,
      "seo": 43,
      "aeo": 29,
@@ -7911,7 +7945,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "에폭시·우레탄",
-     "views": 638,
+     "views": 639,
      "likes": 8,
      "seo": 43,
      "aeo": 29,
@@ -7927,7 +7961,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 133.83
+     "priority": 133.84
     },
     {
      "id": "https://www.youtube.com/shorts/dn4SDPNF7lI",
@@ -7965,7 +7999,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 902,
+     "views": 905,
      "likes": 4,
      "seo": 43,
      "aeo": 43,
@@ -7981,7 +8015,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 130.73
+     "priority": 130.74
     },
     {
      "id": "https://www.youtube.com/shorts/OEIAMuTqoJo",
@@ -8537,7 +8571,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7737,
+     "views": 7740,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -8801,7 +8835,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 2189,
+     "views": 2194,
      "likes": 6,
      "seo": 70,
      "aeo": 94,
@@ -9528,7 +9562,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 10876,
+     "views": 10883,
      "likes": 58,
      "seo": 73,
      "aeo": 71,
@@ -9650,7 +9684,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1468,
+     "views": 1469,
      "likes": 2,
      "seo": 100,
      "aeo": 71,
@@ -9889,7 +9923,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 751172,
+     "views": 751173,
      "likes": 631,
      "seo": 70,
      "aeo": 100,
@@ -10118,7 +10152,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1263,
+     "views": 1265,
      "likes": 5,
      "seo": 99,
      "aeo": 56,

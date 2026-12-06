@@ -2,7 +2,7 @@
  "meta": {
   "handle": "@all_in_one_enc",
   "profile_url": "https://www.threads.com/@all_in_one_enc",
-  "collected_at": "2026-12-06T08:47:01+09:00",
+  "collected_at": "2026-12-06T21:04:28+09:00",
   "source": "threads.com 프로필 페이지(비로그인, Googlebot UA 서버 렌더) + 게시물 permalink",
   "count": 15,
   "limits": [
@@ -12,23 +12,6 @@
   ]
  },
  "items": [
-  {
-   "code": "DftujRHDyqg",
-   "handle": "@all_in_one_enc",
-   "url": "https://www.threads.com/@all_in_one_enc/post/DftujRHDyqg",
-   "published_at": "2026-11-14",
-   "published_time": "2026-11-14 17:00",
-   "taken_at": 1794643230,
-   "text": "오늘은 백화점 명품매장 테라조 시공현장\n브랜드의 컬러와 디자인에 맞춰서 바닥시공하면 훨-씬 더 고급져지는데 어떤 모습으로 바뀔지 쭉 지켜봐줘~!",
-   "tag": "바닥시공",
-   "media": "carousel",
-   "likes": 3,
-   "comments": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "views": null,
-   "note": "비로그인 공개 화면에 조회수가 없어 null"
-  },
   {
    "code": "DfyICrYD9I4",
    "handle": "@all_in_one_enc",
@@ -261,6 +244,23 @@
    "tag": "바닥시공",
    "media": "carousel",
    "likes": 0,
+   "comments": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "views": null,
+   "note": "비로그인 공개 화면에 조회수가 없어 null"
+  },
+  {
+   "code": "DgmYBWWAJ-G",
+   "handle": "@all_in_one_enc",
+   "url": "https://www.threads.com/@all_in_one_enc/post/DgmYBWWAJ-G",
+   "published_at": "2026-12-06",
+   "published_time": "2026-12-06 17:00",
+   "taken_at": 1796544021,
+   "text": "이야 이번에 저희 이사님이 시공하신 미장 보세요\n유리 같고 결하나 없이 매-끈",
+   "tag": "미장",
+   "media": "carousel",
+   "likes": 1,
    "comments": 0,
    "reposts": 0,
    "quotes": 0,

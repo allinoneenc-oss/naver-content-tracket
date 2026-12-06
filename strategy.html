@@ -1392,13 +1392,13 @@
       <div class="ph-top">
         <div>
           <div class="ph-eyebrow">📦 PANEL DOMINANCE · 제조·유통 전담(직접 시공 없음) · ${esc((pm.meta.measured_at||'').replace('T',' ').slice(0,10))} 직접 조사</div>
-          <h2>「${esc(h.keyword)}」 치면 우리 것이 뜨게 — 지금 네이버 1페이지는 우리 3자리, 경쟁 7자리</h2>
-          <div class="ph-sub">네이버 블로그 1·6·7위(우리 3건) vs 경쟁 5개사 7건. 구글은 유기 4번째 1건 + 광고 1번 자리. 1페이지 장악까지 <strong>콘텐츠 ${pl.add_total}건</strong>(주 ${pl.weekly}건 · 3개월)이 남았습니다.</div>
+          <h2>「${esc(h.keyword)}」 치면 우리 것이 뜨게 — 지금 네이버 1페이지는 우리 4자리, 경쟁 6자리</h2>
+          <div class="ph-sub">네이버 블로그 1·6·7·8위(우리 4건) vs 경쟁 5개사 6건. 구글은 유기 2번째 1건 + 광고 1번 자리. 1페이지 장악까지 <strong>콘텐츠 ${pl.add_total}건</strong>(주 ${pl.weekly}건 · 3개월)이 남았습니다.</div>
         </div>
         <a class="ph-link" href="#panel" id="ph-jump">전용 섹션 열기 →</a>
       </div>
       <div class="ph-grid">
-        <div class="ph-cell"><div class="k">네이버 '테라조 패널'</div><div class="v">${h.naver.ours}<small>/ ${h.naver.of}위권</small></div><div class="f">1·6·7위 · 점유 ${h.naver.pct}%</div></div>
+        <div class="ph-cell"><div class="k">네이버 '테라조 패널'</div><div class="v">${h.naver.ours}<small>/ ${h.naver.of}위권</small></div><div class="f">1·6·7·8위 · 점유 ${h.naver.pct}%</div></div>
         <div class="ph-cell"><div class="k">구글 '테라조 패널'</div><div class="v">${h.google.ours}<small>/ ${h.google.of}건</small></div><div class="f">유기 4위 + 광고 1번</div></div>
         <div class="ph-cell"><div class="k">현재 패널 콘텐츠</div><div class="v">${oc.total}<small>건</small></div><div class="f">${esc(oc.recent_pace.split(',')[1]||'')}</div></div>
         <div class="ph-cell"><div class="k">목표 ${pl.target_total}건까지</div><div class="v">+${pl.add_total}<small>건</small></div><div class="f">주 ${pl.weekly}건 · 월 ${pl.monthly}건</div></div>
@@ -1480,11 +1480,11 @@
       </div>`;
     html += `<section class="panel">
       <h2>2. 현재 검색 점유율 · 목표</h2>
-      <p class="hint" style="margin-bottom:14px">주황색 세로선이 목표 지점입니다. 네이버는 키워드 9개 상위 10건(84슬롯), 구글은 측정한 4개 키워드(32슬롯) 기준입니다.</p>
+      <p class="hint" style="margin-bottom:14px">주황색 세로선이 목표 지점입니다. 네이버는 키워드 9개 상위 10건(90슬롯), 구글은 측정한 3개 키워드(23슬롯) 기준입니다.</p>
       <div class="pdm-big">
         ${gauge('네이버 · 대표 4개 키워드', s.naver_core4, 40, '「테라조 패널」류 — 우리가 이기는 축')}
         ${gauge('네이버 · 9개 키워드 전체', s.naver, s.target.naver_pct, '「테라조 판넬」「테라조 타일 시공」이 0건')}
-        ${gauge('구글 · 측정 4개 키워드', s.google, s.target.google_pct, '유기 결과는 아직 홈페이지 1장이 전부')}
+        ${gauge('구글 · 측정 3개 키워드', s.google, s.target.google_pct, '유기 결과는 아직 홈페이지 1장이 전부')}
       </div>
       <div class="muted" style="margin-top:12px">${esc(s.target.note)} · 네이버 목표 ${s.target.naver}슬롯 / 현재 ${s.naver.ours}슬롯 → <strong>+${s.target.naver - s.naver.ours}슬롯</strong> · 구글 목표 ${s.target.google}슬롯 / 현재 ${s.google.ours}슬롯 → <strong>+${s.target.google - s.google.ours}슬롯</strong></div>
     </section>`;

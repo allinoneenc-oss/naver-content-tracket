@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-06T08:49:52+09:00",
-  "total_items": 1492,
+  "updated_at": "2026-12-06T21:07:54+09:00",
+  "total_items": 1494,
   "seed_items": 49,
-  "auto_items": 1273,
+  "auto_items": 1274,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -33,7 +33,7 @@
   "score_excluded_platforms": [
    "threads"
   ],
-  "score_excluded_items": 49,
+  "score_excluded_items": 50,
   "score_excluded_note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)",
   "calibration": {
    "note": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -42,26 +42,26 @@
   }
  },
  "total": {
-  "scored": 1443,
-  "seo": 89.7,
+  "scored": 1444,
+  "seo": 89.6,
   "aeo": 78.3,
   "geo": 64.4,
   "overall": 77.6,
   "grades": {
-   "🟢": 1068,
+   "🟢": 1069,
    "🟡": 354,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1060,
+   "scored": 1061,
    "seo": 87.3,
    "aeo": 77.5,
    "geo": 64.7,
    "overall": 76.6,
    "grades": {
-    "🟢": 748,
+    "🟢": 749,
     "🟡": 291,
     "🔴": 21
    }
@@ -117,13 +117,13 @@
    }
   },
   "instagram_post": {
-   "scored": 14,
-   "seo": 80.4,
-   "aeo": 79.3,
-   "geo": 80.9,
-   "overall": 80.1,
+   "scored": 15,
+   "seo": 80.7,
+   "aeo": 79.8,
+   "geo": 80.3,
+   "overall": 80.2,
    "grades": {
-    "🟢": 10,
+    "🟢": 11,
     "🟡": 3,
     "🔴": 1
    }
@@ -1019,13 +1019,13 @@
    }
   },
   "2026-11": {
-   "scored": 55,
-   "seo": 72.3,
-   "aeo": 64.8,
-   "geo": 75.4,
-   "overall": 70.7,
+   "scored": 56,
+   "seo": 72.6,
+   "aeo": 65.2,
+   "geo": 75.3,
+   "overall": 70.9,
    "grades": {
-    "🟢": 31,
+    "🟢": 32,
     "🟡": 20,
     "🔴": 4
    }
@@ -1050,7 +1050,7 @@
    "share": 59.7,
    "examples": [
     {
-     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1131,10 +1131,10 @@
   {
    "issue": "질문형 제목 없음",
    "count": 529,
-   "share": 36.7,
+   "share": 36.6,
    "examples": [
     {
-     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1158,9 +1158,16 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 341,
-   "share": 23.6,
+   "count": 342,
+   "share": 23.7,
    "examples": [
+    {
+     "title": "🧱 올플로 테라조 패널, 양생 없이 조립만 하면 끝🏭",
+     "url": "https://www.instagram.com/p/DgZbgASj5Sy/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-30"
+    },
     {
      "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
      "url": "https://www.instagram.com/p/DgMTUN2jySl/",
@@ -1174,13 +1181,6 @@
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-10-29"
-    },
-    {
-     "title": "브랜드의 소재를, 공간의 시그니처로, 올인원이엔씨 테라조",
-     "url": "https://www.youtube.com/shorts/lKIoeK_JdzQ",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-09-28"
     }
    ]
   },
@@ -1190,7 +1190,7 @@
    "share": 18.7,
    "examples": [
     {
-     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1214,8 +1214,8 @@
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 126,
-   "share": 8.7,
+   "count": 127,
+   "share": 8.8,
    "examples": [
     {
      "title": "🤔 하드너도 종류가 있나요? 소듐·리튬 2종류, 현장 기준으로 정리했어요",
@@ -1225,18 +1225,18 @@
      "published_at": "2026-12-03"
     },
     {
+     "title": "🧱 올플로 테라조 패널, 양생 없이 조립만 하면 끝🏭",
+     "url": "https://www.instagram.com/p/DgZbgASj5Sy/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-30"
+    },
+    {
      "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
      "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
      "platform": "homepage",
      "account": "CFS KOREA",
      "published_at": "2026-11-30"
-    },
-    {
-     "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
-     "url": "https://www.instagram.com/p/DgMTUN2jySl/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-25"
     }
    ]
   },
