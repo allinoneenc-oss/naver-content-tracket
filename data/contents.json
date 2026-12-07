@@ -1,10 +1,10 @@
 {
  "meta": {
-  "updated_at": "2026-12-07T08:54:35+09:00",
+  "updated_at": "2026-12-07T21:12:18+09:00",
   "period": {
    "start": "2021-02-05",
-   "end": "2026-11-30",
-   "label": "전체 기간 (2021-02-05 ~ 2026-11-30)"
+   "end": "2026-12-07",
+   "label": "전체 기간 (2021-02-05 ~ 2026-12-07)"
   },
   "accounts": [
    {
@@ -3221,11 +3221,11 @@
    }
   }
  },
- "updated_at": "2026-12-07T08:54:35+09:00",
+ "updated_at": "2026-12-07T21:12:18+09:00",
  "period": {
   "start": "2021-02-05",
-  "end": "2026-11-30",
-  "label": "전체 기간 (2021-02-05 ~ 2026-11-30)"
+  "end": "2026-12-07",
+  "label": "전체 기간 (2021-02-05 ~ 2026-12-07)"
  },
  "accounts": [
   {
@@ -3235,7 +3235,7 @@
     "id": "kyk123146",
     "name": "올인원 이엔씨",
     "url": "https://blog.naver.com/kyk123146",
-    "total_posts_all_time": 785
+    "total_posts_all_time": 786
    },
    "clip": {
     "handle": "@allinone_enc",
@@ -3339,23 +3339,23 @@
  },
  "summary": {
   "total": {
-   "count": 1103,
+   "count": 1104,
    "views": 68283,
-   "likes": 106326,
+   "likes": 106348,
    "shares": 74,
-   "comments": 52921,
+   "comments": 52926,
    "views_known": 376,
-   "shares_known": 1037
+   "shares_known": 1038
   },
   "by_platform": {
    "blog": {
-    "count": 1037,
+    "count": 1038,
     "views": 41805,
-    "likes": 106130,
+    "likes": 106152,
     "shares": 74,
-    "comments": 52799,
+    "comments": 52804,
     "views_known": 310,
-    "shares_known": 1037
+    "shares_known": 1038
    },
    "clip": {
     "count": 66,
@@ -3368,6 +3368,15 @@
    }
   },
   "by_month": {
+   "2026-12": {
+    "count": 1,
+    "views": 0,
+    "likes": 22,
+    "shares": 0,
+    "comments": 5,
+    "views_known": 0,
+    "shares_known": 1
+   },
    "2026-11": {
     "count": 15,
     "views": 352,
@@ -3973,6 +3982,17 @@
    }
   },
   "by_month_platform": {
+   "2026-12": {
+    "blog": {
+     "count": 1,
+     "views": 0,
+     "likes": 22,
+     "shares": 0,
+     "comments": 5,
+     "views_known": 0,
+     "shares_known": 1
+    }
+   },
    "2026-11": {
     "blog": {
      "count": 9,
@@ -4194,15 +4214,6 @@
     }
    },
    "2025-12": {
-    "blog": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
-    },
     "clip": {
      "count": 9,
      "views": 1577,
@@ -4222,15 +4233,6 @@
      "comments": 134,
      "views_known": 10,
      "shares_known": 13
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-10": {
@@ -4242,15 +4244,6 @@
      "comments": 238,
      "views_known": 5,
      "shares_known": 16
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-09": {
@@ -4262,15 +4255,6 @@
      "comments": 172,
      "views_known": 2,
      "shares_known": 11
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-08": {
@@ -4282,15 +4266,6 @@
      "comments": 305,
      "views_known": 1,
      "shares_known": 10
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-07": {
@@ -4302,15 +4277,6 @@
      "comments": 297,
      "views_known": 0,
      "shares_known": 10
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-06": {
@@ -4322,15 +4288,6 @@
      "comments": 240,
      "views_known": 0,
      "shares_known": 6
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-05": {
@@ -4342,15 +4299,6 @@
      "comments": 558,
      "views_known": 0,
      "shares_known": 11
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-04": {
@@ -4382,15 +4330,6 @@
      "comments": 984,
      "views_known": 7,
      "shares_known": 15
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-02": {
@@ -4402,15 +4341,6 @@
      "comments": 1853,
      "views_known": 9,
      "shares_known": 19
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-01": {
@@ -4422,15 +4352,6 @@
      "comments": 2422,
      "views_known": 12,
      "shares_known": 25
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-12": {
@@ -4442,15 +4363,6 @@
      "comments": 3005,
      "views_known": 15,
      "shares_known": 29
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-11": {
@@ -4462,15 +4374,6 @@
      "comments": 3372,
      "views_known": 19,
      "shares_known": 29
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-10": {
@@ -4482,15 +4385,6 @@
      "comments": 3181,
      "views_known": 18,
      "shares_known": 27
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-09": {
@@ -4502,15 +4396,6 @@
      "comments": 3239,
      "views_known": 18,
      "shares_known": 27
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-08": {
@@ -4522,15 +4407,6 @@
      "comments": 3512,
      "views_known": 20,
      "shares_known": 30
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-07": {
@@ -4542,15 +4418,6 @@
      "comments": 4081,
      "views_known": 19,
      "shares_known": 28
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-06": {
@@ -4562,15 +4429,6 @@
      "comments": 4122,
      "views_known": 18,
      "shares_known": 27
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-05": {
@@ -4582,15 +4440,6 @@
      "comments": 4129,
      "views_known": 20,
      "shares_known": 30
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-04": {
@@ -4602,15 +4451,6 @@
      "comments": 3393,
      "views_known": 27,
      "shares_known": 40
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-03": {
@@ -4622,15 +4462,6 @@
      "comments": 2737,
      "views_known": 0,
      "shares_known": 20
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-02": {
@@ -4642,15 +4473,6 @@
      "comments": 2615,
      "views_known": 0,
      "shares_known": 19
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-01": {
@@ -4662,15 +4484,6 @@
      "comments": 2997,
      "views_known": 0,
      "shares_known": 31
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-12": {
@@ -4682,15 +4495,6 @@
      "comments": 1914,
      "views_known": 0,
      "shares_known": 32
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-11": {
@@ -4702,15 +4506,6 @@
      "comments": 810,
      "views_known": 0,
      "shares_known": 44
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-10": {
@@ -4722,15 +4517,6 @@
      "comments": 281,
      "views_known": 0,
      "shares_known": 20
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-09": {
@@ -4742,15 +4528,6 @@
      "comments": 168,
      "views_known": 0,
      "shares_known": 17
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-08": {
@@ -4762,15 +4539,6 @@
      "comments": 48,
      "views_known": 0,
      "shares_known": 15
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-07": {
@@ -4782,15 +4550,6 @@
      "comments": 27,
      "views_known": 0,
      "shares_known": 16
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-06": {
@@ -4802,15 +4561,6 @@
      "comments": 33,
      "views_known": 0,
      "shares_known": 21
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-05": {
@@ -4822,15 +4572,6 @@
      "comments": 21,
      "views_known": 0,
      "shares_known": 20
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-04": {
@@ -4842,15 +4583,6 @@
      "comments": 12,
      "views_known": 0,
      "shares_known": 15
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-03": {
@@ -4862,15 +4594,6 @@
      "comments": 12,
      "views_known": 0,
      "shares_known": 15
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-02": {
@@ -4882,15 +4605,6 @@
      "comments": 13,
      "views_known": 0,
      "shares_known": 13
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-01": {
@@ -4902,15 +4616,6 @@
      "comments": 2,
      "views_known": 0,
      "shares_known": 3
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-11": {
@@ -4922,15 +4627,6 @@
      "comments": 4,
      "views_known": 0,
      "shares_known": 23
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-10": {
@@ -4942,15 +4638,6 @@
      "comments": 7,
      "views_known": 0,
      "shares_known": 31
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-09": {
@@ -4962,15 +4649,6 @@
      "comments": 0,
      "views_known": 0,
      "shares_known": 20
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-08": {
@@ -4982,15 +4660,6 @@
      "comments": 3,
      "views_known": 0,
      "shares_known": 18
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-07": {
@@ -5002,15 +4671,6 @@
      "comments": 0,
      "views_known": 0,
      "shares_known": 8
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-06": {
@@ -5022,15 +4682,6 @@
      "comments": 1,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-05": {
@@ -5042,15 +4693,6 @@
      "comments": 0,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-03": {
@@ -5062,15 +4704,6 @@
      "comments": 0,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-02": {
@@ -5082,15 +4715,6 @@
      "comments": 1,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-01": {
@@ -5102,15 +4726,6 @@
      "comments": 1,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-11": {
@@ -5122,15 +4737,6 @@
      "comments": 72,
      "views_known": 0,
      "shares_known": 22
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-10": {
@@ -5142,15 +4748,6 @@
      "comments": 47,
      "views_known": 0,
      "shares_known": 19
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-09": {
@@ -5162,15 +4759,6 @@
      "comments": 13,
      "views_known": 0,
      "shares_known": 16
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-08": {
@@ -5182,15 +4770,6 @@
      "comments": 72,
      "views_known": 0,
      "shares_known": 12
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-07": {
@@ -5202,15 +4781,6 @@
      "comments": 38,
      "views_known": 0,
      "shares_known": 6
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-06": {
@@ -5222,15 +4792,6 @@
      "comments": 73,
      "views_known": 0,
      "shares_known": 10
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-05": {
@@ -5242,15 +4803,6 @@
      "comments": 35,
      "views_known": 0,
      "shares_known": 10
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-04": {
@@ -5262,15 +4814,6 @@
      "comments": 18,
      "views_known": 0,
      "shares_known": 4
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-03": {
@@ -5282,15 +4825,6 @@
      "comments": 50,
      "views_known": 0,
      "shares_known": 9
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-02": {
@@ -5302,27 +4836,18 @@
      "comments": 42,
      "views_known": 0,
      "shares_known": 16
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    }
   },
   "by_year": {
    "2026": {
-    "count": 147,
+    "count": 148,
     "views": 33596,
-    "likes": 3746,
+    "likes": 3768,
     "shares": 34,
-    "comments": 999,
+    "comments": 1004,
     "views_known": 146,
-    "shares_known": 91
+    "shares_known": 92
    },
    "2025": {
     "count": 159,
@@ -5374,22 +4899,22 @@
    "kyk123146": {
     "account_id": "kyk123146",
     "account_name": "올인원 이엔씨",
-    "count": 828,
+    "count": 829,
     "views": 13486,
-    "likes": 57833,
+    "likes": 57855,
     "shares": 55,
-    "comments": 27848,
+    "comments": 27853,
     "views_known": 102,
-    "shares_known": 785,
+    "shares_known": 786,
     "by_platform": {
      "blog": {
-      "count": 785,
+      "count": 786,
       "views": 6640,
-      "likes": 57740,
+      "likes": 57762,
       "shares": 55,
-      "comments": 27782,
+      "comments": 27787,
       "views_known": 59,
-      "shares_known": 785
+      "shares_known": 786
      },
      "clip": {
       "count": 43,
@@ -5401,7 +4926,62 @@
       "shares_known": 0
      }
     },
-    "by_year": {},
+    "by_year": {
+     "2026": {
+      "count": 89,
+      "views": 11181,
+      "likes": 1927,
+      "shares": 22,
+      "comments": 565,
+      "views_known": 88,
+      "shares_known": 54
+     },
+     "2025": {
+      "count": 117,
+      "views": 2305,
+      "likes": 7596,
+      "shares": 32,
+      "comments": 4383,
+      "views_known": 14,
+      "shares_known": 109
+     },
+     "2024": {
+      "count": 163,
+      "views": 0,
+      "likes": 28872,
+      "shares": 1,
+      "comments": 19087,
+      "views_known": 0,
+      "shares_known": 163
+     },
+     "2023": {
+      "count": 231,
+      "views": 0,
+      "likes": 18302,
+      "shares": 0,
+      "comments": 3341,
+      "views_known": 0,
+      "shares_known": 231
+     },
+     "2022": {
+      "count": 105,
+      "views": 0,
+      "likes": 347,
+      "shares": 0,
+      "comments": 17,
+      "views_known": 0,
+      "shares_known": 105
+     },
+     "2021": {
+      "count": 124,
+      "views": 0,
+      "likes": 811,
+      "shares": 0,
+      "comments": 460,
+      "views_known": 0,
+      "shares_known": 124
+     }
+    },
     "total_shares": 55
    },
    "kyk123159": {
@@ -5434,12 +5014,49 @@
       "shares_known": 0
      }
     },
-    "by_year": {},
+    "by_year": {
+     "2026": {
+      "count": 59,
+      "views": 22415,
+      "likes": 1841,
+      "shares": 12,
+      "comments": 439,
+      "views_known": 58,
+      "shares_known": 38
+     },
+     "2025": {
+      "count": 42,
+      "views": 6866,
+      "likes": 6699,
+      "shares": 5,
+      "comments": 3338,
+      "views_known": 42,
+      "shares_known": 40
+     },
+     "2024": {
+      "count": 174,
+      "views": 25516,
+      "likes": 39953,
+      "shares": 2,
+      "comments": 21296,
+      "views_known": 174,
+      "shares_known": 174
+     }
+    },
     "total_shares": 19
    }
   },
   "by_account_month": {
    "kyk123146": {
+    "2026-12": {
+     "count": 1,
+     "views": 0,
+     "likes": 22,
+     "shares": 0,
+     "comments": 5,
+     "views_known": 0,
+     "shares_known": 1
+    },
     "2026-11": {
      "count": 9,
      "views": 220,
@@ -6302,13 +5919,13 @@
   "by_account_platform": {
    "kyk123146": {
     "blog": {
-     "count": 785,
+     "count": 786,
      "views": 6640,
-     "likes": 57740,
+     "likes": 57762,
      "shares": 55,
-     "comments": 27782,
+     "comments": 27787,
      "views_known": 59,
-     "shares_known": 785
+     "shares_known": 786
     },
     "clip": {
      "count": 43,
@@ -6344,13 +5961,13 @@
   "by_account_year": {
    "kyk123146": {
     "2026": {
-     "count": 88,
+     "count": 89,
      "views": 11181,
-     "likes": 1905,
+     "likes": 1927,
      "shares": 22,
-     "comments": 560,
+     "comments": 565,
      "views_known": 88,
-     "shares_known": 53
+     "shares_known": 54
     },
     "2025": {
      "count": 117,
@@ -6469,6 +6086,27 @@
   }
  },
  "items": [
+  {
+   "platform": "blog",
+   "id": "224507187623",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "난방에도 크랙 걱정 줄인 건식 테라조 패널! 올플로 써모플렉스 테라조 패널",
+   "content": "안녕하세요, 콘크리트 솔루션 전문 올인원이엔씨입니다. 오픈을 앞둔 프리미엄 카페나 쇼룸을 기획할 때, 설계자와 점주님들이 가장 깊게 고민하시는 부분이 있을텐데요. 바로 겨울이 되면 어김없이 필요해지는 '바닥 난방'과 '공간을 압도하는 고급스러운 바닥 마감재'를 동시에 만족시키는 문제입니다. 따뜻한 공간감을 위해 보일러 배관(온돌 난방)을 시공하자니 \"나중에 바닥재가 열을 받아 갈라지거나 들뜨지 않을까?\"라는 걱정이 앞서고, 그렇다고 난방을 포기하자니 겨울철 고…",
+   "category": "건식 패널/써모플렉스 테라조",
+   "published_at": "2026-12-07",
+   "published_at_full": "2026-12-07T14:12:20.473000+09:00",
+   "url": "https://blog.naver.com/kyk123146/224507187623",
+   "views": null,
+   "likes": 22,
+   "shares": 0,
+   "comments": 5,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-07T21:12:18+09:00",
+   "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약)",
+   "note": "조회수 미수집(12-07 21:12 네이버 로그인이 보안 퀴즈로 차단되어 소유자 화면 확인 불가)"
+  },
   {
    "platform": "blog",
    "id": "224498171429",

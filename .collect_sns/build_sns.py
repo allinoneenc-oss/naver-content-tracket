@@ -270,6 +270,28 @@ for r in (home or {}).get('items', []):
 for it in items:
     annotate_business_line(it)
 items.sort(key=lambda x:(x['published_at'] or '', x.get('taken_at') or 0), reverse=True)
+
+# 비로그인 화면에서 값이 잠깐 안 보여 null로 수집돼도(예: 쓰레드 좋아요 숨김),
+# 이전 빌드에 숫자가 있었다면 그 숫자를 유지한다. 0으로 지우지 않는 원칙과 같다.
+try:
+    _prev_path = os.path.join(REPO, 'data/sns_contents.json')
+    if os.path.exists(_prev_path):
+        _prev = {str(i.get('url', '')).rstrip('/'): i
+                 for i in json.load(open(_prev_path, encoding='utf-8')).get('items', [])}
+        _kept = 0
+        for it in items:
+            pv = _prev.get(str(it.get('url', '')).rstrip('/'))
+            if not pv:
+                continue
+            for k in ('views', 'likes', 'comments', 'shares', 'saves'):
+                if it.get(k) is None and isinstance(pv.get(k), (int, float)):
+                    it[k] = pv[k]
+                    _kept += 1
+        if _kept:
+            print(f'  이전 값 유지: {_kept}개')
+except Exception as _e:  # noqa: BLE001
+    print('  이전 값 유지 실패:', _e, file=sys.stderr)
+
 def agg(rows):
     vals=lambda k:[r[k] for r in rows if isinstance(r.get(k),(int,float))]
     return {'count':len(rows),

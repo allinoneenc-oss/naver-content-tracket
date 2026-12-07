@@ -2,7 +2,7 @@
  "meta": {
   "handle": "@all_in_one_enc",
   "profile_url": "https://www.threads.com/@all_in_one_enc",
-  "collected_at": "2026-12-07T08:47:11+09:00",
+  "collected_at": "2026-12-07T21:05:40+09:00",
   "source": "threads.com 프로필 페이지(비로그인, Googlebot UA 서버 렌더) + 게시물 permalink",
   "count": 15,
   "limits": [
@@ -12,23 +12,6 @@
   ]
  },
  "items": [
-  {
-   "code": "DfyICrYD9I4",
-   "handle": "@all_in_one_enc",
-   "url": "https://www.threads.com/@all_in_one_enc/post/DfyICrYD9I4",
-   "published_at": "2026-11-16",
-   "published_time": "2026-11-16 10:00",
-   "taken_at": 1794790813,
-   "text": "경북대학교 작업 현장 데코타일 뜯고\n요청에 맞춰서 아트치핑시공 들어갔어\n데코타일 밑의 바닥을 엄청 살리고 싶어하셨거든\n\n마무리는 하드너 작업으로 튼튼함 업그레이드!",
-   "tag": "바닥공사",
-   "media": "carousel",
-   "likes": 4,
-   "comments": 0,
-   "reposts": 1,
-   "quotes": 0,
-   "views": null,
-   "note": "비로그인 공개 화면에 조회수가 없어 null"
-  },
   {
    "code": "Df3Ro_0ks-5",
    "handle": "@all_in_one_enc",
@@ -261,6 +244,23 @@
    "tag": "미장",
    "media": "carousel",
    "likes": 3,
+   "comments": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "views": null,
+   "note": "비로그인 공개 화면에 조회수가 없어 null"
+  },
+  {
+   "code": "Dgo170xCatt",
+   "handle": "@all_in_one_enc",
+   "url": "https://www.threads.com/@all_in_one_enc/post/Dgo170xCatt",
+   "published_at": "2026-12-07",
+   "published_time": "2026-12-07 16:00",
+   "taken_at": 1796626813,
+   "text": "오늘도 연마하고 갈고~ 부지런히 시공하는 중\n테라조 시공은 올인원이엔씨가 제일 잘 합니다.\n\n계절 영향 없이 시공할 수 있는 올인원이엔씨의 신사업 아래 올플로 테라조 패널을 확인하세요! \nhttps://allinone-enc.com/terrazzo_panel",
+   "tag": "테라조시공",
+   "media": "carousel",
+   "likes": 1,
    "comments": 0,
    "reposts": 0,
    "quotes": 0,

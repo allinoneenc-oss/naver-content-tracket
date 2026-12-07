@@ -1,10 +1,10 @@
 {
  "meta": {
   "source": "구글 시트 · 홈페이지 탭",
-  "collected_at": "2026-12-07T08:54:39+09:00",
+  "collected_at": "2026-12-07T21:13:17+09:00",
   "sheet_id": "1Fj8SYpqvZdCo1YpSfh2FF7QW1lBOK-YO3IowhrUJGFY",
   "range": "홈페이지!A1:Z200",
-  "count": 122,
+  "count": 123,
   "columns": [
    "브랜드",
    "게시일",
@@ -2344,6 +2344,25 @@
    "insight": "D-60 관련: CFS 자체 장비마케팅 콘텐츠",
    "page": "cfs_post",
    "site": "cfskorea.imweb.me"
+  },
+  {
+   "id": "hw-176824322",
+   "brand_raw": "올인원E&C",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-12-07",
+   "status": "발행",
+   "cover": null,
+   "title": "디자인과 난방을 한번에! 올플로 써모플렉스 테라조 패널을 소개합니다.",
+   "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=176824322&t=board",
+   "keywords": "올플로 써모플렉스 테라조 패널",
+   "track": "비주얼트랙",
+   "views": 7,
+   "shares": null,
+   "saves": null,
+   "comments": null,
+   "insight": null,
+   "page": "post",
+   "site": "allinonepolishing.imweb.me"
   }
  ]
 }

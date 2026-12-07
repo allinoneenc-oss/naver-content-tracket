@@ -18,5 +18,5 @@ for i in ids:
     out.append({"id":i,"url":url,"title":title or (re.search(r'<title>([^<]*)',t).group(1) if re.search(r'<title>([^<]*)',t) else None),
                 "published_at":pub,"description":desc,"category":cats[0] if cats else None})
     print(i, pub, (title or "")[:50], flush=True)
-json.dump(out, open('tistory_posts.json','w'), ensure_ascii=False, indent=1)
+json.dump(out, open('tistory/tistory_posts.json','w'), ensure_ascii=False, indent=1)
 print("saved", len(out))

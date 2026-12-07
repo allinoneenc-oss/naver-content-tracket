@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-07T08:54:52+09:00",
+  "updated_at": "2026-12-07T21:16:38+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -18,36 +18,36 @@
    "applies_to": "seo · aeo · geo · overall"
   },
   "counts": {
-   "naver_items": 1103,
+   "naver_items": 1104,
    "seed_matched": 24,
-   "auto_scored": 1079,
+   "auto_scored": 1080,
    "sheet_only_rows": 0,
    "seed_rows_total": 197
   }
  },
  "summary": {
   "total": {
-   "scored": 1103,
+   "scored": 1104,
    "seo": 92.3,
    "aeo": 80.4,
    "geo": 61.7,
    "overall": 78.3,
    "grades": {
     "🟢": 840,
-    "🟡": 252,
+    "🟡": 253,
     "🔴": 11
    }
   },
   "by_account": {
    "올인원 이엔씨": {
-    "scored": 828,
+    "scored": 829,
     "seo": 91.1,
     "aeo": 80.6,
     "geo": 63.5,
     "overall": 78.5,
     "grades": {
      "🟢": 624,
-     "🟡": 193,
+     "🟡": 194,
      "🔴": 11
     }
    },
@@ -66,15 +66,15 @@
   },
   "by_business_line": {
    "패널": {
-    "count": 9,
-    "scored": 9,
-    "seo": 84.0,
-    "aeo": 80.3,
-    "geo": 66.3,
-    "overall": 77.0,
+    "count": 10,
+    "scored": 10,
+    "seo": 83.0,
+    "aeo": 81.3,
+    "geo": 64.0,
+    "overall": 76.2,
     "grades": {
      "🟢": 6,
-     "🟡": 3,
+     "🟡": 4,
      "🔴": 0
     }
    },
@@ -107,14 +107,14 @@
   },
   "by_platform": {
    "blog": {
-    "scored": 1037,
+    "scored": 1038,
     "seo": 93.6,
     "aeo": 81.3,
     "geo": 61.4,
     "overall": 78.9,
     "grades": {
      "🟢": 812,
-     "🟡": 216,
+     "🟡": 217,
      "🔴": 9
     }
    },
@@ -4245,9 +4245,87 @@
      }
     }
    }
+  },
+  "2026-12": {
+   "count": 1,
+   "total": {
+    "scored": 1,
+    "seo": 74.0,
+    "aeo": 90.0,
+    "geo": 43.0,
+    "overall": 69.0,
+    "grades": {
+     "🟢": 0,
+     "🟡": 1,
+     "🔴": 0
+    }
+   },
+   "by_account": {
+    "올인원 이엔씨": {
+     "scored": 1,
+     "seo": 74.0,
+     "aeo": 90.0,
+     "geo": 43.0,
+     "overall": 69.0,
+     "grades": {
+      "🟢": 0,
+      "🟡": 1,
+      "🔴": 0
+     }
+    },
+    "CFS KOREA": {
+     "scored": 0,
+     "seo": null,
+     "aeo": null,
+     "geo": null,
+     "overall": null,
+     "grades": {}
+    }
+   },
+   "by_platform": {
+    "blog": {
+     "scored": 1,
+     "seo": 74.0,
+     "aeo": 90.0,
+     "geo": 43.0,
+     "overall": 69.0,
+     "grades": {
+      "🟢": 0,
+      "🟡": 1,
+      "🔴": 0
+     }
+    },
+    "clip": {
+     "scored": 0,
+     "seo": null,
+     "aeo": null,
+     "geo": null,
+     "overall": null,
+     "grades": {}
+    }
+   }
   }
  },
  "items": {
+  "https://blog.naver.com/kyk123146/224507187623": {
+   "seo_score": 74,
+   "aeo_score": 90,
+   "geo_score": 43,
+   "overall_score": 69,
+   "grade": "🟡",
+   "issues": [
+    "지역명 없음",
+    "시공 수치·스펙 없음"
+   ],
+   "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 52,
+    "aeo": 63,
+    "geo": 30
+   },
+   "business_line": "패널"
+  },
   "https://blog.naver.com/kyk123159/224498171429": {
    "seo_score": 100,
    "aeo_score": 66,

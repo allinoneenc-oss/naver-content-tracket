@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-07T08:54:52+09:00",
-  "total_items": 1494,
-  "seed_items": 49,
-  "auto_items": 1274,
+  "updated_at": "2026-12-07T21:16:38+09:00",
+  "total_items": 1499,
+  "seed_items": 50,
+  "auto_items": 1277,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -16,7 +16,7 @@
    "homepage": "홈페이지"
   },
   "business_lines": {
-   "패널": 9,
+   "패널": 10,
    "CFS장비": 276,
    "시공": 818
   },
@@ -33,7 +33,7 @@
   "score_excluded_platforms": [
    "threads"
   ],
-  "score_excluded_items": 50,
+  "score_excluded_items": 51,
   "score_excluded_note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)",
   "calibration": {
    "note": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -42,38 +42,38 @@
   }
  },
  "total": {
-  "scored": 1444,
+  "scored": 1448,
   "seo": 89.6,
   "aeo": 78.3,
   "geo": 64.4,
   "overall": 77.6,
   "grades": {
-   "🟢": 1069,
-   "🟡": 354,
+   "🟢": 1071,
+   "🟡": 356,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1061,
+   "scored": 1064,
    "seo": 87.3,
    "aeo": 77.5,
    "geo": 64.7,
    "overall": 76.6,
    "grades": {
-    "🟢": 749,
-    "🟡": 291,
+    "🟢": 750,
+    "🟡": 293,
     "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 383,
+   "scored": 384,
    "seo": 96.1,
-   "aeo": 80.5,
-   "geo": 63.6,
-   "overall": 80.2,
+   "aeo": 80.6,
+   "geo": 63.7,
+   "overall": 80.3,
    "grades": {
-    "🟢": 320,
+    "🟢": 321,
     "🟡": 63,
     "🔴": 0
    }
@@ -81,14 +81,14 @@
  },
  "by_platform": {
   "blog": {
-   "scored": 1037,
+   "scored": 1038,
    "seo": 93.6,
    "aeo": 81.3,
    "geo": 61.4,
    "overall": 78.9,
    "grades": {
     "🟢": 812,
-    "🟡": 216,
+    "🟡": 217,
     "🔴": 9
    }
   },
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 87,
-   "seo": 77.3,
-   "aeo": 71.5,
-   "geo": 68.4,
-   "overall": 72.4,
+   "scored": 88,
+   "seo": 77.6,
+   "aeo": 71.8,
+   "geo": 68.8,
+   "overall": 72.7,
    "grades": {
-    "🟢": 46,
+    "🟢": 47,
     "🟡": 36,
     "🔴": 5
    }
@@ -163,25 +163,25 @@
    "note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)"
   },
   "tistory": {
-   "scored": 14,
-   "seo": 85.4,
-   "aeo": 84.7,
-   "geo": 60.3,
-   "overall": 76.9,
+   "scored": 15,
+   "seo": 84.6,
+   "aeo": 85.1,
+   "geo": 59.1,
+   "overall": 76.4,
    "grades": {
     "🟢": 10,
-    "🟡": 4,
+    "🟡": 5,
     "🔴": 0
    }
   },
   "homepage": {
-   "scored": 122,
-   "seo": 82.2,
+   "scored": 123,
+   "seo": 82.3,
    "aeo": 67.5,
-   "geo": 76.6,
-   "overall": 75.5,
+   "geo": 76.4,
+   "overall": 75.4,
    "grades": {
-    "🟢": 91,
+    "🟢": 92,
     "🟡": 30,
     "🔴": 1
    }
@@ -189,14 +189,14 @@
  },
  "by_business_line": {
   "패널": {
-   "scored": 9,
-   "seo": 84.0,
-   "aeo": 80.3,
-   "geo": 66.3,
-   "overall": 77.0,
+   "scored": 10,
+   "seo": 83.0,
+   "aeo": 81.3,
+   "geo": 64.0,
+   "overall": 76.2,
    "grades": {
     "🟢": 6,
-    "🟡": 3,
+    "🟡": 4,
     "🔴": 0
    }
   },
@@ -1031,14 +1031,14 @@
    }
   },
   "2026-12": {
-   "scored": 2,
-   "seo": 100.0,
-   "aeo": 89.5,
-   "geo": 93.0,
-   "overall": 94.0,
+   "scored": 6,
+   "seo": 89.0,
+   "aeo": 87.7,
+   "geo": 71.5,
+   "overall": 82.7,
    "grades": {
-    "🟢": 2,
-    "🟡": 0,
+    "🟢": 4,
+    "🟡": 2,
     "🔴": 0
    }
   }
@@ -1047,10 +1047,10 @@
   {
    "issue": "Q&A 구조 없음",
    "count": 862,
-   "share": 59.7,
+   "share": 59.5,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1075,7 +1075,7 @@
   {
    "issue": "오래된 콘텐츠",
    "count": 711,
-   "share": 49.2,
+   "share": 49.1,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1102,9 +1102,16 @@
   },
   {
    "issue": "시공 수치·스펙 없음",
-   "count": 612,
+   "count": 614,
    "share": 42.4,
    "examples": [
+    {
+     "title": "난방에도 크랙 걱정 줄인 올플로 써모플렉스 테라조 패널!",
+     "url": "https://allinoneenc.tistory.com/15",
+     "platform": "tistory",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-07"
+    },
     {
      "title": "🧱 바닥 하나 바꿨을 뿐인데, 공간 전체가 달라졌습니다 ✨",
      "url": "https://www.instagram.com/p/DfEfFeGD1q-/",
@@ -1118,23 +1125,16 @@
      "platform": "youtube_short",
      "account": "올인원 이엔씨",
      "published_at": "2026-09-28"
-    },
-    {
-     "title": "공간 연출 방향과 겉도는 바닥재 선택은 그만! 장소별 최적의 바닥재 큐레이션은 노출콘크리트와 함께",
-     "url": "https://allinoneenc.tistory.com/7",
-     "platform": "tistory",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-09-22"
     }
    ]
   },
   {
    "issue": "질문형 제목 없음",
    "count": 529,
-   "share": 36.6,
+   "share": 36.5,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1158,9 +1158,16 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 342,
-   "share": 23.7,
+   "count": 344,
+   "share": 23.8,
    "examples": [
+    {
+     "title": "난방에도 크랙 걱정 줄인 올플로 써모플렉스 테라조 패널!",
+     "url": "https://allinoneenc.tistory.com/15",
+     "platform": "tistory",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-07"
+    },
     {
      "title": "🧱 올플로 테라조 패널, 양생 없이 조립만 하면 끝🏭",
      "url": "https://www.instagram.com/p/DgZbgASj5Sy/",
@@ -1174,23 +1181,16 @@
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-25"
-    },
-    {
-     "title": "🧱 바닥 하나 바꿨을 뿐인데, 공간 전체가 달라졌습니다 ✨",
-     "url": "https://www.instagram.com/p/DfEfFeGD1q-/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-10-29"
     }
    ]
   },
   {
    "issue": "장비 서비스 범위 없음",
    "count": 270,
-   "share": 18.7,
+   "share": 18.6,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1243,7 +1243,7 @@
   {
    "issue": "브랜드명 없음",
    "count": 118,
-   "share": 8.2,
+   "share": 8.1,
    "examples": [
     {
      "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
@@ -1298,9 +1298,16 @@
   },
   {
    "issue": "사이트 메타타이틀 '올인원이엔씨'(D-61)",
-   "count": 26,
-   "share": 1.8,
+   "count": 27,
+   "share": 1.9,
    "examples": [
+    {
+     "title": "디자인과 난방을 한번에! 올플로 써모플렉스 테라조 패널을 소개합니다.",
+     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=176824322&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-07"
+    },
     {
      "title": "바닥에 생긴 먼지와 패임, 겨울철 동해의 신호일 수 있습니다.",
      "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=176021298&t=board",
@@ -1314,13 +1321,6 @@
      "platform": "homepage",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-25"
-    },
-    {
-     "title": "현장 변수 줄이는 새로운 선택, 테라조 건식 패널 런칭 소식",
-     "url": "https://allinonepolishing.imweb.me/Post/?bmode=view&idx=175751633&t=board",
-     "platform": "homepage",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-19"
     }
    ]
   },
