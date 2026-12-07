@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-07T21:16:38+09:00",
+  "updated_at": "2026-12-08T08:47:31+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -31,7 +31,7 @@
    "seo": 92.3,
    "aeo": 80.4,
    "geo": 61.7,
-   "overall": 78.3,
+   "overall": 78.2,
    "grades": {
     "🟢": 840,
     "🟡": 253,
@@ -55,7 +55,7 @@
     "scored": 275,
     "seo": 95.8,
     "aeo": 80.0,
-    "geo": 56.2,
+    "geo": 56.1,
     "overall": 77.5,
     "grades": {
      "🟢": 216,
@@ -122,7 +122,7 @@
     "scored": 66,
     "seo": 71.9,
     "aeo": 67.0,
-    "geo": 65.7,
+    "geo": 65.5,
     "overall": 68.2,
     "grades": {
      "🟢": 28,
@@ -3850,8 +3850,8 @@
     "scored": 16,
     "seo": 86.6,
     "aeo": 78.0,
-    "geo": 65.9,
-    "overall": 76.9,
+    "geo": 65.2,
+    "overall": 76.7,
     "grades": {
      "🟢": 12,
      "🟡": 3,
@@ -3875,8 +3875,8 @@
      "scored": 8,
      "seo": 96.6,
      "aeo": 78.1,
-     "geo": 76.0,
-     "overall": 83.8,
+     "geo": 74.5,
+     "overall": 83.2,
      "grades": {
       "🟢": 7,
       "🟡": 1,
@@ -3901,8 +3901,8 @@
      "scored": 8,
      "seo": 75.0,
      "aeo": 70.5,
-     "geo": 61.4,
-     "overall": 68.9,
+     "geo": 59.9,
+     "overall": 68.4,
      "grades": {
       "🟢": 4,
       "🟡": 3,
@@ -5485,8 +5485,8 @@
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=CF8CBF59A0302F3C297104CC676647DAE467&seedMediaType=SHORT_FORM": {
    "seo_score": 100,
    "aeo_score": 71,
-   "geo_score": 99,
-   "overall_score": 90,
+   "geo_score": 87,
+   "overall_score": 86,
    "grade": "🟢",
    "issues": [
     "질문형 제목 없음",
@@ -5498,7 +5498,7 @@
    "raw": {
     "seo": 97,
     "aeo": 50,
-    "geo": 69
+    "geo": 61
    },
    "business_line": "CFS장비"
   },
