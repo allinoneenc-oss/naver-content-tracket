@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-08T08:47:31+09:00",
+  "updated_at": "2026-12-08T21:10:03+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -28,7 +28,7 @@
  "summary": {
   "total": {
    "scored": 1104,
-   "seo": 92.3,
+   "seo": 92.2,
    "aeo": 80.4,
    "geo": 61.7,
    "overall": 78.2,
@@ -53,8 +53,8 @@
    },
    "CFS KOREA": {
     "scored": 275,
-    "seo": 95.8,
-    "aeo": 80.0,
+    "seo": 95.7,
+    "aeo": 80.1,
     "geo": 56.1,
     "overall": 77.5,
     "grades": {
@@ -82,8 +82,8 @@
     "count": 276,
     "scored": 276,
     "seo": 95.8,
-    "aeo": 79.9,
-    "geo": 56.1,
+    "aeo": 80.0,
+    "geo": 56.0,
     "overall": 77.5,
     "grades": {
      "🟢": 217,
@@ -108,7 +108,7 @@
   "by_platform": {
    "blog": {
     "scored": 1038,
-    "seo": 93.6,
+    "seo": 93.5,
     "aeo": 81.3,
     "geo": 61.4,
     "overall": 78.9,
@@ -4180,15 +4180,15 @@
    }
   },
   "2026-11": {
-   "count": 15,
+   "count": 14,
    "total": {
-    "scored": 15,
-    "seo": 67.8,
+    "scored": 14,
+    "seo": 65.5,
     "aeo": 65.6,
-    "geo": 73.2,
-    "overall": 68.7,
+    "geo": 73.4,
+    "overall": 68.0,
     "grades": {
-     "🟢": 7,
+     "🟢": 6,
      "🟡": 8,
      "🔴": 0
     }
@@ -4207,13 +4207,13 @@
      }
     },
     "CFS KOREA": {
-     "scored": 6,
-     "seo": 71.3,
-     "aeo": 68.3,
-     "geo": 78.8,
-     "overall": 72.7,
+     "scored": 5,
+     "seo": 65.6,
+     "aeo": 68.8,
+     "geo": 80.4,
+     "overall": 71.4,
      "grades": {
-      "🟢": 4,
+      "🟢": 3,
       "🟡": 2,
       "🔴": 0
      }
@@ -4221,13 +4221,13 @@
    },
    "by_platform": {
     "blog": {
-     "scored": 9,
-     "seo": 84.3,
-     "aeo": 82.2,
-     "geo": 68.6,
-     "overall": 78.2,
+     "scored": 8,
+     "seo": 82.4,
+     "aeo": 84.2,
+     "geo": 68.2,
+     "overall": 78.1,
      "grades": {
-      "🟢": 7,
+      "🟢": 6,
       "🟡": 2,
       "🔴": 0
      }
@@ -4247,15 +4247,15 @@
    }
   },
   "2026-12": {
-   "count": 1,
+   "count": 2,
    "total": {
-    "scored": 1,
-    "seo": 74.0,
-    "aeo": 90.0,
-    "geo": 43.0,
-    "overall": 69.0,
+    "scored": 2,
+    "seo": 77.0,
+    "aeo": 95.0,
+    "geo": 52.0,
+    "overall": 74.5,
     "grades": {
-     "🟢": 0,
+     "🟢": 1,
      "🟡": 1,
      "🔴": 0
     }
@@ -4274,23 +4274,27 @@
      }
     },
     "CFS KOREA": {
-     "scored": 0,
-     "seo": null,
-     "aeo": null,
-     "geo": null,
-     "overall": null,
-     "grades": {}
+     "scored": 1,
+     "seo": 80.0,
+     "aeo": 100.0,
+     "geo": 61.0,
+     "overall": 80.0,
+     "grades": {
+      "🟢": 1,
+      "🟡": 0,
+      "🔴": 0
+     }
     }
    },
    "by_platform": {
     "blog": {
-     "scored": 1,
-     "seo": 74.0,
-     "aeo": 90.0,
-     "geo": 43.0,
-     "overall": 69.0,
+     "scored": 2,
+     "seo": 77.0,
+     "aeo": 95.0,
+     "geo": 52.0,
+     "overall": 74.5,
      "grades": {
-      "🟢": 0,
+      "🟢": 1,
       "🟡": 1,
       "🔴": 0
      }
@@ -4307,6 +4311,25 @@
   }
  },
  "items": {
+  "https://blog.naver.com/kyk123159/224508535195": {
+   "seo_score": 80,
+   "aeo_score": 100,
+   "geo_score": 61,
+   "overall_score": 80,
+   "grade": "🟢",
+   "issues": [
+    "브랜드명 없음",
+    "장비 서비스 범위 없음"
+   ],
+   "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "raw": {
+    "seo": 56,
+    "aeo": 74,
+    "geo": 43
+   },
+   "business_line": "CFS장비"
+  },
   "https://blog.naver.com/kyk123146/224507187623": {
    "seo_score": 74,
    "aeo_score": 90,
@@ -4325,25 +4348,6 @@
     "geo": 30
    },
    "business_line": "패널"
-  },
-  "https://blog.naver.com/kyk123159/224498171429": {
-   "seo_score": 100,
-   "aeo_score": 66,
-   "geo_score": 71,
-   "overall_score": 79,
-   "grade": "🟢",
-   "issues": [
-    "브랜드명 없음",
-    "Q&A 구조 없음"
-   ],
-   "improvement": "본문·해시태그에 브랜드명(CFS KOREA · #CFSKOREA)을 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-   "raw": {
-    "seo": 76,
-    "aeo": 46,
-    "geo": 50
-   },
-   "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123146/224494267880": {
    "seo_score": 74,

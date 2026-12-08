@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-08T08:47:31+09:00",
-  "total_items": 1499,
+  "updated_at": "2026-12-08T21:10:03+09:00",
+  "total_items": 1501,
   "seed_items": 50,
-  "auto_items": 1277,
+  "auto_items": 1278,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -33,7 +33,7 @@
   "score_excluded_platforms": [
    "threads"
   ],
-  "score_excluded_items": 51,
+  "score_excluded_items": 52,
   "score_excluded_note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)",
   "calibration": {
    "note": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -42,34 +42,34 @@
   }
  },
  "total": {
-  "scored": 1448,
+  "scored": 1449,
   "seo": 89.6,
-  "aeo": 78.3,
-  "geo": 64.4,
-  "overall": 77.6,
+  "aeo": 78.4,
+  "geo": 64.3,
+  "overall": 77.5,
   "grades": {
    "🟢": 1070,
-   "🟡": 357,
+   "🟡": 358,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1064,
+   "scored": 1065,
    "seo": 87.3,
-   "aeo": 77.5,
+   "aeo": 77.6,
    "geo": 64.6,
    "overall": 76.6,
    "grades": {
     "🟢": 749,
-    "🟡": 294,
+    "🟡": 295,
     "🔴": 21
    }
   },
   "CFS KOREA": {
    "scored": 384,
    "seo": 96.1,
-   "aeo": 80.6,
+   "aeo": 80.7,
    "geo": 63.6,
    "overall": 80.3,
    "grades": {
@@ -82,7 +82,7 @@
  "by_platform": {
   "blog": {
    "scored": 1038,
-   "seo": 93.6,
+   "seo": 93.5,
    "aeo": 81.3,
    "geo": 61.4,
    "overall": 78.9,
@@ -163,14 +163,14 @@
    "note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)"
   },
   "tistory": {
-   "scored": 15,
-   "seo": 84.6,
-   "aeo": 85.1,
-   "geo": 59.1,
-   "overall": 76.4,
+   "scored": 16,
+   "seo": 83.2,
+   "aeo": 86.0,
+   "geo": 57.9,
+   "overall": 75.8,
    "grades": {
     "🟢": 10,
-    "🟡": 5,
+    "🟡": 6,
     "🔴": 0
    }
   },
@@ -203,8 +203,8 @@
   "CFS장비": {
    "scored": 276,
    "seo": 95.8,
-   "aeo": 79.9,
-   "geo": 56.1,
+   "aeo": 80.0,
+   "geo": 56.0,
    "overall": 77.5,
    "grades": {
     "🟢": 217,
@@ -1019,26 +1019,26 @@
    }
   },
   "2026-11": {
-   "scored": 56,
-   "seo": 72.6,
+   "scored": 55,
+   "seo": 72.1,
    "aeo": 65.2,
-   "geo": 75.3,
-   "overall": 70.9,
+   "geo": 75.4,
+   "overall": 70.8,
    "grades": {
-    "🟢": 32,
+    "🟢": 31,
     "🟡": 20,
     "🔴": 4
    }
   },
   "2026-12": {
-   "scored": 6,
-   "seo": 89.0,
-   "aeo": 87.7,
-   "geo": 71.5,
-   "overall": 82.7,
+   "scored": 8,
+   "seo": 84.6,
+   "aeo": 90.8,
+   "geo": 66.1,
+   "overall": 80.4,
    "grades": {
-    "🟢": 4,
-    "🟡": 2,
+    "🟢": 5,
+    "🟡": 3,
     "🔴": 0
    }
   }
@@ -1046,8 +1046,8 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 862,
-   "share": 59.5,
+   "count": 861,
+   "share": 59.4,
    "examples": [
     {
      "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
@@ -1102,9 +1102,16 @@
   },
   {
    "issue": "시공 수치·스펙 없음",
-   "count": 614,
+   "count": 615,
    "share": 42.4,
    "examples": [
+    {
+     "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
+     "url": "https://allinoneenc.tistory.com/16",
+     "platform": "tistory",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-08"
+    },
     {
      "title": "난방에도 크랙 걱정 줄인 올플로 써모플렉스 테라조 패널!",
      "url": "https://allinoneenc.tistory.com/15",
@@ -1118,13 +1125,6 @@
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-10-29"
-    },
-    {
-     "title": "브랜드의 소재를, 공간의 시그니처로, 올인원이엔씨 테라조",
-     "url": "https://www.youtube.com/shorts/lKIoeK_JdzQ",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-09-28"
     }
    ]
   },
@@ -1158,9 +1158,16 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 344,
+   "count": 345,
    "share": 23.8,
    "examples": [
+    {
+     "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
+     "url": "https://allinoneenc.tistory.com/16",
+     "platform": "tistory",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-08"
+    },
     {
      "title": "난방에도 크랙 걱정 줄인 올플로 써모플렉스 테라조 패널!",
      "url": "https://allinoneenc.tistory.com/15",
@@ -1174,20 +1181,13 @@
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-30"
-    },
-    {
-     "title": "🏭 겨울이 지나면 바닥이 비늘처럼 들뜨고 가루가 날린다면, 콘크리트 동해를 의심해 보세요 ❄️",
-     "url": "https://www.instagram.com/p/DgMTUN2jySl/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-25"
     }
    ]
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 270,
-   "share": 18.6,
+   "count": 271,
+   "share": 18.7,
    "examples": [
     {
      "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
@@ -1242,9 +1242,16 @@
   },
   {
    "issue": "브랜드명 없음",
-   "count": 118,
-   "share": 8.1,
+   "count": 119,
+   "share": 8.2,
    "examples": [
+    {
+     "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
+     "url": "https://allinoneenc.tistory.com/16",
+     "platform": "tistory",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-08"
+    },
     {
      "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
      "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
@@ -1258,20 +1265,13 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-06"
-    },
-    {
-     "title": "공간 연출 방향과 겉도는 바닥재 선택은 그만! 장소별 최적의 바닥재 큐레이션은 노출콘크리트와 함께",
-     "url": "https://allinoneenc.tistory.com/7",
-     "platform": "tistory",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-09-22"
     }
    ]
   },
   {
    "issue": "장비 모델·스펙 없음",
    "count": 63,
-   "share": 4.4,
+   "share": 4.3,
    "examples": [
     {
      "title": "장비 구매가 부담된다면? 단기/장기 맞춤 장비 대여로 시공 사업 확장의 문턱을 낮추는CFS KOREA 장비 임대 솔루션",
@@ -1355,7 +1355,7 @@
   {
    "issue": "문의 CTA 없음",
    "count": 21,
-   "share": 1.5,
+   "share": 1.4,
    "examples": [
     {
      "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
