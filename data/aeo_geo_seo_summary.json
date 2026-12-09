@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-09T08:53:03+09:00",
-  "total_items": 1501,
+  "updated_at": "2026-12-09T21:04:57+09:00",
+  "total_items": 1502,
   "seed_items": 50,
-  "auto_items": 1278,
+  "auto_items": 1279,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -42,13 +42,13 @@
   }
  },
  "total": {
-  "scored": 1449,
+  "scored": 1450,
   "seo": 89.6,
   "aeo": 78.4,
-  "geo": 64.3,
-  "overall": 77.5,
+  "geo": 64.4,
+  "overall": 77.6,
   "grades": {
-   "🟢": 1070,
+   "🟢": 1071,
    "🟡": 358,
    "🔴": 21
   }
@@ -67,13 +67,13 @@
    }
   },
   "CFS KOREA": {
-   "scored": 384,
+   "scored": 385,
    "seo": 96.1,
    "aeo": 80.7,
-   "geo": 63.6,
+   "geo": 63.7,
    "overall": 80.3,
    "grades": {
-    "🟢": 321,
+    "🟢": 322,
     "🟡": 63,
     "🔴": 0
    }
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 88,
-   "seo": 77.6,
-   "aeo": 71.8,
-   "geo": 68.6,
-   "overall": 72.7,
+   "scored": 89,
+   "seo": 77.8,
+   "aeo": 72.0,
+   "geo": 68.9,
+   "overall": 72.9,
    "grades": {
-    "🟢": 47,
+    "🟢": 48,
     "🟡": 36,
     "🔴": 5
    }
@@ -1031,13 +1031,13 @@
    }
   },
   "2026-12": {
-   "scored": 8,
-   "seo": 84.6,
-   "aeo": 90.8,
-   "geo": 66.1,
-   "overall": 80.4,
+   "scored": 9,
+   "seo": 86.3,
+   "aeo": 89.9,
+   "geo": 69.8,
+   "overall": 81.9,
    "grades": {
-    "🟢": 5,
+    "🟢": 6,
     "🟡": 3,
     "🔴": 0
    }
@@ -1046,11 +1046,18 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 861,
+   "count": 862,
    "share": 59.4,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "연마 장비 고르기 막막할 때, 이 3가지만 알려주세요 | 평수·전원·바닥 상태 #shorts #연삭기 #연마기 #철거공사",
+     "url": "https://www.youtube.com/shorts/9eA3JNiNXl0",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-09"
+    },
+    {
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1062,20 +1069,13 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-17"
-    },
-    {
-     "title": "연마기 렌탈 안내",
-     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
-     "platform": "instagram_reel",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-16"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
    "count": 711,
-   "share": 49.1,
+   "share": 49.0,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1130,11 +1130,18 @@
   },
   {
    "issue": "질문형 제목 없음",
-   "count": 529,
-   "share": 36.5,
+   "count": 530,
+   "share": 36.6,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "연마 장비 고르기 막막할 때, 이 3가지만 알려주세요 | 평수·전원·바닥 상태 #shorts #연삭기 #연마기 #철거공사",
+     "url": "https://www.youtube.com/shorts/9eA3JNiNXl0",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-09"
+    },
+    {
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1146,13 +1153,6 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-17"
-    },
-    {
-     "title": "연마기 렌탈 안내",
-     "url": "https://www.instagram.com/reel/Df1Itf3R47R/",
-     "platform": "instagram_reel",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-16"
     }
    ]
   },
@@ -1190,7 +1190,7 @@
    "share": 18.7,
    "examples": [
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
