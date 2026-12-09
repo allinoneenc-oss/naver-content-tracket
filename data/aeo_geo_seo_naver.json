@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-09T21:04:57+09:00",
+  "updated_at": "2026-12-10T08:46:33+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -30,7 +30,7 @@
    "scored": 1104,
    "seo": 92.2,
    "aeo": 80.4,
-   "geo": 61.7,
+   "geo": 61.6,
    "overall": 78.2,
    "grades": {
     "🟢": 840,
@@ -55,7 +55,7 @@
     "scored": 275,
     "seo": 95.7,
     "aeo": 80.1,
-    "geo": 56.1,
+    "geo": 56.0,
     "overall": 77.5,
     "grades": {
      "🟢": 216,
@@ -84,7 +84,7 @@
     "seo": 95.8,
     "aeo": 80.0,
     "geo": 56.0,
-    "overall": 77.5,
+    "overall": 77.4,
     "grades": {
      "🟢": 217,
      "🟡": 59,
@@ -122,8 +122,8 @@
     "scored": 66,
     "seo": 71.9,
     "aeo": 67.0,
-    "geo": 65.4,
-    "overall": 68.1,
+    "geo": 65.2,
+    "overall": 68.0,
     "grades": {
      "🟢": 28,
      "🟡": 36,
@@ -3850,8 +3850,8 @@
     "scored": 16,
     "seo": 86.6,
     "aeo": 78.0,
-    "geo": 65.2,
-    "overall": 76.7,
+    "geo": 63.6,
+    "overall": 76.2,
     "grades": {
      "🟢": 12,
      "🟡": 3,
@@ -3863,8 +3863,8 @@
      "scored": 8,
      "seo": 76.6,
      "aeo": 77.9,
-     "geo": 55.9,
-     "overall": 70.1,
+     "geo": 54.2,
+     "overall": 69.6,
      "grades": {
       "🟢": 5,
       "🟡": 2,
@@ -3875,8 +3875,8 @@
      "scored": 8,
      "seo": 96.6,
      "aeo": 78.1,
-     "geo": 74.5,
-     "overall": 83.2,
+     "geo": 73.0,
+     "overall": 82.9,
      "grades": {
       "🟢": 7,
       "🟡": 1,
@@ -3889,8 +3889,8 @@
      "scored": 8,
      "seo": 98.2,
      "aeo": 85.5,
-     "geo": 70.5,
-     "overall": 85.0,
+     "geo": 69.0,
+     "overall": 84.6,
      "grades": {
       "🟢": 8,
       "🟡": 0,
@@ -3901,8 +3901,8 @@
      "scored": 8,
      "seo": 75.0,
      "aeo": 70.5,
-     "geo": 59.9,
-     "overall": 68.4,
+     "geo": 58.2,
+     "overall": 67.9,
      "grades": {
       "🟢": 4,
       "🟡": 3,
@@ -5450,8 +5450,8 @@
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=B6798F82AF7CC8A775100911B1A8BFA391D4&seedMediaType=SHORT_FORM": {
    "seo_score": 40,
    "aeo_score": 54,
-   "geo_score": 39,
-   "overall_score": 44,
+   "geo_score": 26,
+   "overall_score": 40,
    "grade": "🔴",
    "issues": [
     "지역명 없음",
@@ -5464,15 +5464,15 @@
    "raw": {
     "seo": 28,
     "aeo": 38,
-    "geo": 27
+    "geo": 18
    },
    "business_line": "시공"
   },
   "https://blog.naver.com/kyk123159/224313641886": {
    "seo_score": 100,
    "aeo_score": 100,
-   "geo_score": 59,
-   "overall_score": 86,
+   "geo_score": 47,
+   "overall_score": 83,
    "grade": "🟢",
    "issues": [
     "장비 서비스 범위 없음"
@@ -5482,7 +5482,7 @@
    "raw": {
     "seo": 93,
     "aeo": 83,
-    "geo": 41
+    "geo": 33
    },
    "business_line": "CFS장비"
   },
@@ -10652,9 +10652,10 @@
    "overall_score": 81,
    "grade": "🟢",
    "issues": [
-    "장비 서비스 범위 없음"
+    "장비 서비스 범위 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용) · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "raw": {
     "seo": 93,

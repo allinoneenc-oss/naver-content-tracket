@@ -2,7 +2,7 @@
  "meta": {
   "handle": "@all_in_one_enc",
   "profile_url": "https://www.threads.com/@all_in_one_enc",
-  "collected_at": "2026-12-09T21:04:48+09:00",
+  "collected_at": "2026-12-10T08:42:36+09:00",
   "source": "threads.com 프로필 페이지(비로그인, Googlebot UA 서버 렌더) + 게시물 permalink",
   "count": 15,
   "limits": [
@@ -176,7 +176,7 @@
    "tag": "방송국공사",
    "media": "carousel",
    "likes": 4,
-   "comments": 1,
+   "comments": 0,
    "reposts": 0,
    "quotes": 0,
    "views": null,
