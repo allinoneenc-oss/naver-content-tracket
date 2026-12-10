@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-10T21:22:43+09:00",
+  "updated_at": "2026-12-11T08:49:15+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -122,7 +122,7 @@
     "scored": 66,
     "seo": 71.9,
     "aeo": 67.0,
-    "geo": 65.2,
+    "geo": 65.0,
     "overall": 68.0,
     "grades": {
      "🟢": 28,
@@ -3452,8 +3452,8 @@
     "scored": 9,
     "seo": 73.2,
     "aeo": 69.6,
-    "geo": 55.1,
-    "overall": 65.9,
+    "geo": 54.0,
+    "overall": 65.4,
     "grades": {
      "🟢": 2,
      "🟡": 7,
@@ -3465,8 +3465,8 @@
      "scored": 7,
      "seo": 65.6,
      "aeo": 62.6,
-     "geo": 49.3,
-     "overall": 59.1,
+     "geo": 47.9,
+     "overall": 58.6,
      "grades": {
       "🟢": 0,
       "🟡": 7,
@@ -3499,8 +3499,8 @@
      "scored": 9,
      "seo": 73.2,
      "aeo": 69.6,
-     "geo": 55.1,
-     "overall": 65.9,
+     "geo": 54.0,
+     "overall": 65.4,
      "grades": {
       "🟢": 2,
       "🟡": 7,
@@ -7234,8 +7234,8 @@
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4B0AE75E1FC05686D3B86B9438F8028AAF5E&seedMediaType=SHORT_FORM": {
    "seo_score": 74,
    "aeo_score": 81,
-   "geo_score": 33,
-   "overall_score": 63,
+   "geo_score": 23,
+   "overall_score": 59,
    "grade": "🟡",
    "issues": [
     "지역명 없음",
@@ -7247,7 +7247,7 @@
    "raw": {
     "seo": 52,
     "aeo": 57,
-    "geo": 23
+    "geo": 16
    },
    "business_line": "시공"
   },
@@ -10634,9 +10634,10 @@
    "overall_score": 87,
    "grade": "🟢",
    "issues": [
-    "시공 수치·스펙 없음"
+    "시공 수치·스펙 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
+   "improvement": "본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
    "raw": {
     "seo": 69,

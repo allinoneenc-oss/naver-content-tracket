@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-10T21:22:43+09:00",
+  "updated_at": "2026-12-11T08:49:15+09:00",
   "total_items": 1504,
   "seed_items": 50,
   "auto_items": 1281,
@@ -45,7 +45,7 @@
   "scored": 1452,
   "seo": 89.6,
   "aeo": 78.4,
-  "geo": 64.4,
+  "geo": 64.3,
   "overall": 77.6,
   "grades": {
    "🟢": 1073,
@@ -96,7 +96,7 @@
    "scored": 66,
    "seo": 71.9,
    "aeo": 67.0,
-   "geo": 65.2,
+   "geo": 65.0,
    "overall": 68.0,
    "grades": {
     "🟢": 28,
@@ -890,8 +890,8 @@
    "scored": 37,
    "seo": 82.0,
    "aeo": 71.2,
-   "geo": 60.8,
-   "overall": 71.4,
+   "geo": 60.6,
+   "overall": 71.2,
    "grades": {
     "🟢": 19,
     "🟡": 18,
@@ -995,26 +995,26 @@
    }
   },
   "2026-09": {
-   "scored": 37,
-   "seo": 75.4,
-   "aeo": 74.9,
-   "geo": 71.7,
-   "overall": 74.0,
+   "scored": 36,
+   "seo": 76.3,
+   "aeo": 76.1,
+   "geo": 71.5,
+   "overall": 74.7,
    "grades": {
     "🟢": 22,
-    "🟡": 14,
+    "🟡": 13,
     "🔴": 1
    }
   },
   "2026-10": {
-   "scored": 28,
-   "seo": 72.4,
-   "aeo": 64.3,
-   "geo": 77.5,
-   "overall": 71.3,
+   "scored": 29,
+   "seo": 71.4,
+   "aeo": 63.1,
+   "geo": 77.6,
+   "overall": 70.6,
    "grades": {
     "🟢": 15,
-    "🟡": 12,
+    "🟡": 13,
     "🔴": 1
    }
   },
@@ -1057,25 +1057,25 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
-     "published_at": "2026-12-02"
+     "published_at": "2026-12-03"
     },
     {
      "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
      "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
      "platform": "youtube_short",
      "account": "CFS KOREA",
-     "published_at": "2026-11-16"
+     "published_at": "2026-11-17"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
-   "count": 712,
-   "share": 49.0,
+   "count": 713,
+   "share": 49.1,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1089,14 +1089,14 @@
      "url": "https://www.youtube.com/watch?v=5Bl7bNBexso",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2024-11-03"
+     "published_at": "2024-11-04"
     },
     {
      "title": "제주 주차장 콘크리트 폴리싱",
      "url": "https://www.youtube.com/watch?v=cHarUSyAVkY",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2024-10-24"
+     "published_at": "2024-10-25"
     }
    ]
   },
@@ -1141,18 +1141,18 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
-     "published_at": "2026-12-02"
+     "published_at": "2026-12-03"
     },
     {
      "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
      "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
      "platform": "youtube_short",
      "account": "CFS KOREA",
-     "published_at": "2026-11-16"
+     "published_at": "2026-11-17"
     }
    ]
   },
@@ -1197,18 +1197,18 @@
      "published_at": "2026-12-10"
     },
     {
+     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
+     "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
+     "platform": "youtube_long",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-03"
+    },
+    {
      "title": "🤔 하드너도 종류가 있나요? 소듐·리튬 2종류, 현장 기준으로 정리했어요",
      "url": "https://www.instagram.com/p/DgeVFRRmo0D/",
      "platform": "instagram_post",
      "account": "CFS KOREA",
      "published_at": "2026-12-03"
-    },
-    {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
-     "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
-     "platform": "youtube_long",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-02"
     }
    ]
   },
@@ -1397,7 +1397,7 @@
      "url": "https://www.youtube.com/watch?v=5P4_X2S04r0",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2021-09-06"
+     "published_at": "2021-09-07"
     },
     {
      "title": "브랜드의 소재를, 공간의 시그니처로",
@@ -1526,18 +1526,18 @@
    "share": 0.2,
    "examples": [
     {
+     "title": "에르메스 매장 바닥의 비밀",
+     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-03"
+    },
+    {
      "title": "6,000평 쿠팡 물류창고 콘크리트 폴리싱 시공",
      "url": "https://www.instagram.com/p/DfT8gj9D8IS/",
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-03"
-    },
-    {
-     "title": "에르메스 매장 바닥의 비밀",
-     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-02"
     },
     {
      "title": "6,000평 쿠팡 물류센터 폴리싱(대규모+완성도 유지)",
@@ -1602,7 +1602,7 @@
   {
    "platform": "youtube_short",
    "account_name": "올인원 이엔씨",
-   "published_at": "2026-11-02",
+   "published_at": "2026-11-03",
    "title": "에르메스 매장 바닥의 비밀",
    "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
    "seo_score": 14,
