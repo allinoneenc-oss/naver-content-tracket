@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T08:46:34+09:00",
+  "generated_at": "2026-12-10T21:22:44+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
-  "excluded_good": 235,
+  "excluded_good": 237,
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
   "total_items": 1231
@@ -454,7 +454,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 222,
+     "views": 227,
      "likes": 32,
      "seo": 57,
      "aeo": 89,
@@ -472,7 +472,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 116.69
+     "priority": 116.75
     },
     {
      "id": "https://blog.naver.com/kyk123146/224482073593",
@@ -512,7 +512,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 35,
+     "views": 36,
      "likes": 22,
      "seo": 74,
      "aeo": 81,
@@ -540,7 +540,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 112.14
+     "priority": 112.21
     },
     {
      "id": "https://blog.naver.com/kyk123146/224507187623",
@@ -551,7 +551,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "건식 패널/써모플렉스 테라조",
-     "views": 16,
+     "views": 21,
      "likes": 26,
      "seo": 74,
      "aeo": 90,
@@ -574,7 +574,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 106.18
+     "priority": 106.85
     },
     {
      "id": "https://blog.naver.com/kyk123146/224405992511",
@@ -619,7 +619,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조 시공",
-     "views": 62,
+     "views": 63,
      "likes": 26,
      "seo": 63,
      "aeo": 83,
@@ -647,7 +647,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 100.2
+     "priority": 100.24
     },
     {
      "id": "https://blog.naver.com/kyk123146/224413680617",
@@ -658,7 +658,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 54,
+     "views": 55,
      "likes": 38,
      "seo": 59,
      "aeo": 97,
@@ -686,7 +686,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 97.44
+     "priority": 97.49
     },
     {
      "id": "https://blog.naver.com/kyk123159/224474254136",
@@ -949,7 +949,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 228,
+     "views": 231,
      "likes": 25,
      "seo": 74,
      "aeo": 83,
@@ -972,7 +972,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 79.56
+     "priority": 79.59
     },
     {
      "id": "https://blog.naver.com/kyk123159/224508535195",
@@ -2219,7 +2219,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "디자인 치핑",
-     "views": 206,
+     "views": 207,
      "likes": 30,
      "seo": 74,
      "aeo": 90,
@@ -2242,7 +2242,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 47.5
+     "priority": 47.51
     },
     {
      "id": "https://blog.naver.com/kyk123146/224304006213",
@@ -6964,7 +6964,7 @@
      "media": "youtube_long",
      "title": "온천천카페거리마루샌딩 마루바닥",
      "url": "https://www.youtube.com/watch?v=e1XtWa6D74I",
-     "published_at": "2022-09-20",
+     "published_at": "2022-09-19",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
@@ -7008,7 +7008,7 @@
      "media": "youtube_long",
      "title": "콘크리트폴리싱 대구 카페바닥인테리어",
      "url": "https://www.youtube.com/watch?v=GFRs9lPGgBU",
-     "published_at": "2022-07-11",
+     "published_at": "2022-07-10",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -7052,7 +7052,7 @@
      "media": "youtube_long",
      "title": "주차장 바닥, 왜 자꾸 벗겨질까? 코팅식 바닥재와 콘크리트 폴리싱의 차이",
      "url": "https://www.youtube.com/watch?v=X4J5C_XsJmI",
-     "published_at": "2026-04-09",
+     "published_at": "2026-04-08",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -7095,7 +7095,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1346,
+     "views": 1348,
      "likes": 3,
      "seo": 67,
      "aeo": 81,
@@ -7174,7 +7174,7 @@
      "media": "youtube_long",
      "title": "거제도 카페바닥 콘크리트폴리싱",
      "url": "https://www.youtube.com/watch?v=Qt0nePwC92U",
-     "published_at": "2022-08-26",
+     "published_at": "2022-08-25",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -7218,11 +7218,11 @@
      "media": "youtube_long",
      "title": "헬스장 바닥, 어떤 마감이 좋을까? 🏋️ 고중량 장비를 견뎌야 하는 헬스장에서 선택한 바닥 공법!!",
      "url": "https://www.youtube.com/watch?v=akqW5oSUc44",
-     "published_at": "2026-03-06",
+     "published_at": "2026-03-05",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 273,
+     "views": 275,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7250,14 +7250,14 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 45.83
+     "priority": 45.85
     },
     {
      "id": "https://www.youtube.com/watch",
      "media": "youtube_long",
      "title": "양산 콘크리트 외벽 청소 스케치 영상",
      "url": "https://www.youtube.com/watch?v=5P4_X2S04r0",
-     "published_at": "2021-09-07",
+     "published_at": "2021-09-06",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -7301,11 +7301,11 @@
      "media": "youtube_long",
      "title": "김천전원주택 차고바닥작업 콘크리트폴리싱",
      "url": "https://www.youtube.com/watch?v=rYl9ZNV6er8",
-     "published_at": "2022-09-19",
+     "published_at": "2022-09-18",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7578,
+     "views": 7584,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7345,7 +7345,7 @@
      "media": "youtube_long",
      "title": "울산 공장 콘크리트 폴리싱!",
      "url": "https://www.youtube.com/watch?v=5Bl7bNBexso",
-     "published_at": "2024-11-04",
+     "published_at": "2024-11-03",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -7389,11 +7389,11 @@
      "media": "youtube_long",
      "title": "디자인과 관리를 한 번에!! 트렌디한 베이커리에서 선택한 바닥의 정체!!",
      "url": "https://www.youtube.com/watch?v=GxeE1Ix13AU",
-     "published_at": "2026-04-15",
+     "published_at": "2026-04-14",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 287,
+     "views": 290,
      "likes": 3,
      "seo": 83,
      "aeo": 81,
@@ -7421,14 +7421,14 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 25.96
+     "priority": 25.98
     },
     {
      "id": "https://www.youtube.com/watch",
      "media": "youtube_long",
      "title": "제주 주차장 콘크리트 폴리싱",
      "url": "https://www.youtube.com/watch?v=cHarUSyAVkY",
-     "published_at": "2024-10-25",
+     "published_at": "2024-10-24",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -7476,7 +7476,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "렌탈·교육",
-     "views": 648,
+     "views": 651,
      "likes": 4,
      "seo": 100,
      "aeo": 90,
@@ -7499,7 +7499,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 24.07
+     "priority": 24.09
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7549,7 +7549,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 508,
+     "views": 509,
      "likes": 3,
      "seo": 100,
      "aeo": 71,
@@ -7577,7 +7577,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 21.04
+     "priority": 21.05
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7622,7 +7622,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 912,
+     "views": 914,
      "likes": 7,
      "seo": 100,
      "aeo": 70,
@@ -7650,14 +7650,14 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 19.36
+     "priority": 19.37
     },
     {
      "id": "https://www.youtube.com/watch",
      "media": "youtube_long",
      "title": "대리석연마 하이라이트~",
      "url": "https://www.youtube.com/watch?v=P8NsFfZ9F8Q",
-     "published_at": "2022-08-10",
+     "published_at": "2022-08-09",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -7701,7 +7701,7 @@
      "media": "youtube_long",
      "title": "현장 규모가 클수록, 작업은 더 스마트하게! 대형 현장을 지배하는 원격제어 바닥 연마기, CFS-N86 🚀",
      "url": "https://www.youtube.com/watch?v=hrfuVE-MAC0",
-     "published_at": "2025-12-30",
+     "published_at": "2025-12-29",
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
@@ -7793,7 +7793,7 @@
      "media": "youtube_long",
      "title": "현장 진입은 가볍게, 작업 활용도는 폭넓게! 작아서 더 쓰임 많은 컴팩트 바닥 연마기, CFS-K320🔥",
      "url": "https://www.youtube.com/watch?v=_sT_wsQvXGc",
-     "published_at": "2026-01-05",
+     "published_at": "2026-01-04",
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
@@ -7836,7 +7836,7 @@
      "media": "youtube_short",
      "title": "에르메스 매장 바닥의 비밀",
      "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
-     "published_at": "2026-11-03",
+     "published_at": "2026-11-02",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
@@ -7921,7 +7921,7 @@
      "media": "youtube_short",
      "title": "공장 바닥 시공 에폭시 대신 콘크리트 폴리싱을 선택하는 이유 #콘크리트폴리싱 #공장바닥 #공장",
      "url": "https://www.youtube.com/shorts/BaEcobpx7sA",
-     "published_at": "2026-10-21",
+     "published_at": "2026-10-20",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "에폭시·우레탄",
@@ -7948,7 +7948,7 @@
      "media": "youtube_short",
      "title": "6,000평 공사를 AI에게 맡겼더니..?",
      "url": "https://www.youtube.com/shorts/dn4SDPNF7lI",
-     "published_at": "2026-10-26",
+     "published_at": "2026-10-25",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
@@ -7979,7 +7979,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 918,
+     "views": 924,
      "likes": 4,
      "seo": 43,
      "aeo": 43,
@@ -7995,34 +7995,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 130.78
-    },
-    {
-     "id": "https://www.youtube.com/shorts/OEIAMuTqoJo",
-     "media": "youtube_short",
-     "title": "골재와 색상의 무한한 조합! 테라조를 공간에 더해보세요 ✨",
-     "url": "https://www.youtube.com/shorts/OEIAMuTqoJo",
-     "published_at": "2026-10-01",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "테라조",
-     "views": 175,
-     "likes": 6,
-     "seo": 43,
-     "aeo": 29,
-     "geo": 79,
-     "overall": 50,
-     "grade": "🟡",
-     "issues": [],
-     "improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
-     "checklist": [
-      {
-       "label": "수정",
-       "text": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함"
-      }
-     ],
-     "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 130.47
+     "priority": 130.8
     },
     {
      "id": "https://www.youtube.com/shorts/Znlq5v5dQOA",
@@ -8079,6 +8052,33 @@
      "priority": 128.14
     },
     {
+     "id": "https://www.youtube.com/shorts/OEIAMuTqoJo",
+     "media": "youtube_short",
+     "title": "골재와 색상의 무한한 조합! 테라조를 공간에 더해보세요 ✨",
+     "url": "https://www.youtube.com/shorts/OEIAMuTqoJo",
+     "published_at": "2026-09-30",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": 175,
+     "likes": 6,
+     "seo": 43,
+     "aeo": 29,
+     "geo": 79,
+     "overall": 50,
+     "grade": "🟡",
+     "issues": [],
+     "improvement": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함",
+     "checklist": [
+      {
+       "label": "수정",
+       "text": "캡션·설명에 지역명+서비스명(등급)+시공 사실(위치·면적·공기) 추가해 SEO·AEO 보강, 원본 홈페이지 시공사례로 연결되는 링크 포함"
+      }
+     ],
+     "score_source": "시트 평가(보존 · 70=100 보정)",
+     "priority": 115.47
+    },
+    {
      "id": "https://www.youtube.com/shorts/lKIoeK_JdzQ",
      "media": "youtube_short",
      "title": "브랜드의 소재를, 공간의 시그니처로, 올인원이엔씨 테라조",
@@ -8131,7 +8131,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 742,
+     "views": 744,
      "likes": 12,
      "seo": 81,
      "aeo": 94,
@@ -8547,11 +8547,11 @@
      "media": "youtube_short",
      "title": "카페 콘크리트 폴리싱 마감 #카페콘크리트폴리싱 #카페콘크리트바닥 #카페바닥인테리어 #노출콘크리트인테리어 #콘크리트폴리싱 #콘크리트바닥광택 #올인원이엔씨 #shorts",
      "url": "https://www.youtube.com/shorts/ZKgc4p_ajdQ",
-     "published_at": "2025-04-23",
+     "published_at": "2025-04-22",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7754,
+     "views": 7757,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -8591,7 +8591,7 @@
      "media": "youtube_short",
      "title": "주차장 바닥 하나로 건물인상이 달라 보입니다",
      "url": "https://www.youtube.com/shorts/zR1QLwhRZr8",
-     "published_at": "2026-04-10",
+     "published_at": "2026-04-09",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "에폭시·우레탄",
@@ -8635,7 +8635,7 @@
      "media": "youtube_short",
      "title": "전원주택 마당 콘크리트폴리싱작업",
      "url": "https://www.youtube.com/shorts/7nYlt_1_D-U",
-     "published_at": "2022-07-11",
+     "published_at": "2022-07-10",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -8679,7 +8679,7 @@
      "media": "youtube_short",
      "title": "#shorts #센텀사무실 #바닥광택 #사무실이전청소 #데코타일바닥 #데코타일광택 #시티뷰",
      "url": "https://www.youtube.com/shorts/50ZKBupmH6Q",
-     "published_at": "2022-09-17",
+     "published_at": "2022-09-16",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "기타",
@@ -8723,7 +8723,7 @@
      "media": "youtube_short",
      "title": "공간의 목적에 맞는 테라조의 비밀",
      "url": "https://www.youtube.com/shorts/W8Ml1zbNu28",
-     "published_at": "2026-04-17",
+     "published_at": "2026-04-16",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
@@ -8767,7 +8767,7 @@
      "media": "youtube_short",
      "title": "거거익선, 큰 장비가 편한 이유",
      "url": "https://www.youtube.com/shorts/T8D1keE8uMI",
-     "published_at": "2026-06-04",
+     "published_at": "2026-06-03",
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
@@ -8811,7 +8811,7 @@
      "media": "youtube_short",
      "title": "온습도에 예민한 베이커리 주방, '이 바닥'이 정답인 이유!!",
      "url": "https://www.youtube.com/shorts/iPD5sHlfMek",
-     "published_at": "2026-06-22",
+     "published_at": "2026-06-21",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -8845,7 +8845,7 @@
      "media": "youtube_short",
      "title": "삭막한 콘크리트 바닥 매끄럽고 깔끔하게 만드는 법!",
      "url": "https://www.youtube.com/shorts/Ac9OUTj7eu0",
-     "published_at": "2024-11-18",
+     "published_at": "2024-11-17",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -8889,7 +8889,7 @@
      "media": "youtube_short",
      "title": "당신도 몰랐던 콘크리트의 다채로움",
      "url": "https://www.youtube.com/shorts/X6KAGe_AjIU",
-     "published_at": "2025-12-15",
+     "published_at": "2025-12-14",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -8933,7 +8933,7 @@
      "media": "youtube_short",
      "title": "공간에 대한 기억은 처음, 딱! 3초만에 결정!",
      "url": "https://www.youtube.com/shorts/5lwIrff37nU",
-     "published_at": "2025-12-03",
+     "published_at": "2025-12-02",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
@@ -8972,7 +8972,7 @@
      "media": "youtube_short",
      "title": "보이지 않더라도 묵묵히 공간을 빛나게 하는 일",
      "url": "https://www.youtube.com/shorts/mOyGx34Pr-E",
-     "published_at": "2025-12-08",
+     "published_at": "2025-12-07",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
@@ -9016,7 +9016,7 @@
      "media": "youtube_short",
      "title": "감성 맛집 카페 필승 공식! 표면 텍스처 인테리어",
      "url": "https://www.youtube.com/shorts/RveGrihq3rA",
-     "published_at": "2025-12-12",
+     "published_at": "2025-12-11",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
@@ -9064,7 +9064,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "에폭시·우레탄",
-     "views": 1519,
+     "views": 1520,
      "likes": 7,
      "seo": 86,
      "aeo": 84,
@@ -9128,7 +9128,7 @@
      "media": "youtube_short",
      "title": "규사 크리트 바닥으로 주방에서 미끄러지지 않고 안전하게!!",
      "url": "https://www.youtube.com/shorts/jkw5igUzsGw",
-     "published_at": "2024-11-21",
+     "published_at": "2024-11-20",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -9166,6 +9166,45 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 50.8
+    },
+    {
+     "id": "https://www.youtube.com/shorts/VGheHt7jM4c",
+     "media": "youtube_short",
+     "title": "다양한 것들이 한데 모여 완성되는 테라조 디자인",
+     "url": "https://www.youtube.com/shorts/VGheHt7jM4c",
+     "published_at": "2025-12-09",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": 585,
+     "likes": 3,
+     "seo": 79,
+     "aeo": 66,
+     "geo": 44,
+     "overall": 63,
+     "grade": "🟡",
+     "issues": [
+      "지역명 없음",
+      "원문·시공사례 링크 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 50.21
     },
     {
      "id": "https://www.youtube.com/shorts/mZb4J-bNK8Y",
@@ -9216,7 +9255,7 @@
      "media": "youtube_short",
      "title": "#shorts #콘크리트폴리싱 #광안리이자까야 #크랙보수 #아따마경치좋네",
      "url": "https://www.youtube.com/shorts/JjAEM0rRxDk",
-     "published_at": "2022-10-16",
+     "published_at": "2022-10-15",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -9260,7 +9299,7 @@
      "media": "youtube_short",
      "title": "식당 주방 바닥 고민이라면 꼭 알아야 할 바닥재",
      "url": "https://www.youtube.com/shorts/k30fOQdv3u0",
-     "published_at": "2026-04-29",
+     "published_at": "2026-04-28",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -9332,45 +9371,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 48.08
-    },
-    {
-     "id": "https://www.youtube.com/shorts/VGheHt7jM4c",
-     "media": "youtube_short",
-     "title": "다양한 것들이 한데 모여 완성되는 테라조 디자인",
-     "url": "https://www.youtube.com/shorts/VGheHt7jM4c",
-     "published_at": "2025-12-10",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "테라조",
-     "views": 585,
-     "likes": 3,
-     "seo": 79,
-     "aeo": 66,
-     "geo": 54,
-     "overall": 66,
-     "grade": "🟡",
-     "issues": [
-      "지역명 없음",
-      "원문·시공사례 링크 없음",
-      "Q&A 구조 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      },
-      {
-       "label": "링크",
-       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 47.81
     },
     {
      "id": "https://www.youtube.com/shorts/r4wpecxUQmQ",
@@ -9494,7 +9494,7 @@
      "media": "youtube_short",
      "title": "풍경과 조화를 이루는 감각적인 디자인 오브제",
      "url": "https://www.youtube.com/shorts/aC4D6TQCr9c",
-     "published_at": "2025-12-24",
+     "published_at": "2025-12-23",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
@@ -9538,11 +9538,11 @@
      "media": "youtube_short",
      "title": "#shorts #마루바닥 #마루샌딩 #카페마루바닥광택 #레스토랑마루바닥샌딩 #온천천데이트카페 #콘크리트폴리싱 #올인원폴리싱",
      "url": "https://www.youtube.com/shorts/4l67Ag0gs-M",
-     "published_at": "2022-09-15",
+     "published_at": "2022-09-14",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 10910,
+     "views": 10913,
      "likes": 59,
      "seo": 73,
      "aeo": 71,
@@ -9660,11 +9660,11 @@
      "media": "youtube_short",
      "title": "현장 많이 다니면 이런 장비 찾습니다 / 현장 고민을 줄여주는 밸런스형 바닥 연마기",
      "url": "https://www.youtube.com/shorts/YN7gEm6Hr_I",
-     "published_at": "2026-06-19",
+     "published_at": "2026-06-18",
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1488,
+     "views": 1491,
      "likes": 2,
      "seo": 100,
      "aeo": 71,
@@ -9733,7 +9733,7 @@
      "media": "youtube_short",
      "title": "들뜬 옥상 우레탄, 방치하지 마세요!",
      "url": "https://www.youtube.com/shorts/xdZeN_dMHDs",
-     "published_at": "2025-12-17",
+     "published_at": "2025-12-16",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "에폭시·우레탄",
@@ -9777,7 +9777,7 @@
      "media": "youtube_short",
      "title": "오래된 마루, 교체 없이 새것으로 만드는 방법✨✨",
      "url": "https://www.youtube.com/shorts/ZHQ0m6r6o8c",
-     "published_at": "2026-02-13",
+     "published_at": "2026-02-12",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
@@ -9816,7 +9816,7 @@
      "media": "youtube_short",
      "title": "상가 인테리어에서 가장 넓은 면적을 차지하는 바닥 ✨✨",
      "url": "https://www.youtube.com/shorts/PIJJs_UuWLQ",
-     "published_at": "2026-03-10",
+     "published_at": "2026-03-09",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
@@ -9860,7 +9860,7 @@
      "media": "youtube_short",
      "title": "전시 공간에 어울리는 바닥, 콘크리트 폴리싱",
      "url": "https://www.youtube.com/shorts/5XnR1i2xEA0",
-     "published_at": "2026-03-16",
+     "published_at": "2026-03-15",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
@@ -9899,11 +9899,11 @@
      "media": "youtube_short",
      "title": "평범한 콘크리트 벽, 공간의 포인트가 될 수 있을까?",
      "url": "https://www.youtube.com/shorts/5iKQoyeqIbo",
-     "published_at": "2026-05-12",
+     "published_at": "2026-05-11",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 751174,
+     "views": 751176,
      "likes": 631,
      "seo": 70,
      "aeo": 100,
@@ -9933,7 +9933,7 @@
      "media": "youtube_short",
      "title": "#shorts #양산마루샌딩작업 #콘크리트폴리싱 #마루광택 #올인원폴리싱",
      "url": "https://www.youtube.com/shorts/LnEGn2oZTms",
-     "published_at": "2022-09-13",
+     "published_at": "2022-09-12",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
@@ -10060,7 +10060,7 @@
      "media": "youtube_short",
      "title": "작은 균열 하나가, 바닥 수명을 좌우합니다",
      "url": "https://www.youtube.com/shorts/mbIxtWHjKtg",
-     "published_at": "2026-02-06",
+     "published_at": "2026-02-05",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
