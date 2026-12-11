@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-11T08:49:15+09:00",
-  "total_items": 1504,
+  "updated_at": "2026-12-11T21:16:29+09:00",
+  "total_items": 1508,
   "seed_items": 50,
-  "auto_items": 1281,
+  "auto_items": 1285,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -16,7 +16,7 @@
    "homepage": "홈페이지"
   },
   "business_lines": {
-   "패널": 10,
+   "패널": 11,
    "CFS장비": 276,
    "시공": 818
   },
@@ -42,38 +42,38 @@
   }
  },
  "total": {
-  "scored": 1452,
+  "scored": 1456,
   "seo": 89.6,
-  "aeo": 78.4,
-  "geo": 64.3,
+  "aeo": 78.5,
+  "geo": 64.4,
   "overall": 77.6,
   "grades": {
-   "🟢": 1073,
-   "🟡": 358,
+   "🟢": 1076,
+   "🟡": 359,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1066,
-   "seo": 87.3,
+   "scored": 1069,
+   "seo": 87.2,
    "aeo": 77.6,
    "geo": 64.6,
    "overall": 76.6,
    "grades": {
-    "🟢": 750,
-    "🟡": 295,
+    "🟢": 752,
+    "🟡": 296,
     "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 386,
+   "scored": 387,
    "seo": 96.1,
-   "aeo": 80.7,
-   "geo": 63.7,
-   "overall": 80.3,
+   "aeo": 80.8,
+   "geo": 63.8,
+   "overall": 80.4,
    "grades": {
-    "🟢": 323,
+    "🟢": 324,
     "🟡": 63,
     "🔴": 0
    }
@@ -81,13 +81,13 @@
  },
  "by_platform": {
   "blog": {
-   "scored": 1038,
+   "scored": 1039,
    "seo": 93.5,
    "aeo": 81.3,
    "geo": 61.4,
    "overall": 78.9,
    "grades": {
-    "🟢": 812,
+    "🟢": 813,
     "🟡": 217,
     "🔴": 9
    }
@@ -117,13 +117,13 @@
    }
   },
   "instagram_post": {
-   "scored": 16,
-   "seo": 81.9,
-   "aeo": 81.1,
-   "geo": 81.5,
-   "overall": 81.4,
+   "scored": 17,
+   "seo": 82.2,
+   "aeo": 82.2,
+   "geo": 82.6,
+   "overall": 82.2,
    "grades": {
-    "🟢": 12,
+    "🟢": 13,
     "🟡": 3,
     "🔴": 1
    }
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 90,
-   "seo": 78.1,
-   "aeo": 72.3,
-   "geo": 69.0,
-   "overall": 73.1,
+   "scored": 91,
+   "seo": 78.3,
+   "aeo": 72.6,
+   "geo": 69.4,
+   "overall": 73.4,
    "grades": {
-    "🟢": 49,
+    "🟢": 50,
     "🟡": 36,
     "🔴": 5
    }
@@ -175,27 +175,27 @@
    }
   },
   "homepage": {
-   "scored": 123,
-   "seo": 82.3,
-   "aeo": 67.5,
-   "geo": 76.4,
-   "overall": 75.4,
+   "scored": 124,
+   "seo": 82.0,
+   "aeo": 67.6,
+   "geo": 76.1,
+   "overall": 75.3,
    "grades": {
     "🟢": 92,
-    "🟡": 30,
+    "🟡": 31,
     "🔴": 1
    }
   }
  },
  "by_business_line": {
   "패널": {
-   "scored": 10,
-   "seo": 83.0,
-   "aeo": 81.3,
-   "geo": 64.0,
-   "overall": 76.2,
+   "scored": 11,
+   "seo": 83.6,
+   "aeo": 83.0,
+   "geo": 64.6,
+   "overall": 77.2,
    "grades": {
-    "🟢": 6,
+    "🟢": 7,
     "🟡": 4,
     "🔴": 0
    }
@@ -995,26 +995,26 @@
    }
   },
   "2026-09": {
-   "scored": 36,
-   "seo": 76.3,
-   "aeo": 76.1,
-   "geo": 71.5,
-   "overall": 74.7,
+   "scored": 37,
+   "seo": 75.4,
+   "aeo": 74.9,
+   "geo": 71.7,
+   "overall": 74.0,
    "grades": {
     "🟢": 22,
-    "🟡": 13,
+    "🟡": 14,
     "🔴": 1
    }
   },
   "2026-10": {
-   "scored": 29,
-   "seo": 71.4,
-   "aeo": 63.1,
-   "geo": 77.6,
-   "overall": 70.6,
+   "scored": 28,
+   "seo": 72.4,
+   "aeo": 64.3,
+   "geo": 77.5,
+   "overall": 71.3,
    "grades": {
     "🟢": 15,
-    "🟡": 13,
+    "🟡": 12,
     "🔴": 1
    }
   },
@@ -1031,14 +1031,14 @@
    }
   },
   "2026-12": {
-   "scored": 11,
-   "seo": 88.8,
-   "aeo": 91.7,
-   "geo": 75.3,
-   "overall": 85.2,
+   "scored": 15,
+   "seo": 86.6,
+   "aeo": 93.1,
+   "geo": 75.9,
+   "overall": 85.1,
    "grades": {
-    "🟢": 8,
-    "🟡": 3,
+    "🟢": 11,
+    "🟡": 4,
     "🔴": 0
    }
   }
@@ -1047,7 +1047,7 @@
   {
    "issue": "Q&A 구조 없음",
    "count": 862,
-   "share": 59.4,
+   "share": 59.2,
    "examples": [
     {
      "title": "연마 장비 고르기 막막할 때, 이 3가지만 알려주세요 | 평수·전원·바닥 상태 #shorts #연삭기 #연마기 #철거공사",
@@ -1057,25 +1057,25 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
+     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
-     "published_at": "2026-12-03"
+     "published_at": "2026-12-02"
     },
     {
      "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
      "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
      "platform": "youtube_short",
      "account": "CFS KOREA",
-     "published_at": "2026-11-17"
+     "published_at": "2026-11-16"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
    "count": 713,
-   "share": 49.1,
+   "share": 49.0,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1089,22 +1089,29 @@
      "url": "https://www.youtube.com/watch?v=5Bl7bNBexso",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2024-11-04"
+     "published_at": "2024-11-03"
     },
     {
      "title": "제주 주차장 콘크리트 폴리싱",
      "url": "https://www.youtube.com/watch?v=cHarUSyAVkY",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2024-10-25"
+     "published_at": "2024-10-24"
     }
    ]
   },
   {
    "issue": "시공 수치·스펙 없음",
-   "count": 615,
+   "count": 617,
    "share": 42.4,
    "examples": [
+    {
+     "title": "테라조 타설 vs 패널, 우리 공간에 맞는 시공 방법?",
+     "url": "https://allinone-enc.com/Post/?bmode=view&idx=176957273&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-11"
+    },
     {
      "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
      "url": "https://allinoneenc.tistory.com/16",
@@ -1118,20 +1125,13 @@
      "platform": "tistory",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-07"
-    },
-    {
-     "title": "🧱 바닥 하나 바꿨을 뿐인데, 공간 전체가 달라졌습니다 ✨",
-     "url": "https://www.instagram.com/p/DfEfFeGD1q-/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-10-29"
     }
    ]
   },
   {
    "issue": "질문형 제목 없음",
    "count": 530,
-   "share": 36.5,
+   "share": 36.4,
    "examples": [
     {
      "title": "연마 장비 고르기 막막할 때, 이 3가지만 알려주세요 | 평수·전원·바닥 상태 #shorts #연삭기 #연마기 #철거공사",
@@ -1141,26 +1141,33 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
+     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
-     "published_at": "2026-12-03"
+     "published_at": "2026-12-02"
     },
     {
      "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
      "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
      "platform": "youtube_short",
      "account": "CFS KOREA",
-     "published_at": "2026-11-17"
+     "published_at": "2026-11-16"
     }
    ]
   },
   {
    "issue": "지역명 없음",
-   "count": 345,
+   "count": 346,
    "share": 23.8,
    "examples": [
+    {
+     "title": "테라조 타설 vs 패널, 우리 공간에 맞는 시공 방법?",
+     "url": "https://allinone-enc.com/Post/?bmode=view&idx=176957273&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-11"
+    },
     {
      "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
      "url": "https://allinoneenc.tistory.com/16",
@@ -1174,34 +1181,27 @@
      "platform": "tistory",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-07"
-    },
-    {
-     "title": "🧱 올플로 테라조 패널, 양생 없이 조립만 하면 끝🏭",
-     "url": "https://www.instagram.com/p/DgZbgASj5Sy/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-30"
     }
    ]
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 272,
-   "share": 18.7,
+   "count": 273,
+   "share": 18.8,
    "examples": [
+    {
+     "title": "장비 하나로 철거·연마·폴리싱까지? 패드만 바꾸면 됩니다 | 집진기 연동 분진 제로 #shorts #연삭기 #연마기 #철거 #연마 #폴리싱",
+     "url": "https://www.youtube.com/shorts/Ubmp-JKZSvI",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-10"
+    },
     {
      "title": "100m 밖에서 리모컨으로 연마? 듀얼 레이저 가이드까지, 연삭기도 자동화 시대 #shorts #연삭기 #연마기 #바닥공사 #철거",
      "url": "https://www.youtube.com/shorts/PmeZWcQed0o",
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-12-10"
-    },
-    {
-     "title": "요즘 연삭 현장이 전부 이 장비로 바뀌는 이유 | 리모컨·탑승형 자동화 연삭기 CFS KOREA",
-     "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
-     "platform": "youtube_long",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-03"
     },
     {
      "title": "🤔 하드너도 종류가 있나요? 소듐·리튬 2종류, 현장 기준으로 정리했어요",
@@ -1242,29 +1242,29 @@
   },
   {
    "issue": "브랜드명 없음",
-   "count": 120,
-   "share": 8.3,
+   "count": 122,
+   "share": 8.4,
    "examples": [
+    {
+     "title": "회사의 첫 인상인 입구 계단부터 깨지고 엉망인 회사에 일을 맡기시겠어요?",
+     "url": "https://www.instagram.com/p/DgzORh0j3Hg/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-11"
+    },
+    {
+     "title": "테라조 타설 vs 패널, 우리 공간에 맞는 시공 방법?",
+     "url": "https://allinone-enc.com/Post/?bmode=view&idx=176957273&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-11"
+    },
     {
      "title": "공장 에폭시, 또 칠하실 건가요? 이번엔 갈아내고 끝내세요.",
      "url": "https://www.instagram.com/p/DgweX2Vj7pS/",
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-10"
-    },
-    {
-     "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
-     "url": "https://allinoneenc.tistory.com/16",
-     "platform": "tistory",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-08"
-    },
-    {
-     "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
-     "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
-     "platform": "homepage",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-30"
     }
    ]
   },
@@ -1383,7 +1383,7 @@
   {
    "issue": "해시태그·키워드 부족",
    "count": 8,
-   "share": 0.6,
+   "share": 0.5,
    "examples": [
     {
      "title": "속시원~~~한 외벽청소",
@@ -1397,7 +1397,7 @@
      "url": "https://www.youtube.com/watch?v=5P4_X2S04r0",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2021-09-07"
+     "published_at": "2021-09-06"
     },
     {
      "title": "브랜드의 소재를, 공간의 시그니처로",
@@ -1410,9 +1410,16 @@
   },
   {
    "issue": "본문 텍스트 부족",
-   "count": 6,
-   "share": 0.4,
+   "count": 7,
+   "share": 0.5,
    "examples": [
+    {
+     "title": "테라조 타설 vs 패널, 우리 공간에 맞는 시공 방법?",
+     "url": "https://allinone-enc.com/Post/?bmode=view&idx=176957273&t=board",
+     "platform": "homepage",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-11"
+    },
     {
      "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
      "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
@@ -1426,13 +1433,6 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-06"
-    },
-    {
-     "title": "테라조 설계 요소(골재·반사율·로고)",
-     "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-04-15"
     }
    ]
   },
@@ -1526,18 +1526,18 @@
    "share": 0.2,
    "examples": [
     {
-     "title": "에르메스 매장 바닥의 비밀",
-     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-03"
-    },
-    {
      "title": "6,000평 쿠팡 물류창고 콘크리트 폴리싱 시공",
      "url": "https://www.instagram.com/p/DfT8gj9D8IS/",
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-03"
+    },
+    {
+     "title": "에르메스 매장 바닥의 비밀",
+     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-02"
     },
     {
      "title": "6,000평 쿠팡 물류센터 폴리싱(대규모+완성도 유지)",
@@ -1602,7 +1602,7 @@
   {
    "platform": "youtube_short",
    "account_name": "올인원 이엔씨",
-   "published_at": "2026-11-03",
+   "published_at": "2026-11-02",
    "title": "에르메스 매장 바닥의 비밀",
    "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
    "seo_score": 14,

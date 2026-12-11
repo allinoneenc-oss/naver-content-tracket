@@ -1,10 +1,10 @@
 {
  "meta": {
-  "source": "구글 시트 · 홈페이지 탭",
-  "collected_at": "2026-12-10T21:16:59+09:00",
+  "source": "구글 시트 · 홈페이지 탭 (xlsx export 경유 · 읽기 429 우회)",
+  "collected_at": "2026-12-11T21:15:44+09:00",
   "sheet_id": "1Fj8SYpqvZdCo1YpSfh2FF7QW1lBOK-YO3IowhrUJGFY",
   "range": "홈페이지!A1:Z200",
-  "count": 123,
+  "count": 124,
   "columns": [
    "브랜드",
    "게시일",
@@ -2360,6 +2360,25 @@
    "shares": null,
    "saves": null,
    "comments": null,
+   "insight": null,
+   "page": "post",
+   "site": "allinonepolishing.imweb.me"
+  },
+  {
+   "id": "hw-176957273",
+   "brand_raw": "올인원E&C",
+   "account_name": "올인원 이엔씨",
+   "published_at": "2026-12-11",
+   "status": "발행",
+   "cover": null,
+   "title": "테라조 타설 vs 패널, 우리 공간에 맞는 시공 방법?",
+   "url": "https://allinone-enc.com/Post/?bmode=view&idx=176957273&t=board",
+   "keywords": "테라조 패널, 타설형 테라조",
+   "track": "발주자·인테리어 업체",
+   "views": 6,
+   "shares": null,
+   "saves": null,
+   "comments": 0,
    "insight": null,
    "page": "post",
    "site": "allinonepolishing.imweb.me"

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-11T08:49:15+09:00",
+  "updated_at": "2026-12-11T21:16:29+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -18,35 +18,35 @@
    "applies_to": "seo · aeo · geo · overall"
   },
   "counts": {
-   "naver_items": 1104,
+   "naver_items": 1105,
    "seed_matched": 24,
-   "auto_scored": 1080,
+   "auto_scored": 1081,
    "sheet_only_rows": 0,
    "seed_rows_total": 197
   }
  },
  "summary": {
   "total": {
-   "scored": 1104,
+   "scored": 1105,
    "seo": 92.2,
-   "aeo": 80.4,
+   "aeo": 80.5,
    "geo": 61.6,
    "overall": 78.2,
    "grades": {
-    "🟢": 840,
+    "🟢": 841,
     "🟡": 253,
     "🔴": 11
    }
   },
   "by_account": {
    "올인원 이엔씨": {
-    "scored": 829,
+    "scored": 830,
     "seo": 91.1,
     "aeo": 80.6,
     "geo": 63.5,
     "overall": 78.5,
     "grades": {
-     "🟢": 624,
+     "🟢": 625,
      "🟡": 194,
      "🔴": 11
     }
@@ -66,14 +66,14 @@
   },
   "by_business_line": {
    "패널": {
-    "count": 10,
-    "scored": 10,
-    "seo": 83.0,
-    "aeo": 81.3,
-    "geo": 64.0,
-    "overall": 76.2,
+    "count": 11,
+    "scored": 11,
+    "seo": 83.6,
+    "aeo": 83.0,
+    "geo": 64.6,
+    "overall": 77.2,
     "grades": {
-     "🟢": 6,
+     "🟢": 7,
      "🟡": 4,
      "🔴": 0
     }
@@ -107,13 +107,13 @@
   },
   "by_platform": {
    "blog": {
-    "scored": 1038,
+    "scored": 1039,
     "seo": 93.5,
     "aeo": 81.3,
     "geo": 61.4,
     "overall": 78.9,
     "grades": {
-     "🟢": 812,
+     "🟢": 813,
      "🟡": 217,
      "🔴": 9
     }
@@ -4247,28 +4247,28 @@
    }
   },
   "2026-12": {
-   "count": 2,
+   "count": 3,
    "total": {
-    "scored": 2,
-    "seo": 77.0,
-    "aeo": 95.0,
-    "geo": 52.0,
-    "overall": 74.5,
+    "scored": 3,
+    "seo": 81.3,
+    "aeo": 96.7,
+    "geo": 58.3,
+    "overall": 78.7,
     "grades": {
-     "🟢": 1,
+     "🟢": 2,
      "🟡": 1,
      "🔴": 0
     }
    },
    "by_account": {
     "올인원 이엔씨": {
-     "scored": 1,
-     "seo": 74.0,
-     "aeo": 90.0,
-     "geo": 43.0,
-     "overall": 69.0,
+     "scored": 2,
+     "seo": 82.0,
+     "aeo": 95.0,
+     "geo": 57.0,
+     "overall": 78.0,
      "grades": {
-      "🟢": 0,
+      "🟢": 1,
       "🟡": 1,
       "🔴": 0
      }
@@ -4288,13 +4288,13 @@
    },
    "by_platform": {
     "blog": {
-     "scored": 2,
-     "seo": 77.0,
-     "aeo": 95.0,
-     "geo": 52.0,
-     "overall": 74.5,
+     "scored": 3,
+     "seo": 81.3,
+     "aeo": 96.7,
+     "geo": 58.3,
+     "overall": 78.7,
      "grades": {
-      "🟢": 1,
+      "🟢": 2,
       "🟡": 1,
       "🔴": 0
      }
@@ -4311,6 +4311,24 @@
   }
  },
  "items": {
+  "https://blog.naver.com/kyk123146/224512592185": {
+   "seo_score": 90,
+   "aeo_score": 100,
+   "geo_score": 71,
+   "overall_score": 87,
+   "grade": "🟢",
+   "issues": [
+    "시공 수치·스펙 없음"
+   ],
+   "improvement": "본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
+   "source": "자동 평가(규칙 기반 v1)",
+   "raw": {
+    "seo": 63,
+    "aeo": 91,
+    "geo": 50
+   },
+   "business_line": "패널"
+  },
   "https://blog.naver.com/kyk123159/224508535195": {
    "seo_score": 80,
    "aeo_score": 100,
