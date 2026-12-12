@@ -1429,7 +1429,7 @@
    "Instagram 시드의 게시일과 실제 게시일이 다른 건이 있어 published_at은 공개 페이지 기준, 시트 게시일은 seed_date로 보존합니다."
   ],
   "aeo_geo_seo": {
-   "updated_at": "2026-12-13T08:53:32+09:00",
+   "updated_at": "2026-12-13T08:58:19+09:00",
    "fields": [
     "seo_score",
     "aeo_score",
