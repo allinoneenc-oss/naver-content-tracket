@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T08:46:06+09:00",
+  "generated_at": "2026-12-12T21:13:10+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -483,7 +483,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "올인원이엔씨",
-     "views": 49,
+     "views": 51,
      "likes": 31,
      "seo": 71,
      "aeo": 67,
@@ -501,7 +501,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 115.19
+     "priority": 115.3
     },
     {
      "id": "https://blog.naver.com/kyk123146/224494267880",
@@ -551,7 +551,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "건식 패널/써모플렉스 테라조",
-     "views": 22,
+     "views": 23,
      "likes": 27,
      "seo": 74,
      "aeo": 90,
@@ -574,7 +574,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 106.97
+     "priority": 107.08
     },
     {
      "id": "https://blog.naver.com/kyk123146/224405992511",
@@ -799,6 +799,33 @@
      "priority": 88.12
     },
     {
+     "id": "https://blog.naver.com/kyk123146/224491724626",
+     "media": "blog",
+     "title": "겨울철 콘크리트 바닥 '동해', 그냥 두면 바닥 다 뜯어냅니다",
+     "url": "https://blog.naver.com/kyk123146/224491724626",
+     "published_at": "2026-11-25",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "콘크리트 폴리싱",
+     "views": 34,
+     "likes": 30,
+     "seo": 100,
+     "aeo": 79,
+     "geo": 79,
+     "overall": 86,
+     "grade": "🟢",
+     "issues": [],
+     "improvement": "본문에 공정 단계·면적·공기 등 시공 사실을 표나 문장으로 보강(AEO), 질문형 소제목(FAQ) 추가",
+     "checklist": [
+      {
+       "label": "수정",
+       "text": "본문에 공정 단계·면적·공기 등 시공 사실을 표나 문장으로 보강(AEO), 질문형 소제목(FAQ) 추가"
+      }
+     ],
+     "score_source": "시트 평가(보존 · 70=100 보정)",
+     "priority": 85.46
+    },
+    {
      "id": "https://blog.naver.com/kyk123146/224470409569",
      "media": "blog",
      "title": "테라조 바닥 시공, 아직도 남들 하는 대로 고르시나요? 현장 조건 맞춤 공법 확인하세요!",
@@ -824,33 +851,6 @@
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
      "priority": 85.4
-    },
-    {
-     "id": "https://blog.naver.com/kyk123146/224491724626",
-     "media": "blog",
-     "title": "겨울철 콘크리트 바닥 '동해', 그냥 두면 바닥 다 뜯어냅니다",
-     "url": "https://blog.naver.com/kyk123146/224491724626",
-     "published_at": "2026-11-25",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "콘크리트 폴리싱",
-     "views": 33,
-     "likes": 30,
-     "seo": 100,
-     "aeo": 79,
-     "geo": 79,
-     "overall": 86,
-     "grade": "🟢",
-     "issues": [],
-     "improvement": "본문에 공정 단계·면적·공기 등 시공 사실을 표나 문장으로 보강(AEO), 질문형 소제목(FAQ) 추가",
-     "checklist": [
-      {
-       "label": "수정",
-       "text": "본문에 공정 단계·면적·공기 등 시공 사실을 표나 문장으로 보강(AEO), 질문형 소제목(FAQ) 추가"
-      }
-     ],
-     "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 85.39
     },
     {
      "id": "https://blog.naver.com/kyk123159/224449214896",
@@ -949,8 +949,8 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조 시공",
-     "views": 16,
-     "likes": 16,
+     "views": 18,
+     "likes": 18,
      "seo": 90,
      "aeo": 100,
      "geo": 71,
@@ -967,7 +967,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 79.78
+     "priority": 80.07
     },
     {
      "id": "https://blog.naver.com/kyk123146/224421007618",
@@ -2892,7 +2892,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 19,
+     "views": 22,
      "likes": 1,
      "seo": 90,
      "aeo": 86,
@@ -2910,7 +2910,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 90.61
+     "priority": 90.97
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3124,7 +3124,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 102,
+     "views": 103,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3142,7 +3142,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 79.88
+     "priority": 79.9
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3327,7 +3327,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 3320,
+     "views": 3322,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3936,7 +3936,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 67,
+     "views": 68,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3954,7 +3954,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 23.8
+     "priority": 23.83
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3965,7 +3965,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 63,
+     "views": 65,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3983,7 +3983,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 23.64
+     "priority": 23.72
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -4336,13 +4336,13 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "외부 환경에도 강하고",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=67AF19A32BA58442E122F85F5DA177373136&seedMediaType=SHORT_FORM",
-     "published_at": "2025-12-24",
+     "title": "타일 바닥은 줄눈 사이 곰팡이와 파손으로 인한 누수 위험이 큽니다. 반면 HACCP 인증 [크리트] 바닥은 다음과 같은 확실한 이점을 제공합니다.",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=956CAC99E3CE9EB3D90DD762BF1EB0A6CC10&seedMediaType=SHORT_FORM",
+     "published_at": "2026-04-29",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 46,
+     "views": 47,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -4360,14 +4360,14 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 22.83
+     "priority": 22.89
     },
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "타일 바닥은 줄눈 사이 곰팡이와 파손으로 인한 누수 위험이 큽니다. 반면 HACCP 인증 [크리트] 바닥은 다음과 같은 확실한 이점을 제공합니다.",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=956CAC99E3CE9EB3D90DD762BF1EB0A6CC10&seedMediaType=SHORT_FORM",
-     "published_at": "2026-04-29",
+     "title": "외부 환경에도 강하고",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=67AF19A32BA58442E122F85F5DA177373136&seedMediaType=SHORT_FORM",
+     "published_at": "2025-12-24",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",

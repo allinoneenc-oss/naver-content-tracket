@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T08:46:04+09:00",
+ "updated_at": "2026-12-12T21:13:06+09:00",
  "period": {
   "start": "2021-02-05",
   "end": "2026-12-11",
@@ -82,8 +82,8 @@
  "summary": {
   "total": {
    "count": 1105,
-   "views": 68487,
-   "likes": 106366,
+   "views": 68505,
+   "likes": 106368,
    "shares": 74,
    "comments": 52951,
    "views_known": 378,
@@ -92,8 +92,8 @@
   "by_platform": {
    "blog": {
     "count": 1039,
-    "views": 41960,
-    "likes": 106168,
+    "views": 41968,
+    "likes": 106170,
     "shares": 74,
     "comments": 52827,
     "views_known": 312,
@@ -101,7 +101,7 @@
    },
    "clip": {
     "count": 66,
-    "views": 26527,
+    "views": 26537,
     "likes": 198,
     "shares": 0,
     "comments": 124,
@@ -112,8 +112,8 @@
   "by_month": {
    "2026-12": {
     "count": 3,
-    "views": 38,
-    "likes": 74,
+    "views": 41,
+    "likes": 76,
     "shares": 0,
     "comments": 22,
     "views_known": 2,
@@ -121,7 +121,7 @@
    },
    "2026-11": {
     "count": 14,
-    "views": 375,
+    "views": 381,
     "likes": 241,
     "shares": 4,
     "comments": 70,
@@ -130,7 +130,7 @@
    },
    "2026-10": {
     "count": 11,
-    "views": 845,
+    "views": 846,
     "likes": 174,
     "shares": 5,
     "comments": 40,
@@ -139,7 +139,7 @@
    },
    "2026-09": {
     "count": 14,
-    "views": 15379,
+    "views": 15380,
     "likes": 267,
     "shares": 1,
     "comments": 57,
@@ -166,7 +166,7 @@
    },
    "2026-06": {
     "count": 16,
-    "views": 5443,
+    "views": 5446,
     "likes": 308,
     "shares": 2,
     "comments": 82,
@@ -184,7 +184,7 @@
    },
    "2026-04": {
     "count": 17,
-    "views": 1349,
+    "views": 1350,
     "likes": 482,
     "shares": 2,
     "comments": 135,
@@ -220,7 +220,7 @@
    },
    "2025-12": {
     "count": 9,
-    "views": 1581,
+    "views": 1584,
     "likes": 0,
     "shares": 0,
     "comments": 0,
@@ -727,27 +727,18 @@
    "2026-12": {
     "blog": {
      "count": 3,
-     "views": 38,
-     "likes": 74,
+     "views": 41,
+     "likes": 76,
      "shares": 0,
      "comments": 22,
      "views_known": 2,
      "shares_known": 3
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2026-11": {
     "blog": {
      "count": 8,
-     "views": 322,
+     "views": 325,
      "likes": 227,
      "shares": 4,
      "comments": 57,
@@ -756,7 +747,7 @@
     },
     "clip": {
      "count": 6,
-     "views": 53,
+     "views": 56,
      "likes": 14,
      "shares": 0,
      "comments": 13,
@@ -767,7 +758,7 @@
    "2026-10": {
     "blog": {
      "count": 6,
-     "views": 711,
+     "views": 712,
      "likes": 158,
      "shares": 5,
      "comments": 32,
@@ -796,7 +787,7 @@
     },
     "clip": {
      "count": 8,
-     "views": 14690,
+     "views": 14691,
      "likes": 63,
      "shares": 0,
      "comments": 21,
@@ -847,7 +838,7 @@
    "2026-06": {
     "blog": {
      "count": 8,
-     "views": 979,
+     "views": 980,
      "likes": 308,
      "shares": 2,
      "comments": 82,
@@ -856,7 +847,7 @@
     },
     "clip": {
      "count": 8,
-     "views": 4464,
+     "views": 4466,
      "likes": 0,
      "shares": 0,
      "comments": 0,
@@ -896,7 +887,7 @@
     },
     "clip": {
      "count": 4,
-     "views": 219,
+     "views": 220,
      "likes": 0,
      "shares": 0,
      "comments": 0,
@@ -965,18 +956,9 @@
     }
    },
    "2025-12": {
-    "blog": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
-    },
     "clip": {
      "count": 9,
-     "views": 1581,
+     "views": 1584,
      "likes": 0,
      "shares": 0,
      "comments": 0,
@@ -993,15 +975,6 @@
      "comments": 134,
      "views_known": 10,
      "shares_known": 13
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-10": {
@@ -1013,15 +986,6 @@
      "comments": 238,
      "views_known": 5,
      "shares_known": 16
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-09": {
@@ -1033,15 +997,6 @@
      "comments": 172,
      "views_known": 2,
      "shares_known": 11
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-08": {
@@ -1053,15 +1008,6 @@
      "comments": 305,
      "views_known": 1,
      "shares_known": 10
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-07": {
@@ -1073,15 +1019,6 @@
      "comments": 297,
      "views_known": 0,
      "shares_known": 10
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-06": {
@@ -1093,15 +1030,6 @@
      "comments": 240,
      "views_known": 0,
      "shares_known": 6
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-05": {
@@ -1113,15 +1041,6 @@
      "comments": 558,
      "views_known": 0,
      "shares_known": 11
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-04": {
@@ -1153,15 +1072,6 @@
      "comments": 984,
      "views_known": 7,
      "shares_known": 15
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-02": {
@@ -1173,15 +1083,6 @@
      "comments": 1853,
      "views_known": 9,
      "shares_known": 19
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2025-01": {
@@ -1193,15 +1094,6 @@
      "comments": 2422,
      "views_known": 12,
      "shares_known": 25
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-12": {
@@ -1213,15 +1105,6 @@
      "comments": 3005,
      "views_known": 15,
      "shares_known": 29
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-11": {
@@ -1233,15 +1116,6 @@
      "comments": 3372,
      "views_known": 19,
      "shares_known": 29
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-10": {
@@ -1253,15 +1127,6 @@
      "comments": 3181,
      "views_known": 18,
      "shares_known": 27
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-09": {
@@ -1273,15 +1138,6 @@
      "comments": 3239,
      "views_known": 18,
      "shares_known": 27
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-08": {
@@ -1293,15 +1149,6 @@
      "comments": 3512,
      "views_known": 20,
      "shares_known": 30
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-07": {
@@ -1313,15 +1160,6 @@
      "comments": 4081,
      "views_known": 19,
      "shares_known": 28
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-06": {
@@ -1333,15 +1171,6 @@
      "comments": 4122,
      "views_known": 18,
      "shares_known": 27
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-05": {
@@ -1353,15 +1182,6 @@
      "comments": 4129,
      "views_known": 20,
      "shares_known": 30
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-04": {
@@ -1373,15 +1193,6 @@
      "comments": 3393,
      "views_known": 27,
      "shares_known": 40
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-03": {
@@ -1393,15 +1204,6 @@
      "comments": 2737,
      "views_known": 0,
      "shares_known": 20
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-02": {
@@ -1413,15 +1215,6 @@
      "comments": 2615,
      "views_known": 0,
      "shares_known": 19
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2024-01": {
@@ -1433,15 +1226,6 @@
      "comments": 2997,
      "views_known": 0,
      "shares_known": 31
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-12": {
@@ -1453,15 +1237,6 @@
      "comments": 1914,
      "views_known": 0,
      "shares_known": 32
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-11": {
@@ -1473,15 +1248,6 @@
      "comments": 810,
      "views_known": 0,
      "shares_known": 44
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-10": {
@@ -1493,15 +1259,6 @@
      "comments": 281,
      "views_known": 0,
      "shares_known": 20
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-09": {
@@ -1513,15 +1270,6 @@
      "comments": 168,
      "views_known": 0,
      "shares_known": 17
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-08": {
@@ -1533,15 +1281,6 @@
      "comments": 48,
      "views_known": 0,
      "shares_known": 15
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-07": {
@@ -1553,15 +1292,6 @@
      "comments": 27,
      "views_known": 0,
      "shares_known": 16
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-06": {
@@ -1573,15 +1303,6 @@
      "comments": 33,
      "views_known": 0,
      "shares_known": 21
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-05": {
@@ -1593,15 +1314,6 @@
      "comments": 21,
      "views_known": 0,
      "shares_known": 20
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-04": {
@@ -1613,15 +1325,6 @@
      "comments": 12,
      "views_known": 0,
      "shares_known": 15
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-03": {
@@ -1633,15 +1336,6 @@
      "comments": 12,
      "views_known": 0,
      "shares_known": 15
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-02": {
@@ -1653,15 +1347,6 @@
      "comments": 13,
      "views_known": 0,
      "shares_known": 13
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2023-01": {
@@ -1673,15 +1358,6 @@
      "comments": 2,
      "views_known": 0,
      "shares_known": 3
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-11": {
@@ -1693,15 +1369,6 @@
      "comments": 4,
      "views_known": 0,
      "shares_known": 23
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-10": {
@@ -1713,15 +1380,6 @@
      "comments": 7,
      "views_known": 0,
      "shares_known": 31
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-09": {
@@ -1733,15 +1391,6 @@
      "comments": 0,
      "views_known": 0,
      "shares_known": 20
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-08": {
@@ -1753,15 +1402,6 @@
      "comments": 3,
      "views_known": 0,
      "shares_known": 18
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-07": {
@@ -1773,15 +1413,6 @@
      "comments": 0,
      "views_known": 0,
      "shares_known": 8
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-06": {
@@ -1793,15 +1424,6 @@
      "comments": 1,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-05": {
@@ -1813,15 +1435,6 @@
      "comments": 0,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-03": {
@@ -1833,15 +1446,6 @@
      "comments": 0,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-02": {
@@ -1853,15 +1457,6 @@
      "comments": 1,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2022-01": {
@@ -1873,15 +1468,6 @@
      "comments": 1,
      "views_known": 0,
      "shares_known": 1
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-11": {
@@ -1893,15 +1479,6 @@
      "comments": 72,
      "views_known": 0,
      "shares_known": 22
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-10": {
@@ -1913,15 +1490,6 @@
      "comments": 47,
      "views_known": 0,
      "shares_known": 19
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-09": {
@@ -1933,15 +1501,6 @@
      "comments": 13,
      "views_known": 0,
      "shares_known": 16
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-08": {
@@ -1953,15 +1512,6 @@
      "comments": 72,
      "views_known": 0,
      "shares_known": 12
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-07": {
@@ -1973,15 +1523,6 @@
      "comments": 38,
      "views_known": 0,
      "shares_known": 6
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-06": {
@@ -1993,15 +1534,6 @@
      "comments": 73,
      "views_known": 0,
      "shares_known": 10
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-05": {
@@ -2013,15 +1545,6 @@
      "comments": 35,
      "views_known": 0,
      "shares_known": 10
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-04": {
@@ -2033,15 +1556,6 @@
      "comments": 18,
      "views_known": 0,
      "shares_known": 4
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-03": {
@@ -2053,15 +1567,6 @@
      "comments": 50,
      "views_known": 0,
      "shares_known": 9
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    },
    "2021-02": {
@@ -2073,23 +1578,14 @@
      "comments": 42,
      "views_known": 0,
      "shares_known": 16
-    },
-    "clip": {
-     "count": 0,
-     "views": 0,
-     "likes": 0,
-     "shares": 0,
-     "comments": 0,
-     "views_known": 0,
-     "shares_known": 0
     }
    }
   },
   "by_year": {
    "2026": {
     "count": 149,
-    "views": 33792,
-    "likes": 3786,
+    "views": 33807,
+    "likes": 3788,
     "shares": 34,
     "comments": 1029,
     "views_known": 148,
@@ -2097,7 +1593,7 @@
    },
    "2025": {
     "count": 159,
-    "views": 9179,
+    "views": 9182,
     "likes": 14295,
     "shares": 37,
     "comments": 7721,
@@ -2146,8 +1642,8 @@
     "account_id": "kyk123146",
     "account_name": "올인원 이엔씨",
     "count": 830,
-    "views": 13668,
-    "likes": 57877,
+    "views": 13679,
+    "likes": 57879,
     "shares": 55,
     "comments": 27867,
     "views_known": 104,
@@ -2155,8 +1651,8 @@
     "by_platform": {
      "blog": {
       "count": 787,
-      "views": 6795,
-      "likes": 57783,
+      "views": 6803,
+      "likes": 57785,
       "shares": 55,
       "comments": 27800,
       "views_known": 61,
@@ -2164,7 +1660,7 @@
      },
      "clip": {
       "count": 43,
-      "views": 6873,
+      "views": 6876,
       "likes": 94,
       "shares": 0,
       "comments": 67,
@@ -2172,14 +1668,69 @@
       "shares_known": 0
      }
     },
-    "by_year": {},
+    "by_year": {
+     "2026": {
+      "count": 90,
+      "views": 11365,
+      "likes": 1951,
+      "shares": 22,
+      "comments": 579,
+      "views_known": 90,
+      "shares_known": 55
+     },
+     "2025": {
+      "count": 117,
+      "views": 2314,
+      "likes": 7596,
+      "shares": 32,
+      "comments": 4383,
+      "views_known": 14,
+      "shares_known": 109
+     },
+     "2024": {
+      "count": 163,
+      "views": 0,
+      "likes": 28872,
+      "shares": 1,
+      "comments": 19087,
+      "views_known": 0,
+      "shares_known": 163
+     },
+     "2023": {
+      "count": 231,
+      "views": 0,
+      "likes": 18302,
+      "shares": 0,
+      "comments": 3341,
+      "views_known": 0,
+      "shares_known": 231
+     },
+     "2022": {
+      "count": 105,
+      "views": 0,
+      "likes": 347,
+      "shares": 0,
+      "comments": 17,
+      "views_known": 0,
+      "shares_known": 105
+     },
+     "2021": {
+      "count": 124,
+      "views": 0,
+      "likes": 811,
+      "shares": 0,
+      "comments": 460,
+      "views_known": 0,
+      "shares_known": 124
+     }
+    },
     "total_shares": 55
    },
    "kyk123159": {
     "account_id": "kyk123159",
     "account_name": "CFS KOREA",
     "count": 275,
-    "views": 54819,
+    "views": 54826,
     "likes": 48489,
     "shares": 19,
     "comments": 25084,
@@ -2197,7 +1748,7 @@
      },
      "clip": {
       "count": 23,
-      "views": 19654,
+      "views": 19661,
       "likes": 104,
       "shares": 0,
       "comments": 57,
@@ -2205,7 +1756,35 @@
       "shares_known": 0
      }
     },
-    "by_year": {},
+    "by_year": {
+     "2026": {
+      "count": 59,
+      "views": 22442,
+      "likes": 1837,
+      "shares": 12,
+      "comments": 450,
+      "views_known": 58,
+      "shares_known": 38
+     },
+     "2025": {
+      "count": 42,
+      "views": 6868,
+      "likes": 6699,
+      "shares": 5,
+      "comments": 3338,
+      "views_known": 42,
+      "shares_known": 40
+     },
+     "2024": {
+      "count": 174,
+      "views": 25516,
+      "likes": 39953,
+      "shares": 2,
+      "comments": 21296,
+      "views_known": 174,
+      "shares_known": 174
+     }
+    },
     "total_shares": 19
    }
   },
@@ -2213,8 +1792,8 @@
    "kyk123146": {
     "2026-12": {
      "count": 2,
-     "views": 38,
-     "likes": 43,
+     "views": 41,
+     "likes": 45,
      "shares": 0,
      "comments": 18,
      "views_known": 2,
@@ -2222,7 +1801,7 @@
     },
     "2026-11": {
      "count": 9,
-     "views": 240,
+     "views": 243,
      "likes": 125,
      "shares": 1,
      "comments": 30,
@@ -2231,7 +1810,7 @@
     },
     "2026-10": {
      "count": 7,
-     "views": 629,
+     "views": 630,
      "likes": 92,
      "shares": 0,
      "comments": 26,
@@ -2240,7 +1819,7 @@
     },
     "2026-09": {
      "count": 8,
-     "views": 676,
+     "views": 677,
      "likes": 132,
      "shares": 1,
      "comments": 36,
@@ -2267,7 +1846,7 @@
     },
     "2026-06": {
      "count": 8,
-     "views": 635,
+     "views": 636,
      "likes": 119,
      "shares": 1,
      "comments": 43,
@@ -2285,7 +1864,7 @@
     },
     "2026-04": {
      "count": 11,
-     "views": 968,
+     "views": 969,
      "likes": 247,
      "shares": 2,
      "comments": 75,
@@ -2321,7 +1900,7 @@
     },
     "2025-12": {
      "count": 7,
-     "views": 1458,
+     "views": 1459,
      "likes": 0,
      "shares": 0,
      "comments": 0,
@@ -2836,7 +2415,7 @@
     },
     "2026-11": {
      "count": 5,
-     "views": 135,
+     "views": 138,
      "likes": 116,
      "shares": 3,
      "comments": 40,
@@ -2881,7 +2460,7 @@
     },
     "2026-06": {
      "count": 8,
-     "views": 4808,
+     "views": 4810,
      "likes": 189,
      "shares": 1,
      "comments": 39,
@@ -2935,7 +2514,7 @@
     },
     "2025-12": {
      "count": 2,
-     "views": 123,
+     "views": 125,
      "likes": 0,
      "shares": 0,
      "comments": 0,
@@ -3092,8 +2671,8 @@
    "kyk123146": {
     "blog": {
      "count": 787,
-     "views": 6795,
-     "likes": 57783,
+     "views": 6803,
+     "likes": 57785,
      "shares": 55,
      "comments": 27800,
      "views_known": 61,
@@ -3101,7 +2680,7 @@
     },
     "clip": {
      "count": 43,
-     "views": 6873,
+     "views": 6876,
      "likes": 94,
      "shares": 0,
      "comments": 67,
@@ -3121,7 +2700,7 @@
     },
     "clip": {
      "count": 23,
-     "views": 19654,
+     "views": 19661,
      "likes": 104,
      "shares": 0,
      "comments": 57,
@@ -3134,8 +2713,8 @@
    "kyk123146": {
     "2026": {
      "count": 90,
-     "views": 11355,
-     "likes": 1949,
+     "views": 11365,
+     "likes": 1951,
      "shares": 22,
      "comments": 579,
      "views_known": 90,
@@ -3143,7 +2722,7 @@
     },
     "2025": {
      "count": 117,
-     "views": 2313,
+     "views": 2314,
      "likes": 7596,
      "shares": 32,
      "comments": 4383,
@@ -3190,7 +2769,7 @@
    "kyk123159": {
     "2026": {
      "count": 59,
-     "views": 22437,
+     "views": 22442,
      "likes": 1837,
      "shares": 12,
      "comments": 450,
@@ -3199,7 +2778,7 @@
     },
     "2025": {
      "count": 42,
-     "views": 6866,
+     "views": 6868,
      "likes": 6699,
      "shares": 5,
      "comments": 3338,
@@ -3231,8 +2810,8 @@
    "published_at": "2026-12-11",
    "published_at_full": "2026-12-11T16:24:32.425000+09:00",
    "url": "https://blog.naver.com/kyk123146/224512592185",
-   "views": 16,
-   "likes": 16,
+   "views": 18,
+   "likes": 18,
    "shares": 0,
    "comments": 7,
    "duration": null,
@@ -3273,7 +2852,7 @@
    "published_at": "2026-12-07",
    "published_at_full": "2026-12-07T14:12:20.473000+09:00",
    "url": "https://blog.naver.com/kyk123146/224507187623",
-   "views": 22,
+   "views": 23,
    "likes": 27,
    "shares": 0,
    "comments": 11,
@@ -3315,7 +2894,7 @@
    "published_at": "2026-11-25",
    "published_at_full": "2026-11-25T16:53:57.382000+09:00",
    "url": "https://blog.naver.com/kyk123146/224491724626",
-   "views": 33,
+   "views": 34,
    "likes": 30,
    "shares": 0,
    "comments": 5,
@@ -3323,6 +2902,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "02D46DD1A61C185BF106E18B34F8D0906BF6",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "이 매장 바닥, 대리석 아니에요.",
+   "content": "이 매장 바닥, 대리석 아니에요.\n\n새 바닥을 깐 게 아니라\n기존 콘크리트 바닥을 갈고, 연마해서 만든 바닥입니다.\n\n기존 바닥을 살려 철거 부담은 줄이고,\n광택도 골재 크기도 원하는 무드대로.\n예쁜데 관리는 물걸레질만으로 끝.\n\n분위기가 생명인 카페, 쇼룸에서 찾는 이유입니다.\n\n이런 바닥, 우리 매장에도?\n댓글에 '폴리싱' 남겨주세요.\n\n설계·시공 문의 1666-1413\n\n#콘크리트폴리싱 #폴리싱바닥 #매장바닥 #카페인테리어 #올인원이엔씨",
+   "category": "클립",
+   "published_at": "2026-11-23",
+   "published_at_full": "2026-11-23T09:47:29+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=02D46DD1A61C185BF106E18B34F8D0906BF6&seedMediaType=SHORT_FORM",
+   "views": 3,
+   "likes": 2,
+   "shares": null,
+   "comments": 2,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3357,7 +2957,7 @@
    "published_at": "2026-11-18",
    "published_at_full": "2026-11-18T15:25:06.646000+09:00",
    "url": "https://blog.naver.com/kyk123146/224482073593",
-   "views": 49,
+   "views": 51,
    "likes": 31,
    "shares": 0,
    "comments": 7,
@@ -3365,6 +2965,69 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "DD74391BC42F986C5FE7429133EFF5AEDB88",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "겨울철 타설 대신 바닥시공 완성하는 방법!",
+   "content": "겨울철 타설 대신 바닥시공 완성하는 방법!",
+   "category": "클립",
+   "published_at": "2026-11-16",
+   "published_at_full": "2026-11-16T15:17:28+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=DD74391BC42F986C5FE7429133EFF5AEDB88&seedMediaType=SHORT_FORM",
+   "views": 9,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "7671B1D7DB275A701D0B5508C624B1E34B8C",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "추운 겨울 인건비 걱정 없이 시공 늘리는 방법!",
+   "content": "추운 겨울 인건비 걱정 없이 시공 늘리는 방법!",
+   "category": "클립",
+   "published_at": "2026-11-16",
+   "published_at_full": "2026-11-16T15:21:14+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=7671B1D7DB275A701D0B5508C624B1E34B8C&seedMediaType=SHORT_FORM",
+   "views": 8,
+   "likes": 5,
+   "shares": null,
+   "comments": 5,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "3311F028CFB7938B0FD2DED0B06BBC892E14",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "조립하는 바닥이라고 들어봤나?",
+   "content": "조립하는 바닥이라고 들어봤나?",
+   "category": "클립",
+   "published_at": "2026-11-16",
+   "published_at_full": "2026-11-16T19:00:00+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=3311F028CFB7938B0FD2DED0B06BBC892E14&seedMediaType=SHORT_FORM",
+   "views": 6,
+   "likes": 2,
+   "shares": null,
+   "comments": 2,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3386,6 +3049,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "BB2360389928F39198B65D241B37B14007B5",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "500평 연마, 일반 연마기로 17일? 장비별 일수 계산해 봤습니다",
+   "content": "500평 연마, 일반 연마기로 17일? 장비별 일수 계산해 봤습니다\n\n지하주차장, 물류센터처럼 끝이 안 보이는 대형 현장.\n장비는 감이 아니라 '하루 작업량'으로 계산해 보세요.\n\n500평 현장, 장비별 소요일 계산\n- 일반 연마기 (하루 30평) 약 17일\n- CFS-KN86 (하루 약 45평) 약 11일\n- CFS-K920 (하루 100평) 5일\n- CFS-1000 (하루 150평) 약 3.3일\n\n※ 하루 작업량은 계산을 위한 가정값 기준 산술 예시입니다.…",
+   "category": "클립",
+   "published_at": "2026-11-10",
+   "published_at_full": "2026-11-10T17:00:00+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=BB2360389928F39198B65D241B37B14007B5&seedMediaType=SHORT_FORM",
+   "views": 22,
+   "likes": 1,
+   "shares": null,
+   "comments": 1,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3452,6 +3136,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "A08BC82442E929A2C709FC998C3C746B6983",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "줄눈 하나 없는 바닥, 어떻게 만들었을까?",
+   "content": "줄눈 하나 없는 바닥, 어떻게 만들었을까?",
+   "category": "클립",
+   "published_at": "2026-11-03",
+   "published_at_full": "2026-11-03T12:00:00+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=A08BC82442E929A2C709FC998C3C746B6983&seedMediaType=SHORT_FORM",
+   "views": 8,
+   "likes": 4,
+   "shares": null,
+   "comments": 3,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224459155643",
    "account_id": "kyk123159",
@@ -3470,6 +3175,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "0DAB6AE32E1D0C0C6D7CD0436A2F9BEDA882",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "🏭 6,000평. 축구장 약 3개 넓이의 바닥을 콘크리트 폴리싱으로 시공했습니다.",
+   "content": "🏭 6,000평. 축구장 약 3개 넓이의 바닥을 콘크리트 폴리싱으로 시공했습니다.\n콘크리트 폴리싱은 위에 덧바르는 방식이 아니라, 기존 바닥을 정밀하게 연마해서 본연의 광택과 강도를 끌어올리는 공법입니다.\n\n✔ 코팅처럼 벗겨질 걱정이 적어요\n✔ 기름·화학약품이 스며들기 어려워요\n✔ 지게차 등 중량물이 다녀도 쉽게 상하지 않아요\n✔ 넓은 면은 장비로, 디테일은 사람이 직접 마무리\n콘크리트 솔루션은? 올인원 E&C\n👉 견적이 궁금하다면? 프로필 링크에서 ‘1분 견…",
+   "category": "클립",
+   "published_at": "2026-10-26",
+   "published_at_full": "2026-10-26T09:33:08+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=0DAB6AE32E1D0C0C6D7CD0436A2F9BEDA882&seedMediaType=SHORT_FORM",
+   "views": 11,
+   "likes": 2,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3494,6 +3220,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "6BEF36A32B58191FBD6C24E10033CB9032CF",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "🏭 공장 바닥 하나 때문에 가동이 멈추면, 손실은 얼마일까요?",
+   "content": "🏭 공장 바닥 하나 때문에 가동이 멈추면, 손실은 얼마일까요?\n에폭시는 시간이 지나면 들뜨고 벗겨집니다. 보수할 때마다 작업을 세워야 하고, 그 시간만큼 공장 가동이 멈추죠.\n✅ 콘크리트 폴리싱은 다릅니다. 겉에 코팅을 덧입히는 게 아니라, 바닥 표면을 직접 갈아내고 강화제를 침투시켜 콘크리트 자체를 단단하게 만드는 공법입니다.\n그래서 기름이나 화학약품이 떨어져도 스며들지 않고, 수십 톤급 지게차가 쉴 새 없이 다녀도 바닥이 쉽게 상하지 않습니다.",
+   "category": "클립",
+   "published_at": "2026-10-21",
+   "published_at_full": "2026-10-21T14:40:12+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=6BEF36A32B58191FBD6C24E10033CB9032CF&seedMediaType=SHORT_FORM",
+   "views": 33,
+   "likes": 2,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224449214896",
    "account_id": "kyk123159",
@@ -3512,6 +3259,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "0E9E06F94367291469E3FD565A95B0ABAD55",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "기계값보다 무서운 건 매일 빠져나가는 현장 인건비입니다.",
+   "content": "기계값보다 무서운 건 매일 빠져나가는 현장 인건비입니다.\n장비 파는 입장에서 솔직히 계산해 드립니다.\n\n▪ 인부 3명 × 3일 이상 걸리던 현장을\n▪ 탑승형·리모컨 연마장비로 혼자서 반나절 만에\n▪ 우레탄·에폭시 제거부터 면갈이·폴리싱까지 한 대로\n▪ 집진기 연동으로 분진 청소 시간까지 절약\n\n거래처 보호를 위해 단가표는 배포하지 않습니다.\n주로 하시는 작업과 평수를 DM으로 남겨주시면\n담당자가 현장 맞춤 기종과 견적을 안내해 드립니다.\n\n렌탈·구입 문의 16…",
+   "category": "클립",
+   "published_at": "2026-10-20",
+   "published_at_full": "2026-10-20T16:15:53+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=0E9E06F94367291469E3FD565A95B0ABAD55&seedMediaType=SHORT_FORM",
+   "views": 45,
+   "likes": 6,
+   "shares": null,
+   "comments": 3,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3546,7 +3314,7 @@
    "published_at": "2026-10-14",
    "published_at_full": "2026-10-14T09:27:15.472000+09:00",
    "url": "https://blog.naver.com/kyk123146/224441088854",
-   "views": 214,
+   "views": 215,
    "likes": 29,
    "shares": 0,
    "comments": 4,
@@ -3554,6 +3322,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "5AB87866611BA551D4CED3B32D2F617EC61B",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "단순히 버려질 뻔한 폐자원이 세상에 단 하나뿐인 공간 디자인으로 다시 태어납니다.",
+   "content": "단순히 버려질 뻔한 폐자원이 세상에 단 하나뿐인 공간 디자인으로 다시 태어납니다.\n\n안경테는 쇼룸 바닥으로, 와인병은 바 테이블로, 화장품 공병과 패브릭은 매장의 카운터와 아트월이 됩니다. 버려지던 부산물에 브랜드의 헤리티지와 ESG 철학을 담아내는 하이엔드 맞춤 바닥 솔루션.\n\n공간의 가치를 완성하는 올인원E&C 올플로 테라조입니다.\n\n설계·시공 문의 | 1666-1413",
+   "category": "클립",
+   "published_at": "2026-10-12",
+   "published_at_full": "2026-10-12T09:21:15+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5AB87866611BA551D4CED3B32D2F617EC61B&seedMediaType=SHORT_FORM",
+   "views": 22,
+   "likes": 4,
+   "shares": null,
+   "comments": 4,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3578,6 +3367,90 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "4C462C500AA2F2BD6E68E77B8BF50C066627",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "골재와 색상의 무한한 조합! 테라조를 공간에 더해보세요 ✨",
+   "content": "골재와 색상의 무한한 조합! 테라조를 공간에 더해보세요 ✨\n\n정형화된 패턴을 넘어 선택에 한계를 두지 않는 감각적인 마감재 솔루션.\n\n올인원이엔씨에서 다양한 텍스처와 컬러의 테라조를 직접 확인하실 수 있습니다.\n\n원활한 상담과 맞춤 안내를 위해 방문 전 사전 예약 부탁드립니다.\n\n📞 문의 및 예약: 1666-1413",
+   "category": "클립",
+   "published_at": "2026-10-01",
+   "published_at_full": "2026-10-01T15:39:27+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4C462C500AA2F2BD6E68E77B8BF50C066627&seedMediaType=SHORT_FORM",
+   "views": 23,
+   "likes": 2,
+   "shares": null,
+   "comments": 1,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "A8C07B31BF825100F2E3994D9E29BBA102C3",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "현장 규모별 최적의 효율, CFS KOREA 바닥 연삭기 라인업입니다.",
+   "content": "현장 규모별 최적의 효율, CFS KOREA 바닥 연삭기 라인업입니다.\n\n▪ 소형 CFS-320·520\n좁은 코너·문틈 진입 최적화 / 편리한 단상 전원 / 520은 리모컨 조작 및 렌탈 지원\n\n▪ 중형 N85\n두꺼운 에폭시 철거부터 폴리싱까지 한번에 / 작업자 선호도 1위 만능형·렌탈 가능\n\n▪ 특대형 CFS-1000\n타사에는 없는 1,000mm 압도적 광폭 / 탑승·무선 리모컨 하이브리드 / 300평 이상 대형 현장 공기 단축\n\n현장 맞춤 장비 견적 & 렌…",
+   "category": "클립",
+   "published_at": "2026-09-30",
+   "published_at_full": "2026-09-30T11:07:36+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=A8C07B31BF825100F2E3994D9E29BBA102C3&seedMediaType=SHORT_FORM",
+   "views": 29,
+   "likes": 6,
+   "shares": null,
+   "comments": 3,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "F3C9B0F31E2938886FB14AAAC45AA20D9C99",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "“바닥을 왜 깎냐고요? 💎",
+   "content": "“바닥을 왜 깎냐고요? 💎\n다이아몬드 세공이랑 똑같거든요.”\n\n페인트나 에폭시를 두껍게 덮는 건\n언젠가 들뜨고 부풀어 벗겨지기 마련입니다.\n그래서 올인원은 발상을 완전히 뒤집었습니다.\n덮지 않고, 깎아냅니다.\n\n콘크리트 속을 단단히 채우고 표면을 정밀하게 연마하면,\n숨어있던 천연 골재의 아름다운 무늬가 그대로 살아납니다.\n비싼 대리석 타일을 깔 필요가 없죠 ✨\n\n✔️ 수 톤짜리 중장비도 거뜬한 압도적 내구성\n✔️ 오염이 스며들지 않아 가벼운 물걸레질로 끝나는…",
+   "category": "클립",
+   "published_at": "2026-09-28",
+   "published_at_full": "2026-09-28T15:13:38+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=F3C9B0F31E2938886FB14AAAC45AA20D9C99&seedMediaType=SHORT_FORM",
+   "views": 103,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "DC6D3103EC33CE7868CAD8149F18927EFCF3",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "브랜드의 소재를, 공간의 시그니처로",
+   "content": "브랜드의 소재를, 공간의 시그니처로\n\n패키지, 공병, 플라스틱 카드, 패브릭부터\n건축 자재와 오래된 작업물까지.\n\n사용된 소재를 테라조로 재구성해\n브랜드 고유의 컬러와 스케일, 텍스쳐를 설계합니다.\n\n브랜드의 소재를 공간에 남기고,\n시간이 담긴 소재는 공간의 헤리티지로 이어갑니다.\n\nAll-flow recycled terrazzo\nAll Things Concrete. Defining Space.",
+   "category": "클립",
+   "published_at": "2026-09-28",
+   "published_at_full": "2026-09-28T16:25:45+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=DC6D3103EC33CE7868CAD8149F18927EFCF3&seedMediaType=SHORT_FORM",
+   "views": 50,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224421007618",
    "account_id": "kyk123146",
@@ -3596,6 +3469,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "80B45228C5ECF71C3561F6BA4EBEF20BE74B",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "요즘 잘나가는 철거업체 사장님들은 현장을 '자동사냥'으로 클리어합니다.",
+   "content": "요즘 잘나가는 철거업체 사장님들은 현장을 '자동사냥'으로 클리어합니다.\n리모컨만 딸깍하면, 에폭시·우레탄 바닥철거부터 콘크리트 폴리싱까지 장비가 알아서 해냅니다.\n\n▪ 무선 리모컨 자동 주행 — 사장님은 관리만\n▪ 투입 인력 −3명 · 작업 시간 −70%\n▪ 에폭시 · 우레탄 · 세라믹 코팅까지 제거\n▪ 분진 없는 환경에서 넓은 현장도 빠르게\n▪ 본사 직접 관리\n\n장비 렌탈 및 구매 문의 1666-1413\nCFS KOREA (씨에프에스코리아)",
+   "category": "클립",
+   "published_at": "2026-09-22",
+   "published_at_full": "2026-09-22T09:59:44+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=80B45228C5ECF71C3561F6BA4EBEF20BE74B&seedMediaType=SHORT_FORM",
+   "views": 58,
+   "likes": 6,
+   "shares": null,
+   "comments": 2,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3641,6 +3535,48 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "6B6AE820036AD84EB04C1F1AB14E1CDA55D5",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "바닥 시공, 아직도 사람 손에만 맡기세요?",
+   "content": "바닥 시공, 아직도 사람 손에만 맡기세요?\nCFS KOREA 폴리싱 장비 렌탈이면 철거부터 폴리싱까지 장비 하나로 끝납니다.\n무선 리모컨 주행으로 사장님은 다른 일에 집중하세요.\n본사가 직접 관리하는 장비, 렌탈하신 사장님 80%가 구매로 이어집니다.\n\n▪ 콘크리트 폴리싱 장비 렌탈 · 구매\n▪ 집진기 · 패드 · 약품까지 부자재 완비\n▪ 본사 직접 관리 / 품격 있는 시공\n\n장비 렌탈 및 구매 문의 1666-1413\nCFS KOREA (씨에프에스코리아)",
+   "category": "클립",
+   "published_at": "2026-09-14",
+   "published_at_full": "2026-09-14T15:49:07+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=6B6AE820036AD84EB04C1F1AB14E1CDA55D5&seedMediaType=SHORT_FORM",
+   "views": 22,
+   "likes": 5,
+   "shares": null,
+   "comments": 2,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "5F3E0354685048E55C54AD1F12C9C1C80F8C",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "공간의 분위기를 결정짓는 완벽한 베이스,",
+   "content": "공간의 분위기를 결정짓는 완벽한 베이스,\n올플로테라조로 완성하세요.\n\n✔ 어떤 장소든 찰떡같이 어울리는 감각적인 텍스처\n\n✔ 공간이 목표로 하는 컨셉과 방향성을 그대로 살리는 맞춤 시공\n\n✔ 내구성과 심미성을 모두 갖춘 프리미엄 바닥 솔루션\n\n클래식부터 하이엔드 트렌드까지,\n원하는 분위기를 가장 확실하게 구현해 드립니다.\n\n📞 문의전화: 1666-1413",
+   "category": "클립",
+   "published_at": "2026-09-14",
+   "published_at_full": "2026-09-14T15:43:32+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5F3E0354685048E55C54AD1F12C9C1C80F8C&seedMediaType=SHORT_FORM",
+   "views": 26,
+   "likes": 10,
+   "shares": null,
+   "comments": 5,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224411199759",
    "account_id": "kyk123159",
@@ -3683,6 +3619,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "21AF34470E0165FAB6E6F85F5DA177373136",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "남들 3일 걸리는 현장, 이 녀석은 하루면 끝냅니다.",
+   "content": "남들 3일 걸리는 현장, 이 녀석은 하루면 끝냅니다.\n시공계의 트랜스포머 CFS-1000 🛠\n1000mm 광폭 · 30HP · 783kg · 탑승형 · 무선 리모컨\n\n콘크리트폴리싱 · 면갈이 · 바닥철거까지 한 대로.\n넓은 면적을 빠르고 균일하게, 대형 현장에 추천합니다.\n\n렌탈 · 구입 · 시운전 문의 1666-1413",
+   "category": "클립",
+   "published_at": "2026-09-08",
+   "published_at_full": "2026-09-08T11:45:00+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=21AF34470E0165FAB6E6F85F5DA177373136&seedMediaType=SHORT_FORM",
+   "views": 14378,
+   "likes": 27,
+   "shares": null,
+   "comments": 2,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224399918301",
    "account_id": "kyk123146",
@@ -3704,6 +3661,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "938BD05D2C29195CCFED72C520010AFFCC01",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "원하는 디자인 그대로, 완벽하게 맞춰드리는 올플로 테라조!",
+   "content": "원하는 디자인 그대로, 완벽하게 맞춰드리는 올플로 테라조!\n\n원하시는 테라조 이미지를 들고 오시면\n생각하시는 느낌 그대로 찰떡같이 제작해 드릴 자신 있습니다!\n맞춤형 디자인부터 꼼꼼한 시공까지 믿고 맡겨주세요.\n\n✔️ 원하는 디자인/색감 완벽 구현\n✔️ 독보적인 시공 퀄리티\n✔️ 다양한 공간 맞춤 솔루션\n\n📞 문의 및 상담\n대표번호 : 1666-1413",
+   "category": "클립",
+   "published_at": "2026-09-01",
+   "published_at_full": "2026-09-01T09:06:30+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=938BD05D2C29195CCFED72C520010AFFCC01&seedMediaType=SHORT_FORM",
+   "views": 25,
+   "likes": 9,
+   "shares": null,
+   "comments": 7,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224390950560",
    "account_id": "kyk123159",
@@ -3722,6 +3700,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "24C3386129F026167A1855327CB52B333BF3",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "같은 콘크리트인데, 왜 어떤 바닥은 거울처럼 빛날까요?🪞",
+   "content": "같은 콘크리트인데, 왜 어떤 바닥은 거울처럼 빛날까요?🪞\n\n비밀은 '시공 등급'에 있습니다!\n\n브론즈 → 실버 → 골드 → 플래티넘,\n\n등급이 올라갈수록 바닥이 달라집니다.\n\n우리 현장에 맞는 등급 빠르게 찾기 📞 1666-1413",
+   "category": "클립",
+   "published_at": "2026-08-24",
+   "published_at_full": "2026-08-24T12:00:00+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=24C3386129F026167A1855327CB52B333BF3&seedMediaType=SHORT_FORM",
+   "views": 18,
+   "likes": 10,
+   "shares": null,
+   "comments": 9,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3872,6 +3871,90 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "4EF2B83A7358960B60C9909DE1F3D56A1DE7",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "바닥 연마, 아직도 땀 흘리며 밀고 계신가요?",
+   "content": "바닥 연마, 아직도 땀 흘리며 밀고 계신가요?\n\n하루 종일 장비 밀어보신 분들은 아실 겁니다.\n사람이 지치면 결국 바닥 시공 품질부터 흔들립니다! 💦\n이젠 힘 빼지 말고 편하게 앉아서 작업하세요!\n\n🔥 K920 핵심 포인트\n🔹 25마력의 압도적 파워 & 920mm 대형 작업폭\n🔹 앉아서 편하게 연마 + 필요할 땐 무선 리모컨 조종까지!\n🔹 넓은 현장도 빠르고 완벽하게 시공 완료\n🔹 국내 부품 보유로 확실하고 빠른 사후관리!\n🚜 판매 · 임대 모두 환영!\n\n📞…",
+   "category": "클립",
+   "published_at": "2026-07-28",
+   "published_at_full": "2026-07-28T14:04:17+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4EF2B83A7358960B60C9909DE1F3D56A1DE7&seedMediaType=SHORT_FORM",
+   "views": 28,
+   "likes": 42,
+   "shares": null,
+   "comments": 35,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "F5D66671201548D3165323D30750521ACF59",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "콘크리트 폴리싱 작업 후 찾아오는 극심한 어깨와 허리 통증...",
+   "content": "콘크리트 폴리싱 작업 후 찾아오는 극심한 어깨와 허리 통증...\n장비의 무게와 무지막지한 진동을 온몸으로 버텨야 했던 고된 작업 방식은 이제 끝내야 합니다.\n\n작업자의 건강과 안전, 그리고 작업 효율을 극대화하기 위해 '원격 리모컨 제어 시스템'을 도입했습니다.\n\n이제 무거운 장비 뒤에서 힘겹게 밀지 마세요.\n한 걸음 뒤에서, 손가락 터치 하나로 가볍고 정밀하게 조종하는 혁신을 직접 경험해 보세요.\n\n안전한 현장, 피로도 제로의 시작. 오직 저희와 함께라면 가…",
+   "category": "클립",
+   "published_at": "2026-07-16",
+   "published_at_full": "2026-07-16T09:59:49+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=F5D66671201548D3165323D30750521ACF59&seedMediaType=SHORT_FORM",
+   "views": 42,
+   "likes": 6,
+   "shares": null,
+   "comments": 4,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "D1ED855E0403856E684FD8F7FA5444ED6B96",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "작은 테라조 샘플 하나가 실제 공간이 되면? ✨",
+   "content": "작은 테라조 샘플 하나가 실제 공간이 되면? ✨\n병원 로비 · 오피스 · 카페 · 호텔 · 조경 · 갤러리 · 레스토랑까지 —\n줄눈 없는 '일체형 테라조'로 원하는 디자인을 그대로 구현합니다.\n\n🏛 올인원 E&C ㅣ 테라조 · 폴리싱 · 시공 전문\n맞춤 디자인 · 상업공간 · 관급 · 설계 협업 문의 환영합니다.\n\n📞 1666-1413\n🌐 allinone-enc.com\n📷 @all_in_one_enc",
+   "category": "클립",
+   "published_at": "2026-07-16",
+   "published_at_full": "2026-07-16T09:50:01+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=D1ED855E0403856E684FD8F7FA5444ED6B96&seedMediaType=SHORT_FORM",
+   "views": 40,
+   "likes": 47,
+   "shares": null,
+   "comments": 34,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "ABA2AE634DC7A294888E4304CA058CC3AD52",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "분해까지 오랜 시간이 걸리는 유리, 바닥의 소재로 다시 활용할 수 있을까요?",
+   "content": "분해까지 오랜 시간이 걸리는 유리, 바닥의 소재로 다시 활용할 수 있을까요?\n\n이번 성수동 현장은 재활용 유리 골재를 활용한 올플로 커스텀 테라조 시공 사례입니다.\n\n올플로 커스텀 테라조는 바탕색, 골재 종류와 배합, 패턴 디자인까지 공간 콘셉트에 맞춰 조합할 수 있는 테라조 마감입니다.\n\n시공 전 샘플로 푸른빛 유리 골재와 바탕 조합을 확인한 뒤 실제 현장에 적용했습니다.\n\n친환경 소재와 커스텀 디자인을 담은 올플로 테라조로 공간에 새로운 질감을 더해보세요.…",
+   "category": "클립",
+   "published_at": "2026-06-30",
+   "published_at_full": "2026-06-30T11:37:25+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=ABA2AE634DC7A294888E4304CA058CC3AD52&seedMediaType=SHORT_FORM",
+   "views": 50,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224328178726",
    "account_id": "kyk123159",
@@ -3890,6 +3973,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "FBE075C60048FD877639BBC72B7A66561CB9",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "밀지 말고 조작하세요.",
+   "content": "밀지 말고 조작하세요.\n\n리모컨으로 운용할 수 있는 바닥 그라인더는\n작업자의 부담을 줄이고\n넓은 현장에서도 효율적인 작업을 도와줍니다.\n\n콘크리트 바닥 연마,\n코팅층 제거, 우레탄 제거 작업까지.\n\nCFS KOREA에서는\n현장에 맞는 다양한 바닥 장비와\n장비 상담, 현장 교육을 함께 지원합니다.\n\n📞 장비 문의 : 1666-1413\nCFS KOREA\n\n#그라인더 #콘크리트폴리싱 #연마기",
+   "category": "클립",
+   "published_at": "2026-06-25",
+   "published_at_full": "2026-06-25T09:23:02+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FBE075C60048FD877639BBC72B7A66561CB9&seedMediaType=SHORT_FORM",
+   "views": 156,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3935,6 +4039,48 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "84711A39F2E658307E320511DA49AEDF1C01",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "베이커리 주방 바닥, 그냥 고르면 안 되는 이유",
+   "content": "베이커리 주방 바닥, 그냥 고르면 안 되는 이유\n\n오븐 열기, 습기, 물청소, 세제, 설탕·시럽 오염까지\n빵을 만드는 공간의 바닥은 생각보다 거친 환경을 버텨야 합니다.\n\n크리트 바닥은 이음매를 줄여 오염이 끼기 쉬운 부분을 줄이고,\n물·열·세제·충격에 강해 위생 관리가 중요한 작업 공간에 사용됩니다.\n\n베이커리·카페 주방 바닥을 고민 중이라면\n크리트 바닥도 확인해보세요.\n\n여러분이 생각하는 주방 바닥의 가장 중요한 기준은 무엇인가요?\n\n📞 시공 문의 1666…",
+   "category": "클립",
+   "published_at": "2026-06-22",
+   "published_at_full": "2026-06-22T14:05:02+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=84711A39F2E658307E320511DA49AEDF1C01&seedMediaType=SHORT_FORM",
+   "views": 61,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "8847A02270A16267CA35021DC9E8493B2099",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "작은 장비는 이동은 편하지만 넓은 바닥에서는 효율이 아쉽고, 대형 장비는 효율은 좋지만 현장 진입이 부담될 수 있습니다.",
+   "content": "작은 장비는 이동은 편하지만 넓은 바닥에서는 효율이 아쉽고, 대형 장비는 효율은 좋지만 현장 진입이 부담될 수 있습니다.\n\nCFS-K688은 약 690mm 작업폭과 486kg 중량으로 안정적인 연마가 가능하며, 엘리베이터 이동 가능한 사이즈로 다양한 현장 조건에 대응합니다.\n\n작업폭과 진입성을 함께 고려한다면 CFS-K688을 확인해보세요.\n\n문의 1666-1413\nCFS KOREA\n\n#그라인더 #연마기 #콘크리트폴리싱",
+   "category": "클립",
+   "published_at": "2026-06-19",
+   "published_at_full": "2026-06-19T15:50:56+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=8847A02270A16267CA35021DC9E8493B2099&seedMediaType=SHORT_FORM",
+   "views": 3322,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224316665110",
    "account_id": "kyk123146",
@@ -3945,7 +4091,7 @@
    "published_at": "2026-06-15",
    "published_at_full": "2026-06-15T17:08:55.141000+09:00",
    "url": "https://blog.naver.com/kyk123146/224316665110",
-   "views": 121,
+   "views": 122,
    "likes": 22,
    "shares": 0,
    "comments": 6,
@@ -3953,6 +4099,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "B6798F82AF7CC8A775100911B1A8BFA391D4",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "카페, 쇼룸, 상가 오픈 준비 중이라면",
+   "content": "카페, 쇼룸, 상가 오픈 준비 중이라면\n바닥 마감도 공간 분위기를 결정하는 중요한 요소입니다.\n\n콘크리트 폴리싱은 기존 콘크리트 바닥을 연마해\n광택과 질감을 살리는 바닥 시공입니다.\n\n새로운 바닥재를 덮는 방식이 아니라\n콘크리트 자체를 활용하는 방식이기 때문에\n현장 상태에 따라 공사비 부담을 줄일 수 있고,\n제대로 시공·관리하면 오래 사용할 수 있는\n반영구적 바닥 마감으로 활용할 수 있습니다.\n\n빈티지하면서도 깔끔한 분위기,\n사진에 잘 나오는 감각적인 바닥을…",
+   "category": "클립",
+   "published_at": "2026-06-12",
+   "published_at_full": "2026-06-12T16:42:14+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=B6798F82AF7CC8A775100911B1A8BFA391D4&seedMediaType=SHORT_FORM",
+   "views": 60,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -3977,6 +4144,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "CF8CBF59A0302F3C297104CC676647DAE467",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "📌 현장 규모를 가리지 않는 그라인더, CFS-KN86",
+   "content": "📌 현장 규모를 가리지 않는 그라인더, CFS-KN86\n\nCFS-KN86은 830mm 작업폭, 15kW 출력, 약 570kg 중량을 갖춘 바닥 그라인더입니다. 컴팩트한 사이즈로 문폭과 엘리베이터 통과가 필요한 상가·실내 현장부터 넓은 면적의 대형 현장까지 대응 가능합니다. 리모컨 조작으로 작업 편의성을 높였고, 대형 장비급 작업 효율을 합리적인 가격으로 찾는 현장에 적합합니다.\n\n☎️ 장비 시연 및 견적 문의 1666-1413\n\n계정을 팔로우하시면 현장 조건에…",
+   "category": "클립",
+   "published_at": "2026-06-10",
+   "published_at_full": "2026-06-10T16:04:21+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=CF8CBF59A0302F3C297104CC676647DAE467&seedMediaType=SHORT_FORM",
+   "views": 134,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224309683779",
    "account_id": "kyk123146",
@@ -3998,6 +4186,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "36250AFC86DA33AE5E31B1B943DB31A9A2C7",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "밋밋한 콘크리트도",
+   "content": "밋밋한 콘크리트도\n질감 하나로 공간의 분위기를 바꿀 수 있습니다.\n\n워터젯 치핑은 초고압 물줄기로\n콘크리트 표면을 가공해\n거친 질감과 입체감을 만들어주는 작업입니다.\n\n마감재로 덮는 방식이 아니라\n콘크리트 자체의 질감을 살려\n벽면, 외벽, 조형물, 포토존 등에\n디자인 포인트를 줄 수 있습니다.\n\n콘크리트 표면은 꼭 가려야 하는 바탕이 아닙니다.\n\n표면을 어떻게 가공하느냐에 따라\n공간의 분위기를 만드는 요소가 될 수 있습니다.\n\n질감이 필요한 공간이라면\n치핑을…",
+   "category": "클립",
+   "published_at": "2026-06-05",
+   "published_at_full": "2026-06-05T18:27:38+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=36250AFC86DA33AE5E31B1B943DB31A9A2C7&seedMediaType=SHORT_FORM",
+   "views": 31,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224305873117",
    "account_id": "kyk123159",
@@ -4016,6 +4225,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "D4D86AEB149BFAF38AE3D96732A009E527A9",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "중소기업 물류창고에서 진행한 콘크리트 폴리싱 작업입니다.",
+   "content": "중소기업 물류창고에서 진행한 콘크리트 폴리싱 작업입니다.\n\n출입구가 넓고 작업 면적이 큰 현장에서는\n작업 폭이 넓은 장비를 투입하면 작업 효율을 높이는 데 도움이 됩니다.\n\n이번 현장에서는 CFS-K920 그라인더를 활용해\n넓은 바닥을 안정적으로 연마하고, 폴리싱 마감까지 진행했습니다.\n\n공장, 창고, 주차장 등 넓은 바닥 작업용 그라인더가 필요하다면\nCFS KOREA로 문의해 주세요.\n\n📞 그라인더 문의: 1666-1413\n\n#그라인더 #콘크리트폴리싱 #콘크…",
+   "category": "클립",
+   "published_at": "2026-06-02",
+   "published_at_full": "2026-06-02T14:56:48+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=D4D86AEB149BFAF38AE3D96732A009E527A9&seedMediaType=SHORT_FORM",
+   "views": 652,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -4061,6 +4291,48 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "22250A6BF9C448B5869BB1B943DB31A9A2C7",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "대형 바닥 그라인더 'CFS-1000' 출시!",
+   "content": "대형 바닥 그라인더 'CFS-1000' 출시!\n\n압도적 성능: 1000mm 광폭 작업 폭, 22kW(30HP) 고출력, 783kg 중량 기반의 강력하고 안정적인 연삭력.\n\n스마트 기능: 플레이트와 하부 헤드의 역회전으로 균일한 연마, 듀얼 레이저 가이드 및 자동 보조바퀴 탑재.\n\n최고의 편의성: 리모컨 조작과 탑승형 구조로 장시간 작업 부담 최소화.\n\n공장, 물류창고, 주차장 등 대면적 현장과 에폭시/우레탄 제거에 최적화된 끝판왕 장비입니다.\n\n📞 시연 및 견…",
+   "category": "클립",
+   "published_at": "2026-05-29",
+   "published_at_full": "2026-05-29T15:19:28+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=22250A6BF9C448B5869BB1B943DB31A9A2C7&seedMediaType=SHORT_FORM",
+   "views": 32,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "2567D3B2901F22348C04F5E76E1C26889E1C",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "환자는 진료 전, 병원의 공간을 먼저 마주합니다.",
+   "content": "환자는 진료 전, 병원의 공간을 먼저 마주합니다.\n\n이번 현장은 병원 공간에 테라조 바닥 마감을 적용한 사례입니다.\n\n테라조는 다양한 컬러와 골재를 조합해 자연스러운 패턴과 색감을 표현할 수 있는 바닥 마감입니다.\n\n단조로울 수 있는 병원 공간에 고급스럽고 정돈된 이미지를 더하고, 관리성과 내구성까지 고려할 수 있습니다.\n\n병원의 첫 이미지를 바꾸고 싶다면 테라조 바닥 시공을 고려해보세요.\n\n📞 시공문의: 1666-1413\n\n#테라조 #병원인테리어 #바닥인테리어",
+   "category": "클립",
+   "published_at": "2026-05-27",
+   "published_at_full": "2026-05-27T16:26:03+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=2567D3B2901F22348C04F5E76E1C26889E1C&seedMediaType=SHORT_FORM",
+   "views": 71,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224297759014",
    "account_id": "kyk123146",
@@ -4079,6 +4351,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "3126A783906F63ECAAD299759BC5ED28566C",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "✨ 의류 매장에 어울리는 테라조 바닥",
+   "content": "✨ 의류 매장에 어울리는 테라조 바닥\n\n테라조는 컬러와 골재를 조합해 공간 분위기에 맞는 색감과 패턴을 연출할 수 있는 바닥재입니다.\n\n의류 매장은 상품이 먼저 보여야 하는 공간인 만큼, 바닥이 너무 튀지 않으면서도 매장 분위기를 살려주는 것이 중요합니다.\n\n테라조는 은은한 패턴감으로 브랜드 분위기는 살리고, 아이템은 더 돋보이게 만들어줍니다.\n\n📞 시공문의: 1666-1413\n\n#테라조 #옷가게인테리어 #의류매장인테리어",
+   "category": "클립",
+   "published_at": "2026-05-22",
+   "published_at_full": "2026-05-22T17:49:23+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=3126A783906F63ECAAD299759BC5ED28566C&seedMediaType=SHORT_FORM",
+   "views": 349,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -4124,6 +4417,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "4B478A9DADD725E4E817021DC9E8493B2099",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "[CFS KOREA 대리석 건식 연마패드]",
+   "content": "[CFS KOREA 대리석 건식 연마패드]\n\n보통 여러 단계로 진행되는 대리석 연마 공정을 4단계 구성으로 줄여 작업 효율을 높일 수 있습니다.\n\n기초연마부터 세밀연마, 정밀연마, 고광택연마까지 단계별로 표면을 정리하고 광택감을 끌어올립니다.\n\n건식 패드로 물 사용이 어려운 현장에서도 활용 가능하며, 보양과 정리 부담이 적습니다.\n\n제품 구매는 프로필 링크에서 확인해주세요.\n\n문의 및 장비 상담\n📞 1666-1413\n\n#연마 #대리석연마 #대리석광택",
+   "category": "클립",
+   "published_at": "2026-05-18",
+   "published_at_full": "2026-05-18T17:02:10+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4B478A9DADD725E4E817021DC9E8493B2099&seedMediaType=SHORT_FORM",
+   "views": 54,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224286255837",
    "account_id": "kyk123159",
@@ -4145,6 +4459,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "ABE2506014F9181C4B5F84DC312B45CCBEED",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "공장 바닥 면갈이 작업입니다.",
+   "content": "공장 바닥 면갈이 작업입니다.\n\n많이 훼손된 공장 바닥,\n이번 현장은 N85 한 대로 면갈이 작업을 진행했습니다.\n\nN85는 원격 조종이 가능해\n넓은 현장에서도 작업자가 보다 편하게 장비를 운용할 수 있습니다.\n\n면갈이 작업도 이제 더 효율적으로.\n현장 조건에 맞는 그라인더 장비가 필요하시다면 문의해 주세요.\n\n📞 그라인더 문의 : 1666-1413\n\n#에폭시제거 #우레탄제거 #바닥철거",
+   "category": "클립",
+   "published_at": "2026-05-13",
+   "published_at_full": "2026-05-13T17:07:38+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=ABE2506014F9181C4B5F84DC312B45CCBEED&seedMediaType=SHORT_FORM",
+   "views": 133,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224282771351",
    "account_id": "kyk123146",
@@ -4163,6 +4498,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "24999A5E52133C7EC3C0271DD3E3FD27FFE2",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "평범한 콘크리트 벽도 공간의 포인트가 될 수 있습니다.",
+   "content": "평범한 콘크리트 벽도 공간의 포인트가 될 수 있습니다.\n\n치핑은 콘크리트 단면을 거칠게 만들어 접착력을 높이는 작업이지만, 최근에는 치핑된 표면의 거친 질감을 살려 노출 콘크리트 디자인 요소로도 활용됩니다.\n\n콘크리트 벽면의 질감을 살린 시공이 필요하시다면 올인원이엔씨로 문의해주세요.\n\n📞 시공문의: 1666-1413\n\n#치핑 #노출콘크리트 #노출콘크리트인테리어",
+   "category": "클립",
+   "published_at": "2026-05-11",
+   "published_at_full": "2026-05-11T17:31:29+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=24999A5E52133C7EC3C0271DD3E3FD27FFE2&seedMediaType=SHORT_FORM",
+   "views": 63,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -4226,6 +4582,48 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "956CAC99E3CE9EB3D90DD762BF1EB0A6CC10",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "타일 바닥은 줄눈 사이 곰팡이와 파손으로 인한 누수 위험이 큽니다. 반면 HACCP 인증 [크리트] 바닥은 다음과 같은 확실한 이점을 제공합니다.",
+   "content": "타일 바닥은 줄눈 사이 곰팡이와 파손으로 인한 누수 위험이 큽니다. 반면 HACCP 인증 [크리트] 바닥은 다음과 같은 확실한 이점을 제공합니다.\n\n강력한 신뢰 마케팅: 위생 기준을 통과한 매장임을 강조하여 배달 및 방문 고객에게 청결한 인상을 심어줍니다.\n\n압도적 위생과 내구성: 이음새가 없는 무이음새 시공으로 세균 번식을 막고, 130도 고온과 화학 세제에도 견디는 강력한 내구성을 자랑합니다.\n\n유지비 절감: 타일 파손이나 줄눈 보수 걱정이 없어 장기적으로…",
+   "category": "클립",
+   "published_at": "2026-04-29",
+   "published_at_full": "2026-04-29T13:39:55+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=956CAC99E3CE9EB3D90DD762BF1EB0A6CC10&seedMediaType=SHORT_FORM",
+   "views": 47,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "28B475C683F23471992698E5F0D92FB69BDC",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "현장 규모와 작업 환경에 맞는 최적의 콘크리트 폴리싱 장비 선택 가이드를 소개합니다.",
+   "content": "현장 규모와 작업 환경에 맞는 최적의 콘크리트 폴리싱 장비 선택 가이드를 소개합니다.\n\n대형 현장(공장·물류창고·주차장): 강력한 연삭력과 광범위한 작업 효율을 자랑하는 CFS-K920, CFS-KN86 모델\n\n중·소형 현장(상가·매장·오피스): 기동성이 뛰어나고 정밀한 작업이 가능한 CFS-K688, CFS-K520, CFS-K320 라인업\n\nCFS KOREA는 장비 구매부터 렌탈, 소모품(패드·약품) 판매, 전문 교육 지원까지 원스톱 솔루션을 제공합니다.…",
+   "category": "클립",
+   "published_at": "2026-04-29",
+   "published_at_full": "2026-04-29T13:43:27+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=28B475C683F23471992698E5F0D92FB69BDC&seedMediaType=SHORT_FORM",
+   "views": 74,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -4313,6 +4711,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "FB774507B45A8BC91B290298BD90FA246E42",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "테라조는 단순히 예쁜 바닥재가 아니라,",
+   "content": "테라조는 단순히 예쁜 바닥재가 아니라,\n공간의 목적에 맞춰 여러 요소를 조합해 완성하는 바닥 설계입니다.\n\n베이스와 컬러칩, 골재 크기와 밀도, 반사율, 로고까지\n어떻게 설계하느냐에 따라 같은 테라조도 전혀 다른 인상을 만듭니다.\n\n테라조를 고민하고 있다면\n색감뿐 아니라 공간의 분위기와 목적까지 함께 고려해보시기 바랍니다.\n\n📞 시공 문의 1666-1413\n\n#테라조 #바닥시공 #바닥인테리어",
+   "category": "클립",
+   "published_at": "2026-04-15",
+   "published_at_full": "2026-04-15T17:10:22+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FB774507B45A8BC91B290298BD90FA246E42&seedMediaType=SHORT_FORM",
+   "views": 45,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224252928247",
    "account_id": "kyk123146",
@@ -4373,6 +4792,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "DD054AB664EE979FD1B42F83C6B2815857A9",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "우리 건물 주차장, 왜 자꾸 지저분해질까?",
+   "content": "우리 건물 주차장, 왜 자꾸 지저분해질까?\n단순 청소 문제가 아닌 ‘바닥 시공 방식’의 차이입니다.\n\n올인원E&C가 제안하는 주차장 바닥의 정답,\n콘크리트 폴리싱을 선택해야 하는 4가지 이유!\n\n✅ 압도적 유지관리 : 타이어 자국, 오염 제거가 쉽습니다.\n✅ 화재 안전성 : 불에 타지 않는 불연재료로 안심!\n✅ 밝은 주차 환경 : 높은 반사율로 공간이 더 환해집니다.\n✅ 경제적인 선택 : 재시공 없는 반영구적 수명으로 비용 절감.\n\n주차장의 품격과 효율, 올인…",
+   "category": "클립",
+   "published_at": "2026-04-09",
+   "published_at_full": "2026-04-09T14:33:29+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=DD054AB664EE979FD1B42F83C6B2815857A9&seedMediaType=SHORT_FORM",
+   "views": 54,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -4607,6 +5047,48 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "5567FC5A37FFCE51C462ADDAC5213522C1F4",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "박물관 바닥은 전시물이 돋보여야 하기 때문에",
+   "content": "박물관 바닥은 전시물이 돋보여야 하기 때문에\n화려하거나 시선이 분산되는 마감은 적합하지 않습니다.\n\n또한 전시물 이동을 위한 지게차 등\n무거운 장비가 이동하는 공간이기 때문에\n하중과 마모에 강하고 화재 안전성도 고려된 바닥이 필요합니다.\n\n줄눈 없는 심리스 구조와 높은 내구성을 가진\n콘크리트 폴리싱은 이러한 전시 공간에 적합한 바닥 마감입니다.\n\n콘크리트 바닥 시공이 필요하다면\n올인원E&C가 현장에 맞는 바닥 솔루션을 제안합니다.\n\n문의 전화 ☎️ 1666-1…",
+   "category": "클립",
+   "published_at": "2026-03-16",
+   "published_at_full": "2026-03-16T16:27:29+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5567FC5A37FFCE51C462ADDAC5213522C1F4&seedMediaType=SHORT_FORM",
+   "views": 18,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "691E30D2302640EF77FBBB9EAD3D6B3A7A4A",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "헬스장처럼 고중량 장비가 많은 공간에서는",
+   "content": "헬스장처럼 고중량 장비가 많은 공간에서는\n바닥 마감 선택이 매우 중요합니다.\n\n운동기구 하중과 반복 충격이 계속 전달되는 환경이기 때문에\n일반 상가와는 다른 기준의 바닥이 필요합니다.\n\n이번 현장은 헬스장으로 리모델링 예정인 상가로\n철거 이후 드러난 콘크리트 바닥에는\n크랙과 단차가 곳곳에 있는 상태였습니다.\n\n코팅으로 덮는 방식이 아니라\n콘크리트 기반을 정비해 바닥을 다시 정비했습니다.\n\n헬스장처럼 하중이 큰 공간일수록\n바닥은 마감보다 기반이 중요합니다.\n\n📞…",
+   "category": "클립",
+   "published_at": "2026-03-12",
+   "published_at_full": "2026-03-12T16:46:58+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=691E30D2302640EF77FBBB9EAD3D6B3A7A4A&seedMediaType=SHORT_FORM",
+   "views": 32,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224213986787",
    "account_id": "kyk123159",
@@ -4649,6 +5131,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "95286B384BF4BA3E1463219F3FE0072EB0A5",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "상가 인테리어에서 가장 넓은 면적을 차지하는 바닥.",
+   "content": "상가 인테리어에서 가장 넓은 면적을 차지하는 바닥.\n조명과 가구가 아무리 좋아도 바닥 상태가 좋지 않다면 공간의 완성도는 크게 떨어질 수 있습니다.\n\n콘크리트 폴리싱은 코팅으로 덮는 방식이 아니라\n기존 콘크리트를 연마하고 강화해 내구성을 높이는 공법입니다.\n\n✔ 콘크리트 본연의 질감을 살리는 디자인\n✔ 의자 끌림에도 강한 내구성\n✔ 오염 관리가 쉬운 바닥\n\n매장의 분위기와 바닥 내구성을 함께 고민하고 계신다면\n콘크리트 폴리싱 전문 올인원E&C와 상담해보세요.…",
+   "category": "클립",
+   "published_at": "2026-03-10",
+   "published_at_full": "2026-03-10T11:54:16+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=95286B384BF4BA3E1463219F3FE0072EB0A5&seedMediaType=SHORT_FORM",
+   "views": 36,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224211080402",
    "account_id": "kyk123146",
@@ -4688,6 +5191,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "D396A0224C278F57776566FB526A2C868B1E",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "기존 테라조 공법은 최소 4cm 이상의 두께가 필요합니다.",
+   "content": "기존 테라조 공법은 최소 4cm 이상의 두께가 필요합니다.\n보통은 바닥을 철거하고 다시 시공해야 하는 조건입니다.\n\n하지만 방법은 있습니다.\n\n올인원E&C의 시공 노하우로\n기존 구조를 유지하면서\n공사 기간과 비용 부담을 줄이고\n테라조 바닥의 내구성과 디자인을 함께 구현했습니다\n\n기술의 차이는 mm에서 결정됩니다.\n정밀한 공법 운용이 만든 결과입니다.\n\n까다로운 현장일수록\n공법의 선택이 결과를 만듭니다.\n\n복잡한 구조 조건으로 고민하고 계시다면\n현장에 맞는 최적…",
+   "category": "클립",
+   "published_at": "2026-03-06",
+   "published_at_full": "2026-03-06T17:04:52+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=D396A0224C278F57776566FB526A2C868B1E&seedMediaType=SHORT_FORM",
+   "views": 38,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -4880,6 +5404,48 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "174DB8D1E9EFC281B38BD26361D10D0687F8",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "오래된 마루, 교체 없이 새것으로 만드는 방법✨✨",
+   "content": "오래된 마루, 교체 없이 새것으로 만드는 방법✨✨\n\n오래 사용한 마루 바닥은\n자세히 보면 긁힘과 변색, 코팅 벗겨짐이 반복되며\n기능이 많이 떨어져 있는 경우가 많습니다.\n\n이럴 때 전면 철거와 재시공만이 답은 아닙니다.\n마루 샌딩 작업은 기존 바닥을 그대로 유지한 채\n표면을 한 겹 정리해 오염과 손상된 코팅층을 제거하고,\n가려져 있던 나무 본연의 결을 다시 살리는 복원 방식입니다.\n\n현장 상태를 고려한 효율적인 바닥 관리가 필요하시다면\n올인원 E&C가 솔루션을…",
+   "category": "클립",
+   "published_at": "2026-02-13",
+   "published_at_full": "2026-02-13T16:17:07+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=174DB8D1E9EFC281B38BD26361D10D0687F8&seedMediaType=SHORT_FORM",
+   "views": 3702,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "1D8E9AD7427BAE8D27DD29717E6F14F6A6FA",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "왜 CFS-K688인가요?",
+   "content": "왜 CFS-K688인가요?\n\n1. 688mm 작업 폭의 균형 잡힌 규격\n2. 486kg 중량 기반의 안정적인 연마\n3. 4헤드 플래너터리 회전 구조\n4. 3단계 무게추 설정 + 속도 제어 기능\n5. 건식·습식 작업 대응 및 집진 연동 구조\n6. 직관적인 조작과 안정적인 주행감\n\n🎯 이런 현장에 추천합니다\n\n상가, 사무실, 병원, 학원, 카페 등 중형 규모 실내 바닥\n지하 주차장, 물류 공간, 리모델링 현장\n장비 이동과 작업 효율을 동시에 고려해야 하는 현장…",
+   "category": "클립",
+   "published_at": "2026-02-12",
+   "published_at_full": "2026-02-12T13:32:11+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=1D8E9AD7427BAE8D27DD29717E6F14F6A6FA&seedMediaType=SHORT_FORM",
+   "views": 104,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224180273018",
    "account_id": "kyk123159",
@@ -4943,6 +5509,48 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "20BBA97F61FFA09E433EBD0405697FE70AA2",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "공장 바닥은 지속적인 하중과 장비 이동이 반복되는 환경입니다.",
+   "content": "공장 바닥은 지속적인 하중과 장비 이동이 반복되는 환경입니다.\n시간이 지날수록 미세한 균열이 발생할 수 있으며\n이 작은 틈이 점차 확산되면 구조적인 손상으로 이어질 수 있습니다\n\n특히 산업 현장에서는 바닥 상태가\n작업 안정성과 생산 효율에도 영향을 미치기 때문에\n초기 관리가 중요합니다.\n\n균열 보수는 단순한 외관 정리가 아니라\n바닥 수명을 연장하고 유지관리 부담을 줄이기 위한 과정입니다\n\n바닥의 안정적인 사용을 위해\n균열은 발견 즉시 점검과 보수를 권장드립니다…",
+   "category": "클립",
+   "published_at": "2026-02-06",
+   "published_at_full": "2026-02-06T16:00:02+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=20BBA97F61FFA09E433EBD0405697FE70AA2&seedMediaType=SHORT_FORM",
+   "views": 50,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "4667655C3FCADAE9AB8FC2934BA39E437526",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "공장 바닥은 단순히 마감하는 공간이 아니라",
+   "content": "공장 바닥은 단순히 마감하는 공간이 아니라\n지속적으로 관리되어야 할 작업 환경입니다.\n\n저희는 표면만 바꾸는 작업이 아닌\n사용 환경과 하중, 유지관리까지 고려한\n콘크리트 폴리싱을 진행합니다.\n\n반복 보수를 줄이고 장기 사용을 기준으로\n안정적인 바닥 상태를 만들어드립니다\n\n제조 공장부터 물류·산업 공간까지\n현장 경험을 바탕으로\n안정적인 작업 환경을 제안해 드립니다.\n\n단기 결과가 아닌 운영 효율을 고려한\n전문 바닥 시공 솔루션,\n올인원 E&C가 제공해 드립니다.…",
+   "category": "클립",
+   "published_at": "2026-02-04",
+   "published_at_full": "2026-02-04T17:56:24+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4667655C3FCADAE9AB8FC2934BA39E437526&seedMediaType=SHORT_FORM",
+   "views": 61,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224171461523",
    "account_id": "kyk123159",
@@ -4982,6 +5590,48 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "EB8331B4265DAD1DC20026AE0E820EF3DC32",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "오늘은 콘크리트 폴리싱 기계를 구매하신 분들께",
+   "content": "오늘은 콘크리트 폴리싱 기계를 구매하신 분들께\n현장 교육을 진행한 영상입니다\n\n기존에 다른 업종에서 일하시다\n콘크리트 폴리싱을 처음 시작하시는 분들이라\n기계 사용보다 바닥의 기초부터 차근차근 설명드렸습니다.\n\n이번 교육에서는\n\n- 콘크리트 바닥 상태 확인\n- 크랙 보수 방법\n- 시멘트 배합 기준\n- 하드너 도포 과정\n등등 기본 공정 위주로 진행했습니다.\n\nCFS코리아는 장비를 판매하는 데서 끝나지 않고,\n구매하신 장비를 현장에서 실제로 사용할 수 있도록 교육을…",
+   "category": "클립",
+   "published_at": "2026-01-30",
+   "published_at_full": "2026-01-30T18:26:52+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EB8331B4265DAD1DC20026AE0E820EF3DC32&seedMediaType=SHORT_FORM",
+   "views": 138,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "AC94664F4B96D2F6B03E198B8C5F07A0D6FB",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "이번 현장은",
+   "content": "이번 현장은\n노후된 바닥을 철거하고 새로 시공하는 방식이 아니라,\n요청에 따라 기존 테라조를 살리는 방향으로 작업했습니다.\n\n본드 제거 작업과 연마 공정을 통해\n바닥 전체에 남아 있던 본드와 오염을 제거하고\n기존 테라조 패턴이 다시 드러나도록 정리했습니다.\n\n마감은 광택 없이 매트하면서\n은은한 반사각이 특징인 최종 혼드마감으로 마무리해\n기존 테라조 상태를 복원했습니다\n\n본드 제거부터 연마, 혼드마감까지\n테라조 복원 작업은\n올인원 E&C가 함께합니다.\n\n📞시공…",
+   "category": "클립",
+   "published_at": "2026-01-28",
+   "published_at_full": "2026-01-28T16:27:18+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=AC94664F4B96D2F6B03E198B8C5F07A0D6FB&seedMediaType=SHORT_FORM",
+   "views": 52,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -5069,6 +5719,27 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "5FBCC9617042980BAA467711CEEF10A8A3E5",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "공업고 실습실 바닥,",
+   "content": "공업고 실습실 바닥,\n왜 계속 보수가 반복될까요?\n\n문제는 마감이 아니라\n바닥의 기본 구조였습니다.\n\n저희는 단순 연마가 아닌\n수평·강도·유지비까지 고려한\n콘크리트 폴리싱을 설계합니다.\n\n한 번의 시공으로\n오래 사용하는 바닥,\n재시공 없는 현장을 만듭니다.\n\n✔ 학교 실습실\n✔ 공공시설\n✔ 고강도 작업 공간\n\n올인원 E&C가 경험으로 증명합니다.\n\n📞바닥 작업 문의 : 1666-1413\n\n#콘크리트폴리싱 #콘크리트연마 #바닥시공",
+   "category": "클립",
+   "published_at": "2026-01-16",
+   "published_at_full": "2026-01-16T17:45:23+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5FBCC9617042980BAA467711CEEF10A8A3E5&seedMediaType=SHORT_FORM",
+   "views": 58,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224147782958",
    "account_id": "kyk123159",
@@ -5087,6 +5758,27 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "F0EABEA3B2050F57845CEAEEFB71A5BD30BF",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "📌 왜 CFS-K920인가요?",
+   "content": "📌 왜 CFS-K920인가요?\n1. 탑승형 연마 시스템\n2. 700kg 중량 기반의 안정적인 연마\n3. 920mm 광폭 연삭 설계\n4. 연삭압력 조절 기능\n5. 인체공학적 설계 + 편의 기능\n6. 쉽고 직관적인 조작\n\n🎯 이런 현장에 추천합니다 - 공장, 물류센터, 주차장 등 대형 바닥 면적 현장 - 작업자 피로도와 인력 의존도를 줄이고 싶은 현장 - 숙련 인력 확보가 어려운 현장 - 넓은 면적을 빠르고 균일하게 마감해야 하는 경우 - 한 대의 장비로 생산성과…",
+   "category": "클립",
+   "published_at": "2026-01-14",
+   "published_at_full": "2026-01-14T17:11:02+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=F0EABEA3B2050F57845CEAEEFB71A5BD30BF&seedMediaType=SHORT_FORM",
+   "views": 48,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -5153,6 +5845,69 @@
    "note": null
   },
   {
+   "platform": "clip",
+   "id": "EDAF2DD96A25CB75C224F85F5DA177373136",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "수 많은 발걸음이 오간 교실 바닥에는",
+   "content": "수 많은 발걸음이 오간 교실 바닥에는\n시간의 흔적이 자연스럽게 남아 있습니다.\n\n바닥이 다시 숨을 쉴 수 있도록\n표면을 차분히 정리하고,\n\n사용 환경에 맞춘 코팅으로\n오래 버틸 수 있도록 마무리합니다.\n\n학교처럼 많은 사람이 사용하는 공간일수록\n바닥은 단단하고 안정적이여야 합니다\n\n기존 상태를 깔끔하게 정리하고\n공간이 다시 사용될 수 있도록 돕는 작업.\n\n학교·공공시설 바닥 작업은\n올인원 E&C가 책임지고 진행합니다.\n\n📞바닥 작업 문의 : 1666-1413…",
+   "category": "클립",
+   "published_at": "2026-01-07",
+   "published_at_full": "2026-01-07T17:38:26+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EDAF2DD96A25CB75C224F85F5DA177373136&seedMediaType=SHORT_FORM",
+   "views": 55,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "60EF70C7536D5953C33024E10033CB9032CF",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "왜 CFS-K320인가요?",
+   "content": "왜 CFS-K320인가요?\n1. 컴팩트한 사이즈 : 좁은 공간·코너·라인 작업까지 자유로운 접근\n2. 효율 중심의 연마 설계 : 소형 장비에서 기대 이상의 표면 처리 성능\n3. 탁월한 기동성 : 가벼운 무게로 이동·운반이 쉬워 야외, 고층 현장도 OK\n4. 다양한 작업 대응 : 콘크리트, 에폭시, 타이어 자국, 차선 샌딩까지\n5. 멀티 활용 장비 : 보수·정비·전처리 등 현장 필수 연마 솔루션 \n\n#콘크리트폴리싱 #콘크리트연마 #폴리싱장비",
+   "category": "클립",
+   "published_at": "2026-01-05",
+   "published_at_full": "2026-01-05T11:05:37+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=60EF70C7536D5953C33024E10033CB9032CF&seedMediaType=SHORT_FORM",
+   "views": 57,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "FC5FD432E36304829EE407EA0611D6D4B2D5",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "📞 테라조 시공 문의 : 1666-1413",
+   "content": "📞 테라조 시공 문의 : 1666-1413\n\n병원 바닥은\n수많은 발걸음이 오가는 공간입니다.\n\n그만큼 더 단단해야 하고,\n동시에 공간의 분위기까지\n자연스럽게 완성해야 합니다.\n\n테라조는\n기능과 디자인을 모두 만족시키는 바닥입니다.\n\n병원이라는 공간에 어울리도록\n과하지 않으면서도 정돈된 분위기,\n그리고 오래 사용할 수 있는 바닥을 목표로 했습니다.\n\n병원의 첫인상은 바닥에서 시작됩니다.\n결과로 증명된 테라조 시공을\n올인원 E&C에서 경험해 보세요.\n\n#테라조 #…",
+   "category": "클립",
+   "published_at": "2026-01-02",
+   "published_at_full": "2026-01-02T17:44:16+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FC5FD432E36304829EE407EA0611D6D4B2D5&seedMediaType=SHORT_FORM",
+   "views": 38,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
    "platform": "blog",
    "id": "224131660666",
    "account_id": "kyk123146",
@@ -5171,6 +5926,195 @@
    "duration_seconds": null,
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약) + 관리자 글 목록(조회수)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "FA141E964413D39C1461D1FA91B83E7EF055",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "기동성과 파워를 모두 잡은 올인원 바닥 연마기, CFS-K520🔥",
+   "content": "기동성과 파워를 모두 잡은 올인원 바닥 연마기, CFS-K520🔥\n\n📌 왜 CFS-K520인가요?\n\n1. 과학적인 무게분산으로 작업자의 피로도 최소화\n2. 275kg의 강력한 하중 : 바닥을 꽉 눌러주는 확실한 연삭력 3. 편리한 기동성 : 좁은 통로, 복잡한 동선에서도 자유로운 핸들링\n4. 강력한 퍼포먼스 : 동급 대비 빠른 회전 속도 & 고출력 모터 탑재\n5. 자유로운 툴 호환 : 마름모/원형 패드 완벽 호환\n6. 장비 하나로 완벽 해결 : 폴리싱, 테라조…",
+   "category": "클립",
+   "published_at": "2025-12-30",
+   "published_at_full": "2025-12-30T16:51:55+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FA141E964413D39C1461D1FA91B83E7EF055&seedMediaType=SHORT_FORM",
+   "views": 65,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "EEB7905C99C69173CB398E5D57189ACE7B58",
+   "account_id": "kyk123159",
+   "account_name": "CFS KOREA",
+   "title": "대형 현장을 지배하는 원격제어 바닥 연마기, CFS-N86 🚀",
+   "content": "대형 현장을 지배하는 원격제어 바닥 연마기, CFS-N86 🚀\n\n📌 왜 CFS-N86인가요?\n\n1. 대규모 현장 최적화 설계 : 넓은 면적도 빠르고 균일하게 연삭\n2. 리모컨 원격제어 시스템 : 작업자는 장비를 직접 밀 필요 없이 편안하게 조작\n3. 작업 피로도 최소화 : 장시간 작업에도 효율 유지, 인력 부담 감소\n4. 세밀한 제어력 : 압력·속도·이동까지 정밀 컨트롤 → 환경이 달라도 동일한 연삭 품질\n5. 집진기 연동 가능 : 분진 비산 최소화로 쾌적하고…",
+   "category": "클립",
+   "published_at": "2025-12-30",
+   "published_at_full": "2025-12-30T16:54:14+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EEB7905C99C69173CB398E5D57189ACE7B58&seedMediaType=SHORT_FORM",
+   "views": 60,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "67AF19A32BA58442E122F85F5DA177373136",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "외부 환경에도 강하고",
+   "content": "외부 환경에도 강하고\n시간이 지나도 형태와 질감을 오래도록 유지하는 재료, 콘크리트 \n\n콘크리트 가구는\n단순한 가구를 넘어\n공간의 분위기를 완성하는 \n하나의 오브제로서의 역할까지 기대하실 수 있습니다.\n\n확실한 존재감으로\n카페는 물론 다양한 상업 공간에서도\n꾸준히 사랑받고 있는 이유입니다.\n\n오래 사용해도 질리지 않고,\n견고하여 외부 환경에도 쉽게 손상되지 않는 가구.\n시간이 흐를수록 그 가치를 느낄 수 있는 선택입니다.\n\n콘크리트 가구로\n공간의 완성도를 한…",
+   "category": "클립",
+   "published_at": "2025-12-24",
+   "published_at_full": "2025-12-24T13:43:26+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=67AF19A32BA58442E122F85F5DA177373136&seedMediaType=SHORT_FORM",
+   "views": 46,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "C01FBD8319E3B0A12E2D1AEC7FC67DCED3E8",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "방치하면 반드시 문제가 됩니다!!",
+   "content": "방치하면 반드시 문제가 됩니다!!\n\n들뜬 우레탄 아래에는\n빠져나가지 못한 빗물이 고이고\n시간이 지나면 콘크리트가 손상되며\n곧 세대 누수로 이어집니다\n\n중요한건 '다시 덮는 것'이 아니라\n제대로 제거하는 것입니다\n\n- 현장 분석 후 들뜬 우레탄만 정확하게 제거\n- 콘크리트 손상 최소 작업\n- 다음 공정을 위한 바탕면 정리\n\n우레탄 제거 작업도\n바닥 시공 전문업체 올인원 E&C 가 함께합니다 \n\n#우레탄철거 #실내인테리어 #상가인테리어",
+   "category": "클립",
+   "published_at": "2025-12-17",
+   "published_at_full": "2025-12-17T17:01:47+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=C01FBD8319E3B0A12E2D1AEC7FC67DCED3E8&seedMediaType=SHORT_FORM",
+   "views": 68,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "BBBC3C08BD086C6735BA55A228FFCAD94E9B",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "공간을 구성하는 다양한 요소 중",
+   "content": "공간을 구성하는 다양한 요소 중\n바닥은 가장 큰 면적을 차지하기에\n공간의 분위기와 퀄리티를 결정짓는\n중요한 부분으로 취급되고 있는데요\n\n올인원E&C는 콘크리트 폴리싱,치핑,테라조 등\n다양한 마감 기술을 통해 공간의 완성도를 높이고\n오래 사용할 수 있는 바닥을 만들어 드리고 있습니다\n\n또한 바닥 시공뿐 아니라\n콘크리트 가구 제작도 함께 진행하고 있어\n콘크리트 관련 모든 요소를 유기적으로 연결하여\n조화로운 인테리어 솔루션까지 가능합니다\n\n바닥부터 가구까지 하나의…",
+   "category": "클립",
+   "published_at": "2025-12-15",
+   "published_at_full": "2025-12-15T16:33:24+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=BBBC3C08BD086C6735BA55A228FFCAD94E9B&seedMediaType=SHORT_FORM",
+   "views": 27,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "789796DAFDE84A1608ADD9DA3DC67EB9F2D6",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "치핑 문의 : 1666-1413",
+   "content": "치핑 문의 : 1666-1413\n\n거친 콘크리트 속에도 감성은 숨겨져 있습니다\n\n햇빛에 따라 달라지는 표면의 입체감,\n손끝에서 살아나는 자연스러운 결의 움직임\n\n누군가에겐 공정의 한 단계지만\n올인원 E&C는 치핑 작업을 통해\n그 공간만의 분위기와 감성을 설계합니다\n\n공간을 더 특별하게 만드는 일\n올인원 E&C가 함께합니다\n#치핑 #실내인테리어 #상가인테리어",
+   "category": "클립",
+   "published_at": "2025-12-12",
+   "published_at_full": "2025-12-12T13:36:35+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=789796DAFDE84A1608ADD9DA3DC67EB9F2D6&seedMediaType=SHORT_FORM",
+   "views": 32,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "4B0AE75E1FC05686D3B86B9438F8028AAF5E",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "테라조의 진짜 매력은",
+   "content": "테라조의 진짜 매력은\n하나의 패턴이 아니라\n\n서로 다른 골재와 색감들이\n다채롭게 섞여 만들어내는\n'공간의 무드'에 있습니다 \n\n올인원이엔씨는\n크기,색감,골재 옵션 등\n선택의 폭이 넓게\n\n어떤 공간이든\n맞춤형 디자인 설계로\n원하는 방향성과 어울리는\n테라조를 제작합니다 \n\n패턴의 디자인,\n골재의 적절한 배치,\n공간의 특성을 살린 표면의 질감까지\n\n단순한 바닥이 아니라\n공간을 완성하는 결정적인 작품처럼 \n\n다채로운 선택지와\n확실한 기술력으로 만드는 테라조 시공\n\n그…",
+   "category": "클립",
+   "published_at": "2025-12-10",
+   "published_at_full": "2025-12-10T16:14:19+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4B0AE75E1FC05686D3B86B9438F8028AAF5E&seedMediaType=SHORT_FORM",
+   "views": 58,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "A466ED40956E0BED6B6D81E760F310062BC7",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "공간이 돋보이도록 순수한 광택을 되살리는 과정은",
+   "content": "공간이 돋보이도록 순수한 광택을 되살리는 과정은\n단순한 작업이 아닙니다.\n\n공간의 가치와 분위기를\n다시 '깨워내는' 일입니다.\n\n흰 눈이 바닥에 내려앉아 도톰하게 쌓이는 겨울.\n올인원 E&C가 한 박물관에 방문했습니다.\n\n전시 작품 앞에서 머무는\n귀한 시간들이 더욱 빛날 수 있도록\n\n바닥 한 면, 한 줄까지 놓치지 않고\n전문 장비로 섬세하게 연마했습니다.\n\n보이지 않는 곳에서 묵묵히 공간을 빛나게 하는 일,\n올인원 E&C가 책임지겠습니다.\n\n문의 : 1666-…",
+   "category": "클립",
+   "published_at": "2025-12-08",
+   "published_at_full": "2025-12-08T16:41:40+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=A466ED40956E0BED6B6D81E760F310062BC7&seedMediaType=SHORT_FORM",
+   "views": 17,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
+  },
+  {
+   "platform": "clip",
+   "id": "87B1F3D510073CB562252D841C2F1D17C94B",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "공간의 '첫인상'을 결정하는 건 첫 3초간의 분위기입니다",
+   "content": "공간의 '첫인상'을 결정하는 건 첫 3초간의 분위기입니다\n\n테라조는 여러 재료와 색감이 어우러져\n자연스럽고 고급스러운 분위기를 만들어내는\n특별한 소재입니다.\n\n올인원이엔씨는\n고객님이 원하는 색감, 패턴, 목적을 세심히 듣고\n그에 맞는 테라조 디자인과 시공을 제안합니다.\n\n오래 머물고 싶은 공간,\n시간이 지나도 유행에 흔들리지 않는 공간.\n\n테라조로 그 차이를 경험하세요.\n\n문의 : 1666-1413\n\n공간의 가치를 높이는 선택,\n올인원 E&C 테라조 시공이 함…",
+   "category": "클립",
+   "published_at": "2025-12-04",
+   "published_at_full": "2025-12-04T14:21:03+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=87B1F3D510073CB562252D841C2F1D17C94B&seedMediaType=SHORT_FORM",
+   "views": 1211,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
    "note": null
   },
   {
@@ -6852,6 +7796,27 @@
    "collected_at": "2026-12-12T08:46:04+09:00",
    "source": "NAVER Blog · 모바일 글 목록 API(제목·카테고리·공감·공유·댓글·요약)",
    "note": "조회수 미수집(네이버가 글별 누적 조회수를 블로그 소유자에게만 일괄 노출 — 이 글은 수집 범위 밖)"
+  },
+  {
+   "platform": "clip",
+   "id": "F7C6557B507B4D50CA54962A19617C857778",
+   "account_id": "kyk123146",
+   "account_name": "올인원 이엔씨",
+   "title": "카페 바닥도 이젠 콘크리트폴리싱!",
+   "content": "카페 바닥도 이젠 콘크리트폴리싱!\n\n바닥을 고급스럽게 연출해 보고 싶다면\n콘크리트폴리싱 마감 만한게 없습니다.\n\n카페에 고급스러운 분위기를 더해줄\n명품 바닥마감재로 여러분들의 공간을\n개성있게 연출해 보시는건 어떨까요?\n\n콘크리트폴리싱 관련 문의는\n합리적인 가격과 높은 퀄리티 및\n양질의 서비스를 제공해드리는\n올인원 E&C로 연락주세요.\n\n✅ 연락처 : 010-2800-3296\n✅ 인스타 : https://www.instagram.com/allinoneenc/\n✅…",
+   "category": "클립",
+   "published_at": "2025-04-23",
+   "published_at_full": "2025-04-23T11:46:53+09:00",
+   "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=F7C6557B507B4D50CA54962A19617C857778&seedMediaType=SHORT_FORM",
+   "views": 69,
+   "likes": 0,
+   "shares": null,
+   "comments": 0,
+   "duration": null,
+   "duration_seconds": null,
+   "collected_at": "2026-12-12T08:46:04+09:00",
+   "source": "NAVER Clip · 프로필 피드 API(조회수·좋아요·댓글·캡션·게시일)",
+   "note": null
   },
   {
    "platform": "blog",
