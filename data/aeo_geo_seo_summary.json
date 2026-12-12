@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-12T21:13:09+09:00",
-  "total_items": 1508,
+  "updated_at": "2026-12-13T08:53:32+09:00",
+  "total_items": 1510,
   "seed_items": 50,
-  "auto_items": 1285,
+  "auto_items": 1287,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -42,13 +42,13 @@
   }
  },
  "total": {
-  "scored": 1456,
+  "scored": 1458,
   "seo": 89.6,
   "aeo": 78.5,
   "geo": 64.4,
   "overall": 77.6,
   "grades": {
-   "🟢": 1077,
+   "🟢": 1079,
    "🟡": 358,
    "🔴": 21
   }
@@ -67,13 +67,13 @@
    }
   },
   "CFS KOREA": {
-   "scored": 387,
+   "scored": 389,
    "seo": 96.1,
    "aeo": 80.8,
-   "geo": 63.8,
-   "overall": 80.4,
+   "geo": 64.0,
+   "overall": 80.5,
    "grades": {
-    "🟢": 324,
+    "🟢": 326,
     "🟡": 63,
     "🔴": 0
    }
@@ -96,8 +96,8 @@
    "scored": 66,
    "seo": 71.9,
    "aeo": 67.0,
-   "geo": 65.0,
-   "overall": 68.0,
+   "geo": 64.9,
+   "overall": 67.9,
    "grades": {
     "🟢": 28,
     "🟡": 36,
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 91,
-   "seo": 78.3,
-   "aeo": 72.6,
-   "geo": 69.4,
-   "overall": 73.4,
+   "scored": 93,
+   "seo": 78.8,
+   "aeo": 72.9,
+   "geo": 69.9,
+   "overall": 73.9,
    "grades": {
-    "🟢": 50,
+    "🟢": 52,
     "🟡": 36,
     "🔴": 5
    }
@@ -192,8 +192,8 @@
    "scored": 11,
    "seo": 83.6,
    "aeo": 83.0,
-   "geo": 64.6,
-   "overall": 77.2,
+   "geo": 63.7,
+   "overall": 76.9,
    "grades": {
     "🟢": 7,
     "🟡": 4,
@@ -890,8 +890,8 @@
    "scored": 37,
    "seo": 82.0,
    "aeo": 71.2,
-   "geo": 60.3,
-   "overall": 71.2,
+   "geo": 59.8,
+   "overall": 71.0,
    "grades": {
     "🟢": 19,
     "🟡": 18,
@@ -962,8 +962,8 @@
    "scored": 49,
    "seo": 87.2,
    "aeo": 77.0,
-   "geo": 68.0,
-   "overall": 77.5,
+   "geo": 67.8,
+   "overall": 77.4,
    "grades": {
     "🟢": 38,
     "🟡": 10,
@@ -1031,13 +1031,13 @@
    }
   },
   "2026-12": {
-   "scored": 15,
-   "seo": 88.7,
-   "aeo": 93.2,
-   "geo": 78.7,
-   "overall": 86.7,
+   "scored": 17,
+   "seo": 90.0,
+   "aeo": 92.8,
+   "geo": 81.2,
+   "overall": 87.9,
    "grades": {
-    "🟢": 12,
+    "🟢": 14,
     "🟡": 3,
     "🔴": 0
    }
@@ -1046,9 +1046,16 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 862,
+   "count": 863,
    "share": 59.2,
    "examples": [
+    {
+     "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
+     "url": "https://www.youtube.com/shorts/B7_aZ80bNGU",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-11"
+    },
     {
      "title": "연마 장비 고르기 막막할 때, 이 3가지만 알려주세요 | 평수·전원·바닥 상태 #shorts #연삭기 #연마기 #철거공사",
      "url": "https://www.youtube.com/shorts/9eA3JNiNXl0",
@@ -1057,18 +1064,11 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
-     "published_at": "2026-12-03"
-    },
-    {
-     "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
-     "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-17"
+     "published_at": "2026-12-02"
     }
    ]
   },
@@ -1089,21 +1089,21 @@
      "url": "https://www.youtube.com/watch?v=5Bl7bNBexso",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2024-11-04"
+     "published_at": "2024-11-03"
     },
     {
      "title": "제주 주차장 콘크리트 폴리싱",
      "url": "https://www.youtube.com/watch?v=cHarUSyAVkY",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2024-10-25"
+     "published_at": "2024-10-24"
     }
    ]
   },
   {
    "issue": "시공 수치·스펙 없음",
    "count": 616,
-   "share": 42.3,
+   "share": 42.2,
    "examples": [
     {
      "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
@@ -1130,9 +1130,16 @@
   },
   {
    "issue": "질문형 제목 없음",
-   "count": 530,
+   "count": 531,
    "share": 36.4,
    "examples": [
+    {
+     "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
+     "url": "https://www.youtube.com/shorts/B7_aZ80bNGU",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-11"
+    },
     {
      "title": "연마 장비 고르기 막막할 때, 이 3가지만 알려주세요 | 평수·전원·바닥 상태 #shorts #연삭기 #연마기 #철거공사",
      "url": "https://www.youtube.com/shorts/9eA3JNiNXl0",
@@ -1141,25 +1148,18 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
-     "published_at": "2026-12-03"
-    },
-    {
-     "title": "500평 이상 큰 현장, 연마기 여러 대로 면적을 나눠 작업하는 이유 #콘크리트폴리싱 #연마기 #연마 #철거 #바닥시공 #바닥철거 #바닥공사",
-     "url": "https://www.youtube.com/shorts/NlCoAIkjnbk",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-17"
+     "published_at": "2026-12-02"
     }
    ]
   },
   {
    "issue": "지역명 없음",
    "count": 346,
-   "share": 23.8,
+   "share": 23.7,
    "examples": [
     {
      "title": "테라조 타설 vs 패널, 우리 공간에 맞는 시공 방법?",
@@ -1186,29 +1186,29 @@
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 273,
-   "share": 18.8,
+   "count": 275,
+   "share": 18.9,
    "examples": [
     {
-     "title": "장비 하나로 철거·연마·폴리싱까지? 패드만 바꾸면 됩니다 | 집진기 연동 분진 제로 #shorts #연삭기 #연마기 #철거 #연마 #폴리싱",
-     "url": "https://www.youtube.com/shorts/Ubmp-JKZSvI",
+     "title": "연마 장비 고르기 막막하죠? 현장만 알려주면 풀패키지 견적서 보내드립니다 #shorts #연삭기 #연마기 #바닥시공 #폴리싱 #철거",
+     "url": "https://www.youtube.com/shorts/4SlMJhmlycU",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-12"
+    },
+    {
+     "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
+     "url": "https://www.youtube.com/shorts/B7_aZ80bNGU",
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-12-11"
     },
     {
-     "title": "100m 밖에서 리모컨으로 연마? 듀얼 레이저 가이드까지, 연삭기도 자동화 시대 #shorts #연삭기 #연마기 #바닥공사 #철거",
-     "url": "https://www.youtube.com/shorts/PmeZWcQed0o",
+     "title": "장비 하나로 철거·연마·폴리싱까지? 패드만 바꾸면 됩니다 | 집진기 연동 분진 제로 #shorts #연삭기 #연마기 #철거 #연마 #폴리싱",
+     "url": "https://www.youtube.com/shorts/Ubmp-JKZSvI",
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-12-10"
-    },
-    {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
-     "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
-     "platform": "youtube_long",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-03"
     }
    ]
   },
@@ -1397,7 +1397,7 @@
      "url": "https://www.youtube.com/watch?v=5P4_X2S04r0",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
-     "published_at": "2021-09-07"
+     "published_at": "2021-09-06"
     },
     {
      "title": "브랜드의 소재를, 공간의 시그니처로",

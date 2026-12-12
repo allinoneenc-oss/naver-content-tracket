@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-12T21:13:09+09:00",
+  "updated_at": "2026-12-13T08:53:32+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -70,8 +70,8 @@
     "scored": 11,
     "seo": 83.6,
     "aeo": 83.0,
-    "geo": 64.6,
-    "overall": 77.2,
+    "geo": 63.7,
+    "overall": 76.9,
     "grades": {
      "🟢": 7,
      "🟡": 4,
@@ -122,8 +122,8 @@
     "scored": 66,
     "seo": 71.9,
     "aeo": 67.0,
-    "geo": 65.0,
-    "overall": 68.0,
+    "geo": 64.9,
+    "overall": 67.9,
     "grades": {
      "🟢": 28,
      "🟡": 36,
@@ -3452,8 +3452,8 @@
     "scored": 9,
     "seo": 73.2,
     "aeo": 69.6,
-    "geo": 54.0,
-    "overall": 65.4,
+    "geo": 53.0,
+    "overall": 65.1,
     "grades": {
      "🟢": 2,
      "🟡": 7,
@@ -3465,8 +3465,8 @@
      "scored": 7,
      "seo": 65.6,
      "aeo": 62.6,
-     "geo": 47.9,
-     "overall": 58.6,
+     "geo": 46.6,
+     "overall": 58.1,
      "grades": {
       "🟢": 0,
       "🟡": 7,
@@ -3499,8 +3499,8 @@
      "scored": 9,
      "seo": 73.2,
      "aeo": 69.6,
-     "geo": 54.0,
-     "overall": 65.4,
+     "geo": 53.0,
+     "overall": 65.1,
      "grades": {
       "🟢": 2,
       "🟡": 7,
@@ -3850,8 +3850,8 @@
     "scored": 16,
     "seo": 86.6,
     "aeo": 78.0,
-    "geo": 63.6,
-    "overall": 76.2,
+    "geo": 63.0,
+    "overall": 76.1,
     "grades": {
      "🟢": 12,
      "🟡": 3,
@@ -3863,8 +3863,8 @@
      "scored": 8,
      "seo": 76.6,
      "aeo": 77.9,
-     "geo": 54.2,
-     "overall": 69.6,
+     "geo": 53.0,
+     "overall": 69.2,
      "grades": {
       "🟢": 5,
       "🟡": 2,
@@ -3889,8 +3889,8 @@
      "scored": 8,
      "seo": 98.2,
      "aeo": 85.5,
-     "geo": 69.0,
-     "overall": 84.6,
+     "geo": 67.8,
+     "overall": 84.2,
      "grades": {
       "🟢": 8,
       "🟡": 0,
@@ -5448,8 +5448,8 @@
   "https://blog.naver.com/kyk123146/224316665110": {
    "seo_score": 100,
    "aeo_score": 71,
-   "geo_score": 71,
-   "overall_score": 81,
+   "geo_score": 61,
+   "overall_score": 78,
    "grade": "🟢",
    "issues": [
     "시공 수치·스펙 없음",
@@ -5461,7 +5461,7 @@
    "raw": {
     "seo": 76,
     "aeo": 50,
-    "geo": 50
+    "geo": 43
    },
    "business_line": "패널"
   },
@@ -7231,8 +7231,8 @@
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=789796DAFDE84A1608ADD9DA3DC67EB9F2D6&seedMediaType=SHORT_FORM": {
    "seo_score": 79,
    "aeo_score": 47,
-   "geo_score": 63,
-   "overall_score": 63,
+   "geo_score": 54,
+   "overall_score": 60,
    "grade": "🟡",
    "issues": [
     "지역명 없음",
@@ -7245,7 +7245,7 @@
    "raw": {
     "seo": 55,
     "aeo": 33,
-    "geo": 44
+    "geo": 38
    },
    "business_line": "시공"
   },
