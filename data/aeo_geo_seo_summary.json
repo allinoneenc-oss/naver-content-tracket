@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-13T08:58:19+09:00",
+  "updated_at": "2026-12-13T21:12:17+09:00",
   "total_items": 1510,
   "seed_items": 50,
   "auto_items": 1287,
@@ -1064,7 +1064,7 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
+     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1148,7 +1148,7 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
+     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1526,18 +1526,18 @@
    "share": 0.2,
    "examples": [
     {
-     "title": "에르메스 매장 바닥의 비밀",
-     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-03"
-    },
-    {
      "title": "6,000평 쿠팡 물류창고 콘크리트 폴리싱 시공",
      "url": "https://www.instagram.com/p/DfT8gj9D8IS/",
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-03"
+    },
+    {
+     "title": "에르메스 매장 바닥의 비밀",
+     "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-11-02"
     },
     {
      "title": "6,000평 쿠팡 물류센터 폴리싱(대규모+완성도 유지)",
@@ -1602,7 +1602,7 @@
   {
    "platform": "youtube_short",
    "account_name": "올인원 이엔씨",
-   "published_at": "2026-11-03",
+   "published_at": "2026-11-02",
    "title": "에르메스 매장 바닥의 비밀",
    "url": "https://www.youtube.com/shorts/9KCYpY3fdxk",
    "seo_score": 14,
