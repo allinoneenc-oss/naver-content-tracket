@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-15T08:49:03+09:00",
-  "total_items": 1512,
+  "updated_at": "2026-12-15T21:09:56+09:00",
+  "total_items": 1514,
   "seed_items": 50,
-  "auto_items": 1289,
+  "auto_items": 1291,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -17,7 +17,7 @@
   },
   "business_lines": {
    "패널": 11,
-   "CFS장비": 276,
+   "CFS장비": 277,
    "시공": 819
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
@@ -42,38 +42,38 @@
   }
  },
  "total": {
-  "scored": 1460,
+  "scored": 1462,
   "seo": 89.6,
   "aeo": 78.5,
   "geo": 64.5,
   "overall": 77.6,
   "grades": {
-   "🟢": 1080,
+   "🟢": 1082,
    "🟡": 359,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1070,
+   "scored": 1071,
    "seo": 87.3,
-   "aeo": 77.6,
+   "aeo": 77.7,
    "geo": 64.6,
    "overall": 76.6,
    "grades": {
-    "🟢": 753,
+    "🟢": 754,
     "🟡": 296,
     "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 390,
+   "scored": 391,
    "seo": 96.1,
    "aeo": 80.9,
    "geo": 64.1,
    "overall": 80.5,
    "grades": {
-    "🟢": 327,
+    "🟢": 328,
     "🟡": 63,
     "🔴": 0
    }
@@ -81,13 +81,13 @@
  },
  "by_platform": {
   "blog": {
-   "scored": 1040,
+   "scored": 1041,
    "seo": 93.5,
    "aeo": 81.3,
    "geo": 61.4,
    "overall": 78.9,
    "grades": {
-    "🟢": 814,
+    "🟢": 815,
     "🟡": 217,
     "🔴": 9
    }
@@ -117,13 +117,13 @@
    }
   },
   "instagram_post": {
-   "scored": 17,
-   "seo": 82.2,
-   "aeo": 82.2,
-   "geo": 82.6,
+   "scored": 18,
+   "seo": 82.4,
+   "aeo": 82.4,
+   "geo": 81.9,
    "overall": 82.2,
    "grades": {
-    "🟢": 13,
+    "🟢": 14,
     "🟡": 3,
     "🔴": 1
    }
@@ -201,13 +201,13 @@
    }
   },
   "CFS장비": {
-   "scored": 276,
+   "scored": 277,
    "seo": 95.8,
    "aeo": 80.0,
    "geo": 56.0,
-   "overall": 77.4,
+   "overall": 77.5,
    "grades": {
-    "🟢": 217,
+    "🟢": 218,
     "🟡": 59,
     "🔴": 0
    }
@@ -1031,13 +1031,13 @@
    }
   },
   "2026-12": {
-   "scored": 19,
-   "seo": 90.5,
-   "aeo": 93.5,
-   "geo": 81.6,
-   "overall": 88.5,
+   "scored": 21,
+   "seo": 90.8,
+   "aeo": 92.1,
+   "geo": 80.1,
+   "overall": 87.6,
    "grades": {
-    "🟢": 16,
+    "🟢": 18,
     "🟡": 3,
     "🔴": 0
    }
@@ -1046,7 +1046,7 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 863,
+   "count": 864,
    "share": 59.1,
    "examples": [
     {
@@ -1064,7 +1064,7 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1103,7 +1103,7 @@
   {
    "issue": "시공 수치·스펙 없음",
    "count": 617,
-   "share": 42.3,
+   "share": 42.2,
    "examples": [
     {
      "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
@@ -1130,7 +1130,7 @@
   },
   {
    "issue": "질문형 제목 없음",
-   "count": 531,
+   "count": 532,
    "share": 36.4,
    "examples": [
     {
@@ -1148,7 +1148,7 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
+     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1158,9 +1158,16 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 346,
+   "count": 347,
    "share": 23.7,
    "examples": [
+    {
+     "title": "🏥 설계사의 도면 위 기하학 패턴이 병원 로비 바닥이 되기까지",
+     "url": "https://www.instagram.com/p/Dg9oKZvDzhW/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-15"
+    },
     {
      "title": "테라조 타설 vs 패널, 우리 공간에 맞는 시공 방법?",
      "url": "https://allinone-enc.com/Post/?bmode=view&idx=176957273&t=board",
@@ -1174,20 +1181,13 @@
      "platform": "tistory",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-08"
-    },
-    {
-     "title": "난방에도 크랙 걱정 줄인 올플로 써모플렉스 테라조 패널!",
-     "url": "https://allinoneenc.tistory.com/15",
-     "platform": "tistory",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-07"
     }
    ]
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 275,
-   "share": 18.8,
+   "count": 276,
+   "share": 18.9,
    "examples": [
     {
      "title": "연마 장비 고르기 막막하죠? 현장만 알려주면 풀패키지 견적서 보내드립니다 #shorts #연삭기 #연마기 #바닥시공 #폴리싱 #철거",
@@ -1214,9 +1214,16 @@
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 127,
-   "share": 8.7,
+   "count": 128,
+   "share": 8.8,
    "examples": [
+    {
+     "title": "🏥 설계사의 도면 위 기하학 패턴이 병원 로비 바닥이 되기까지",
+     "url": "https://www.instagram.com/p/Dg9oKZvDzhW/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-15"
+    },
     {
      "title": "🤔 하드너도 종류가 있나요? 소듐·리튬 2종류, 현장 기준으로 정리했어요",
      "url": "https://www.instagram.com/p/DgeVFRRmo0D/",
@@ -1230,20 +1237,13 @@
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-11-30"
-    },
-    {
-     "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
-     "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
-     "platform": "homepage",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-30"
     }
    ]
   },
   {
    "issue": "브랜드명 없음",
    "count": 122,
-   "share": 8.4,
+   "share": 8.3,
    "examples": [
     {
      "title": "회사의 첫 인상인 입구 계단부터 깨지고 엉망인 회사에 일을 맡기시겠어요?",
