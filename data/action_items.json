@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T21:11:39+09:00",
+  "generated_at": "2026-12-16T08:51:22+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -551,7 +551,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "건식 패널/써모플렉스 테라조",
-     "views": 26,
+     "views": 27,
      "likes": 28,
      "seo": 74,
      "aeo": 90,
@@ -574,7 +574,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 107.39
+     "priority": 107.48
     },
     {
      "id": "https://blog.naver.com/kyk123146/224405992511",
@@ -915,7 +915,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조 시공",
-     "views": 35,
+     "views": 36,
      "likes": 22,
      "seo": 90,
      "aeo": 100,
@@ -933,7 +933,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 81.74
+     "priority": 81.81
     },
     {
      "id": "https://blog.naver.com/kyk123146/224515649897",
@@ -944,7 +944,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 19,
+     "views": 20,
      "likes": 23,
      "seo": 90,
      "aeo": 100,
@@ -962,7 +962,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 80.21
+     "priority": 80.33
     },
     {
      "id": "https://blog.naver.com/kyk123159/224418486088",
@@ -1042,7 +1042,7 @@
      "account_name": "CFS KOREA",
      "category": "강화제 및 실러",
      "views": null,
-     "likes": 30,
+     "likes": 32,
      "seo": 100,
      "aeo": 71,
      "geo": 61,
@@ -1808,7 +1808,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "디자인 치핑",
-     "views": 218,
+     "views": 219,
      "likes": 20,
      "seo": 74,
      "aeo": 76,
@@ -1831,7 +1831,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 51.64
+     "priority": 51.65
     },
     {
      "id": "https://blog.naver.com/kyk123159/223442275852",
@@ -8772,6 +8772,50 @@
      "priority": 58.97
     },
     {
+     "id": "https://www.youtube.com/shorts/X6KAGe_AjIU",
+     "media": "youtube_short",
+     "title": "당신도 몰랐던 콘크리트의 다채로움",
+     "url": "https://www.youtube.com/shorts/X6KAGe_AjIU",
+     "published_at": "2025-12-15",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "콘크리트폴리싱",
+     "views": 643,
+     "likes": 2,
+     "seo": 83,
+     "aeo": 47,
+     "geo": 33,
+     "overall": 55,
+     "grade": "🟡",
+     "issues": [
+      "지역명 없음",
+      "시공 수치·스펙 없음",
+      "질문형 제목 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "수치",
+       "text": "면적(평/㎡)·공기(일)·장비 모델 중 1개 이상을 본문에 넣으세요."
+      },
+      {
+       "label": "제목",
+       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 56.85
+    },
+    {
      "id": "https://www.youtube.com/shorts/T8D1keE8uMI",
      "media": "youtube_short",
      "title": "거거익선, 큰 장비가 편한 이유",
@@ -8892,50 +8936,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 54.91
-    },
-    {
-     "id": "https://www.youtube.com/shorts/X6KAGe_AjIU",
-     "media": "youtube_short",
-     "title": "당신도 몰랐던 콘크리트의 다채로움",
-     "url": "https://www.youtube.com/shorts/X6KAGe_AjIU",
-     "published_at": "2025-12-15",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "콘크리트폴리싱",
-     "views": 643,
-     "likes": 2,
-     "seo": 83,
-     "aeo": 47,
-     "geo": 43,
-     "overall": 58,
-     "grade": "🟡",
-     "issues": [
-      "지역명 없음",
-      "시공 수치·스펙 없음",
-      "질문형 제목 없음",
-      "Q&A 구조 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      },
-      {
-       "label": "수치",
-       "text": "면적(평/㎡)·공기(일)·장비 모델 중 1개 이상을 본문에 넣으세요."
-      },
-      {
-       "label": "제목",
-       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 54.45
     },
     {
      "id": "https://www.youtube.com/shorts/RveGrihq3rA",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-15T21:11:39+09:00",
+  "updated_at": "2026-12-16T08:51:19+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -122,7 +122,7 @@
     "scored": 66,
     "seo": 71.9,
     "aeo": 67.0,
-    "geo": 64.9,
+    "geo": 64.8,
     "overall": 67.9,
     "grades": {
      "🟢": 28,
@@ -3452,8 +3452,8 @@
     "scored": 9,
     "seo": 73.2,
     "aeo": 69.6,
-    "geo": 53.0,
-    "overall": 65.1,
+    "geo": 51.9,
+    "overall": 64.8,
     "grades": {
      "🟢": 2,
      "🟡": 7,
@@ -3465,8 +3465,8 @@
      "scored": 7,
      "seo": 65.6,
      "aeo": 62.6,
-     "geo": 46.6,
-     "overall": 58.1,
+     "geo": 45.1,
+     "overall": 57.7,
      "grades": {
       "🟢": 0,
       "🟡": 7,
@@ -3499,8 +3499,8 @@
      "scored": 9,
      "seo": 73.2,
      "aeo": 69.6,
-     "geo": 53.0,
-     "overall": 65.1,
+     "geo": 51.9,
+     "overall": 64.8,
      "grades": {
       "🟢": 2,
       "🟡": 7,
@@ -7248,8 +7248,8 @@
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=BBBC3C08BD086C6735BA55A228FFCAD94E9B&seedMediaType=SHORT_FORM": {
    "seo_score": 60,
    "aeo_score": 47,
-   "geo_score": 43,
-   "overall_score": 50,
+   "geo_score": 33,
+   "overall_score": 47,
    "grade": "🟡",
    "issues": [
     "지역명 없음",
@@ -7262,7 +7262,7 @@
    "raw": {
     "seo": 42,
     "aeo": 33,
-    "geo": 30
+    "geo": 23
    },
    "business_line": "시공"
   },
