@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T21:13:12+09:00",
+  "generated_at": "2026-12-17T08:50:12+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -483,7 +483,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "올인원이엔씨",
-     "views": 53,
+     "views": 54,
      "likes": 32,
      "seo": 71,
      "aeo": 67,
@@ -501,7 +501,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 115.39
+     "priority": 115.44
     },
     {
      "id": "https://blog.naver.com/kyk123146/224494267880",
@@ -807,7 +807,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 39,
+     "views": 40,
      "likes": 31,
      "seo": 100,
      "aeo": 79,
@@ -823,7 +823,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 85.81
+     "priority": 85.88
     },
     {
      "id": "https://blog.naver.com/kyk123146/224470409569",
@@ -915,7 +915,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조 시공",
-     "views": 38,
+     "views": 39,
      "likes": 22,
      "seo": 90,
      "aeo": 100,
@@ -933,7 +933,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 81.95
+     "priority": 82.01
     },
     {
      "id": "https://blog.naver.com/kyk123146/224515649897",
@@ -944,8 +944,8 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 24,
-     "likes": 24,
+     "views": 25,
+     "likes": 25,
      "seo": 90,
      "aeo": 100,
      "geo": 71,
@@ -962,7 +962,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 80.79
+     "priority": 80.89
     },
     {
      "id": "https://blog.naver.com/kyk123159/224418486088",
@@ -2018,7 +2018,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 134,
+     "views": 136,
      "likes": 30,
      "seo": 74,
      "aeo": 76,
@@ -2041,7 +2041,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 49.78
+     "priority": 49.82
     },
     {
      "id": "https://blog.naver.com/kyk123146/224269463497",
@@ -6054,6 +6054,50 @@
      "priority": 31.67
     },
     {
+     "id": "https://www.instagram.com/reel/DSW0zUajJ3C",
+     "media": "instagram_reel",
+     "title": "우레탄 철거 작업",
+     "url": "https://www.instagram.com/reel/DSW0zUajJ3C/",
+     "published_at": "2025-12-16",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "에폭시·우레탄",
+     "views": 393,
+     "likes": 5,
+     "seo": 79,
+     "aeo": 74,
+     "geo": 61,
+     "overall": 71,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음",
+      "원문·시공사례 링크 없음",
+      "질문형 제목 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "제목",
+       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 30.77
+    },
+    {
      "id": "https://www.instagram.com/reel/DSodiXrDBtK",
      "media": "instagram_reel",
      "title": "콘크리트 가구(신규 상품군 소개)",
@@ -6135,50 +6179,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 29.34
-    },
-    {
-     "id": "https://www.instagram.com/reel/DSW0zUajJ3C",
-     "media": "instagram_reel",
-     "title": "우레탄 철거 작업",
-     "url": "https://www.instagram.com/reel/DSW0zUajJ3C/",
-     "published_at": "2025-12-16",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "에폭시·우레탄",
-     "views": 393,
-     "likes": 5,
-     "seo": 79,
-     "aeo": 74,
-     "geo": 70,
-     "overall": 74,
-     "grade": "🟢",
-     "issues": [
-      "지역명 없음",
-      "원문·시공사례 링크 없음",
-      "질문형 제목 없음",
-      "Q&A 구조 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      },
-      {
-       "label": "링크",
-       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
-      },
-      {
-       "label": "제목",
-       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 28.37
     },
     {
      "id": "https://www.instagram.com/reel/DTAI00YjGkz",
@@ -9543,6 +9543,50 @@
      "priority": 47.48
     },
     {
+     "id": "https://www.youtube.com/shorts/YN7gEm6Hr_I",
+     "media": "youtube_short",
+     "title": "현장 많이 다니면 이런 장비 찾습니다 / 현장 고민을 줄여주는 밸런스형 바닥 연마기",
+     "url": "https://www.youtube.com/shorts/YN7gEm6Hr_I",
+     "published_at": "2026-06-19",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "장비·제품",
+     "views": 1512,
+     "likes": 2,
+     "seo": 100,
+     "aeo": 71,
+     "geo": 84,
+     "overall": 85,
+     "grade": "🟢",
+     "issues": [
+      "원문·시공사례 링크 없음",
+      "질문형 제목 없음",
+      "Q&A 구조 없음",
+      "장비 서비스 범위 없음"
+     ],
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+     "checklist": [
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "제목",
+       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      },
+      {
+       "label": "서비스",
+       "text": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+     "priority": 47.0
+    },
+    {
      "id": "https://www.youtube.com/shorts/4l67Ag0gs-M",
      "media": "youtube_short",
      "title": "#shorts #마루바닥 #마루샌딩 #카페마루바닥광택 #레스토랑마루바닥샌딩 #온천천데이트카페 #콘크리트폴리싱 #올인원폴리싱",
@@ -9663,50 +9707,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 46.8
-    },
-    {
-     "id": "https://www.youtube.com/shorts/YN7gEm6Hr_I",
-     "media": "youtube_short",
-     "title": "현장 많이 다니면 이런 장비 찾습니다 / 현장 고민을 줄여주는 밸런스형 바닥 연마기",
-     "url": "https://www.youtube.com/shorts/YN7gEm6Hr_I",
-     "published_at": "2026-06-19",
-     "brand": "CFS KOREA",
-     "account_name": "CFS KOREA",
-     "category": "장비·제품",
-     "views": 1512,
-     "likes": 2,
-     "seo": 100,
-     "aeo": 71,
-     "geo": 93,
-     "overall": 88,
-     "grade": "🟢",
-     "issues": [
-      "원문·시공사례 링크 없음",
-      "질문형 제목 없음",
-      "Q&A 구조 없음",
-      "장비 서비스 범위 없음"
-     ],
-     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-     "checklist": [
-      {
-       "label": "링크",
-       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
-      },
-      {
-       "label": "제목",
-       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      },
-      {
-       "label": "서비스",
-       "text": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 44.6
     },
     {
      "id": "https://www.youtube.com/shorts/clY3UFMX40M",

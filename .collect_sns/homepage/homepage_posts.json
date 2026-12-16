@@ -1,7 +1,7 @@
 {
  "meta": {
-  "source": "구글 시트 · 홈페이지 탭",
-  "collected_at": "2026-12-16T08:51:53+09:00",
+  "source": "구글 시트 · 홈페이지 탭 (xlsx export 경유 · 읽기 429 우회)",
+  "collected_at": "2026-12-17T08:46:58+09:00",
   "sheet_id": "1Fj8SYpqvZdCo1YpSfh2FF7QW1lBOK-YO3IowhrUJGFY",
   "range": "홈페이지!A1:Z200",
   "count": 124,

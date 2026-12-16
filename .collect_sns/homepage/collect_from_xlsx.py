@@ -2,7 +2,7 @@ import sys, json, openpyxl
 sys.path.insert(0,'.')
 import collect_homepage as ch
 
-wb=openpyxl.load_workbook('/workspace/downloads/tracker_sheet_1211_night.xlsx', data_only=True)
+wb=openpyxl.load_workbook('/workspace/downloads/tracker_1217.xlsx', data_only=True)
 ws=wb['홈페이지']
 values=[]
 for row in ws.iter_rows(values_only=True):
