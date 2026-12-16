@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-16T08:51:19+09:00",
-  "total_items": 1514,
+  "updated_at": "2026-12-16T21:13:11+09:00",
+  "total_items": 1516,
   "seed_items": 50,
-  "auto_items": 1291,
+  "auto_items": 1293,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -17,7 +17,7 @@
   },
   "business_lines": {
    "패널": 11,
-   "CFS장비": 277,
+   "CFS장비": 278,
    "시공": 819
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
@@ -42,13 +42,13 @@
   }
  },
  "total": {
-  "scored": 1462,
-  "seo": 89.6,
+  "scored": 1464,
+  "seo": 89.7,
   "aeo": 78.5,
-  "geo": 64.4,
-  "overall": 77.6,
+  "geo": 64.5,
+  "overall": 77.7,
   "grades": {
-   "🟢": 1082,
+   "🟢": 1084,
    "🟡": 359,
    "🔴": 21
   }
@@ -67,13 +67,13 @@
    }
   },
   "CFS KOREA": {
-   "scored": 391,
-   "seo": 96.1,
+   "scored": 393,
+   "seo": 96.2,
    "aeo": 80.9,
-   "geo": 64.0,
-   "overall": 80.5,
+   "geo": 64.2,
+   "overall": 80.6,
    "grades": {
-    "🟢": 328,
+    "🟢": 330,
     "🟡": 63,
     "🔴": 0
    }
@@ -81,13 +81,13 @@
  },
  "by_platform": {
   "blog": {
-   "scored": 1041,
+   "scored": 1042,
    "seo": 93.5,
    "aeo": 81.3,
-   "geo": 61.4,
+   "geo": 61.5,
    "overall": 78.9,
    "grades": {
-    "🟢": 815,
+    "🟢": 816,
     "🟡": 217,
     "🔴": 9
    }
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 94,
-   "seo": 79.0,
-   "aeo": 73.2,
-   "geo": 70.1,
-   "overall": 74.1,
+   "scored": 95,
+   "seo": 79.2,
+   "aeo": 73.5,
+   "geo": 70.4,
+   "overall": 74.4,
    "grades": {
-    "🟢": 53,
+    "🟢": 54,
     "🟡": 36,
     "🔴": 5
    }
@@ -201,13 +201,13 @@
    }
   },
   "CFS장비": {
-   "scored": 277,
+   "scored": 278,
    "seo": 95.8,
    "aeo": 80.0,
-   "geo": 56.0,
+   "geo": 56.2,
    "overall": 77.5,
    "grades": {
-    "🟢": 218,
+    "🟢": 219,
     "🟡": 59,
     "🔴": 0
    }
@@ -1031,13 +1031,13 @@
    }
   },
   "2026-12": {
-   "scored": 21,
-   "seo": 90.8,
-   "aeo": 92.1,
-   "geo": 80.1,
-   "overall": 87.6,
+   "scored": 23,
+   "seo": 91.6,
+   "aeo": 91.6,
+   "geo": 81.8,
+   "overall": 88.3,
    "grades": {
-    "🟢": 18,
+    "🟢": 20,
     "🟡": 3,
     "🔴": 0
    }
@@ -1046,7 +1046,7 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 864,
+   "count": 865,
    "share": 59.1,
    "examples": [
     {
@@ -1075,7 +1075,7 @@
   {
    "issue": "오래된 콘텐츠",
    "count": 716,
-   "share": 49.0,
+   "share": 48.9,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1103,7 +1103,7 @@
   {
    "issue": "시공 수치·스펙 없음",
    "count": 617,
-   "share": 42.2,
+   "share": 42.1,
    "examples": [
     {
      "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
@@ -1130,7 +1130,7 @@
   },
   {
    "issue": "질문형 제목 없음",
-   "count": 532,
+   "count": 533,
    "share": 36.4,
    "examples": [
     {
@@ -1186,9 +1186,16 @@
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 276,
-   "share": 18.9,
+   "count": 278,
+   "share": 19.0,
    "examples": [
+    {
+     "title": "앉아서 휴대폰으로 업무 보며 연마한다고? 탑승형 K920 · 국내유일 광폭 1000mm CFS-1000 #shorts #연삭기 #연마기 #철거장비 #철거 #폴리싱 #폴리싱장비",
+     "url": "https://www.youtube.com/shorts/gd6NSI_x-hg",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-16"
+    },
     {
      "title": "연마 장비 고르기 막막하죠? 현장만 알려주면 풀패키지 견적서 보내드립니다 #shorts #연삭기 #연마기 #바닥시공 #폴리싱 #철거",
      "url": "https://www.youtube.com/shorts/4SlMJhmlycU",
@@ -1202,20 +1209,13 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-12-12"
-    },
-    {
-     "title": "장비 하나로 철거·연마·폴리싱까지? 패드만 바꾸면 됩니다 | 집진기 연동 분진 제로 #shorts #연삭기 #연마기 #철거 #연마 #폴리싱",
-     "url": "https://www.youtube.com/shorts/Ubmp-JKZSvI",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-11"
     }
    ]
   },
   {
    "issue": "원문·시공사례 링크 없음",
    "count": 128,
-   "share": 8.8,
+   "share": 8.7,
    "examples": [
     {
      "title": "🏥 설계사의 도면 위 기하학 패턴이 병원 로비 바닥이 되기까지",
