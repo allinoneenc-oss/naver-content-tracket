@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-17T21:18:32+09:00",
+  "updated_at": "2026-12-18T08:46:32+09:00",
   "total_items": 1516,
   "seed_items": 50,
   "auto_items": 1293,
@@ -46,10 +46,10 @@
   "seo": 89.7,
   "aeo": 78.5,
   "geo": 64.5,
-  "overall": 77.7,
+  "overall": 77.6,
   "grades": {
-   "🟢": 1084,
-   "🟡": 359,
+   "🟢": 1083,
+   "🟡": 360,
    "🔴": 21
   }
  },
@@ -61,8 +61,8 @@
    "geo": 64.6,
    "overall": 76.6,
    "grades": {
-    "🟢": 754,
-    "🟡": 296,
+    "🟢": 753,
+    "🟡": 297,
     "🔴": 21
    }
   },
@@ -96,7 +96,7 @@
    "scored": 66,
    "seo": 71.9,
    "aeo": 67.0,
-   "geo": 64.6,
+   "geo": 64.5,
    "overall": 67.8,
    "grades": {
     "🟢": 28,
@@ -145,10 +145,10 @@
    "seo": 79.2,
    "aeo": 73.5,
    "geo": 70.3,
-   "overall": 74.4,
+   "overall": 74.3,
    "grades": {
-    "🟢": 54,
-    "🟡": 36,
+    "🟢": 53,
+    "🟡": 37,
     "🔴": 5
    }
   },
@@ -890,11 +890,11 @@
    "scored": 37,
    "seo": 82.0,
    "aeo": 71.2,
-   "geo": 58.8,
-   "overall": 70.7,
+   "geo": 58.3,
+   "overall": 70.5,
    "grades": {
-    "🟢": 18,
-    "🟡": 19,
+    "🟢": 17,
+    "🟡": 20,
     "🔴": 0
    }
   },
@@ -1064,7 +1064,7 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
+     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
@@ -1074,8 +1074,8 @@
   },
   {
    "issue": "오래된 콘텐츠",
-   "count": 717,
-   "share": 49.0,
+   "count": 719,
+   "share": 49.1,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1148,7 +1148,7 @@
      "published_at": "2026-12-09"
     },
     {
-     "title": "10년 연삭 현장 노하우 대방출, 사장님들이 이 연삭기만 찾는 이유 | CFS KOREA",
+     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
      "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
      "platform": "youtube_long",
      "account": "CFS KOREA",
