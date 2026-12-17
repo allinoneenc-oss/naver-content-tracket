@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T08:50:12+09:00",
+  "generated_at": "2026-12-17T21:18:32+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -454,7 +454,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 238,
+     "views": 242,
      "likes": 32,
      "seo": 57,
      "aeo": 89,
@@ -472,7 +472,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 116.87
+     "priority": 116.91
     },
     {
      "id": "https://blog.naver.com/kyk123146/224482073593",
@@ -483,7 +483,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "올인원이엔씨",
-     "views": 54,
+     "views": 55,
      "likes": 32,
      "seo": 71,
      "aeo": 67,
@@ -501,7 +501,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 115.44
+     "priority": 115.49
     },
     {
      "id": "https://blog.naver.com/kyk123146/224494267880",
@@ -551,7 +551,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "건식 패널/써모플렉스 테라조",
-     "views": 27,
+     "views": 28,
      "likes": 28,
      "seo": 74,
      "aeo": 90,
@@ -574,7 +574,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 107.48
+     "priority": 107.57
     },
     {
      "id": "https://blog.naver.com/kyk123146/224405992511",
@@ -807,7 +807,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 40,
+     "views": 44,
      "likes": 31,
      "seo": 100,
      "aeo": 79,
@@ -823,7 +823,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 85.88
+     "priority": 86.12
     },
     {
      "id": "https://blog.naver.com/kyk123146/224470409569",
@@ -915,7 +915,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조 시공",
-     "views": 39,
+     "views": 42,
      "likes": 22,
      "seo": 90,
      "aeo": 100,
@@ -933,7 +933,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 82.01
+     "priority": 82.2
     },
     {
      "id": "https://blog.naver.com/kyk123146/224515649897",
@@ -944,7 +944,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 25,
+     "views": 31,
      "likes": 25,
      "seo": 90,
      "aeo": 100,
@@ -962,7 +962,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 80.89
+     "priority": 81.43
     },
     {
      "id": "https://blog.naver.com/kyk123159/224418486088",
@@ -1007,7 +1007,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 240,
+     "views": 241,
      "likes": 25,
      "seo": 74,
      "aeo": 83,
@@ -1030,7 +1030,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 79.69
+     "priority": 79.7
     },
     {
      "id": "https://blog.naver.com/kyk123159/224517070708",
@@ -1042,7 +1042,7 @@
      "account_name": "CFS KOREA",
      "category": "강화제 및 실러",
      "views": null,
-     "likes": 33,
+     "likes": 34,
      "seo": 100,
      "aeo": 71,
      "geo": 61,
@@ -3080,7 +3080,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 14378,
+     "views": 14379,
      "likes": 27,
      "seo": 90,
      "aeo": 86,
@@ -3138,7 +3138,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 60,
+     "views": 62,
      "likes": 6,
      "seo": 90,
      "aeo": 86,
@@ -3156,7 +3156,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 78.51
+     "priority": 78.6
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3341,7 +3341,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 652,
+     "views": 653,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3805,7 +3805,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 104,
+     "views": 105,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3823,7 +3823,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 24.93
+     "priority": 24.95
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -4147,13 +4147,13 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "수 많은 발걸음이 오간 교실 바닥에는",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EDAF2DD96A25CB75C224F85F5DA177373136&seedMediaType=SHORT_FORM",
-     "published_at": "2026-01-07",
+     "title": "우리 건물 주차장, 왜 자꾸 지저분해질까?",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=DD054AB664EE979FD1B42F83C6B2815857A9&seedMediaType=SHORT_FORM",
+     "published_at": "2026-04-09",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 55,
+     "views": 57,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -4171,14 +4171,14 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 23.29
+     "priority": 23.38
     },
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "우리 건물 주차장, 왜 자꾸 지저분해질까?",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=DD054AB664EE979FD1B42F83C6B2815857A9&seedMediaType=SHORT_FORM",
-     "published_at": "2026-04-09",
+     "title": "수 많은 발걸음이 오간 교실 바닥에는",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EDAF2DD96A25CB75C224F85F5DA177373136&seedMediaType=SHORT_FORM",
+     "published_at": "2026-01-07",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
