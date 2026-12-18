@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-18T21:08:24+09:00",
+  "updated_at": "2026-12-19T08:53:03+09:00",
   "total_items": 1519,
   "seed_items": 50,
   "auto_items": 1296,
@@ -108,7 +108,7 @@
    "scored": 75,
    "seo": 80.7,
    "aeo": 71.2,
-   "geo": 73.8,
+   "geo": 73.7,
    "overall": 75.2,
    "grades": {
     "🟢": 49,
@@ -130,10 +130,10 @@
   },
   "youtube_long": {
    "scored": 29,
-   "seo": 87.0,
-   "aeo": 79.7,
-   "geo": 71.2,
-   "overall": 79.3,
+   "seo": 87.3,
+   "aeo": 79.9,
+   "geo": 71.6,
+   "overall": 79.6,
    "grades": {
     "🟢": 21,
     "🟡": 8,
@@ -962,8 +962,8 @@
    "scored": 49,
    "seo": 87.2,
    "aeo": 77.0,
-   "geo": 67.3,
-   "overall": 77.3,
+   "geo": 67.1,
+   "overall": 77.2,
    "grades": {
     "🟢": 38,
     "🟡": 10,
@@ -1032,10 +1032,10 @@
   },
   "2026-12": {
    "scored": 26,
-   "seo": 89.5,
-   "aeo": 89.6,
-   "geo": 78.9,
-   "overall": 86.0,
+   "seo": 89.8,
+   "aeo": 89.8,
+   "geo": 79.3,
+   "overall": 86.3,
    "grades": {
     "🟢": 21,
     "🟡": 5,
@@ -1050,7 +1050,7 @@
    "share": 59.0,
    "examples": [
     {
-     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "title": "2015년부터 1,500곳의 공간을 만든 팀 | 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
@@ -1162,7 +1162,7 @@
    "share": 23.8,
    "examples": [
     {
-     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "title": "2015년부터 1,500곳의 공간을 만든 팀 | 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
