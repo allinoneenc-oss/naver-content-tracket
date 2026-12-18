@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-18T08:46:32+09:00",
-  "total_items": 1516,
+  "updated_at": "2026-12-18T21:08:24+09:00",
+  "total_items": 1519,
   "seed_items": 50,
-  "auto_items": 1293,
+  "auto_items": 1296,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -18,7 +18,7 @@
   "business_lines": {
    "패널": 11,
    "CFS장비": 278,
-   "시공": 819
+   "시공": 820
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
   "weights": {
@@ -42,53 +42,53 @@
   }
  },
  "total": {
-  "scored": 1464,
-  "seo": 89.7,
+  "scored": 1467,
+  "seo": 89.6,
   "aeo": 78.5,
-  "geo": 64.5,
+  "geo": 64.4,
   "overall": 77.6,
   "grades": {
-   "🟢": 1083,
-   "🟡": 360,
+   "🟢": 1084,
+   "🟡": 362,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1071,
-   "seo": 87.3,
+   "scored": 1073,
+   "seo": 87.2,
    "aeo": 77.7,
    "geo": 64.6,
    "overall": 76.6,
    "grades": {
-    "🟢": 753,
-    "🟡": 297,
+    "🟢": 754,
+    "🟡": 298,
     "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 393,
-   "seo": 96.2,
-   "aeo": 80.9,
-   "geo": 64.2,
-   "overall": 80.6,
+   "scored": 394,
+   "seo": 96.1,
+   "aeo": 80.8,
+   "geo": 64.1,
+   "overall": 80.5,
    "grades": {
     "🟢": 330,
-    "🟡": 63,
+    "🟡": 64,
     "🔴": 0
    }
   }
  },
  "by_platform": {
   "blog": {
-   "scored": 1042,
+   "scored": 1043,
    "seo": 93.5,
    "aeo": 81.3,
-   "geo": 61.5,
+   "geo": 61.4,
    "overall": 78.9,
    "grades": {
     "🟢": 816,
-    "🟡": 217,
+    "🟡": 218,
     "🔴": 9
    }
   },
@@ -129,26 +129,26 @@
    }
   },
   "youtube_long": {
-   "scored": 28,
-   "seo": 87.8,
-   "aeo": 79.5,
-   "geo": 70.9,
-   "overall": 79.4,
+   "scored": 29,
+   "seo": 87.0,
+   "aeo": 79.7,
+   "geo": 71.2,
+   "overall": 79.3,
    "grades": {
-    "🟢": 20,
+    "🟢": 21,
     "🟡": 8,
     "🔴": 0
    }
   },
   "youtube_short": {
-   "scored": 95,
+   "scored": 96,
    "seo": 79.2,
-   "aeo": 73.5,
-   "geo": 70.3,
-   "overall": 74.3,
+   "aeo": 73.2,
+   "geo": 70.0,
+   "overall": 74.2,
    "grades": {
     "🟢": 53,
-    "🟡": 37,
+    "🟡": 38,
     "🔴": 5
    }
   },
@@ -213,14 +213,14 @@
    }
   },
   "시공": {
-   "scored": 819,
-   "seo": 91.2,
+   "scored": 820,
+   "seo": 91.1,
    "aeo": 80.6,
    "geo": 63.5,
    "overall": 78.5,
    "grades": {
     "🟢": 618,
-    "🟡": 190,
+    "🟡": 191,
     "🔴": 11
    }
   }
@@ -1031,14 +1031,14 @@
    }
   },
   "2026-12": {
-   "scored": 23,
-   "seo": 91.6,
-   "aeo": 91.6,
-   "geo": 81.8,
-   "overall": 88.3,
+   "scored": 26,
+   "seo": 89.5,
+   "aeo": 89.6,
+   "geo": 78.9,
+   "overall": 86.0,
    "grades": {
-    "🟢": 20,
-    "🟡": 3,
+    "🟢": 21,
+    "🟡": 5,
     "🔴": 0
    }
   }
@@ -1046,9 +1046,16 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 865,
-   "share": 59.1,
+   "count": 866,
+   "share": 59.0,
    "examples": [
+    {
+     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
+     "platform": "youtube_long",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-18"
+    },
     {
      "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
      "url": "https://www.youtube.com/shorts/B7_aZ80bNGU",
@@ -1062,20 +1069,13 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-12-09"
-    },
-    {
-     "title": "철거부터 폴리싱까지, 연마장비는 전부 CFS코리아 | 연마기 라인업 K320·K520·KN86·K920·CFS-1000",
-     "url": "https://www.youtube.com/watch?v=rn4W_oRa_r8",
-     "platform": "youtube_long",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-03"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
    "count": 719,
-   "share": 49.1,
+   "share": 49.0,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1102,7 +1102,7 @@
   },
   {
    "issue": "시공 수치·스펙 없음",
-   "count": 617,
+   "count": 618,
    "share": 42.1,
    "examples": [
     {
@@ -1131,7 +1131,7 @@
   {
    "issue": "질문형 제목 없음",
    "count": 533,
-   "share": 36.4,
+   "share": 36.3,
    "examples": [
     {
      "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
@@ -1158,9 +1158,16 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 347,
-   "share": 23.7,
+   "count": 349,
+   "share": 23.8,
    "examples": [
+    {
+     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
+     "platform": "youtube_long",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-18"
+    },
     {
      "title": "🏥 설계사의 도면 위 기하학 패턴이 병원 로비 바닥이 되기까지",
      "url": "https://www.instagram.com/p/Dg9oKZvDzhW/",
@@ -1174,13 +1181,6 @@
      "platform": "homepage",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-11"
-    },
-    {
-     "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
-     "url": "https://allinoneenc.tistory.com/16",
-     "platform": "tistory",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-08"
     }
    ]
   },
@@ -1214,9 +1214,16 @@
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 128,
-   "share": 8.7,
+   "count": 129,
+   "share": 8.8,
    "examples": [
+    {
+     "title": "탑승형 연삭기 현장에서 이렇게 가지고 놈 #연삭기 #연마기 #철거 #바닥공사",
+     "url": "https://www.youtube.com/shorts/fPSysBf0j_A",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-18"
+    },
     {
      "title": "🏥 설계사의 도면 위 기하학 패턴이 병원 로비 바닥이 되기까지",
      "url": "https://www.instagram.com/p/Dg9oKZvDzhW/",
@@ -1230,21 +1237,21 @@
      "platform": "instagram_post",
      "account": "CFS KOREA",
      "published_at": "2026-12-03"
-    },
-    {
-     "title": "🧱 올플로 테라조 패널, 양생 없이 조립만 하면 끝🏭",
-     "url": "https://www.instagram.com/p/DgZbgASj5Sy/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-11-30"
     }
    ]
   },
   {
    "issue": "브랜드명 없음",
-   "count": 122,
-   "share": 8.3,
+   "count": 123,
+   "share": 8.4,
    "examples": [
+    {
+     "title": "탑승형 연삭기 현장에서 이렇게 가지고 놈 #연삭기 #연마기 #철거 #바닥공사",
+     "url": "https://www.youtube.com/shorts/fPSysBf0j_A",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-18"
+    },
     {
      "title": "회사의 첫 인상인 입구 계단부터 깨지고 엉망인 회사에 일을 맡기시겠어요?",
      "url": "https://www.instagram.com/p/DgzORh0j3Hg/",
@@ -1258,13 +1265,6 @@
      "platform": "homepage",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-11"
-    },
-    {
-     "title": "공장 에폭시, 또 칠하실 건가요? 이번엔 갈아내고 끝내세요.",
-     "url": "https://www.instagram.com/p/DgweX2Vj7pS/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-10"
     }
    ]
   },
@@ -1325,6 +1325,34 @@
    ]
   },
   {
+   "issue": "문의 CTA 없음",
+   "count": 22,
+   "share": 1.5,
+   "examples": [
+    {
+     "title": "탑승형 연삭기 현장에서 이렇게 가지고 놈 #연삭기 #연마기 #철거 #바닥공사",
+     "url": "https://www.youtube.com/shorts/fPSysBf0j_A",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-18"
+    },
+    {
+     "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
+     "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
+     "platform": "homepage",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-30"
+    },
+    {
+     "title": "에폭시 철거 인건비 절감 소구",
+     "url": "https://www.instagram.com/reel/Dff-LnCSnBS/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-11-08"
+    }
+   ]
+  },
+  {
    "issue": "서비스 키워드 없음",
    "count": 22,
    "share": 1.5,
@@ -1349,34 +1377,6 @@
      "platform": "blog",
      "account": "올인원 이엔씨",
      "published_at": "2026-08-07"
-    }
-   ]
-  },
-  {
-   "issue": "문의 CTA 없음",
-   "count": 21,
-   "share": 1.4,
-   "examples": [
-    {
-     "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
-     "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
-     "platform": "homepage",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-30"
-    },
-    {
-     "title": "에폭시 철거 인건비 절감 소구",
-     "url": "https://www.instagram.com/reel/Dff-LnCSnBS/",
-     "platform": "instagram_reel",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-08"
-    },
-    {
-     "title": "철거, 아직도 사람 써서 작업하세요? #철거 #연마기 #철거기계 #연마기계 #그라인딩",
-     "url": "https://www.youtube.com/shorts/R__-AfBcmwM",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-11-06"
     }
    ]
   },
@@ -1410,9 +1410,16 @@
   },
   {
    "issue": "본문 텍스트 부족",
-   "count": 6,
-   "share": 0.4,
+   "count": 7,
+   "share": 0.5,
    "examples": [
+    {
+     "title": "탑승형 연삭기 현장에서 이렇게 가지고 놈 #연삭기 #연마기 #철거 #바닥공사",
+     "url": "https://www.youtube.com/shorts/fPSysBf0j_A",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-18"
+    },
     {
      "title": "철거! 하루 밀리면 후속 공정 싹 밀려요. 밀폐 현장 분진과 인력난까지 단번에 잡자!",
      "url": "https://www.cfskorea.co.kr/CFS-Posting/?bmode=view&idx=176109739&t=board",
@@ -1426,13 +1433,6 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-11-06"
-    },
-    {
-     "title": "테라조 설계 요소(골재·반사율·로고)",
-     "url": "https://www.instagram.com/reel/DXJMdL7DAE-/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-04-15"
     }
    ]
   },
