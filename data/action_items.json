@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T08:46:48+09:00",
+  "generated_at": "2026-12-20T21:13:06+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -454,7 +454,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 244,
+     "views": 246,
      "likes": 32,
      "seo": 57,
      "aeo": 89,
@@ -472,7 +472,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 116.93
+     "priority": 116.96
     },
     {
      "id": "https://blog.naver.com/kyk123146/224482073593",
@@ -551,7 +551,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "건식 패널/써모플렉스 테라조",
-     "views": 30,
+     "views": 31,
      "likes": 28,
      "seo": 74,
      "aeo": 90,
@@ -574,7 +574,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 107.75
+     "priority": 107.83
     },
     {
      "id": "https://blog.naver.com/kyk123146/224521746457",
@@ -619,7 +619,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "디자인 치핑",
-     "views": 128,
+     "views": 129,
      "likes": 24,
      "seo": 70,
      "aeo": 70,
@@ -642,7 +642,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 104.46
+     "priority": 104.48
     },
     {
      "id": "https://blog.naver.com/kyk123146/224399918301",
@@ -814,7 +814,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 96,
+     "views": 97,
      "likes": 21,
      "seo": 100,
      "aeo": 79,
@@ -830,7 +830,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 88.12
+     "priority": 88.15
     },
     {
      "id": "https://blog.naver.com/kyk123146/224491724626",
@@ -978,7 +978,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트 폴리싱",
-     "views": 38,
+     "views": 39,
      "likes": 25,
      "seo": 90,
      "aeo": 100,
@@ -996,7 +996,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 81.95
+     "priority": 82.01
     },
     {
      "id": "https://blog.naver.com/kyk123159/224418486088",
@@ -2761,7 +2761,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 45,
+     "views": 47,
      "likes": 6,
      "seo": 90,
      "aeo": 86,
@@ -2779,7 +2779,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 92.78
+     "priority": 92.89
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3138,7 +3138,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 65,
+     "views": 66,
      "likes": 6,
      "seo": 90,
      "aeo": 86,
@@ -3156,7 +3156,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 78.72
+     "priority": 78.76
     },
     {
      "id": "https://clip.naver.com/contents",
