@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-20T21:13:06+09:00",
+  "updated_at": "2026-12-21T09:07:58+09:00",
   "total_items": 1519,
   "seed_items": 50,
   "auto_items": 1296,
@@ -130,10 +130,10 @@
   },
   "youtube_long": {
    "scored": 29,
-   "seo": 87.0,
-   "aeo": 79.7,
-   "geo": 70.9,
-   "overall": 79.2,
+   "seo": 87.3,
+   "aeo": 79.9,
+   "geo": 71.3,
+   "overall": 79.5,
    "grades": {
     "🟢": 21,
     "🟡": 8,
@@ -1032,10 +1032,10 @@
   },
   "2026-12": {
    "scored": 26,
-   "seo": 89.5,
-   "aeo": 89.6,
-   "geo": 78.9,
-   "overall": 86.0,
+   "seo": 89.8,
+   "aeo": 89.8,
+   "geo": 79.3,
+   "overall": 86.3,
    "grades": {
     "🟢": 21,
     "🟡": 5,
@@ -1050,7 +1050,7 @@
    "share": 59.0,
    "examples": [
     {
-     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "title": "2015년부터 1,500곳의 공간을 만든 팀 | 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
@@ -1074,8 +1074,8 @@
   },
   {
    "issue": "오래된 콘텐츠",
-   "count": 721,
-   "share": 49.1,
+   "count": 722,
+   "share": 49.2,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1162,7 +1162,7 @@
    "share": 23.8,
    "examples": [
     {
-     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "title": "2015년부터 1,500곳의 공간을 만든 팀 | 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
