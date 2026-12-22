@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-21T21:10:31+09:00",
+  "updated_at": "2026-12-22T09:00:04+09:00",
   "total_items": 1519,
   "seed_items": 50,
   "auto_items": 1296,
@@ -108,7 +108,7 @@
    "scored": 75,
    "seo": 80.7,
    "aeo": 71.2,
-   "geo": 73.7,
+   "geo": 73.6,
    "overall": 75.2,
    "grades": {
     "🟢": 49,
@@ -962,8 +962,8 @@
    "scored": 49,
    "seo": 87.2,
    "aeo": 77.0,
-   "geo": 66.6,
-   "overall": 77.1,
+   "geo": 66.2,
+   "overall": 77.0,
    "grades": {
     "🟢": 37,
     "🟡": 11,

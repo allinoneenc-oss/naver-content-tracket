@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T21:10:32+09:00",
+  "generated_at": "2026-12-22T09:00:04+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -3080,7 +3080,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 14379,
+     "views": 14380,
      "likes": 27,
      "seo": 90,
      "aeo": 86,
@@ -3138,7 +3138,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 68,
+     "views": 69,
      "likes": 6,
      "seo": 90,
      "aeo": 86,
@@ -3156,7 +3156,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 78.83
+     "priority": 78.87
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -4008,7 +4008,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 61,
+     "views": 62,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -4026,7 +4026,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 23.55
+     "priority": 23.6
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -5454,6 +5454,40 @@
      "priority": 49.02
     },
     {
+     "id": "https://www.instagram.com/reel/DZ_QgNOFQ9l",
+     "media": "instagram_reel",
+     "title": "리모컨 그라인더·무료 교육 안내",
+     "url": "https://www.instagram.com/reel/DZ_QgNOFQ9l/",
+     "published_at": "2026-06-24",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "렌탈·교육",
+     "views": 1889,
+     "likes": 8,
+     "seo": 100,
+     "aeo": 84,
+     "geo": 63,
+     "overall": 83,
+     "grade": "🟢",
+     "issues": [
+      "원문·시공사례 링크 없음",
+      "장비 서비스 범위 없음"
+     ],
+     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "checklist": [
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "서비스",
+       "text": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+     "priority": 48.6
+    },
+    {
      "id": "https://www.instagram.com/reel/DSErl48DPJw",
      "media": "instagram_reel",
      "title": "테라조 골재 다양성(자체 시공팀 소구)",
@@ -5623,40 +5657,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 47.53
-    },
-    {
-     "id": "https://www.instagram.com/reel/DZ_QgNOFQ9l",
-     "media": "instagram_reel",
-     "title": "리모컨 그라인더·무료 교육 안내",
-     "url": "https://www.instagram.com/reel/DZ_QgNOFQ9l/",
-     "published_at": "2026-06-24",
-     "brand": "CFS KOREA",
-     "account_name": "CFS KOREA",
-     "category": "렌탈·교육",
-     "views": 1889,
-     "likes": 8,
-     "seo": 100,
-     "aeo": 84,
-     "geo": 71,
-     "overall": 85,
-     "grade": "🟢",
-     "issues": [
-      "원문·시공사례 링크 없음",
-      "장비 서비스 범위 없음"
-     ],
-     "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
-     "checklist": [
-      {
-       "label": "링크",
-       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
-      },
-      {
-       "label": "서비스",
-       "text": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 47.0
     },
     {
      "id": "https://www.instagram.com/reel/DU7529sjBRo",
@@ -6977,7 +6977,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
-     "views": 21,
+     "views": 27,
      "likes": 3,
      "seo": 76,
      "aeo": 93,
@@ -7000,7 +7000,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 81.25
+     "priority": 81.88
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7055,7 +7055,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 523,
+     "views": 524,
      "likes": 2,
      "seo": 77,
      "aeo": 47,
@@ -7221,7 +7221,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 277,
+     "views": 278,
      "likes": 1,
      "seo": 71,
      "aeo": 61,
@@ -7254,7 +7254,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 46.66
+     "priority": 46.67
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7265,7 +7265,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 297,
+     "views": 298,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
