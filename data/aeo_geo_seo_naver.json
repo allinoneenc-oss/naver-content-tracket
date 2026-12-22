@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-22T21:11:16+09:00",
+  "updated_at": "2026-12-23T08:49:12+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -55,7 +55,7 @@
     "scored": 277,
     "seo": 95.8,
     "aeo": 80.0,
-    "geo": 56.2,
+    "geo": 56.1,
     "overall": 77.5,
     "grades": {
      "🟢": 218,
@@ -122,8 +122,8 @@
     "scored": 66,
     "seo": 71.9,
     "aeo": 67.0,
-    "geo": 64.3,
-    "overall": 67.8,
+    "geo": 64.2,
+    "overall": 67.7,
     "grades": {
      "🟢": 27,
      "🟡": 37,
@@ -3850,8 +3850,8 @@
     "scored": 16,
     "seo": 86.6,
     "aeo": 78.0,
-    "geo": 61.1,
-    "overall": 75.5,
+    "geo": 60.0,
+    "overall": 75.1,
     "grades": {
      "🟢": 11,
      "🟡": 4,
@@ -3875,8 +3875,8 @@
      "scored": 8,
      "seo": 96.6,
      "aeo": 78.1,
-     "geo": 71.9,
-     "overall": 82.5,
+     "geo": 69.6,
+     "overall": 81.6,
      "grades": {
       "🟢": 7,
       "🟡": 1,
@@ -3889,8 +3889,8 @@
      "scored": 8,
      "seo": 98.2,
      "aeo": 85.5,
-     "geo": 66.5,
-     "overall": 83.9,
+     "geo": 65.2,
+     "overall": 83.4,
      "grades": {
       "🟢": 8,
       "🟡": 0,
@@ -3901,8 +3901,8 @@
      "scored": 8,
      "seo": 75.0,
      "aeo": 70.5,
-     "geo": 55.8,
-     "overall": 67.1,
+     "geo": 54.8,
+     "overall": 66.8,
      "grades": {
       "🟢": 3,
       "🟡": 4,
@@ -5442,8 +5442,8 @@
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FBE075C60048FD877639BBC72B7A66561CB9&seedMediaType=SHORT_FORM": {
    "seo_score": 73,
    "aeo_score": 56,
-   "geo_score": 71,
-   "overall_score": 67,
+   "geo_score": 63,
+   "overall_score": 64,
    "grade": "🟡",
    "issues": [
     "원문·시공사례 링크 없음",
@@ -5456,15 +5456,15 @@
    "raw": {
     "seo": 51,
     "aeo": 39,
-    "geo": 50
+    "geo": 44
    },
    "business_line": "CFS장비"
   },
   "https://blog.naver.com/kyk123159/224326643264": {
    "seo_score": 100,
    "aeo_score": 71,
-   "geo_score": 73,
-   "overall_score": 82,
+   "geo_score": 63,
+   "overall_score": 78,
    "grade": "🟢",
    "issues": [
     "질문형 제목 없음",
@@ -5476,7 +5476,7 @@
    "raw": {
     "seo": 86,
     "aeo": 50,
-    "geo": 51
+    "geo": 44
    },
    "business_line": "CFS장비"
   },
