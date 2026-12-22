@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T09:00:04+09:00",
+  "generated_at": "2026-12-22T09:04:18+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -8936,7 +8936,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1871,
+     "views": 1872,
      "likes": 11,
      "seo": 87,
      "aeo": 71,
@@ -10107,7 +10107,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1550,
+     "views": 1555,
      "likes": 11,
      "seo": 96,
      "aeo": 71,
