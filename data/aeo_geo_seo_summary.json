@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-23T08:49:12+09:00",
-  "total_items": 1520,
+  "updated_at": "2026-12-23T21:12:27+09:00",
+  "total_items": 1523,
   "seed_items": 50,
-  "auto_items": 1297,
+  "auto_items": 1300,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -17,7 +17,7 @@
   },
   "business_lines": {
    "패널": 12,
-   "CFS장비": 278,
+   "CFS장비": 279,
    "시공": 820
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
@@ -42,38 +42,38 @@
   }
  },
  "total": {
-  "scored": 1468,
+  "scored": 1471,
   "seo": 89.6,
-  "aeo": 78.5,
+  "aeo": 78.6,
   "geo": 64.4,
   "overall": 77.6,
   "grades": {
-   "🟢": 1084,
+   "🟢": 1087,
    "🟡": 363,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1074,
-   "seo": 87.2,
+   "scored": 1076,
+   "seo": 87.3,
    "aeo": 77.7,
-   "geo": 64.5,
+   "geo": 64.6,
    "overall": 76.6,
    "grades": {
-    "🟢": 754,
+    "🟢": 756,
     "🟡": 299,
     "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 394,
+   "scored": 395,
    "seo": 96.1,
    "aeo": 80.8,
    "geo": 64.1,
    "overall": 80.5,
    "grades": {
-    "🟢": 330,
+    "🟢": 331,
     "🟡": 64,
     "🔴": 0
    }
@@ -81,13 +81,13 @@
  },
  "by_platform": {
   "blog": {
-   "scored": 1044,
+   "scored": 1045,
    "seo": 93.5,
-   "aeo": 81.3,
+   "aeo": 81.4,
    "geo": 61.4,
    "overall": 78.9,
    "grades": {
-    "🟢": 817,
+    "🟢": 818,
     "🟡": 218,
     "🔴": 9
    }
@@ -105,13 +105,13 @@
    }
   },
   "instagram_reel": {
-   "scored": 75,
-   "seo": 80.7,
-   "aeo": 71.2,
-   "geo": 73.6,
-   "overall": 75.2,
+   "scored": 76,
+   "seo": 80.9,
+   "aeo": 71.5,
+   "geo": 73.9,
+   "overall": 75.4,
    "grades": {
-    "🟢": 49,
+    "🟢": 50,
     "🟡": 23,
     "🔴": 3
    }
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 96,
-   "seo": 79.2,
-   "aeo": 73.2,
-   "geo": 69.9,
-   "overall": 74.1,
+   "scored": 97,
+   "seo": 79.5,
+   "aeo": 73.4,
+   "geo": 70.1,
+   "overall": 74.4,
    "grades": {
-    "🟢": 53,
+    "🟢": 54,
     "🟡": 38,
     "🔴": 5
    }
@@ -201,13 +201,13 @@
    }
   },
   "CFS장비": {
-   "scored": 278,
+   "scored": 279,
    "seo": 95.8,
-   "aeo": 80.0,
+   "aeo": 80.1,
    "geo": 56.1,
    "overall": 77.5,
    "grades": {
-    "🟢": 219,
+    "🟢": 220,
     "🟡": 59,
     "🔴": 0
    }
@@ -1031,13 +1031,13 @@
    }
   },
   "2026-12": {
-   "scored": 27,
-   "seo": 89.1,
-   "aeo": 90.0,
-   "geo": 78.3,
-   "overall": 85.8,
+   "scored": 30,
+   "seo": 90.2,
+   "aeo": 90.6,
+   "geo": 79.0,
+   "overall": 86.6,
    "grades": {
-    "🟢": 22,
+    "🟢": 25,
     "🟡": 5,
     "🔴": 0
    }
@@ -1046,9 +1046,16 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 866,
-   "share": 59.0,
+   "count": 867,
+   "share": 58.9,
    "examples": [
+    {
+     "title": "10년동안 콘크리트만 시공했더니 생긴 일",
+     "url": "https://www.youtube.com/shorts/GLHFeEhAZuk",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-23"
+    },
     {
      "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
@@ -1062,20 +1069,13 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-12-12"
-    },
-    {
-     "title": "연마 장비 고르기 막막할 때, 이 3가지만 알려주세요 | 평수·전원·바닥 상태 #shorts #연삭기 #연마기 #철거공사",
-     "url": "https://www.youtube.com/shorts/9eA3JNiNXl0",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-09"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
    "count": 722,
-   "share": 49.2,
+   "share": 49.1,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1103,7 +1103,7 @@
   {
    "issue": "시공 수치·스펙 없음",
    "count": 618,
-   "share": 42.1,
+   "share": 42.0,
    "examples": [
     {
      "title": "아직도 범용 레진패드만 사용하시나요? 콘크리트 바닥 강도에 맞는 패드 선택법",
@@ -1131,7 +1131,7 @@
   {
    "issue": "질문형 제목 없음",
    "count": 533,
-   "share": 36.3,
+   "share": 36.2,
    "examples": [
     {
      "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
@@ -1158,36 +1158,36 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 350,
-   "share": 23.8,
+   "count": 352,
+   "share": 23.9,
    "examples": [
+    {
+     "title": "10년동안 콘크리트만 시공했더니 생긴 일",
+     "url": "https://www.youtube.com/shorts/GLHFeEhAZuk",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-23"
+    },
+    {
+     "title": "🏗️ 10년 동안 콘크리트만 시공하러 다닌 결과 📍",
+     "url": "https://www.instagram.com/reel/DhR4_9MMsb9/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-23"
+    },
     {
      "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-18"
-    },
-    {
-     "title": "🏥 설계사의 도면 위 기하학 패턴이 병원 로비 바닥이 되기까지",
-     "url": "https://www.instagram.com/p/Dg9oKZvDzhW/",
-     "platform": "instagram_post",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-15"
-    },
-    {
-     "title": "테라조 타설 vs 패널, 우리 공간에 맞는 시공 방법?",
-     "url": "https://allinone-enc.com/Post/?bmode=view&idx=176957273&t=board",
-     "platform": "homepage",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-11"
     }
    ]
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 278,
-   "share": 18.9,
+   "count": 279,
+   "share": 19.0,
    "examples": [
     {
      "title": "앉아서 휴대폰으로 업무 보며 연마한다고? 탑승형 K920 · 국내유일 광폭 1000mm CFS-1000 #shorts #연삭기 #연마기 #철거장비 #철거 #폴리싱 #폴리싱장비",
@@ -1214,9 +1214,16 @@
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 129,
+   "count": 130,
    "share": 8.8,
    "examples": [
+    {
+     "title": "🏗️ 10년 동안 콘크리트만 시공하러 다닌 결과 📍",
+     "url": "https://www.instagram.com/reel/DhR4_9MMsb9/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-23"
+    },
     {
      "title": "탑승형 연삭기 현장에서 이렇게 가지고 놈 #연삭기 #연마기 #철거 #바닥공사",
      "url": "https://www.youtube.com/shorts/fPSysBf0j_A",
@@ -1230,13 +1237,6 @@
      "platform": "instagram_post",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-15"
-    },
-    {
-     "title": "🤔 하드너도 종류가 있나요? 소듐·리튬 2종류, 현장 기준으로 정리했어요",
-     "url": "https://www.instagram.com/p/DgeVFRRmo0D/",
-     "platform": "instagram_post",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-03"
     }
    ]
   },
