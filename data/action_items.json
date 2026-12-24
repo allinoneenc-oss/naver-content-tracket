@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T08:52:22+09:00",
+  "generated_at": "2026-12-24T21:24:42+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
   "excluded_good": 247,
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
-  "total_items": 1240
+  "total_items": 1242
  },
  "strategy": [
   {
@@ -2746,7 +2746,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 61,
+     "views": 62,
      "likes": 3,
      "seo": 90,
      "aeo": 86,
@@ -2764,7 +2764,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 93.55
+     "priority": 93.6
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -2794,6 +2794,35 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 92.99
+    },
+    {
+     "id": "https://clip.naver.com/contents",
+     "media": "clip",
+     "title": "골재와 색상의 무한한 조합! 테라조를 공간에 더해보세요 ✨",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4C462C500AA2F2BD6E68E77B8BF50C066627&seedMediaType=SHORT_FORM",
+     "published_at": "2026-10-01",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "클립",
+     "views": 29,
+     "likes": 2,
+     "seo": 90,
+     "aeo": 86,
+     "geo": 47,
+     "overall": 74,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 91.66
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -2833,7 +2862,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 25,
+     "views": 26,
      "likes": 4,
      "seo": 90,
      "aeo": 86,
@@ -2851,36 +2880,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 91.29
-    },
-    {
-     "id": "https://clip.naver.com/contents",
-     "media": "clip",
-     "title": "골재와 색상의 무한한 조합! 테라조를 공간에 더해보세요 ✨",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=4C462C500AA2F2BD6E68E77B8BF50C066627&seedMediaType=SHORT_FORM",
-     "published_at": "2026-10-01",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "클립",
-     "views": 24,
-     "likes": 2,
-     "seo": 90,
-     "aeo": 86,
-     "geo": 47,
-     "overall": 74,
-     "grade": "🟢",
-     "issues": [
-      "지역명 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 91.19
+     "priority": 91.39
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -2891,7 +2891,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 15,
+     "views": 17,
      "likes": 2,
      "seo": 90,
      "aeo": 86,
@@ -2909,7 +2909,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 90.02
+     "priority": 90.33
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -2949,7 +2949,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 8,
+     "views": 10,
      "likes": 4,
      "seo": 90,
      "aeo": 86,
@@ -2967,7 +2967,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 88.53
+     "priority": 89.05
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3094,7 +3094,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 107,
+     "views": 108,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3112,7 +3112,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 80.0
+     "priority": 80.02
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3152,7 +3152,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 50,
+     "views": 52,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3170,7 +3170,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 78.05
+     "priority": 78.15
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3204,42 +3204,13 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "공간의 분위기를 결정짓는 완벽한 베이스,",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5F3E0354685048E55C54AD1F12C9C1C80F8C&seedMediaType=SHORT_FORM",
-     "published_at": "2026-09-14",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "클립",
-     "views": 26,
-     "likes": 10,
-     "seo": 90,
-     "aeo": 86,
-     "geo": 47,
-     "overall": 74,
-     "grade": "🟢",
-     "issues": [
-      "지역명 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 76.39
-    },
-    {
-     "id": "https://clip.naver.com/contents",
-     "media": "clip",
      "title": "원하는 디자인 그대로, 완벽하게 맞춰드리는 올플로 테라조!",
      "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=938BD05D2C29195CCFED72C520010AFFCC01&seedMediaType=SHORT_FORM",
      "published_at": "2026-09-01",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 25,
+     "views": 27,
      "likes": 9,
      "seo": 90,
      "aeo": 86,
@@ -3257,7 +3228,36 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 76.29
+     "priority": 76.48
+    },
+    {
+     "id": "https://clip.naver.com/contents",
+     "media": "clip",
+     "title": "공간의 분위기를 결정짓는 완벽한 베이스,",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5F3E0354685048E55C54AD1F12C9C1C80F8C&seedMediaType=SHORT_FORM",
+     "published_at": "2026-09-14",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "클립",
+     "views": 27,
+     "likes": 10,
+     "seo": 90,
+     "aeo": 86,
+     "geo": 47,
+     "overall": 74,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 76.48
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -4489,7 +4489,7 @@
     "E06",
     "E08"
    ],
-   "count": 57,
+   "count": 58,
    "items": [
     {
      "id": "https://www.instagram.com/reel/De1JB4ZvQvk",
@@ -4783,6 +4783,50 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 114.68
+    },
+    {
+     "id": "https://www.instagram.com/reel/DhUZvwKMfMk",
+     "media": "instagram_reel",
+     "title": "에르메스 매장 바닥을 올플로 테라조 패널로 시공한다면 이렇게 됩니다.",
+     "url": "https://www.instagram.com/reel/DhUZvwKMfMk/",
+     "published_at": "2026-12-24",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": null,
+     "likes": 12,
+     "seo": 80,
+     "aeo": 51,
+     "geo": 56,
+     "overall": 63,
+     "grade": "🟡",
+     "issues": [
+      "지역명 없음",
+      "시공 수치·스펙 없음",
+      "원문·시공사례 링크 없음",
+      "질문형 제목 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 캡션에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "수치",
+       "text": "면적(평/㎡)·공기(일)·장비 모델 중 1개 이상을 본문에 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "제목",
+       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 103.6
     },
     {
      "id": "https://www.instagram.com/reel/DdI-fiJv6da",
@@ -6876,7 +6920,7 @@
      "account_name": "올인원 이엔씨",
      "category": "테라조",
      "views": null,
-     "likes": 3,
+     "likes": 12,
      "seo": 86,
      "aeo": 87,
      "geo": 71,
@@ -6956,18 +7000,18 @@
     {
      "id": "https://www.youtube.com/watch",
      "media": "youtube_long",
-     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "title": "2015년부터 1,500곳의 공간을 만든 팀 | 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "published_at": "2026-12-18",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
-     "views": 42,
+     "views": 49,
      "likes": 3,
-     "seo": 67,
-     "aeo": 86,
-     "geo": 80,
-     "overall": 78,
+     "seo": 76,
+     "aeo": 93,
+     "geo": 90,
+     "overall": 86,
      "grade": "🟢",
      "issues": [
       "지역명 없음",
@@ -6985,7 +7029,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 89.4
+     "priority": 83.39
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7333,7 +7377,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7628,
+     "views": 7629,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7504,7 +7548,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "렌탈·교육",
-     "views": 679,
+     "views": 680,
      "likes": 4,
      "seo": 100,
      "aeo": 90,
@@ -7538,7 +7582,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "에폭시·우레탄",
-     "views": 320,
+     "views": 321,
      "likes": 1,
      "seo": 100,
      "aeo": 70,
@@ -7566,7 +7610,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 22.24
+     "priority": 22.25
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7650,7 +7694,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 971,
+     "views": 973,
      "likes": 7,
      "seo": 100,
      "aeo": 70,
@@ -7857,7 +7901,7 @@
     "E06",
     "E08"
    ],
-   "count": 68,
+   "count": 69,
    "items": [
     {
      "id": "https://www.youtube.com/shorts/9KCYpY3fdxk",
@@ -7868,7 +7912,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 437,
+     "views": 440,
      "likes": 9,
      "seo": 14,
      "aeo": 7,
@@ -7886,7 +7930,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 167.65
+     "priority": 167.67
     },
     {
      "id": "https://www.youtube.com/shorts/b8yXRBfW0-8",
@@ -7897,7 +7941,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 521,
+     "views": 524,
      "likes": 12,
      "seo": 29,
      "aeo": 17,
@@ -7915,7 +7959,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 153.71
+     "priority": 153.72
     },
     {
      "id": "https://www.youtube.com/shorts/YavTHDx_Q9Q",
@@ -7926,7 +7970,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1273,
+     "views": 1277,
      "likes": 11,
      "seo": 43,
      "aeo": 29,
@@ -7953,7 +7997,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "에폭시·우레탄",
-     "views": 644,
+     "views": 645,
      "likes": 8,
      "seo": 43,
      "aeo": 29,
@@ -7980,7 +8024,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 1163,
+     "views": 1165,
      "likes": 10,
      "seo": 43,
      "aeo": 29,
@@ -8007,7 +8051,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 983,
+     "views": 985,
      "likes": 4,
      "seo": 43,
      "aeo": 43,
@@ -8034,7 +8078,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 175,
+     "views": 176,
      "likes": 6,
      "seo": 43,
      "aeo": 29,
@@ -8050,7 +8094,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 130.47
+     "priority": 130.49
     },
     {
      "id": "https://www.youtube.com/shorts/Znlq5v5dQOA",
@@ -8061,7 +8105,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 90,
+     "views": 91,
      "likes": 9,
      "seo": 43,
      "aeo": 29,
@@ -8077,7 +8121,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 128.75
+     "priority": 128.78
     },
     {
      "id": "https://www.youtube.com/shorts/Sle1jk7N9Zk",
@@ -8088,7 +8132,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 71,
+     "views": 74,
      "likes": 6,
      "seo": 43,
      "aeo": 29,
@@ -8104,7 +8148,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 128.14
+     "priority": 128.25
     },
     {
      "id": "https://www.youtube.com/shorts/fPSysBf0j_A",
@@ -8115,7 +8159,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1294,
+     "views": 1304,
      "likes": 3,
      "seo": 83,
      "aeo": 47,
@@ -8159,7 +8203,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 211,
+     "views": 214,
      "likes": 5,
      "seo": 56,
      "aeo": 61,
@@ -8192,7 +8236,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 110.56
+     "priority": 110.59
     },
     {
      "id": "https://www.youtube.com/shorts/R__-AfBcmwM",
@@ -8247,7 +8291,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 179,
+     "views": 180,
      "likes": 5,
      "seo": 60,
      "aeo": 71,
@@ -8280,7 +8324,41 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 98.13
+     "priority": 98.15
+    },
+    {
+     "id": "https://www.youtube.com/shorts/qa8z3GMa4Io",
+     "media": "youtube_short",
+     "title": "에르메스 매장을 퍼즐처럼 조각낸다면? | 올플로 테라조 패널 #테라조시공 #올플로테라조 #테라조패널 #올플로테라조패널 #매장시공 #브랜드매장",
+     "url": "https://www.youtube.com/shorts/qa8z3GMa4Io",
+     "published_at": "2026-12-24",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": 1221,
+     "likes": null,
+     "seo": 79,
+     "aeo": 100,
+     "geo": 63,
+     "overall": 81,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음",
+      "시공 수치·스펙 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "수치",
+       "text": "면적(평/㎡)·공기(일)·장비 모델 중 1개 이상을 본문에 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 95.2
     },
     {
      "id": "https://www.youtube.com/shorts/WNZcYuhtbVI",
@@ -8467,7 +8545,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 5814,
+     "views": 5816,
      "likes": 21,
      "seo": 47,
      "aeo": 54,
@@ -8511,7 +8589,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "에폭시·우레탄",
-     "views": 1280,
+     "views": 1281,
      "likes": 11,
      "seo": 81,
      "aeo": 100,
@@ -8579,7 +8657,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1790,
+     "views": 1791,
      "likes": 8,
      "seo": 66,
      "aeo": 57,
@@ -8877,7 +8955,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 644,
+     "views": 645,
      "likes": 2,
      "seo": 83,
      "aeo": 47,
@@ -9170,7 +9248,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1163,
+     "views": 1164,
      "likes": 10,
      "seo": 76,
      "aeo": 100,
@@ -9702,7 +9780,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 10982,
+     "views": 10983,
      "likes": 60,
      "seo": 73,
      "aeo": 71,
@@ -9824,7 +9902,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
-     "views": 1029,
+     "views": 1030,
      "likes": 12,
      "seo": 97,
      "aeo": 100,
@@ -10092,7 +10170,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1558,
+     "views": 1559,
      "likes": 11,
      "seo": 96,
      "aeo": 71,
@@ -10160,40 +10238,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 27.6
-    },
-    {
-     "id": "https://www.youtube.com/shorts/6rzq-J6IVoE",
-     "media": "youtube_short",
-     "title": "콘크리트 폴리싱 장비 구매 후 현장 교육 진행기",
-     "url": "https://www.youtube.com/shorts/6rzq-J6IVoE",
-     "published_at": "2026-01-30",
-     "brand": "CFS KOREA",
-     "account_name": "CFS KOREA",
-     "category": "렌탈·교육",
-     "views": 1299,
-     "likes": 3,
-     "seo": 100,
-     "aeo": 90,
-     "geo": 51,
-     "overall": 81,
-     "grade": "🟢",
-     "issues": [
-      "Q&A 구조 없음",
-      "장비 서비스 범위 없음"
-     ],
-     "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · '전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
-     "checklist": [
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      },
-      {
-       "label": "서비스",
-       "text": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 25.2
     }
    ]
   },
