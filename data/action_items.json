@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T21:24:42+09:00",
+  "generated_at": "2026-12-25T09:01:47+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
-  "excluded_good": 247,
+  "excluded_good": 246,
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
-  "total_items": 1242
+  "total_items": 1243
  },
  "strategy": [
   {
@@ -3471,7 +3471,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 51,
+     "views": 53,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3489,7 +3489,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 48.1
+     "priority": 48.19
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -4794,7 +4794,7 @@
      "account_name": "올인원 이엔씨",
      "category": "테라조",
      "views": null,
-     "likes": 12,
+     "likes": 17,
      "seo": 80,
      "aeo": 51,
      "geo": 56,
@@ -6995,7 +6995,7 @@
     "E05",
     "E06"
    ],
-   "count": 23,
+   "count": 24,
    "items": [
     {
      "id": "https://www.youtube.com/watch",
@@ -7006,8 +7006,8 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
-     "views": 49,
-     "likes": 3,
+     "views": 53,
+     "likes": 2,
      "seo": 76,
      "aeo": 93,
      "geo": 90,
@@ -7029,7 +7029,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 83.39
+     "priority": 83.59
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7888,6 +7888,35 @@
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
      "priority": 15.59
+    },
+    {
+     "id": "https://www.youtube.com/watch",
+     "media": "youtube_long",
+     "title": "현장 진입은 쉽게, 작업 결과는 완벽하게!기동성과 파워를 모두 잡은 올인원 바닥 연마기, CFS-K520🔥",
+     "url": "https://www.youtube.com/watch?v=r5dyqZcgFa0",
+     "published_at": "2025-12-24",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "장비·제품",
+     "views": 203,
+     "likes": 1,
+     "seo": 100,
+     "aeo": 94,
+     "geo": 71,
+     "overall": 88,
+     "grade": "🟢",
+     "issues": [
+      "장비 서비스 범위 없음"
+     ],
+     "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "checklist": [
+      {
+       "label": "서비스",
+       "text": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+     "priority": 15.46
     }
    ]
   },
@@ -8335,8 +8364,8 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1221,
-     "likes": null,
+     "views": 1214,
+     "likes": 5,
      "seo": 79,
      "aeo": 100,
      "geo": 63,
@@ -9318,6 +9347,50 @@
      "priority": 50.8
     },
     {
+     "id": "https://www.youtube.com/shorts/aC4D6TQCr9c",
+     "media": "youtube_short",
+     "title": "풍경과 조화를 이루는 감각적인 디자인 오브제",
+     "url": "https://www.youtube.com/shorts/aC4D6TQCr9c",
+     "published_at": "2025-12-24",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "인테리어·가구",
+     "views": 379,
+     "likes": 2,
+     "seo": 67,
+     "aeo": 47,
+     "geo": 70,
+     "overall": 61,
+     "grade": "🟡",
+     "issues": [
+      "브랜드명 없음",
+      "원문·시공사례 링크 없음",
+      "질문형 제목 없음",
+      "Q&A 구조 없음"
+     ],
+     "improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
+     "checklist": [
+      {
+       "label": "브랜드",
+       "text": "브랜드명(올인원 이엔씨 또는 CFS KOREA · #CFSKOREA)을 본문·해시태그에 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      },
+      {
+       "label": "제목",
+       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
+      },
+      {
+       "label": "Q&A",
+       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 50.68
+    },
+    {
      "id": "https://www.youtube.com/shorts/VGheHt7jM4c",
      "media": "youtube_short",
      "title": "다양한 것들이 한데 모여 완성되는 테라조 디자인",
@@ -9682,50 +9755,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 47.6
-    },
-    {
-     "id": "https://www.youtube.com/shorts/aC4D6TQCr9c",
-     "media": "youtube_short",
-     "title": "풍경과 조화를 이루는 감각적인 디자인 오브제",
-     "url": "https://www.youtube.com/shorts/aC4D6TQCr9c",
-     "published_at": "2025-12-24",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "인테리어·가구",
-     "views": 379,
-     "likes": 2,
-     "seo": 67,
-     "aeo": 47,
-     "geo": 80,
-     "overall": 65,
-     "grade": "🟡",
-     "issues": [
-      "브랜드명 없음",
-      "원문·시공사례 링크 없음",
-      "질문형 제목 없음",
-      "Q&A 구조 없음"
-     ],
-     "improvement": "본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요",
-     "checklist": [
-      {
-       "label": "브랜드",
-       "text": "브랜드명(올인원 이엔씨 또는 CFS KOREA · #CFSKOREA)을 본문·해시태그에 넣으세요."
-      },
-      {
-       "label": "링크",
-       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
-      },
-      {
-       "label": "제목",
-       "text": "질문형 소제목을 1개 이상 넣으세요(예: '콘크리트 폴리싱 비용은?')."
-      },
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 47.48
     },
     {
      "id": "https://www.youtube.com/shorts/YN7gEm6Hr_I",
