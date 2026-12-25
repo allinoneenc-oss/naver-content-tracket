@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-25T09:01:47+09:00",
+  "updated_at": "2026-12-25T21:21:47+09:00",
   "total_items": 1525,
   "seed_items": 50,
   "auto_items": 1302,
@@ -56,7 +56,7 @@
  "by_account": {
   "올인원 이엔씨": {
    "scored": 1078,
-   "seo": 87.3,
+   "seo": 87.2,
    "aeo": 77.7,
    "geo": 64.5,
    "overall": 76.6,
@@ -130,10 +130,10 @@
   },
   "youtube_long": {
    "scored": 29,
-   "seo": 87.3,
-   "aeo": 79.9,
-   "geo": 71.0,
-   "overall": 79.4,
+   "seo": 87.0,
+   "aeo": 79.7,
+   "geo": 70.6,
+   "overall": 79.1,
    "grades": {
     "🟢": 21,
     "🟡": 8,
@@ -1032,10 +1032,10 @@
   },
   "2026-12": {
    "scored": 32,
-   "seo": 89.8,
-   "aeo": 89.9,
-   "geo": 78.1,
-   "overall": 85.9,
+   "seo": 89.6,
+   "aeo": 89.7,
+   "geo": 77.8,
+   "overall": 85.7,
    "grades": {
     "🟢": 26,
     "🟡": 6,
@@ -1057,7 +1057,7 @@
      "published_at": "2026-12-23"
     },
     {
-     "title": "2015년부터 1,500곳의 공간을 만든 팀 | 올인원E&C",
+     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
