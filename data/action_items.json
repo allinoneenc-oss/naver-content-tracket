@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T08:58:10+09:00",
+  "generated_at": "2026-12-26T21:31:22+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -8364,8 +8364,8 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1295,
-     "likes": 5,
+     "views": 1404,
+     "likes": 8,
      "seo": 79,
      "aeo": 100,
      "geo": 63,
