@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T21:15:49+09:00",
+  "generated_at": "2026-12-28T08:58:18+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -4103,9 +4103,9 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "공업고 실습실 바닥,",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5FBCC9617042980BAA467711CEEF10A8A3E5&seedMediaType=SHORT_FORM",
-     "published_at": "2026-01-16",
+     "title": "수 많은 발걸음이 오간 교실 바닥에는",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EDAF2DD96A25CB75C224F85F5DA177373136&seedMediaType=SHORT_FORM",
+     "published_at": "2026-01-07",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
@@ -4132,13 +4132,13 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "수 많은 발걸음이 오간 교실 바닥에는",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EDAF2DD96A25CB75C224F85F5DA177373136&seedMediaType=SHORT_FORM",
-     "published_at": "2026-01-07",
+     "title": "공업고 실습실 바닥,",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=5FBCC9617042980BAA467711CEEF10A8A3E5&seedMediaType=SHORT_FORM",
+     "published_at": "2026-01-16",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 57,
+     "views": 58,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -4156,7 +4156,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 23.38
+     "priority": 23.43
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -7000,18 +7000,18 @@
     {
      "id": "https://www.youtube.com/watch",
      "media": "youtube_long",
-     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "title": "공간의 급은 바닥이 정합니다 | 하이엔드 바닥 시공 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "published_at": "2026-12-18",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
-     "category": "인테리어·가구",
-     "views": 68,
-     "likes": 2,
-     "seo": 67,
+     "category": "시공·현장",
+     "views": 69,
+     "likes": 3,
+     "seo": 90,
      "aeo": 86,
      "geo": 80,
-     "overall": 78,
+     "overall": 85,
      "grade": "🟢",
      "issues": [
       "지역명 없음",
@@ -7029,7 +7029,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 90.63
+     "priority": 85.07
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7377,7 +7377,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7639,
+     "views": 7640,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7660,7 +7660,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 145,
+     "views": 147,
      "likes": 3,
      "seo": 79,
      "aeo": 100,
@@ -7683,7 +7683,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 20.19
+     "priority": 20.22
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -8364,8 +8364,8 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1416,
-     "likes": 9,
+     "views": 1424,
+     "likes": 11,
      "seo": 79,
      "aeo": 100,
      "geo": 63,
@@ -8472,6 +8472,45 @@
       {
        "label": "Q&A",
        "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 81.4
+    },
+    {
+     "id": "https://www.youtube.com/shorts/4MQqYAUvbLo",
+     "media": "youtube_short",
+     "title": "버려지는 유리의 변신, 요즘 트렌드로 떠오른 '이 바닥'",
+     "url": "https://www.youtube.com/shorts/4MQqYAUvbLo",
+     "published_at": "2026-06-30",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": 1356,
+     "likes": 5,
+     "seo": 63,
+     "aeo": 83,
+     "geo": 26,
+     "overall": 57,
+     "grade": "🟡",
+     "issues": [
+      "지역명 없음",
+      "시공 수치·스펙 없음",
+      "브랜드명 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "수치",
+       "text": "면적(평/㎡)·공기(일)·장비 모델 중 1개 이상을 본문에 넣으세요."
+      },
+      {
+       "label": "브랜드",
+       "text": "브랜드명(올인원 이엔씨 또는 CFS KOREA · #CFSKOREA)을 본문·해시태그에 넣으세요."
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
@@ -8639,45 +8678,6 @@
      "priority": 77.8
     },
     {
-     "id": "https://www.youtube.com/shorts/4MQqYAUvbLo",
-     "media": "youtube_short",
-     "title": "버려지는 유리의 변신, 요즘 트렌드로 떠오른 '이 바닥'",
-     "url": "https://www.youtube.com/shorts/4MQqYAUvbLo",
-     "published_at": "2026-06-30",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "테라조",
-     "views": 1356,
-     "likes": 5,
-     "seo": 63,
-     "aeo": 83,
-     "geo": 39,
-     "overall": 62,
-     "grade": "🟡",
-     "issues": [
-      "지역명 없음",
-      "시공 수치·스펙 없음",
-      "브랜드명 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 영상 설명에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 본문·해시태그에 브랜드명(올인원 이엔씨 / CFS KOREA)을 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      },
-      {
-       "label": "수치",
-       "text": "면적(평/㎡)·공기(일)·장비 모델 중 1개 이상을 본문에 넣으세요."
-      },
-      {
-       "label": "브랜드",
-       "text": "브랜드명(올인원 이엔씨 또는 CFS KOREA · #CFSKOREA)을 본문·해시태그에 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 77.4
-    },
-    {
      "id": "https://www.youtube.com/shorts/lssM6jLcDd4",
      "media": "youtube_short",
      "title": "테라조 사진만 들고오세요, 원하시는대로 제작해드립니다! 감각있는 바닥재 올플로 테라조",
@@ -8818,7 +8818,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 3755,
+     "views": 3757,
      "likes": 8,
      "seo": 66,
      "aeo": 47,
@@ -9809,7 +9809,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 10996,
+     "views": 10998,
      "likes": 60,
      "seo": 73,
      "aeo": 71,
@@ -10199,7 +10199,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1560,
+     "views": 1561,
      "likes": 11,
      "seo": 96,
      "aeo": 71,
