@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-28T21:23:55+09:00",
+  "updated_at": "2026-12-29T08:58:05+09:00",
   "total_items": 1526,
   "seed_items": 50,
   "auto_items": 1303,
@@ -56,10 +56,10 @@
  "by_account": {
   "올인원 이엔씨": {
    "scored": 1079,
-   "seo": 87.2,
+   "seo": 87.3,
    "aeo": 77.7,
    "geo": 64.4,
-   "overall": 76.5,
+   "overall": 76.6,
    "grades": {
     "🟢": 754,
     "🟡": 304,
@@ -130,10 +130,10 @@
   },
   "youtube_long": {
    "scored": 29,
-   "seo": 87.0,
+   "seo": 87.8,
    "aeo": 79.7,
    "geo": 70.6,
-   "overall": 79.1,
+   "overall": 79.4,
    "grades": {
     "🟢": 21,
     "🟡": 8,
@@ -1032,10 +1032,10 @@
   },
   "2026-12": {
    "scored": 33,
-   "seo": 89.1,
+   "seo": 89.8,
    "aeo": 89.2,
    "geo": 76.7,
-   "overall": 85.0,
+   "overall": 85.2,
    "grades": {
     "🟢": 26,
     "🟡": 7,
@@ -1057,7 +1057,7 @@
      "published_at": "2026-12-23"
     },
     {
-     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "title": "공간의 급은 바닥이 정합니다 | 하이엔드 바닥 시공 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
