@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-29T08:58:05+09:00",
-  "total_items": 1526,
+  "updated_at": "2026-12-29T21:21:55+09:00",
+  "total_items": 1533,
   "seed_items": 50,
-  "auto_items": 1303,
+  "auto_items": 1310,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -17,7 +17,7 @@
   },
   "business_lines": {
    "패널": 13,
-   "CFS장비": 279,
+   "CFS장비": 280,
    "시공": 820
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
@@ -42,13 +42,13 @@
   }
  },
  "total": {
-  "scored": 1474,
-  "seo": 89.6,
+  "scored": 1481,
+  "seo": 89.7,
   "aeo": 78.6,
-  "geo": 64.3,
-  "overall": 77.6,
+  "geo": 64.5,
+  "overall": 77.7,
   "grades": {
-   "🟢": 1085,
+   "🟢": 1092,
    "🟡": 368,
    "🔴": 21
   }
@@ -56,10 +56,10 @@
  "by_account": {
   "올인원 이엔씨": {
    "scored": 1079,
-   "seo": 87.3,
+   "seo": 87.2,
    "aeo": 77.7,
    "geo": 64.4,
-   "overall": 76.6,
+   "overall": 76.5,
    "grades": {
     "🟢": 754,
     "🟡": 304,
@@ -67,13 +67,13 @@
    }
   },
   "CFS KOREA": {
-   "scored": 395,
-   "seo": 96.1,
-   "aeo": 80.8,
-   "geo": 64.0,
-   "overall": 80.5,
+   "scored": 402,
+   "seo": 96.2,
+   "aeo": 80.9,
+   "geo": 64.6,
+   "overall": 80.7,
    "grades": {
-    "🟢": 331,
+    "🟢": 338,
     "🟡": 64,
     "🔴": 0
    }
@@ -81,13 +81,13 @@
  },
  "by_platform": {
   "blog": {
-   "scored": 1046,
+   "scored": 1047,
    "seo": 93.5,
    "aeo": 81.4,
    "geo": 61.4,
    "overall": 78.9,
    "grades": {
-    "🟢": 818,
+    "🟢": 819,
     "🟡": 219,
     "🔴": 9
    }
@@ -105,35 +105,35 @@
    }
   },
   "instagram_reel": {
-   "scored": 77,
-   "seo": 80.9,
-   "aeo": 71.3,
-   "geo": 73.4,
-   "overall": 75.2,
+   "scored": 80,
+   "seo": 81.6,
+   "aeo": 71.2,
+   "geo": 74.1,
+   "overall": 75.7,
    "grades": {
-    "🟢": 48,
+    "🟢": 51,
     "🟡": 26,
     "🔴": 3
    }
   },
   "instagram_post": {
-   "scored": 18,
-   "seo": 82.4,
-   "aeo": 82.4,
-   "geo": 81.9,
-   "overall": 82.2,
+   "scored": 19,
+   "seo": 83.3,
+   "aeo": 83.4,
+   "geo": 82.9,
+   "overall": 83.1,
    "grades": {
-    "🟢": 14,
+    "🟢": 15,
     "🟡": 3,
     "🔴": 1
    }
   },
   "youtube_long": {
    "scored": 29,
-   "seo": 87.8,
+   "seo": 87.0,
    "aeo": 79.7,
    "geo": 70.6,
-   "overall": 79.4,
+   "overall": 79.1,
    "grades": {
     "🟢": 21,
     "🟡": 8,
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 98,
-   "seo": 79.5,
-   "aeo": 73.7,
-   "geo": 69.7,
-   "overall": 74.3,
+   "scored": 99,
+   "seo": 79.7,
+   "aeo": 74.0,
+   "geo": 70.0,
+   "overall": 74.6,
    "grades": {
-    "🟢": 55,
+    "🟢": 56,
     "🟡": 38,
     "🔴": 5
    }
@@ -163,13 +163,13 @@
    "note": "평가 제외 · 조회수 전용 (쓰레드는 AEO·GEO·SEO 채점 대상 아님)"
   },
   "tistory": {
-   "scored": 16,
-   "seo": 83.2,
-   "aeo": 86.0,
-   "geo": 56.6,
-   "overall": 75.4,
+   "scored": 17,
+   "seo": 84.2,
+   "aeo": 86.8,
+   "geo": 59.1,
+   "overall": 76.8,
    "grades": {
-    "🟢": 9,
+    "🟢": 10,
     "🟡": 7,
     "🔴": 0
    }
@@ -201,13 +201,13 @@
    }
   },
   "CFS장비": {
-   "scored": 279,
+   "scored": 280,
    "seo": 95.8,
    "aeo": 80.1,
-   "geo": 56.1,
-   "overall": 77.5,
+   "geo": 56.2,
+   "overall": 77.6,
    "grades": {
-    "🟢": 220,
+    "🟢": 221,
     "🟡": 59,
     "🔴": 0
    }
@@ -1031,13 +1031,13 @@
    }
   },
   "2026-12": {
-   "scored": 33,
-   "seo": 89.8,
-   "aeo": 89.2,
-   "geo": 76.7,
-   "overall": 85.2,
+   "scored": 40,
+   "seo": 91.0,
+   "aeo": 88.5,
+   "geo": 80.2,
+   "overall": 86.6,
    "grades": {
-    "🟢": 26,
+    "🟢": 33,
     "🟡": 7,
     "🔴": 0
    }
@@ -1046,8 +1046,8 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 867,
-   "share": 58.8,
+   "count": 869,
+   "share": 58.7,
    "examples": [
     {
      "title": "10년동안 콘크리트만 시공했더니 생긴 일",
@@ -1057,25 +1057,25 @@
      "published_at": "2026-12-23"
     },
     {
-     "title": "공간의 급은 바닥이 정합니다 | 하이엔드 바닥 시공 올인원E&C",
+     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-18"
     },
     {
-     "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
-     "url": "https://www.youtube.com/shorts/B7_aZ80bNGU",
-     "platform": "youtube_short",
+     "title": "탑승형 연마,연삭기 CFS-K920은 앉아서 리모컨으로 조작하고, 혼자 주행시켜 두면 다음 작업을 편하게 준비할 수 있습니다. 기둥 사이 좁은 구간도 맡길 수 있고, 집진기를 연결하면 분진 청소까지 한 번에 끝!",
+     "url": "https://www.instagram.com/reel/DhCjwLDxQmE/",
+     "platform": "instagram_reel",
      "account": "CFS KOREA",
-     "published_at": "2026-12-12"
+     "published_at": "2026-12-17"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
    "count": 727,
-   "share": 49.3,
+   "share": 49.1,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1103,7 +1103,7 @@
   {
    "issue": "시공 수치·스펙 없음",
    "count": 621,
-   "share": 42.1,
+   "share": 41.9,
    "examples": [
     {
      "title": "에르메스 매장을 퍼즐처럼 조각낸다면? | 올플로 테라조 패널 #테라조시공 #올플로테라조 #테라조패널 #올플로테라조패널 #매장시공 #브랜드매장",
@@ -1130,7 +1130,7 @@
   },
   {
    "issue": "질문형 제목 없음",
-   "count": 534,
+   "count": 536,
    "share": 36.2,
    "examples": [
     {
@@ -1141,25 +1141,25 @@
      "published_at": "2026-12-24"
     },
     {
+     "title": "탑승형 연마,연삭기 CFS-K920은 앉아서 리모컨으로 조작하고, 혼자 주행시켜 두면 다음 작업을 편하게 준비할 수 있습니다. 기둥 사이 좁은 구간도 맡길 수 있고, 집진기를 연결하면 분진 청소까지 한 번에 끝!",
+     "url": "https://www.instagram.com/reel/DhCjwLDxQmE/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-17"
+    },
+    {
      "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
      "url": "https://www.youtube.com/shorts/B7_aZ80bNGU",
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-12-12"
-    },
-    {
-     "title": "연마 장비 고르기 막막할 때, 이 3가지만 알려주세요 | 평수·전원·바닥 상태 #shorts #연삭기 #연마기 #철거공사",
-     "url": "https://www.youtube.com/shorts/9eA3JNiNXl0",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-09"
     }
    ]
   },
   {
    "issue": "지역명 없음",
    "count": 355,
-   "share": 24.1,
+   "share": 24.0,
    "examples": [
     {
      "title": "에르메스 매장을 퍼즐처럼 조각낸다면? | 올플로 테라조 패널 #테라조시공 #올플로테라조 #테라조패널 #올플로테라조패널 #매장시공 #브랜드매장",
@@ -1186,9 +1186,16 @@
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 279,
-   "share": 18.9,
+   "count": 281,
+   "share": 19.0,
    "examples": [
+    {
+     "title": "손가락 저림·레이노 증후군 막는 법, 리모컨 바닥 연마기 써야 하는 이유 (CFS KOREA)",
+     "url": "https://allinoneenc.tistory.com/17",
+     "platform": "tistory",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-29"
+    },
     {
      "title": "앉아서 휴대폰으로 업무 보며 연마한다고? 탑승형 K920 · 국내유일 광폭 1000mm CFS-1000 #shorts #연삭기 #연마기 #철거장비 #철거 #폴리싱 #폴리싱장비",
      "url": "https://www.youtube.com/shorts/gd6NSI_x-hg",
@@ -1202,21 +1209,21 @@
      "platform": "youtube_short",
      "account": "CFS KOREA",
      "published_at": "2026-12-13"
-    },
-    {
-     "title": "연마기, 연삭기 아무거나 사지 마세요 | 작업폭 280mm~850mm 현장별 연마기 고르는 법 #shorts #연마기 #연삭기 #시공현장 #바닥공사",
-     "url": "https://www.youtube.com/shorts/B7_aZ80bNGU",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-12"
     }
    ]
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 131,
-   "share": 8.9,
+   "count": 133,
+   "share": 9.0,
    "examples": [
+    {
+     "title": "좁은 공간 바닥 연마기 찾으세요? 문틈부터 벽 끝까지 들어가는 소형 콘크리트 연삭기, CFS-K320입니다.",
+     "url": "https://www.instagram.com/reel/Dhhdylxx76o/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-29"
+    },
     {
      "title": "에르메스 매장 바닥을 올플로 테라조 패널로 시공한다면 이렇게 됩니다.",
      "url": "https://www.instagram.com/reel/DhUZvwKMfMk/",
@@ -1230,13 +1237,6 @@
      "platform": "instagram_reel",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-23"
-    },
-    {
-     "title": "탑승형 연삭기 현장에서 이렇게 가지고 놈 #연삭기 #연마기 #철거 #바닥공사",
-     "url": "https://www.youtube.com/shorts/fPSysBf0j_A",
-     "platform": "youtube_short",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-18"
     }
    ]
   },

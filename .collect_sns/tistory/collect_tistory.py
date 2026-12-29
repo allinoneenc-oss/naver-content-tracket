@@ -15,7 +15,11 @@ for i in ids:
             d=json.loads(m.group(1).strip())
             title=d.get("headline"); desc=d.get("description"); pub=(d.get("datePublished") or "")[:10]
         except Exception: pass
-    out.append({"id":i,"url":url,"title":title or (re.search(r'<title>([^<]*)',t).group(1) if re.search(r'<title>([^<]*)',t) else None),
+    if not title and re.search(r'<title>([^<]*)',t):
+        title=re.search(r'<title>([^<]*)',t).group(1)
+    if title: title=html.unescape(title)
+    if desc: desc=html.unescape(desc)
+    out.append({"id":i,"url":url,"title":title,
                 "published_at":pub,"description":desc,"category":cats[0] if cats else None})
     print(i, pub, (title or "")[:50], flush=True)
 json.dump(out, open('tistory/tistory_posts.json','w'), ensure_ascii=False, indent=1)
