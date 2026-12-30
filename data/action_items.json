@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T09:02:23+09:00",
+  "generated_at": "2026-12-30T21:21:55+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
-  "excluded_good": 250,
+  "excluded_good": 253,
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
   "total_items": 1247
@@ -654,7 +654,7 @@
      "account_name": "올인원 이엔씨",
      "category": "건식 패널/써모플렉스 테라조",
      "views": null,
-     "likes": 26,
+     "likes": 27,
      "seo": 74,
      "aeo": 76,
      "geo": 43,
@@ -2736,7 +2736,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 62,
+     "views": 63,
      "likes": 3,
      "seo": 90,
      "aeo": 86,
@@ -2754,7 +2754,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 93.6
+     "priority": 93.64
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3027,7 +3027,7 @@
      "account_name": "올인원 이엔씨",
      "category": "클립",
      "views": 5,
-     "likes": 4,
+     "likes": 5,
      "seo": 90,
      "aeo": 86,
      "geo": 47,
@@ -3084,7 +3084,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 114,
+     "views": 115,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3102,7 +3102,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 80.16
+     "priority": 80.19
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -7068,18 +7068,18 @@
     {
      "id": "https://www.youtube.com/watch",
      "media": "youtube_long",
-     "title": "공간의 급은 바닥이 정합니다 | 하이엔드 바닥 시공 올인원E&C",
+     "title": "2015년부터 1,500곳의 공간을 만든 팀 | 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "published_at": "2026-12-18",
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
-     "category": "시공·현장",
-     "views": 86,
+     "category": "인테리어·가구",
+     "views": 87,
      "likes": 3,
-     "seo": 90,
-     "aeo": 86,
-     "geo": 80,
-     "overall": 85,
+     "seo": 76,
+     "aeo": 93,
+     "geo": 90,
+     "overall": 86,
      "grade": "🟢",
      "issues": [
       "지역명 없음",
@@ -7097,7 +7097,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 85.64
+     "priority": 84.87
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7362,7 +7362,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 306,
+     "views": 307,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7390,7 +7390,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 46.12
+     "priority": 46.13
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7445,7 +7445,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7645,
+     "views": 7648,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7616,7 +7616,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "렌탈·교육",
-     "views": 689,
+     "views": 693,
      "likes": 4,
      "seo": 100,
      "aeo": 90,
@@ -7639,7 +7639,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 24.23
+     "priority": 24.25
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7762,7 +7762,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 989,
+     "views": 994,
      "likes": 7,
      "seo": 100,
      "aeo": 70,
@@ -7790,7 +7790,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 19.57
+     "priority": 19.59
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7845,7 +7845,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 422,
+     "views": 423,
      "likes": 2,
      "seo": 100,
      "aeo": 94,
@@ -7908,7 +7908,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 368,
+     "views": 370,
      "likes": 6,
      "seo": 100,
      "aeo": 76,
@@ -7926,7 +7926,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 16.2
+     "priority": 16.22
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -8202,7 +8202,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 91,
+     "views": 92,
      "likes": 9,
      "seo": 43,
      "aeo": 29,
@@ -8218,7 +8218,7 @@
       }
      ],
      "score_source": "시트 평가(보존 · 70=100 보정)",
-     "priority": 128.78
+     "priority": 128.81
     },
     {
      "id": "https://www.youtube.com/shorts/Sle1jk7N9Zk",
@@ -8256,7 +8256,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1321,
+     "views": 1323,
      "likes": 3,
      "seo": 83,
      "aeo": 47,
@@ -8432,7 +8432,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1454,
+     "views": 1457,
      "likes": 11,
      "seo": 79,
      "aeo": 100,
@@ -8681,7 +8681,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 5816,
+     "views": 5817,
      "likes": 21,
      "seo": 47,
      "aeo": 54,
@@ -8798,7 +8798,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7795,
+     "views": 7798,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -9833,7 +9833,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1528,
+     "views": 1530,
      "likes": 2,
      "seo": 100,
      "aeo": 71,
@@ -9877,7 +9877,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 11015,
+     "views": 11017,
      "likes": 60,
      "seo": 73,
      "aeo": 71,

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-30T09:02:23+09:00",
-  "total_items": 1533,
+  "updated_at": "2026-12-30T21:21:55+09:00",
+  "total_items": 1536,
   "seed_items": 50,
-  "auto_items": 1310,
+  "auto_items": 1313,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -42,38 +42,38 @@
   }
  },
  "total": {
-  "scored": 1481,
+  "scored": 1484,
   "seo": 89.7,
   "aeo": 78.6,
-  "geo": 64.5,
+  "geo": 64.6,
   "overall": 77.7,
   "grades": {
-   "🟢": 1092,
+   "🟢": 1095,
    "🟡": 368,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1079,
+   "scored": 1080,
    "seo": 87.3,
    "aeo": 77.7,
-   "geo": 64.4,
+   "geo": 64.5,
    "overall": 76.6,
    "grades": {
-    "🟢": 754,
+    "🟢": 755,
     "🟡": 304,
     "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 402,
+   "scored": 404,
    "seo": 96.2,
-   "aeo": 80.9,
-   "geo": 64.5,
-   "overall": 80.7,
+   "aeo": 81.0,
+   "geo": 64.7,
+   "overall": 80.8,
    "grades": {
-    "🟢": 338,
+    "🟢": 340,
     "🟡": 64,
     "🔴": 0
    }
@@ -105,34 +105,34 @@
    }
   },
   "instagram_reel": {
-   "scored": 80,
-   "seo": 81.6,
-   "aeo": 71.2,
-   "geo": 73.9,
-   "overall": 75.6,
+   "scored": 81,
+   "seo": 81.8,
+   "aeo": 71.6,
+   "geo": 74.2,
+   "overall": 75.9,
    "grades": {
-    "🟢": 51,
+    "🟢": 52,
     "🟡": 26,
     "🔴": 3
    }
   },
   "instagram_post": {
-   "scored": 19,
-   "seo": 83.3,
-   "aeo": 83.4,
-   "geo": 82.9,
-   "overall": 83.1,
+   "scored": 20,
+   "seo": 84.2,
+   "aeo": 84.0,
+   "geo": 83.6,
+   "overall": 83.8,
    "grades": {
-    "🟢": 15,
+    "🟢": 16,
     "🟡": 3,
     "🔴": 1
    }
   },
   "youtube_long": {
    "scored": 29,
-   "seo": 87.8,
-   "aeo": 79.7,
-   "geo": 70.6,
+   "seo": 87.3,
+   "aeo": 79.9,
+   "geo": 71.0,
    "overall": 79.4,
    "grades": {
     "🟢": 21,
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 99,
-   "seo": 79.7,
-   "aeo": 74.0,
-   "geo": 70.0,
-   "overall": 74.6,
+   "scored": 100,
+   "seo": 79.9,
+   "aeo": 74.2,
+   "geo": 70.3,
+   "overall": 74.8,
    "grades": {
-    "🟢": 56,
+    "🟢": 57,
     "🟡": 38,
     "🔴": 5
    }
@@ -1031,13 +1031,13 @@
    }
   },
   "2026-12": {
-   "scored": 40,
-   "seo": 91.6,
-   "aeo": 88.5,
-   "geo": 80.2,
-   "overall": 86.8,
+   "scored": 43,
+   "seo": 91.8,
+   "aeo": 89.4,
+   "geo": 81.8,
+   "overall": 87.7,
    "grades": {
-    "🟢": 33,
+    "🟢": 36,
     "🟡": 7,
     "🔴": 0
    }
@@ -1046,9 +1046,16 @@
  "issues": [
   {
    "issue": "Q&A 구조 없음",
-   "count": 869,
-   "share": 58.7,
+   "count": 870,
+   "share": 58.6,
    "examples": [
+    {
+     "title": "영업 중인 건물 바닥 공사, 콘크리트 분진 줄이는 방법 3가지 | 바닥 연마기+집진기 #shorts #철거 #바닥공사 #철거 #바닥시공",
+     "url": "https://www.youtube.com/shorts/T6pEoYsjI9o",
+     "platform": "youtube_short",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-30"
+    },
     {
      "title": "10년동안 콘크리트만 시공했더니 생긴 일",
      "url": "https://www.youtube.com/shorts/GLHFeEhAZuk",
@@ -1057,25 +1064,18 @@
      "published_at": "2026-12-23"
     },
     {
-     "title": "공간의 급은 바닥이 정합니다 | 하이엔드 바닥 시공 올인원E&C",
+     "title": "2015년부터 1,500곳의 공간을 만든 팀 | 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-18"
-    },
-    {
-     "title": "탑승형 연마,연삭기 CFS-K920은 앉아서 리모컨으로 조작하고, 혼자 주행시켜 두면 다음 작업을 편하게 준비할 수 있습니다. 기둥 사이 좁은 구간도 맡길 수 있고, 집진기를 연결하면 분진 청소까지 한 번에 끝!",
-     "url": "https://www.instagram.com/reel/DhCjwLDxQmE/",
-     "platform": "instagram_reel",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-17"
     }
    ]
   },
   {
    "issue": "오래된 콘텐츠",
    "count": 727,
-   "share": 49.1,
+   "share": 49.0,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1103,7 +1103,7 @@
   {
    "issue": "시공 수치·스펙 없음",
    "count": 621,
-   "share": 41.9,
+   "share": 41.8,
    "examples": [
     {
      "title": "에르메스 매장을 퍼즐처럼 조각낸다면? | 올플로 테라조 패널 #테라조시공 #올플로테라조 #테라조패널 #올플로테라조패널 #매장시공 #브랜드매장",
@@ -1131,7 +1131,7 @@
   {
    "issue": "질문형 제목 없음",
    "count": 536,
-   "share": 36.2,
+   "share": 36.1,
    "examples": [
     {
      "title": "에르메스 매장 바닥을 올플로 테라조 패널로 시공한다면 이렇게 됩니다.",
@@ -1159,7 +1159,7 @@
   {
    "issue": "지역명 없음",
    "count": 355,
-   "share": 24.0,
+   "share": 23.9,
    "examples": [
     {
      "title": "에르메스 매장을 퍼즐처럼 조각낸다면? | 올플로 테라조 패널 #테라조시공 #올플로테라조 #테라조패널 #올플로테라조패널 #매장시공 #브랜드매장",
@@ -1187,7 +1187,7 @@
   {
    "issue": "장비 서비스 범위 없음",
    "count": 281,
-   "share": 19.0,
+   "share": 18.9,
    "examples": [
     {
      "title": "손가락 저림·레이노 증후군 막는 법, 리모컨 바닥 연마기 써야 하는 이유 (CFS KOREA)",
@@ -1214,29 +1214,29 @@
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 133,
-   "share": 9.0,
+   "count": 135,
+   "share": 9.1,
    "examples": [
+    {
+     "title": "🏛️ 관람객이 몰려도 깔끔하게, 관리가 쉬운 박물관 바닥 ✨",
+     "url": "https://www.instagram.com/p/DhkPDVrj_W3/",
+     "platform": "instagram_post",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-30"
+    },
+    {
+     "title": "영업 중인 건물에서 바닥 공사할 때, 콘크리트 분진 때문에 걱정되시죠? 공사 먼지를 줄이는 방법은 세 가지입니다.",
+     "url": "https://www.instagram.com/reel/DhkPmIdxzDw/",
+     "platform": "instagram_reel",
+     "account": "CFS KOREA",
+     "published_at": "2026-12-30"
+    },
     {
      "title": "좁은 공간 바닥 연마기 찾으세요? 문틈부터 벽 끝까지 들어가는 소형 콘크리트 연삭기, CFS-K320입니다.",
      "url": "https://www.instagram.com/reel/Dhhdylxx76o/",
      "platform": "instagram_reel",
      "account": "CFS KOREA",
      "published_at": "2026-12-29"
-    },
-    {
-     "title": "에르메스 매장 바닥을 올플로 테라조 패널로 시공한다면 이렇게 됩니다.",
-     "url": "https://www.instagram.com/reel/DhUZvwKMfMk/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-24"
-    },
-    {
-     "title": "🏗️ 10년 동안 콘크리트만 시공하러 다닌 결과 📍",
-     "url": "https://www.instagram.com/reel/DhR4_9MMsb9/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-23"
     }
    ]
   },
@@ -1271,7 +1271,7 @@
   {
    "issue": "장비 모델·스펙 없음",
    "count": 63,
-   "share": 4.3,
+   "share": 4.2,
    "examples": [
     {
      "title": "장비 구매가 부담된다면? 단기/장기 맞춤 장비 대여로 시공 사업 확장의 문턱을 낮추는CFS KOREA 장비 임대 솔루션",
