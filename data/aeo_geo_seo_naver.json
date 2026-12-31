@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-30T21:21:55+09:00",
+  "updated_at": "2026-12-31T08:56:32+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -55,7 +55,7 @@
     "scored": 279,
     "seo": 95.8,
     "aeo": 80.1,
-    "geo": 56.3,
+    "geo": 56.2,
     "overall": 77.6,
     "grades": {
      "🟢": 220,
@@ -84,7 +84,7 @@
     "seo": 95.8,
     "aeo": 80.1,
     "geo": 56.2,
-    "overall": 77.6,
+    "overall": 77.5,
     "grades": {
      "🟢": 221,
      "🟡": 59,
@@ -122,8 +122,8 @@
     "scored": 66,
     "seo": 71.9,
     "aeo": 67.0,
-    "geo": 63.8,
-    "overall": 67.6,
+    "geo": 63.5,
+    "overall": 67.5,
     "grades": {
      "🟢": 27,
      "🟡": 37,
@@ -3452,8 +3452,8 @@
     "scored": 9,
     "seo": 73.2,
     "aeo": 69.6,
-    "geo": 49.1,
-    "overall": 63.8,
+    "geo": 47.2,
+    "overall": 63.2,
     "grades": {
      "🟢": 2,
      "🟡": 7,
@@ -3477,8 +3477,8 @@
      "scored": 2,
      "seo": 100.0,
      "aeo": 94.0,
-     "geo": 75.5,
-     "overall": 89.5,
+     "geo": 67.0,
+     "overall": 87.0,
      "grades": {
       "🟢": 2,
       "🟡": 0,
@@ -3499,8 +3499,8 @@
      "scored": 9,
      "seo": 73.2,
      "aeo": 69.6,
-     "geo": 49.1,
-     "overall": 63.8,
+     "geo": 47.2,
+     "overall": 63.2,
      "grades": {
       "🟢": 2,
       "🟡": 7,
@@ -7280,24 +7280,6 @@
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=FA141E964413D39C1461D1FA91B83E7EF055&seedMediaType=SHORT_FORM": {
    "seo_score": 100,
    "aeo_score": 94,
-   "geo_score": 80,
-   "overall_score": 91,
-   "grade": "🟢",
-   "issues": [
-    "장비 서비스 범위 없음"
-   ],
-   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
-   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-   "raw": {
-    "seo": 90,
-    "aeo": 66,
-    "geo": 56
-   },
-   "business_line": "CFS장비"
-  },
-  "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EEB7905C99C69173CB398E5D57189ACE7B58&seedMediaType=SHORT_FORM": {
-   "seo_score": 100,
-   "aeo_score": 94,
    "geo_score": 71,
    "overall_score": 88,
    "grade": "🟢",
@@ -7307,9 +7289,27 @@
    "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
    "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
    "raw": {
-    "seo": 83,
+    "seo": 90,
     "aeo": 66,
     "geo": 50
+   },
+   "business_line": "CFS장비"
+  },
+  "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=EEB7905C99C69173CB398E5D57189ACE7B58&seedMediaType=SHORT_FORM": {
+   "seo_score": 100,
+   "aeo_score": 94,
+   "geo_score": 63,
+   "overall_score": 86,
+   "grade": "🟢",
+   "issues": [
+    "장비 서비스 범위 없음"
+   ],
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "raw": {
+    "seo": 83,
+    "aeo": 66,
+    "geo": 44
    },
    "business_line": "CFS장비"
   },
@@ -10455,9 +10455,10 @@
    "grade": "🟢",
    "issues": [
     "시공 수치·스펙 없음",
-    "Q&A 구조 없음"
+    "Q&A 구조 없음",
+    "오래된 콘텐츠"
    ],
-   "improvement": "본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "improvement": "본문에 면적(평)·공기(일)·장비 모델 같은 확인된 숫자를 1개 이상 넣으세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요 · 2년 지난 글은 최신 시공 사례·수치로 업데이트하거나 새 글로 다시 쓰세요",
    "source": "자동 평가(규칙 기반 v1)",
    "raw": {
     "seo": 78,

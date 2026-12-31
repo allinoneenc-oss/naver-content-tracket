@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T21:21:55+09:00",
+  "generated_at": "2026-12-31T08:56:32+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
-  "excluded_good": 253,
+  "excluded_good": 252,
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
-  "total_items": 1247
+  "total_items": 1248
  },
  "strategy": [
   {
@@ -3084,7 +3084,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 115,
+     "views": 116,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3102,7 +3102,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 80.19
+     "priority": 80.21
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3803,6 +3803,35 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
+     "title": "현장 규모와 작업 환경에 맞는 최적의 콘크리트 폴리싱 장비 선택 가이드를 소개합니다.",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=28B475C683F23471992698E5F0D92FB69BDC&seedMediaType=SHORT_FORM",
+     "published_at": "2026-04-29",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "클립",
+     "views": 77,
+     "likes": 0,
+     "seo": 90,
+     "aeo": 86,
+     "geo": 47,
+     "overall": 74,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 24.15
+    },
+    {
+     "id": "https://clip.naver.com/contents",
+     "media": "clip",
      "title": "평범한 콘크리트 벽도 공간의 포인트가 될 수 있습니다.",
      "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=24999A5E52133C7EC3C0271DD3E3FD27FFE2&seedMediaType=SHORT_FORM",
      "published_at": "2026-05-11",
@@ -3828,35 +3857,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 24.15
-    },
-    {
-     "id": "https://clip.naver.com/contents",
-     "media": "clip",
-     "title": "현장 규모와 작업 환경에 맞는 최적의 콘크리트 폴리싱 장비 선택 가이드를 소개합니다.",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=28B475C683F23471992698E5F0D92FB69BDC&seedMediaType=SHORT_FORM",
-     "published_at": "2026-04-29",
-     "brand": "CFS KOREA",
-     "account_name": "CFS KOREA",
-     "category": "클립",
-     "views": 75,
-     "likes": 0,
-     "seo": 90,
-     "aeo": 86,
-     "geo": 47,
-     "overall": 74,
-     "grade": "🟢",
-     "issues": [
-      "지역명 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 24.08
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -7074,7 +7074,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
-     "views": 87,
+     "views": 88,
      "likes": 3,
      "seo": 76,
      "aeo": 93,
@@ -7097,7 +7097,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 84.87
+     "priority": 84.9
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7274,7 +7274,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1366,
+     "views": 1367,
      "likes": 3,
      "seo": 67,
      "aeo": 81,
@@ -7362,7 +7362,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 307,
+     "views": 308,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7390,7 +7390,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 46.13
+     "priority": 46.14
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7445,7 +7445,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7648,
+     "views": 7650,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7616,7 +7616,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "렌탈·교육",
-     "views": 693,
+     "views": 697,
      "likes": 4,
      "seo": 100,
      "aeo": 90,
@@ -7639,7 +7639,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 24.25
+     "priority": 24.26
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7762,7 +7762,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 994,
+     "views": 996,
      "likes": 7,
      "seo": 100,
      "aeo": 70,
@@ -7791,6 +7791,35 @@
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
      "priority": 19.59
+    },
+    {
+     "id": "https://www.youtube.com/watch",
+     "media": "youtube_long",
+     "title": "현장 규모가 클수록, 작업은 더 스마트하게! 대형 현장을 지배하는 원격제어 바닥 연마기, CFS-N86 🚀",
+     "url": "https://www.youtube.com/watch?v=hrfuVE-MAC0",
+     "published_at": "2025-12-30",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "장비·제품",
+     "views": 423,
+     "likes": 2,
+     "seo": 100,
+     "aeo": 94,
+     "geo": 63,
+     "overall": 86,
+     "grade": "🟢",
+     "issues": [
+      "장비 서비스 범위 없음"
+     ],
+     "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+     "checklist": [
+      {
+       "label": "서비스",
+       "text": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+     "priority": 18.96
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7835,35 +7864,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 18.04
-    },
-    {
-     "id": "https://www.youtube.com/watch",
-     "media": "youtube_long",
-     "title": "현장 규모가 클수록, 작업은 더 스마트하게! 대형 현장을 지배하는 원격제어 바닥 연마기, CFS-N86 🚀",
-     "url": "https://www.youtube.com/watch?v=hrfuVE-MAC0",
-     "published_at": "2025-12-30",
-     "brand": "CFS KOREA",
-     "account_name": "CFS KOREA",
-     "category": "장비·제품",
-     "views": 423,
-     "likes": 2,
-     "seo": 100,
-     "aeo": 94,
-     "geo": 71,
-     "overall": 88,
-     "grade": "🟢",
-     "issues": [
-      "장비 서비스 범위 없음"
-     ],
-     "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
-     "checklist": [
-      {
-       "label": "서비스",
-       "text": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 17.36
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7998,7 +7998,7 @@
     "E06",
     "E08"
    ],
-   "count": 69,
+   "count": 70,
    "items": [
     {
      "id": "https://www.youtube.com/shorts/9KCYpY3fdxk",
@@ -8256,7 +8256,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1323,
+     "views": 1324,
      "likes": 3,
      "seo": 83,
      "aeo": 47,
@@ -8432,7 +8432,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1457,
+     "views": 1458,
      "likes": 11,
      "seo": 79,
      "aeo": 100,
@@ -8798,7 +8798,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7798,
+     "views": 7799,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -9877,7 +9877,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 11017,
+     "views": 11022,
      "likes": 60,
      "seo": 73,
      "aeo": 71,
@@ -10228,7 +10228,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1801,
+     "views": 1802,
      "likes": 6,
      "seo": 86,
      "aeo": 81,
