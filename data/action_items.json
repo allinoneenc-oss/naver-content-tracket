@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T08:56:32+09:00",
+  "generated_at": "2026-12-31T21:18:31+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
   "excluded_good": 252,
   "review_key": "id (= 콘텐츠 URL, 사이트 진단은 URL|사이트|항목)",
   "limit_per_media": 60,
-  "total_items": 1248
+  "total_items": 1250
  },
  "strategy": [
   {
@@ -2725,7 +2725,7 @@
     "E06",
     "E08"
    ],
-   "count": 66,
+   "count": 67,
    "items": [
     {
      "id": "https://clip.naver.com/contents",
@@ -3074,6 +3074,35 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 85.8
+    },
+    {
+     "id": "https://clip.naver.com/contents",
+     "media": "clip",
+     "title": "영업 중인 건물에서 바닥 공사할 때, 콘크리트 분진 때문에 걱정되시죠? 공사 먼지를 줄이는 방법은 세 가지입니다.",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=A586B2E557D047471577E300A9B7110B6DD1&seedMediaType=SHORT_FORM",
+     "published_at": "2026-12-31",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "클립",
+     "views": 1,
+     "likes": 0,
+     "seo": 90,
+     "aeo": 86,
+     "geo": 47,
+     "overall": 74,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 84.61
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3803,13 +3832,13 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "현장 규모와 작업 환경에 맞는 최적의 콘크리트 폴리싱 장비 선택 가이드를 소개합니다.",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=28B475C683F23471992698E5F0D92FB69BDC&seedMediaType=SHORT_FORM",
-     "published_at": "2026-04-29",
-     "brand": "CFS KOREA",
-     "account_name": "CFS KOREA",
+     "title": "평범한 콘크리트 벽도 공간의 포인트가 될 수 있습니다.",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=24999A5E52133C7EC3C0271DD3E3FD27FFE2&seedMediaType=SHORT_FORM",
+     "published_at": "2026-05-11",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
      "category": "클립",
-     "views": 77,
+     "views": 79,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3827,16 +3856,16 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 24.15
+     "priority": 24.22
     },
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
-     "title": "평범한 콘크리트 벽도 공간의 포인트가 될 수 있습니다.",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=24999A5E52133C7EC3C0271DD3E3FD27FFE2&seedMediaType=SHORT_FORM",
-     "published_at": "2026-05-11",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
+     "title": "현장 규모와 작업 환경에 맞는 최적의 콘크리트 폴리싱 장비 선택 가이드를 소개합니다.",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=28B475C683F23471992698E5F0D92FB69BDC&seedMediaType=SHORT_FORM",
+     "published_at": "2026-04-29",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
      "category": "클립",
      "views": 77,
      "likes": 0,
@@ -4437,35 +4466,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 22.35
-    },
-    {
-     "id": "https://clip.naver.com/contents",
-     "media": "clip",
-     "title": "기존 테라조 공법은 최소 4cm 이상의 두께가 필요합니다.",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=D396A0224C278F57776566FB526A2C868B1E&seedMediaType=SHORT_FORM",
-     "published_at": "2026-03-06",
-     "brand": "올인원 E&C",
-     "account_name": "올인원 이엔씨",
-     "category": "클립",
-     "views": 38,
-     "likes": 0,
-     "seo": 90,
-     "aeo": 86,
-     "geo": 47,
-     "overall": 74,
-     "grade": "🟢",
-     "issues": [
-      "지역명 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 22.35
     }
    ]
   },
@@ -4479,7 +4479,7 @@
     "E06",
     "E08"
    ],
-   "count": 61,
+   "count": 62,
    "items": [
     {
      "id": "https://www.instagram.com/reel/De1JB4ZvQvk",
@@ -4988,6 +4988,40 @@
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
      "priority": 79.4
+    },
+    {
+     "id": "https://www.instagram.com/reel/Dhmx6mDMaJ1",
+     "media": "instagram_reel",
+     "title": "🏢 같은 평수, 같은 조명인데 공간이 이렇게 달라 보이는 이유, 답은 바닥에 있습니다 ✨",
+     "url": "https://www.instagram.com/reel/Dhmx6mDMaJ1/",
+     "published_at": "2026-12-31",
+     "brand": "올인원 E&C",
+     "account_name": "올인원 이엔씨",
+     "category": "테라조",
+     "views": null,
+     "likes": 0,
+     "seo": 81,
+     "aeo": 87,
+     "geo": 71,
+     "overall": 80,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음",
+      "원문·시공사례 링크 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요 · 본문 끝에 홈페이지 시공사례 링크(예: allinone-enc.com/portfolio)를 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      },
+      {
+       "label": "링크",
+       "text": "글 끝에 시공사례·장비 상세 원문 링크를 1개 붙이세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 78.0
     },
     {
      "id": "https://www.instagram.com/reel/DdlZx9Zz_iU",
@@ -6744,35 +6778,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
      "priority": 18.18
-    },
-    {
-     "id": "https://www.instagram.com/reel/DXs8cxkke3U",
-     "media": "instagram_reel",
-     "title": "장비 선택 가이드",
-     "url": "https://www.instagram.com/reel/DXs8cxkke3U/",
-     "published_at": "2026-04-28",
-     "brand": "CFS KOREA",
-     "account_name": "CFS KOREA",
-     "category": "장비·제품",
-     "views": 317,
-     "likes": 3,
-     "seo": 100,
-     "aeo": 76,
-     "geo": 91,
-     "overall": 89,
-     "grade": "🟢",
-     "issues": [
-      "Q&A 구조 없음"
-     ],
-     "improvement": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
-     "checklist": [
-      {
-       "label": "Q&A",
-       "text": "글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 15.81
     }
    ]
   },
@@ -7074,7 +7079,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "인테리어·가구",
-     "views": 88,
+     "views": 95,
      "likes": 3,
      "seo": 76,
      "aeo": 93,
@@ -7097,7 +7102,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 84.9
+     "priority": 85.09
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7362,7 +7367,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 308,
+     "views": 309,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7390,7 +7395,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 46.14
+     "priority": 46.15
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7445,7 +7450,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7650,
+     "views": 7652,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7616,8 +7621,8 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "렌탈·교육",
-     "views": 697,
-     "likes": 4,
+     "views": 698,
+     "likes": 5,
      "seo": 100,
      "aeo": 90,
      "geo": 51,
@@ -7639,7 +7644,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 24.26
+     "priority": 24.27
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7762,7 +7767,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 996,
+     "views": 999,
      "likes": 7,
      "seo": 100,
      "aeo": 70,
@@ -7790,7 +7795,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 19.59
+     "priority": 19.6
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7801,7 +7806,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 423,
+     "views": 424,
      "likes": 2,
      "seo": 100,
      "aeo": 94,
@@ -7819,7 +7824,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 18.96
+     "priority": 18.97
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -8067,7 +8072,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1288,
+     "views": 1289,
      "likes": 11,
      "seo": 43,
      "aeo": 29,
@@ -8256,7 +8261,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1324,
+     "views": 1325,
      "likes": 3,
      "seo": 83,
      "aeo": 47,
@@ -8432,7 +8437,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1458,
+     "views": 1460,
      "likes": 11,
      "seo": 79,
      "aeo": 100,
@@ -8798,7 +8803,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7799,
+     "views": 7800,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -9672,7 +9677,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 651,
+     "views": 652,
      "likes": 5,
      "seo": 74,
      "aeo": 61,
@@ -9877,7 +9882,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 11022,
+     "views": 11029,
      "likes": 60,
      "seo": 73,
      "aeo": 71,

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-31T08:56:32+09:00",
-  "total_items": 1536,
+  "updated_at": "2026-12-31T21:18:31+09:00",
+  "total_items": 1538,
   "seed_items": 50,
-  "auto_items": 1313,
+  "auto_items": 1315,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -17,7 +17,7 @@
   },
   "business_lines": {
    "패널": 13,
-   "CFS장비": 280,
+   "CFS장비": 281,
    "시공": 820
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
@@ -42,38 +42,38 @@
   }
  },
  "total": {
-  "scored": 1484,
+  "scored": 1486,
   "seo": 89.7,
-  "aeo": 78.6,
+  "aeo": 78.7,
   "geo": 64.5,
   "overall": 77.7,
   "grades": {
-   "🟢": 1095,
+   "🟢": 1097,
    "🟡": 368,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1080,
-   "seo": 87.3,
-   "aeo": 77.7,
+   "scored": 1081,
+   "seo": 87.2,
+   "aeo": 77.8,
    "geo": 64.5,
    "overall": 76.6,
    "grades": {
-    "🟢": 755,
+    "🟢": 756,
     "🟡": 304,
     "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 404,
+   "scored": 405,
    "seo": 96.2,
-   "aeo": 81.0,
-   "geo": 64.6,
+   "aeo": 81.1,
+   "geo": 64.7,
    "overall": 80.8,
    "grades": {
-    "🟢": 340,
+    "🟢": 341,
     "🟡": 64,
     "🔴": 0
    }
@@ -93,25 +93,25 @@
    }
   },
   "clip": {
-   "scored": 66,
-   "seo": 71.9,
-   "aeo": 67.0,
-   "geo": 63.5,
-   "overall": 67.5,
+   "scored": 67,
+   "seo": 72.3,
+   "aeo": 67.5,
+   "geo": 63.9,
+   "overall": 67.9,
    "grades": {
-    "🟢": 27,
+    "🟢": 28,
     "🟡": 37,
     "🔴": 2
    }
   },
   "instagram_reel": {
-   "scored": 81,
+   "scored": 82,
    "seo": 81.8,
-   "aeo": 71.6,
+   "aeo": 71.8,
    "geo": 74.2,
-   "overall": 75.9,
+   "overall": 76.0,
    "grades": {
-    "🟢": 52,
+    "🟢": 53,
     "🟡": 26,
     "🔴": 3
    }
@@ -201,13 +201,13 @@
    }
   },
   "CFS장비": {
-   "scored": 280,
+   "scored": 281,
    "seo": 95.8,
    "aeo": 80.1,
-   "geo": 56.2,
-   "overall": 77.5,
+   "geo": 56.3,
+   "overall": 77.6,
    "grades": {
-    "🟢": 221,
+    "🟢": 222,
     "🟡": 59,
     "🔴": 0
    }
@@ -1031,13 +1031,13 @@
    }
   },
   "2026-12": {
-   "scored": 43,
+   "scored": 45,
    "seo": 91.8,
-   "aeo": 89.4,
-   "geo": 81.8,
+   "aeo": 89.6,
+   "geo": 81.7,
    "overall": 87.7,
    "grades": {
-    "🟢": 36,
+    "🟢": 38,
     "🟡": 7,
     "🔴": 0
    }
@@ -1047,7 +1047,7 @@
   {
    "issue": "Q&A 구조 없음",
    "count": 870,
-   "share": 58.6,
+   "share": 58.5,
    "examples": [
     {
      "title": "영업 중인 건물 바닥 공사, 콘크리트 분진 줄이는 방법 3가지 | 바닥 연마기+집진기 #shorts #철거 #바닥공사 #철거 #바닥시공",
@@ -1075,7 +1075,7 @@
   {
    "issue": "오래된 콘텐츠",
    "count": 728,
-   "share": 49.1,
+   "share": 49.0,
    "examples": [
     {
      "title": "콘크리트 표면 강화(레이턴스 제거+액상하드너+보수+레진패드+실러)",
@@ -1158,9 +1158,16 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 355,
-   "share": 23.9,
+   "count": 356,
+   "share": 24.0,
    "examples": [
+    {
+     "title": "🏢 같은 평수, 같은 조명인데 공간이 이렇게 달라 보이는 이유, 답은 바닥에 있습니다 ✨",
+     "url": "https://www.instagram.com/reel/Dhmx6mDMaJ1/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-31"
+    },
     {
      "title": "에르메스 매장을 퍼즐처럼 조각낸다면? | 올플로 테라조 패널 #테라조시공 #올플로테라조 #테라조패널 #올플로테라조패널 #매장시공 #브랜드매장",
      "url": "https://www.youtube.com/shorts/qa8z3GMa4Io",
@@ -1174,20 +1181,13 @@
      "platform": "instagram_reel",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-24"
-    },
-    {
-     "title": "10년동안 콘크리트만 시공했더니 생긴 일",
-     "url": "https://www.youtube.com/shorts/GLHFeEhAZuk",
-     "platform": "youtube_short",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-23"
     }
    ]
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 281,
-   "share": 18.9,
+   "count": 282,
+   "share": 19.0,
    "examples": [
     {
      "title": "손가락 저림·레이노 증후군 막는 법, 리모컨 바닥 연마기 써야 하는 이유 (CFS KOREA)",
@@ -1214,9 +1214,16 @@
   },
   {
    "issue": "원문·시공사례 링크 없음",
-   "count": 135,
-   "share": 9.1,
+   "count": 136,
+   "share": 9.2,
    "examples": [
+    {
+     "title": "🏢 같은 평수, 같은 조명인데 공간이 이렇게 달라 보이는 이유, 답은 바닥에 있습니다 ✨",
+     "url": "https://www.instagram.com/reel/Dhmx6mDMaJ1/",
+     "platform": "instagram_reel",
+     "account": "올인원 이엔씨",
+     "published_at": "2026-12-31"
+    },
     {
      "title": "🏛️ 관람객이 몰려도 깔끔하게, 관리가 쉬운 박물관 바닥 ✨",
      "url": "https://www.instagram.com/p/DhkPDVrj_W3/",
@@ -1230,13 +1237,6 @@
      "platform": "instagram_reel",
      "account": "CFS KOREA",
      "published_at": "2026-12-30"
-    },
-    {
-     "title": "좁은 공간 바닥 연마기 찾으세요? 문틈부터 벽 끝까지 들어가는 소형 콘크리트 연삭기, CFS-K320입니다.",
-     "url": "https://www.instagram.com/reel/Dhhdylxx76o/",
-     "platform": "instagram_reel",
-     "account": "CFS KOREA",
-     "published_at": "2026-12-29"
     }
    ]
   },
