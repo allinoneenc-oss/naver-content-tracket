@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2027-01-01T08:50:17+09:00",
-  "total_items": 1538,
+  "updated_at": "2027-01-01T21:21:48+09:00",
+  "total_items": 1540,
   "seed_items": 50,
-  "auto_items": 1315,
+  "auto_items": 1317,
   "platforms": {
    "blog": "네이버 블로그",
    "clip": "네이버 클립",
@@ -17,7 +17,7 @@
   },
   "business_lines": {
    "패널": 13,
-   "CFS장비": 281,
+   "CFS장비": 282,
    "시공": 820
   },
   "method": "시트 평가 보존 + 규칙 기반 자동 평가",
@@ -42,38 +42,38 @@
   }
  },
  "total": {
-  "scored": 1486,
+  "scored": 1488,
   "seo": 89.7,
-  "aeo": 78.6,
-  "geo": 64.5,
-  "overall": 77.7,
+  "aeo": 78.7,
+  "geo": 64.6,
+  "overall": 77.8,
   "grades": {
-   "🟢": 1097,
+   "🟢": 1099,
    "🟡": 368,
    "🔴": 21
   }
  },
  "by_account": {
   "올인원 이엔씨": {
-   "scored": 1081,
-   "seo": 87.2,
-   "aeo": 77.7,
+   "scored": 1082,
+   "seo": 87.3,
+   "aeo": 77.8,
    "geo": 64.5,
    "overall": 76.6,
    "grades": {
-    "🟢": 756,
+    "🟢": 757,
     "🟡": 304,
     "🔴": 21
    }
   },
   "CFS KOREA": {
-   "scored": 405,
+   "scored": 406,
    "seo": 96.2,
    "aeo": 81.1,
-   "geo": 64.7,
-   "overall": 80.8,
+   "geo": 64.8,
+   "overall": 80.9,
    "grades": {
-    "🟢": 341,
+    "🟢": 342,
     "🟡": 64,
     "🔴": 0
    }
@@ -93,13 +93,13 @@
    }
   },
   "clip": {
-   "scored": 67,
-   "seo": 72.3,
-   "aeo": 67.5,
-   "geo": 63.9,
-   "overall": 67.9,
+   "scored": 68,
+   "seo": 72.7,
+   "aeo": 68.0,
+   "geo": 64.4,
+   "overall": 68.4,
    "grades": {
-    "🟢": 28,
+    "🟢": 29,
     "🟡": 37,
     "🔴": 2
    }
@@ -130,10 +130,10 @@
   },
   "youtube_long": {
    "scored": 29,
-   "seo": 87.0,
+   "seo": 87.8,
    "aeo": 79.7,
    "geo": 70.3,
-   "overall": 79.1,
+   "overall": 79.3,
    "grades": {
     "🟢": 21,
     "🟡": 8,
@@ -141,13 +141,13 @@
    }
   },
   "youtube_short": {
-   "scored": 100,
+   "scored": 101,
    "seo": 79.9,
-   "aeo": 74.2,
+   "aeo": 74.4,
    "geo": 70.2,
-   "overall": 74.8,
+   "overall": 74.9,
    "grades": {
-    "🟢": 57,
+    "🟢": 58,
     "🟡": 38,
     "🔴": 5
    }
@@ -201,13 +201,13 @@
    }
   },
   "CFS장비": {
-   "scored": 281,
-   "seo": 95.8,
-   "aeo": 80.1,
-   "geo": 56.3,
-   "overall": 77.6,
+   "scored": 282,
+   "seo": 95.9,
+   "aeo": 80.2,
+   "geo": 56.5,
+   "overall": 77.7,
    "grades": {
-    "🟢": 222,
+    "🟢": 223,
     "🟡": 59,
     "🔴": 0
    }
@@ -1032,13 +1032,25 @@
   },
   "2026-12": {
    "scored": 45,
-   "seo": 91.6,
+   "seo": 92.1,
    "aeo": 89.4,
    "geo": 81.5,
-   "overall": 87.5,
+   "overall": 87.7,
    "grades": {
     "🟢": 38,
     "🟡": 7,
+    "🔴": 0
+   }
+  },
+  "2027-01": {
+   "scored": 2,
+   "seo": 93.0,
+   "aeo": 98.0,
+   "geo": 89.5,
+   "overall": 93.5,
+   "grades": {
+    "🟢": 2,
+    "🟡": 0,
     "🔴": 0
    }
   }
@@ -1064,7 +1076,7 @@
      "published_at": "2026-12-23"
     },
     {
-     "title": "물류창고부터 브랜드 매장까지, 공간을 만드는 올인원E&C",
+     "title": "공간의 급은 바닥이 정합니다 | 하이엔드 바닥 시공 올인원E&C",
      "url": "https://www.youtube.com/watch?v=kTm06k3h5jo",
      "platform": "youtube_long",
      "account": "올인원 이엔씨",
@@ -1103,7 +1115,7 @@
   {
    "issue": "시공 수치·스펙 없음",
    "count": 621,
-   "share": 41.8,
+   "share": 41.7,
    "examples": [
     {
      "title": "에르메스 매장을 퍼즐처럼 조각낸다면? | 올플로 테라조 패널 #테라조시공 #올플로테라조 #테라조패널 #올플로테라조패널 #매장시공 #브랜드매장",
@@ -1131,7 +1143,7 @@
   {
    "issue": "질문형 제목 없음",
    "count": 536,
-   "share": 36.1,
+   "share": 36.0,
    "examples": [
     {
      "title": "에르메스 매장 바닥을 올플로 테라조 패널로 시공한다면 이렇게 됩니다.",
@@ -1158,9 +1170,16 @@
   },
   {
    "issue": "지역명 없음",
-   "count": 356,
+   "count": 357,
    "share": 24.0,
    "examples": [
+    {
+     "title": "같은 평수, 같은 조명인데 이렇게 다르다고? 정답은 바닥에 있습니다 #올플로테라조 #콘크리트폴리싱 #올인원이엔씨 #바닥시공",
+     "url": "https://www.youtube.com/shorts/qF-9XW2r0z4",
+     "platform": "youtube_short",
+     "account": "올인원 이엔씨",
+     "published_at": "2027-01-01"
+    },
     {
      "title": "🏢 같은 평수, 같은 조명인데 공간이 이렇게 달라 보이는 이유, 답은 바닥에 있습니다 ✨",
      "url": "https://www.instagram.com/reel/Dhmx6mDMaJ1/",
@@ -1174,19 +1193,12 @@
      "platform": "youtube_short",
      "account": "올인원 이엔씨",
      "published_at": "2026-12-24"
-    },
-    {
-     "title": "에르메스 매장 바닥을 올플로 테라조 패널로 시공한다면 이렇게 됩니다.",
-     "url": "https://www.instagram.com/reel/DhUZvwKMfMk/",
-     "platform": "instagram_reel",
-     "account": "올인원 이엔씨",
-     "published_at": "2026-12-24"
     }
    ]
   },
   {
    "issue": "장비 서비스 범위 없음",
-   "count": 282,
+   "count": 283,
    "share": 19.0,
    "examples": [
     {
@@ -1215,7 +1227,7 @@
   {
    "issue": "원문·시공사례 링크 없음",
    "count": 136,
-   "share": 9.2,
+   "share": 9.1,
    "examples": [
     {
      "title": "🏢 같은 평수, 같은 조명인데 공간이 이렇게 달라 보이는 이유, 답은 바닥에 있습니다 ✨",

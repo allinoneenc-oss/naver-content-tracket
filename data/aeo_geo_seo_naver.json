@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2027-01-01T08:50:17+09:00",
+  "updated_at": "2027-01-01T21:21:48+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -18,22 +18,22 @@
    "applies_to": "seo · aeo · geo · overall"
   },
   "counts": {
-   "naver_items": 1114,
+   "naver_items": 1115,
    "seed_matched": 24,
-   "auto_scored": 1090,
+   "auto_scored": 1091,
    "sheet_only_rows": 0,
    "seed_rows_total": 197
   }
  },
  "summary": {
   "total": {
-   "scored": 1114,
+   "scored": 1115,
    "seo": 92.2,
    "aeo": 80.5,
    "geo": 61.6,
-   "overall": 78.2,
+   "overall": 78.3,
    "grades": {
-    "🟢": 847,
+    "🟢": 848,
     "🟡": 256,
     "🔴": 11
    }
@@ -52,13 +52,13 @@
     }
    },
    "CFS KOREA": {
-    "scored": 280,
+    "scored": 281,
     "seo": 95.8,
     "aeo": 80.2,
-    "geo": 56.4,
-    "overall": 77.6,
+    "geo": 56.5,
+    "overall": 77.7,
     "grades": {
-     "🟢": 221,
+     "🟢": 222,
      "🟡": 59,
      "🔴": 0
     }
@@ -79,14 +79,14 @@
     }
    },
    "CFS장비": {
-    "count": 281,
-    "scored": 281,
-    "seo": 95.8,
-    "aeo": 80.1,
-    "geo": 56.3,
-    "overall": 77.6,
+    "count": 282,
+    "scored": 282,
+    "seo": 95.9,
+    "aeo": 80.2,
+    "geo": 56.5,
+    "overall": 77.7,
     "grades": {
-     "🟢": 222,
+     "🟢": 223,
      "🟡": 59,
      "🔴": 0
     }
@@ -119,13 +119,13 @@
     }
    },
    "clip": {
-    "scored": 67,
-    "seo": 72.3,
-    "aeo": 67.5,
-    "geo": 63.9,
-    "overall": 67.9,
+    "scored": 68,
+    "seo": 72.7,
+    "aeo": 68.0,
+    "geo": 64.4,
+    "overall": 68.4,
     "grades": {
-     "🟢": 28,
+     "🟢": 29,
      "🟡": 37,
      "🔴": 2
     }
@@ -4312,9 +4312,86 @@
      }
     }
    }
+  },
+  "2027-01": {
+   "count": 1,
+   "total": {
+    "scored": 1,
+    "seo": 100.0,
+    "aeo": 100.0,
+    "geo": 100.0,
+    "overall": 100.0,
+    "grades": {
+     "🟢": 1,
+     "🟡": 0,
+     "🔴": 0
+    }
+   },
+   "by_account": {
+    "올인원 이엔씨": {
+     "scored": 0,
+     "seo": null,
+     "aeo": null,
+     "geo": null,
+     "overall": null,
+     "grades": {}
+    },
+    "CFS KOREA": {
+     "scored": 1,
+     "seo": 100.0,
+     "aeo": 100.0,
+     "geo": 100.0,
+     "overall": 100.0,
+     "grades": {
+      "🟢": 1,
+      "🟡": 0,
+      "🔴": 0
+     }
+    }
+   },
+   "by_platform": {
+    "blog": {
+     "scored": 0,
+     "seo": null,
+     "aeo": null,
+     "geo": null,
+     "overall": null,
+     "grades": {}
+    },
+    "clip": {
+     "scored": 1,
+     "seo": 100.0,
+     "aeo": 100.0,
+     "geo": 100.0,
+     "overall": 100.0,
+     "grades": {
+      "🟢": 1,
+      "🟡": 0,
+      "🔴": 0
+     }
+    }
+   }
   }
  },
  "items": {
+  "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=8F34F377560C9EE326795CAA732847BA922E&seedMediaType=SHORT_FORM": {
+   "seo_score": 100,
+   "aeo_score": 100,
+   "geo_score": 100,
+   "overall_score": 100,
+   "grade": "🟢",
+   "issues": [
+    "장비 서비스 범위 없음"
+   ],
+   "improvement": "'전국 배송·렌탈·데모·AS' 중 하나와 서비스 범위(전국/수도권)를 본문에 넣으세요(AI·검색이 장비 구매처를 고를 때 인용)",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "raw": {
+    "seo": 93,
+    "aeo": 92,
+    "geo": 72
+   },
+   "business_line": "CFS장비"
+  },
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=A586B2E557D047471577E300A9B7110B6DD1&seedMediaType=SHORT_FORM": {
    "seo_score": 100,
    "aeo_score": 100,
