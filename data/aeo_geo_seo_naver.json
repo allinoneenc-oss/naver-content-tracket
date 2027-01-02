@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2027-01-02T09:19:59+09:00",
+  "updated_at": "2027-01-02T21:13:04+09:00",
   "source": "data/contents.json (네이버 블로그·클립) + .collect_sns/aeo_geo_seo_seed.json",
   "method": "URL 정규화 키 기준 매칭. 시트 평가는 그대로, 미평가분은 규칙 평가.",
   "weights": {
@@ -18,22 +18,22 @@
    "applies_to": "seo · aeo · geo · overall"
   },
   "counts": {
-   "naver_items": 1115,
+   "naver_items": 1116,
    "seed_matched": 24,
-   "auto_scored": 1091,
+   "auto_scored": 1092,
    "sheet_only_rows": 0,
    "seed_rows_total": 197
   }
  },
  "summary": {
   "total": {
-   "scored": 1115,
+   "scored": 1116,
    "seo": 92.2,
    "aeo": 80.5,
    "geo": 61.6,
    "overall": 78.3,
    "grades": {
-    "🟢": 848,
+    "🟢": 849,
     "🟡": 256,
     "🔴": 11
    }
@@ -52,13 +52,13 @@
     }
    },
    "CFS KOREA": {
-    "scored": 281,
-    "seo": 95.8,
+    "scored": 282,
+    "seo": 95.9,
     "aeo": 80.2,
-    "geo": 56.5,
+    "geo": 56.6,
     "overall": 77.7,
     "grades": {
-     "🟢": 222,
+     "🟢": 223,
      "🟡": 59,
      "🔴": 0
     }
@@ -79,14 +79,14 @@
     }
    },
    "CFS장비": {
-    "count": 282,
-    "scored": 282,
+    "count": 283,
+    "scored": 283,
     "seo": 95.9,
-    "aeo": 80.2,
-    "geo": 56.5,
+    "aeo": 80.1,
+    "geo": 56.6,
     "overall": 77.7,
     "grades": {
-     "🟢": 223,
+     "🟢": 224,
      "🟡": 59,
      "🔴": 0
     }
@@ -119,13 +119,13 @@
     }
    },
    "clip": {
-    "scored": 68,
-    "seo": 72.7,
-    "aeo": 68.0,
-    "geo": 64.4,
-    "overall": 68.4,
+    "scored": 69,
+    "seo": 73.1,
+    "aeo": 67.8,
+    "geo": 64.8,
+    "overall": 68.6,
     "grades": {
-     "🟢": 29,
+     "🟢": 30,
      "🟡": 37,
      "🔴": 2
     }
@@ -4314,15 +4314,15 @@
    }
   },
   "2027-01": {
-   "count": 1,
+   "count": 2,
    "total": {
-    "scored": 1,
+    "scored": 2,
     "seo": 100.0,
-    "aeo": 100.0,
-    "geo": 100.0,
-    "overall": 100.0,
+    "aeo": 78.0,
+    "geo": 94.5,
+    "overall": 91.0,
     "grades": {
-     "🟢": 1,
+     "🟢": 2,
      "🟡": 0,
      "🔴": 0
     }
@@ -4337,13 +4337,13 @@
      "grades": {}
     },
     "CFS KOREA": {
-     "scored": 1,
+     "scored": 2,
      "seo": 100.0,
-     "aeo": 100.0,
-     "geo": 100.0,
-     "overall": 100.0,
+     "aeo": 78.0,
+     "geo": 94.5,
+     "overall": 91.0,
      "grades": {
-      "🟢": 1,
+      "🟢": 2,
       "🟡": 0,
       "🔴": 0
      }
@@ -4359,13 +4359,13 @@
      "grades": {}
     },
     "clip": {
-     "scored": 1,
+     "scored": 2,
      "seo": 100.0,
-     "aeo": 100.0,
-     "geo": 100.0,
-     "overall": 100.0,
+     "aeo": 78.0,
+     "geo": 94.5,
+     "overall": 91.0,
      "grades": {
-      "🟢": 1,
+      "🟢": 2,
       "🟡": 0,
       "🔴": 0
      }
@@ -4374,6 +4374,26 @@
   }
  },
  "items": {
+  "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=02CFCFF95D4CF8054B6D693FC12A4E395EB3&seedMediaType=SHORT_FORM": {
+   "seo_score": 100,
+   "aeo_score": 56,
+   "geo_score": 89,
+   "overall_score": 82,
+   "grade": "🟢",
+   "issues": [
+    "원문·시공사례 링크 없음",
+    "질문형 제목 없음",
+    "Q&A 구조 없음"
+   ],
+   "improvement": "본문 끝에 CFS KOREA 홈페이지(cfskorea.co.kr) 장비 상세·시공사례 링크를 넣으세요 · '○○는 왜 생기나요?' 같은 질문을 제목·소제목으로 두고 바로 답하세요 · 글 끝에 FAQ 3문항(비용·기간·유지관리)을 Q/A 형태로 붙이세요",
+   "source": "자동 평가(규칙 기반 v2 · 장비 분기)",
+   "raw": {
+    "seo": 72,
+    "aeo": 39,
+    "geo": 62
+   },
+   "business_line": "CFS장비"
+  },
   "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=8F34F377560C9EE326795CAA732847BA922E&seedMediaType=SHORT_FORM": {
    "seo_score": 100,
    "aeo_score": 100,
