@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T21:23:57+09:00",
+  "generated_at": "2027-01-02T08:54:15+09:00",
   "source": "data/contents.json + data/aeo_geo_seo_naver.json + data/sns_contents.json + data/intelligence.json",
   "method": "우선순위 = 최근성(2026-09 이후 가점, 2026-10 이후 최대) + 저득점(90-종합) + 🟡·🔴 가점 + 조회수(log) · 매체당 상위 60건 · 보정 90점 이상은 제외",
   "score_scale": "니치 B2B 키워드 보정 기준 (기존 70% 달성 = 100% 만점 환산)",
@@ -3078,6 +3078,35 @@
     {
      "id": "https://clip.naver.com/contents",
      "media": "clip",
+     "title": "좁은 공간 바닥 연마기 찾으세요? 문틈부터 벽 끝까지 들어가는 소형 콘크리트 연삭기, CFS-K320입니다.",
+     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=8F34F377560C9EE326795CAA732847BA922E&seedMediaType=SHORT_FORM",
+     "published_at": "2027-01-01",
+     "brand": "CFS KOREA",
+     "account_name": "CFS KOREA",
+     "category": "클립",
+     "views": 2,
+     "likes": 0,
+     "seo": 90,
+     "aeo": 86,
+     "geo": 47,
+     "overall": 74,
+     "grade": "🟢",
+     "issues": [
+      "지역명 없음"
+     ],
+     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
+     "checklist": [
+      {
+       "label": "지역",
+       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
+      }
+     ],
+     "score_source": "자동 평가(규칙 기반 v1)",
+     "priority": 85.66
+    },
+    {
+     "id": "https://clip.naver.com/contents",
+     "media": "clip",
      "title": "영업 중인 건물에서 바닥 공사할 때, 콘크리트 분진 때문에 걱정되시죠? 공사 먼지를 줄이는 방법은 세 가지입니다.",
      "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=A586B2E557D047471577E300A9B7110B6DD1&seedMediaType=SHORT_FORM",
      "published_at": "2026-12-31",
@@ -3103,35 +3132,6 @@
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
      "priority": 84.61
-    },
-    {
-     "id": "https://clip.naver.com/contents",
-     "media": "clip",
-     "title": "좁은 공간 바닥 연마기 찾으세요? 문틈부터 벽 끝까지 들어가는 소형 콘크리트 연삭기, CFS-K320입니다.",
-     "url": "https://clip.naver.com/contents?serviceType=CLIP&seedMediaId=8F34F377560C9EE326795CAA732847BA922E&seedMediaType=SHORT_FORM",
-     "published_at": "2027-01-01",
-     "brand": "CFS KOREA",
-     "account_name": "CFS KOREA",
-     "category": "클립",
-     "views": 0,
-     "likes": 0,
-     "seo": 90,
-     "aeo": 86,
-     "geo": 47,
-     "overall": 74,
-     "grade": "🟢",
-     "issues": [
-      "지역명 없음"
-     ],
-     "improvement": "제목·첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요",
-     "checklist": [
-      {
-       "label": "지역",
-       "text": "제목과 첫 문단에 시공 지역(예: 화성·평택·김포)을 넣으세요."
-      }
-     ],
-     "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 82.8
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -3403,7 +3403,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "클립",
-     "views": 157,
+     "views": 158,
      "likes": 0,
      "seo": 90,
      "aeo": 86,
@@ -3421,7 +3421,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 50.99
+     "priority": 51.01
     },
     {
      "id": "https://clip.naver.com/contents",
@@ -7079,7 +7079,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "시공·현장",
-     "views": 101,
+     "views": 102,
      "likes": 3,
      "seo": 90,
      "aeo": 86,
@@ -7102,7 +7102,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 86.05
+     "priority": 86.08
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7367,7 +7367,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "장비·제품",
-     "views": 314,
+     "views": 316,
      "likes": 2,
      "seo": 59,
      "aeo": 100,
@@ -7395,7 +7395,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 46.19
+     "priority": 46.21
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7450,7 +7450,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7660,
+     "views": 7662,
      "likes": 35,
      "seo": 91,
      "aeo": 47,
@@ -7655,7 +7655,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "에폭시·우레탄",
-     "views": 325,
+     "views": 326,
      "likes": 1,
      "seo": 100,
      "aeo": 70,
@@ -7683,7 +7683,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v2 · 장비 분기)",
-     "priority": 22.28
+     "priority": 22.29
     },
     {
      "id": "https://www.youtube.com/watch",
@@ -7767,7 +7767,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1001,
+     "views": 1002,
      "likes": 7,
      "seo": 100,
      "aeo": 70,
@@ -8153,7 +8153,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 1003,
+     "views": 1004,
      "likes": 4,
      "seo": 43,
      "aeo": 43,
@@ -8261,7 +8261,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1325,
+     "views": 1326,
      "likes": 3,
      "seo": 83,
      "aeo": 47,
@@ -8437,7 +8437,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1467,
+     "views": 1469,
      "likes": 11,
      "seo": 79,
      "aeo": 100,
@@ -8471,7 +8471,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 97,
+     "views": 99,
      "likes": 3,
      "seo": 86,
      "aeo": 96,
@@ -8489,7 +8489,7 @@
       }
      ],
      "score_source": "자동 평가(규칙 기반 v1)",
-     "priority": 84.35
+     "priority": 84.4
     },
     {
      "id": "https://www.youtube.com/shorts/WNZcYuhtbVI",
@@ -8788,7 +8788,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "테라조",
-     "views": 1792,
+     "views": 1793,
      "likes": 8,
      "seo": 66,
      "aeo": 57,
@@ -8832,7 +8832,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 7801,
+     "views": 7803,
      "likes": 21,
      "seo": 57,
      "aeo": 50,
@@ -9052,7 +9052,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "콘크리트폴리싱",
-     "views": 2209,
+     "views": 2210,
      "likes": 6,
      "seo": 70,
      "aeo": 94,
@@ -9130,7 +9130,7 @@
      "brand": "CFS KOREA",
      "account_name": "CFS KOREA",
      "category": "장비·제품",
-     "views": 1872,
+     "views": 1873,
      "likes": 11,
      "seo": 87,
      "aeo": 71,
@@ -9911,7 +9911,7 @@
      "brand": "올인원 E&C",
      "account_name": "올인원 이엔씨",
      "category": "마루·샌딩",
-     "views": 11037,
+     "views": 11039,
      "likes": 60,
      "seo": 73,
      "aeo": 71,
